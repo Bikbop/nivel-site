@@ -3,6 +3,31 @@
  * палитра, тонкие рамки вместо цветных плашек, один фирменный акцент (бирюзовый Nivel).
  * Тема по умолчанию — как в системе; выбор пользователя — атрибут data-theme на <html>.
  */
+
+:root.theme-transition-capture *,
+:root.theme-transition-capture *::before,
+:root.theme-transition-capture *::after {
+  transition: none;
+}
+:root.theme-transition::view-transition {
+  pointer-events: none;
+}
+:root.theme-transition::view-transition-group(root),
+:root.theme-transition::view-transition-old(root) {
+  animation: none;
+}
+:root.theme-transition::view-transition-old(root),
+:root.theme-transition::view-transition-new(root) {
+  mix-blend-mode: normal;
+}
+:root.theme-transition::view-transition-new(root) {
+  animation: theme-reveal 520ms cubic-bezier(.22, .61, .36, 1) both;
+}
+@keyframes theme-reveal {
+  from { clip-path: circle(0 at var(--theme-wave-x) var(--theme-wave-y)); }
+  to { clip-path: circle(var(--theme-wave-radius) at var(--theme-wave-x) var(--theme-wave-y)); }
+}
+
 :root {
   color-scheme: light;
   --bg: #F6F7F9;

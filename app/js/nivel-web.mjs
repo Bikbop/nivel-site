@@ -2902,30 +2902,45 @@ function invoke$label(theme) {
   icon_0(theme, dark ? 'light_mode' : 'dark_mode', 's');
   span(theme, VOID, Sidebar$render$lambda$lambda$label$lambda(dark));
 }
-function Sidebar$render$lambda$lambda$lambda_4($theme) {
-  return function (it) {
+function Sidebar$render$lambda$lambda$lambda$lambda_3($theme) {
+  return function () {
     Theme_instance.w23();
     invoke$label($theme);
+    return Unit_instance;
+  };
+}
+function Sidebar$render$lambda$lambda$lambda_4($theme) {
+  return function (it) {
+    var applyTheme = Sidebar$render$lambda$lambda$lambda$lambda_3($theme);
+    // Inline function 'kotlin.js.asDynamic' call
+    var animateTheme = window.animateNivelTheme;
+    var tmp;
+    if (animateTheme != null) {
+      animateTheme($theme, applyTheme);
+      tmp = Unit_instance;
+    } else {
+      tmp = applyTheme();
+    }
     return Unit_instance;
   };
 }
 function Sidebar$render$lambda$lambda$lambda_5($this$a) {
   attr($this$a, 'title', '\u041E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0435');
   icon_0($this$a, 'info', 's');
-  span($this$a, VOID, Sidebar$render$lambda$lambda$lambda$lambda_3);
+  span($this$a, VOID, Sidebar$render$lambda$lambda$lambda$lambda_4);
   return Unit_instance;
 }
-function Sidebar$render$lambda$lambda$lambda$lambda_3($this$span) {
+function Sidebar$render$lambda$lambda$lambda$lambda_4($this$span) {
   text($this$span, '\u041E \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0435');
   return Unit_instance;
 }
 function Sidebar$render$lambda$lambda$lambda_6($this$a) {
   attr($this$a, 'title', '\u041F\u043E\u0434\u0434\u0435\u0440\u0436\u0430\u0442\u044C \u043F\u0440\u043E\u0435\u043A\u0442');
   icon_0($this$a, 'favorite', 's');
-  span($this$a, VOID, Sidebar$render$lambda$lambda$lambda$lambda_4);
+  span($this$a, VOID, Sidebar$render$lambda$lambda$lambda$lambda_5);
   return Unit_instance;
 }
-function Sidebar$render$lambda$lambda$lambda$lambda_4($this$span) {
+function Sidebar$render$lambda$lambda$lambda$lambda_5($this$span) {
   text($this$span, '\u041F\u043E\u0434\u0434\u0435\u0440\u0436\u0430\u0442\u044C \u043F\u0440\u043E\u0435\u043A\u0442');
   return Unit_instance;
 }
