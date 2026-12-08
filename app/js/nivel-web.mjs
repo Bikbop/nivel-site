@@ -4534,7 +4534,7 @@ function CadBuild_getInstance() {
   return CadBuild_instance;
 }
 function cadRefreshFromJournal(ed) {
-  var tmp0_elvis_lhs = ed.x29().dl_1;
+  var tmp0_elvis_lhs = ed.a2a().dl_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -4546,17 +4546,17 @@ function cadRefreshFromJournal(ed) {
 }
 function cadRefreshFromJournal$lambda$lambda($ed) {
   return function () {
-    $ed.y29();
+    $ed.b2a();
     return Unit_instance;
   };
 }
 function cadRefreshFromJournal$lambda($ed) {
   return function () {
-    var next = CadBuild_instance.u26($ed.x29());
+    var next = CadBuild_instance.u26($ed.a2a());
     if (next == null) {
       toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u0435\u0440\u0435\u0441\u0442\u0440\u043E\u0438\u0442\u044C: \u0436\u0443\u0440\u043D\u0430\u043B \u0443\u0434\u0430\u043B\u0451\u043D \u0438\u043B\u0438 \u0432 \u043D\u0451\u043C \u043D\u0435\u0442 \u0434\u0430\u043D\u043D\u044B\u0445');
     } else {
-      $ed.z29(next);
+      $ed.c2a(next);
       toast('\u0427\u0435\u0440\u0442\u0451\u0436 \u043E\u0431\u043D\u043E\u0432\u043B\u0451\u043D \u0438\u0437 \u0436\u0443\u0440\u043D\u0430\u043B\u0430');
       var tmp = window;
       tmp.setTimeout(cadRefreshFromJournal$lambda$lambda($ed), 0);
@@ -4713,39 +4713,39 @@ function pasteClipboard$lambda($offset) {
   };
 }
 function Opt(label, keys, run) {
-  this.a2a_1 = label;
-  this.b2a_1 = keys;
-  this.c2a_1 = run;
+  this.d2a_1 = label;
+  this.e2a_1 = keys;
+  this.f2a_1 = run;
 }
 function Cmd(tool, names, title, run, dimMode) {
   run = run === VOID ? null : run;
   dimMode = dimMode === VOID ? null : dimMode;
-  this.d2a_1 = tool;
-  this.e2a_1 = names;
-  this.f2a_1 = title;
-  this.g2a_1 = run;
-  this.h2a_1 = dimMode;
+  this.g2a_1 = tool;
+  this.h2a_1 = names;
+  this.i2a_1 = title;
+  this.j2a_1 = run;
+  this.k2a_1 = dimMode;
 }
 function Ask(label, onValue) {
-  this.i2a_1 = label;
-  this.j2a_1 = onValue;
+  this.l2a_1 = label;
+  this.m2a_1 = onValue;
 }
 function window_setTimeout($this, f) {
   var tmp = window;
   tmp.setTimeout(CadCommandLine$window_setTimeout$lambda(f), 150);
 }
 function drawLog($this) {
-  clear($this.m2a_1);
+  clear($this.p2a_1);
   var tmp;
-  var tmp0_safe_receiver = $this.l2a_1.parentElement;
+  var tmp0_safe_receiver = $this.o2a_1.parentElement;
   var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.classList;
   if ((tmp1_safe_receiver == null ? null : tmp1_safe_receiver.contains('cad-sized-command')) === true) {
-    tmp = $this.t2a_1;
+    tmp = $this.w2a_1;
   } else {
-    if ($this.u2a_1) {
-      tmp = takeLast($this.t2a_1, 14);
+    if ($this.x2a_1) {
+      tmp = takeLast($this.w2a_1, 14);
     } else {
-      tmp = takeLast($this.t2a_1, 3);
+      tmp = takeLast($this.w2a_1, 3);
     }
   }
   var shown = tmp;
@@ -4754,27 +4754,27 @@ function drawLog($this) {
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     var tmp_0 = startsWith(element, '\u041A\u043E\u043C\u0430\u043D\u0434\u0430') ? 'c' : startsWith(element, '!') ? 'e' : null;
-    div($this.m2a_1, tmp_0, CadCommandLine$drawLog$lambda(element));
+    div($this.p2a_1, tmp_0, CadCommandLine$drawLog$lambda(element));
   }
-  toggleClass($this.m2a_1, 'open', $this.u2a_1);
-  $this.m2a_1.scrollTop = $this.m2a_1.scrollHeight;
-  clear($this.s2a_1);
-  icon_0($this.s2a_1, $this.u2a_1 ? 'expand_more' : 'expand_less', 's');
+  toggleClass($this.p2a_1, 'open', $this.x2a_1);
+  $this.p2a_1.scrollTop = $this.p2a_1.scrollHeight;
+  clear($this.v2a_1);
+  icon_0($this.v2a_1, $this.x2a_1 ? 'expand_more' : 'expand_less', 's');
 }
 function err($this, text) {
-  return $this.c2b('!' + text);
+  return $this.f2b('!' + text);
 }
 function _get_tool__debvsj($this) {
-  return $this.k2a_1.z26_1;
+  return $this.n2a_1.z26_1;
 }
 function _get_s__7mlovy($this) {
-  return $this.k2a_1.a27_1;
+  return $this.n2a_1.a27_1;
 }
 function wantsPoint($this) {
-  return !_get_tool__debvsj($this).equals(CadTool_SELECT_getInstance()) && !_get_s__7mlovy($this).k15() && !$this.k2a_1.d2b();
+  return !_get_tool__debvsj($this).equals(CadTool_SELECT_getInstance()) && !_get_s__7mlovy($this).k15() && !$this.n2a_1.g2b();
 }
 function numericStep($this) {
-  var geo = $this.k2a_1.x29().al_1.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
+  var geo = $this.n2a_1.a2a().al_1.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
   var lock = _get_s__7mlovy($this).jv_1;
   return _get_tool__debvsj($this).equals(CadTool_CIRCLE_getInstance()) && _get_s__7mlovy($this).bv_1.equals(CircleMode_CENTER_RADIUS_getInstance()) && _get_s__7mlovy($this).xu_1.o() === 1 ? to('\u0420\u0430\u0434\u0438\u0443\u0441, \u043C', false) : _get_tool__debvsj($this).equals(CadTool_ROTATE_getInstance()) && _get_s__7mlovy($this).xu_1.o() === 1 ? to(geo ? '\u0423\u0433\u043E\u043B \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430 (\u043F\u043E \u0447\u0430\u0441\u043E\u0432\u043E\u0439)' : '\u0423\u0433\u043E\u043B \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430 (\u043F\u0440\u043E\u0442\u0438\u0432 \u0447\u0430\u0441\u043E\u0432\u043E\u0439)', true) : _get_tool__debvsj($this).equals(CadTool_ARC_getInstance()) && _get_s__7mlovy($this).cv_1.equals(ArcMode_CENTER_ANGLE_getInstance()) && _get_s__7mlovy($this).xu_1.o() === 2 ? to('\u0423\u0433\u043E\u043B \u0434\u0443\u0433\u0438 (\u043F\u043E \u0447\u0430\u0441\u043E\u0432\u043E\u0439, \xAB\u2212\xBB \u2014 \u043F\u0440\u043E\u0442\u0438\u0432)', true) : _get_tool__debvsj($this).equals(CadTool_SCALE_getInstance()) && _get_s__7mlovy($this).xu_1.o() === 1 ? to('\u041A\u043E\u044D\u0444\u0444\u0438\u0446\u0438\u0435\u043D\u0442', false) : !(_get_s__7mlovy($this).l15() == null) && !(lock == null) ? to('\u0414\u043B\u0438\u043D\u0430 \u0432\u0434\u043E\u043B\u044C \xAB' + lock.r15_1 + '\xBB, \u043C', false) : null;
 }
@@ -4885,7 +4885,7 @@ function options($this) {
       options$o(out, tmp_9, ['\u0440', 'd', '\u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0435'], CadCommandLine$options$lambda_10($this));
       break;
     case 23:
-      if ($this.k2a_1.e2b()) {
+      if ($this.n2a_1.h2b()) {
         var tmp_10 = _get_s__7mlovy($this).hv_1 ? '\u0418\u0441\u0445\u043E\u0434\u043D\u044B\u0439: \u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C' : '\u0418\u0441\u0445\u043E\u0434\u043D\u044B\u0439: \u0443\u0434\u0430\u043B\u0438\u0442\u044C';
         options$o(out, tmp_10, ['\u0438', 'k'], CadCommandLine$options$lambda_11($this));
       }
@@ -4905,9 +4905,9 @@ function options($this) {
   return out;
 }
 function runOpt($this, o) {
-  $this.c2b('\u203A ' + o.a2a_1);
-  o.c2a_1();
-  $this.q2a_1.focus();
+  $this.f2b('\u203A ' + o.d2a_1);
+  o.f2a_1();
+  $this.t2a_1.focus();
 }
 function onKey($this, e) {
   var tmp = e.key;
@@ -4915,30 +4915,30 @@ function onKey($this, e) {
   switch (key) {
     case 'Enter':
       e.preventDefault();
-      var pick = getOrNull($this.z2a_1, $this.a2b_1);
+      var pick = getOrNull($this.c2b_1, $this.d2b_1);
       if (!(pick == null)) {
         hideSuggestions($this);
-        $this.q2a_1.value = '';
+        $this.t2a_1.value = '';
         pick.wb_1();
         return Unit_instance;
       }
 
-      submit($this, $this.q2a_1.value);
+      submit($this, $this.t2a_1.value);
       break;
     case 'Escape':
       e.preventDefault();
       // Inline function 'kotlin.text.isNotEmpty' call
 
-      var this_0 = $this.q2a_1.value;
+      var this_0 = $this.t2a_1.value;
       if (charSequenceLength(this_0) > 0) {
-        $this.q2a_1.value = '';
+        $this.t2a_1.value = '';
         hideSuggestions($this);
       } else {
-        if (!($this.v2a_1 == null)) {
-          $this.v2a_1 = null;
+        if (!($this.y2a_1 == null)) {
+          $this.y2a_1 = null;
           $this.i22();
         } else {
-          $this.k2a_1.f2b();
+          $this.n2a_1.i2b();
         }
       }
 
@@ -4946,9 +4946,9 @@ function onKey($this, e) {
     case 'ArrowDown':
       // Inline function 'kotlin.collections.isNotEmpty' call
 
-      if (!$this.z2a_1.n()) {
+      if (!$this.c2b_1.n()) {
         e.preventDefault();
-        $this.a2b_1 = ($this.a2b_1 + 1 | 0) % $this.z2a_1.o() | 0;
+        $this.d2b_1 = ($this.d2b_1 + 1 | 0) % $this.c2b_1.o() | 0;
         drawSuggestions($this);
       } else {
         historyStep($this, -1, e);
@@ -4958,9 +4958,9 @@ function onKey($this, e) {
     case 'ArrowUp':
       // Inline function 'kotlin.collections.isNotEmpty' call
 
-      if (!$this.z2a_1.n()) {
+      if (!$this.c2b_1.n()) {
         e.preventDefault();
-        $this.a2b_1 = $this.a2b_1 <= 0 ? $this.z2a_1.o() - 1 | 0 : $this.a2b_1 - 1 | 0;
+        $this.d2b_1 = $this.d2b_1 <= 0 ? $this.c2b_1.o() - 1 | 0 : $this.d2b_1 - 1 | 0;
         drawSuggestions($this);
       } else {
         historyStep($this, 1, e);
@@ -4969,49 +4969,49 @@ function onKey($this, e) {
       break;
     case 'Tab':
       e.preventDefault();
-      var tmp_0 = $this.z2a_1;
+      var tmp_0 = $this.c2b_1;
       // Inline function 'kotlin.comparisons.maxOf' call
 
-      var a = $this.a2b_1;
+      var a = $this.d2b_1;
       var tmp$ret$3 = Math.max(a, 0);
       var pick_0 = getOrNull(tmp_0, tmp$ret$3);
       if (!(pick_0 == null)) {
-        $this.q2a_1.value = substringBefore(pick_0.vb_1, '  \xB7');
+        $this.t2a_1.value = substringBefore(pick_0.vb_1, '  \xB7');
         hideSuggestions($this);
       } else
-        $this.k2a_1.g2b();
+        $this.n2a_1.j2b();
       break;
   }
   e.stopPropagation();
 }
 function historyStep($this, dir, e) {
-  if ($this.x2a_1.n())
+  if ($this.a2b_1.n())
     return Unit_instance;
   e.preventDefault();
-  $this.y2a_1 = coerceIn_0($this.y2a_1 + dir | 0, -1, $this.x2a_1.o() - 1 | 0);
-  $this.q2a_1.value = $this.y2a_1 < 0 ? '' : $this.x2a_1.m(($this.x2a_1.o() - 1 | 0) - $this.y2a_1 | 0);
+  $this.b2b_1 = coerceIn_0($this.b2b_1 + dir | 0, -1, $this.a2b_1.o() - 1 | 0);
+  $this.t2a_1.value = $this.b2b_1 < 0 ? '' : $this.a2b_1.m(($this.a2b_1.o() - 1 | 0) - $this.b2b_1 | 0);
 }
 function submit($this, raw) {
   // Inline function 'kotlin.text.trim' call
   var text = toString(trim(isCharSequence(raw) ? raw : THROW_CCE()));
-  $this.q2a_1.value = '';
+  $this.t2a_1.value = '';
   hideSuggestions($this);
-  $this.y2a_1 = -1;
-  var a = $this.v2a_1;
+  $this.b2b_1 = -1;
+  var a = $this.y2a_1;
   if (!(a == null)) {
     // Inline function 'kotlin.text.isEmpty' call
     if (charSequenceLength(text) === 0) {
-      $this.v2a_1 = null;
+      $this.y2a_1 = null;
       $this.i22();
       return Unit_instance;
     }
-    var e = a.j2a_1(text);
+    var e = a.m2a_1(text);
     if (!(e == null)) {
       err($this, e);
     } else {
-      $this.c2b('\u203A ' + text);
-      $this.v2a_1 = null;
-      $this.k2a_1.h2b(true);
+      $this.f2b('\u203A ' + text);
+      $this.y2a_1 = null;
+      $this.n2a_1.k2b(true);
     }
     return Unit_instance;
   }
@@ -5021,11 +5021,11 @@ function submit($this, raw) {
     return Unit_instance;
   }
   // Inline function 'kotlin.collections.plusAssign' call
-  $this.x2a_1.f(text);
-  if ($this.x2a_1.o() > 50) {
-    $this.x2a_1.v3(0);
+  $this.a2b_1.f(text);
+  if ($this.a2b_1.o() > 50) {
+    $this.a2b_1.v3(0);
   }
-  $this.c2b('\u203A ' + text);
+  $this.f2b('\u203A ' + text);
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
   var low = text.toLowerCase();
@@ -5037,7 +5037,7 @@ function submit($this, raw) {
       var _iterator__ex2g4s = tmp0.j();
       while (_iterator__ex2g4s.k()) {
         var element = _iterator__ex2g4s.l();
-        if (element.b2a_1.r(low)) {
+        if (element.e2a_1.r(low)) {
           tmp$ret$7 = element;
           break $l$block;
         }
@@ -5049,7 +5049,7 @@ function submit($this, raw) {
       null;
     else {
       // Inline function 'kotlin.let' call
-      tmp0_safe_receiver.c2a_1();
+      tmp0_safe_receiver.f2a_1();
       return Unit_instance;
     }
   }
@@ -5075,7 +5075,7 @@ function submit($this, raw) {
     var _iterator__ex2g4s_0 = tmp0_0.j();
     while (_iterator__ex2g4s_0.k()) {
       var element_0 = _iterator__ex2g4s_0.l();
-      if (element_0.e2a_1.r(low)) {
+      if (element_0.h2a_1.r(low)) {
         tmp$ret$11 = element_0;
         break $l$block_0;
       }
@@ -5099,7 +5099,7 @@ function submit($this, raw) {
     while (_iterator__ex2g4s_1.k()) {
       var element_1 = _iterator__ex2g4s_1.l();
       var tmp_0;
-      var tmp0_2 = element_1.e2a_1;
+      var tmp0_2 = element_1.h2a_1;
       var tmp$ret$13;
       $l$block_2: {
         // Inline function 'kotlin.collections.any' call
@@ -5125,9 +5125,9 @@ function submit($this, raw) {
       }
       if (tmp$ret$13) {
         var tmp_2;
-        var tmp0_safe_receiver_0 = element_1.d2a_1;
+        var tmp0_safe_receiver_0 = element_1.g2a_1;
         if ((tmp0_safe_receiver_0 == null ? null : tmp0_safe_receiver_0.o14_1) === true) {
-          tmp_2 = $this.k2a_1.b27_1.n();
+          tmp_2 = $this.n2a_1.b27_1.n();
         } else {
           tmp_2 = false;
         }
@@ -5153,7 +5153,7 @@ function submit($this, raw) {
       if (_Result___get_isSuccess__impl__sndoy8(this_0)) {
         var tmp_3 = _Result___get_value__impl__bjfvqg(this_0);
         var it = (tmp_3 == null ? true : !(tmp_3 == null)) ? tmp_3 : THROW_CCE();
-        $this.k2a_1.i2b(it);
+        $this.n2a_1.l2b(it);
       }
       // Inline function 'kotlin.onFailure' call
       var tmp0_safe_receiver_1 = Result__exceptionOrNull_impl_p6xea9(this_0);
@@ -5183,19 +5183,19 @@ function enter($this) {
     tmp = false;
   }
   if (tmp) {
-    $this.k2a_1.k2b(false);
+    $this.n2a_1.n2b(false);
   } else {
     if (!_get_tool__debvsj($this).equals(CadTool_SELECT_getInstance())) {
-      $this.k2a_1.j2b(CadTool_SELECT_getInstance());
+      $this.n2a_1.m2b(CadTool_SELECT_getInstance());
     } else {
-      if (!($this.w2a_1 == null)) {
-        runCommand($this, ensureNotNull($this.w2a_1));
+      if (!($this.z2a_1 == null)) {
+        runCommand($this, ensureNotNull($this.z2a_1));
       }
     }
   }
 }
 function submitNumber($this, text, isAngle) {
-  var fmtA = $this.k2a_1.x29().al_1.zf_1;
+  var fmtA = $this.n2a_1.a2a().al_1.zf_1;
   var tmp0_elvis_lhs = isAngle ? CadInput_instance.a15(text, fmtA) : CadInput_instance.z14(text);
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -5204,27 +5204,27 @@ function submitNumber($this, text, isAngle) {
     tmp = tmp0_elvis_lhs;
   }
   var v = tmp;
-  var geo = $this.k2a_1.x29().al_1.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
-  var layer = $this.k2a_1.x29().zk_1;
+  var geo = $this.n2a_1.a2a().al_1.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
+  var layer = $this.n2a_1.a2a().zk_1;
   var base = _get_s__7mlovy($this).l15();
   var lock = _get_s__7mlovy($this).jv_1;
   if (_get_tool__debvsj($this).equals(CadTool_CIRCLE_getInstance())) {
-    $this.k2a_1.m2b(_get_s__7mlovy($this).v15(v, layer));
+    $this.n2a_1.p2b(_get_s__7mlovy($this).v15(v, layer));
   } else if (_get_tool__debvsj($this).equals(CadTool_ARC_getInstance())) {
-    $this.k2a_1.m2b(_get_s__7mlovy($this).x15(v, layer));
+    $this.n2a_1.p2b(_get_s__7mlovy($this).x15(v, layer));
   } else if (_get_tool__debvsj($this).equals(CadTool_ROTATE_getInstance())) {
-    $this.k2a_1.m2b(_get_s__7mlovy($this).w15(geo ? -v : v));
+    $this.n2a_1.p2b(_get_s__7mlovy($this).w15(geo ? -v : v));
   } else if (_get_tool__debvsj($this).equals(CadTool_SCALE_getInstance())) {
-    $this.k2a_1.m2b(_get_s__7mlovy($this).y15(v));
+    $this.n2a_1.p2b(_get_s__7mlovy($this).y15(v));
   } else if (!(base == null) && !(lock == null)) {
-    $this.k2a_1.i2b(CadInput_instance.e15(base, lock.q15_1 ? lock.p15_1.mh() : lock.p15_1, $this.k2a_1.l2b(), v));
+    $this.n2a_1.l2b(CadInput_instance.e15(base, lock.q15_1 ? lock.p15_1.mh() : lock.p15_1, $this.n2a_1.o2b(), v));
   } else
     return false;
   return true;
 }
 function direct($this, len) {
   var base = _get_s__7mlovy($this).l15();
-  var cur = $this.k2a_1.l2b();
+  var cur = $this.n2a_1.o2b();
   if (base == null) {
     err($this, '\u041D\u0435\u0442 \u043F\u0440\u0435\u0434\u044B\u0434\u0443\u0449\u0435\u0439 \u0442\u043E\u0447\u043A\u0438 \u2014 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B (\xABX,Y\xBB)');
     return Unit_instance;
@@ -5233,7 +5233,7 @@ function direct($this, len) {
     err($this, '\u0423\u043A\u0430\u0436\u0438\u0442\u0435 \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043A\u0443\u0440\u0441\u043E\u0440\u043E\u043C \u043D\u0430 \u0447\u0435\u0440\u0442\u0435\u0436\u0435 \u0438 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u0434\u043B\u0438\u043D\u0443');
     return Unit_instance;
   }
-  $this.k2a_1.i2b(base.ih(cur.kh(base).lh().nh(len)));
+  $this.n2a_1.l2b(base.ih(cur.kh(base).lh().nh(len)));
 }
 function parsePoint($this, raw) {
   // Inline function 'kotlin.text.trim' call
@@ -5241,7 +5241,7 @@ function parsePoint($this, raw) {
   var relative = startsWith(t, '@');
   if (relative || startsWith(t, '#'))
     t = drop_0(t, 1);
-  var d = $this.k2a_1.x29();
+  var d = $this.n2a_1.a2a();
   var base = _get_s__7mlovy($this).l15();
   if (contains(t, _Char___init__impl__6a9atx(60))) {
     var _destruct__k2r9zo = split_0(t, charArrayOf([_Char___init__impl__6a9atx(60)]), VOID, 2);
@@ -5322,33 +5322,33 @@ function parsePoint($this, raw) {
   return new Result(CadInput_instance.c15(relative ? CoordInputMode_RELATIVE_getInstance() : CoordInputMode_ABSOLUTE_getInstance(), parts.m(0), parts.m(1), base, d.al_1.rf_1, d.al_1.zf_1));
 }
 function _get_commands__a20n1($this) {
-  var tmp0 = $this.b2b_1;
+  var tmp0 = $this.e2b_1;
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('commands', 1, tmp, CadCommandLine$_get_commands_$ref_ft6bkz(), null);
   return tmp0.z();
 }
 function runCommand($this, c) {
-  var t = c.d2a_1;
+  var t = c.g2a_1;
   if (t == null) {
-    var tmp0_safe_receiver = c.g2a_1;
+    var tmp0_safe_receiver = c.j2a_1;
     if (tmp0_safe_receiver == null)
       null;
     else
       tmp0_safe_receiver();
     return Unit_instance;
   }
-  if (t.o14_1 && $this.k2a_1.b27_1.n()) {
+  if (t.o14_1 && $this.n2a_1.b27_1.n()) {
     err($this, '\u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u0432\u044B\u0434\u0435\u043B\u0438\u0442\u0435 \u043E\u0431\u044A\u0435\u043A\u0442\u044B, \u0437\u0430\u0442\u0435\u043C \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \xAB' + t.n14_1 + '\xBB');
     return Unit_instance;
   }
   if (!equals(t, CadTool_SELECT_getInstance()))
-    $this.w2a_1 = c;
-  $this.k2a_1.n2b(t, c.h2a_1);
+    $this.z2a_1 = c;
+  $this.n2a_1.q2b(t, c.k2a_1);
 }
 function refreshSuggestions($this) {
   // Inline function 'kotlin.text.trim' call
-  var this_0 = $this.q2a_1.value;
+  var this_0 = $this.t2a_1.value;
   var t = toString(trim(isCharSequence(this_0) ? this_0 : THROW_CCE()));
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
@@ -5360,7 +5360,7 @@ function refreshSuggestions($this) {
   if (charSequenceLength(t) === 0) {
     tmp_1 = true;
   } else {
-    tmp_1 = !($this.v2a_1 == null);
+    tmp_1 = !($this.y2a_1 == null);
   }
   if (tmp_1) {
     tmp_0 = true;
@@ -5386,7 +5386,7 @@ function refreshSuggestions($this) {
     var _iterator__ex2g4s = tmp0.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      var tmp0_0 = element.b2a_1;
+      var tmp0_0 = element.e2a_1;
       var tmp$ret$5;
       $l$block_0: {
         // Inline function 'kotlin.collections.any' call
@@ -5418,7 +5418,7 @@ function refreshSuggestions($this) {
     var _iterator__ex2g4s_1 = destination.j();
     while (_iterator__ex2g4s_1.k()) {
       var element_1 = _iterator__ex2g4s_1.l();
-      var tmp_3 = element_1.a2a_1 + '  \xB7 \u0432\u0430\u0440\u0438\u0430\u043D\u0442';
+      var tmp_3 = element_1.d2a_1 + '  \xB7 \u0432\u0430\u0440\u0438\u0430\u043D\u0442';
       // Inline function 'kotlin.collections.plusAssign' call
       var element_2 = to(tmp_3, CadCommandLine$refreshSuggestions$lambda($this, element_1));
       found.f(element_2);
@@ -5432,7 +5432,7 @@ function refreshSuggestions($this) {
   while (_iterator__ex2g4s_2.k()) {
     var element_3 = _iterator__ex2g4s_2.l();
     var tmp_4;
-    var tmp0_2 = element_3.e2a_1;
+    var tmp0_2 = element_3.h2a_1;
     var tmp$ret$13;
     $l$block_2: {
       // Inline function 'kotlin.collections.any' call
@@ -5458,9 +5458,9 @@ function refreshSuggestions($this) {
     }
     if (tmp$ret$13) {
       var tmp_6;
-      var tmp0_safe_receiver = element_3.d2a_1;
+      var tmp0_safe_receiver = element_3.g2a_1;
       if ((tmp0_safe_receiver == null ? null : tmp0_safe_receiver.o14_1) === true) {
-        tmp_6 = $this.k2a_1.b27_1.n();
+        tmp_6 = $this.n2a_1.b27_1.n();
       } else {
         tmp_6 = false;
       }
@@ -5476,28 +5476,28 @@ function refreshSuggestions($this) {
   var _iterator__ex2g4s_4 = take(destination_0, 8).j();
   while (_iterator__ex2g4s_4.k()) {
     var element_5 = _iterator__ex2g4s_4.l();
-    var tmp_7 = element_5.f2a_1 + '  \xB7 ';
+    var tmp_7 = element_5.i2a_1 + '  \xB7 ';
     // Inline function 'kotlin.text.uppercase' call
     // Inline function 'kotlin.js.asDynamic' call
-    var tmp_8 = tmp_7 + first(element_5.e2a_1).toUpperCase();
+    var tmp_8 = tmp_7 + first(element_5.h2a_1).toUpperCase();
     // Inline function 'kotlin.collections.plusAssign' call
     var element_6 = to(tmp_8, CadCommandLine$refreshSuggestions$lambda_0($this, element_5));
     found.f(element_6);
   }
-  $this.z2a_1 = take(found, 8);
-  $this.a2b_1 = -1;
+  $this.c2b_1 = take(found, 8);
+  $this.d2b_1 = -1;
   drawSuggestions($this);
 }
 function drawSuggestions($this) {
-  clear($this.r2a_1);
-  if ($this.z2a_1.n()) {
-    $this.r2a_1.style.display = 'none';
+  clear($this.u2a_1);
+  if ($this.c2b_1.n()) {
+    $this.u2a_1.style.display = 'none';
     return Unit_instance;
   }
-  $this.r2a_1.style.display = 'block';
+  $this.u2a_1.style.display = 'block';
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
-  var _iterator__ex2g4s = $this.z2a_1.j();
+  var _iterator__ex2g4s = $this.c2b_1.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
     var _unary__edvuaz = index;
@@ -5505,14 +5505,14 @@ function drawSuggestions($this) {
     var i = checkIndexOverflow(_unary__edvuaz);
     var title = item.xb();
     var run = item.yb();
-    var tmp = i === $this.a2b_1 ? 'on' : null;
-    add($this.r2a_1, 'button', tmp, CadCommandLine$drawSuggestions$lambda(title, $this, run));
+    var tmp = i === $this.d2b_1 ? 'on' : null;
+    add($this.u2a_1, 'button', tmp, CadCommandLine$drawSuggestions$lambda(title, $this, run));
   }
 }
 function hideSuggestions($this) {
-  $this.z2a_1 = emptyList();
-  $this.a2b_1 = -1;
-  $this.r2a_1.style.display = 'none';
+  $this.c2b_1 = emptyList();
+  $this.d2b_1 = -1;
+  $this.u2a_1.style.display = 'none';
 }
 function options$o(out, label, keys, run) {
   // Inline function 'kotlin.collections.map' call
@@ -5546,8 +5546,8 @@ function CadCommandLine$input$lambda($this$add) {
 }
 function CadCommandLine$toggle$lambda(this$0) {
   return function (it) {
-    this$0.k2a_1.o2b();
-    this$0.u2a_1 = !this$0.u2a_1;
+    this$0.n2a_1.r2b();
+    this$0.x2a_1 = !this$0.x2a_1;
     drawLog(this$0);
     return Unit_instance;
   };
@@ -5591,19 +5591,19 @@ function CadCommandLine$drawLog$lambda($l) {
 }
 function CadCommandLine$options$lambda(this$0) {
   return function () {
-    this$0.k2a_1.k2b(false);
+    this$0.n2a_1.n2b(false);
     return Unit_instance;
   };
 }
 function CadCommandLine$options$lambda_0(this$0) {
   return function () {
-    this$0.k2a_1.k2b(true);
+    this$0.n2a_1.n2b(true);
     return Unit_instance;
   };
 }
 function CadCommandLine$options$lambda_1(this$0) {
   return function () {
-    this$0.k2a_1.p2b();
+    this$0.n2a_1.s2b();
     return Unit_instance;
   };
 }
@@ -5611,7 +5611,7 @@ function CadCommandLine$options$lambda_2(this$0, $m) {
   return function () {
     _get_s__7mlovy(this$0).m15();
     _get_s__7mlovy(this$0).yu_1 = $m;
-    this$0.k2a_1.h2b(true);
+    this$0.n2a_1.k2b(true);
     return Unit_instance;
   };
 }
@@ -5619,7 +5619,7 @@ function CadCommandLine$options$lambda_3(this$0, $m) {
   return function () {
     _get_s__7mlovy(this$0).m15();
     _get_s__7mlovy(this$0).zu_1 = $m;
-    this$0.k2a_1.h2b(true);
+    this$0.n2a_1.k2b(true);
     return Unit_instance;
   };
 }
@@ -5657,7 +5657,7 @@ function CadCommandLine$options$lambda$lambda(this$0) {
 function CadCommandLine$options$lambda_4(this$0) {
   return function () {
     var tmp = this$0;
-    tmp.v2a_1 = new Ask('\u0427\u0438\u0441\u043B\u043E \u0441\u0442\u043E\u0440\u043E\u043D (3\u201364)', CadCommandLine$options$lambda$lambda(this$0));
+    tmp.y2a_1 = new Ask('\u0427\u0438\u0441\u043B\u043E \u0441\u0442\u043E\u0440\u043E\u043D (3\u201364)', CadCommandLine$options$lambda$lambda(this$0));
     this$0.i22();
     return Unit_instance;
   };
@@ -5666,7 +5666,7 @@ function CadCommandLine$options$lambda_5(this$0, $m) {
   return function () {
     _get_s__7mlovy(this$0).m15();
     _get_s__7mlovy(this$0).bv_1 = $m;
-    this$0.k2a_1.h2b(true);
+    this$0.n2a_1.k2b(true);
     return Unit_instance;
   };
 }
@@ -5674,7 +5674,7 @@ function CadCommandLine$options$lambda_6(this$0, $m) {
   return function () {
     _get_s__7mlovy(this$0).m15();
     _get_s__7mlovy(this$0).cv_1 = $m;
-    this$0.k2a_1.h2b(true);
+    this$0.n2a_1.k2b(true);
     return Unit_instance;
   };
 }
@@ -5682,7 +5682,7 @@ function CadCommandLine$options$lambda_7(this$0, $m) {
   return function () {
     _get_s__7mlovy(this$0).m15();
     _get_s__7mlovy(this$0).dv_1 = $m;
-    this$0.k2a_1.h2b(true);
+    this$0.n2a_1.k2b(true);
     return Unit_instance;
   };
 }
@@ -5706,14 +5706,14 @@ function CadCommandLine$options$lambda$lambda_0(this$0) {
 function CadCommandLine$options$lambda_8(this$0) {
   return function () {
     var tmp = this$0;
-    tmp.v2a_1 = new Ask('\u0418\u043C\u044F \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0439 \u0442\u043E\u0447\u043A\u0438 (\u043F\u0443\u0441\u0442\u043E \u2014 \u0431\u0435\u0437 \u043D\u043E\u043C\u0435\u0440\u0430)', CadCommandLine$options$lambda$lambda_0(this$0));
+    tmp.y2a_1 = new Ask('\u0418\u043C\u044F \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0439 \u0442\u043E\u0447\u043A\u0438 (\u043F\u0443\u0441\u0442\u043E \u2014 \u0431\u0435\u0437 \u043D\u043E\u043C\u0435\u0440\u0430)', CadCommandLine$options$lambda$lambda_0(this$0));
     this$0.i22();
     return Unit_instance;
   };
 }
 function CadCommandLine$options$lambda_9(this$0) {
   return function () {
-    this$0.k2a_1.j2b(CadTool_SELECT_getInstance());
+    this$0.n2a_1.m2b(CadTool_SELECT_getInstance());
     return Unit_instance;
   };
 }
@@ -5749,7 +5749,7 @@ function CadCommandLine$options$lambda$lambda_1(this$0) {
 function CadCommandLine$options$lambda_10(this$0) {
   return function () {
     var tmp = this$0;
-    tmp.v2a_1 = new Ask('\u0420\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0435 \u0441\u043C\u0435\u0449\u0435\u043D\u0438\u044F, \u043C', CadCommandLine$options$lambda$lambda_1(this$0));
+    tmp.y2a_1 = new Ask('\u0420\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0435 \u0441\u043C\u0435\u0449\u0435\u043D\u0438\u044F, \u043C', CadCommandLine$options$lambda$lambda_1(this$0));
     this$0.i22();
     return Unit_instance;
   };
@@ -5757,25 +5757,25 @@ function CadCommandLine$options$lambda_10(this$0) {
 function CadCommandLine$options$lambda_11(this$0) {
   return function () {
     _get_s__7mlovy(this$0).hv_1 = !_get_s__7mlovy(this$0).hv_1;
-    this$0.k2a_1.h2b(true);
+    this$0.n2a_1.k2b(true);
     return Unit_instance;
   };
 }
 function CadCommandLine$options$lambda_12(this$0) {
   return function () {
-    this$0.k2a_1.q2b();
+    this$0.n2a_1.t2b();
     return Unit_instance;
   };
 }
 function CadCommandLine$options$lambda_13(this$0) {
   return function () {
-    this$0.k2a_1.r2b(false);
+    this$0.n2a_1.u2b(false);
     return Unit_instance;
   };
 }
 function CadCommandLine$options$lambda_14(this$0) {
   return function () {
-    this$0.k2a_1.r2b(true);
+    this$0.n2a_1.u2b(true);
     return Unit_instance;
   };
 }
@@ -5797,7 +5797,7 @@ function CadCommandLine$render$lambda$lambda(this$0, $o) {
 function CadCommandLine$render$lambda_1($o, this$0) {
   return function ($this$add) {
     attr($this$add, 'type', 'button');
-    text($this$add, $o.a2a_1);
+    text($this$add, $o.d2a_1);
     on($this$add, 'click', CadCommandLine$render$lambda$lambda(this$0, $o));
     return Unit_instance;
   };
@@ -5840,90 +5840,90 @@ function invoke$act(title, names, run) {
 }
 function CadCommandLine$commands$delegate$lambda$lambda(this$0) {
   return function () {
-    showCadHatch(this$0.k2a_1);
+    showCadHatch(this$0.n2a_1);
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_0(this$0) {
   return function () {
-    this$0.k2a_1.s2b();
+    this$0.n2a_1.v2b();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_1(this$0) {
   return function () {
-    this$0.k2a_1.p2b();
+    this$0.n2a_1.s2b();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_2(this$0) {
   return function () {
-    this$0.k2a_1.t2b();
+    this$0.n2a_1.w2b();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_3(this$0) {
   return function () {
-    this$0.k2a_1.u2b(true);
+    this$0.n2a_1.x2b(true);
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_4(this$0) {
   return function () {
-    this$0.k2a_1.v2b();
+    this$0.n2a_1.y2b();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_5(this$0) {
   return function () {
-    this$0.k2a_1.w2b();
+    this$0.n2a_1.z2b();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_6(this$0) {
   return function () {
-    this$0.k2a_1.x2b();
+    this$0.n2a_1.a2c();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_7(this$0) {
   return function () {
-    this$0.k2a_1.y2b();
+    this$0.n2a_1.b2c();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_8(this$0) {
   return function () {
-    this$0.k2a_1.z2b();
+    this$0.n2a_1.c2c();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_9(this$0) {
   return function () {
-    this$0.k2a_1.q2b();
+    this$0.n2a_1.t2b();
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_10(this$0) {
   return function () {
-    this$0.k2a_1.a2c(!this$0.k2a_1.d27_1);
+    this$0.n2a_1.d2c(!this$0.n2a_1.d27_1);
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_11(this$0) {
   return function () {
-    this$0.k2a_1.b2c('layers');
+    this$0.n2a_1.e2c('layers');
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_12(this$0) {
   return function () {
-    this$0.k2a_1.b2c('settings');
+    this$0.n2a_1.e2c('settings');
     return Unit_instance;
   };
 }
 function CadCommandLine$commands$delegate$lambda$lambda_13() {
-  CadDialogs_instance.c2c();
+  CadDialogs_instance.f2c();
   return Unit_instance;
 }
 function CadCommandLine$commands$delegate$lambda(this$0) {
@@ -5990,10 +5990,10 @@ function CadCommandLine$refreshSuggestions$lambda_0(this$0, $c) {
 function CadCommandLine$drawSuggestions$lambda$lambda(this$0, $run) {
   return function (e) {
     e.preventDefault();
-    this$0.q2a_1.value = '';
+    this$0.t2a_1.value = '';
     hideSuggestions(this$0);
     $run();
-    this$0.q2a_1.focus();
+    this$0.t2a_1.focus();
     return Unit_instance;
   };
 }
@@ -6006,73 +6006,73 @@ function CadCommandLine$drawSuggestions$lambda($title, this$0, $run) {
   };
 }
 function CadCommandLine(ed, parent) {
-  this.k2a_1 = ed;
-  this.l2a_1 = div(parent, 'cad-cmd');
-  this.m2a_1 = div(this.l2a_1, 'cad-cmd-log');
-  this.n2a_1 = div(this.l2a_1, 'cad-cmd-row');
-  this.o2a_1 = span(this.n2a_1, 'cad-cmd-prompt');
-  this.p2a_1 = span(this.n2a_1, 'cad-cmd-opts');
+  this.n2a_1 = ed;
+  this.o2a_1 = div(parent, 'cad-cmd');
+  this.p2a_1 = div(this.o2a_1, 'cad-cmd-log');
+  this.q2a_1 = div(this.o2a_1, 'cad-cmd-row');
+  this.r2a_1 = span(this.q2a_1, 'cad-cmd-prompt');
+  this.s2a_1 = span(this.q2a_1, 'cad-cmd-opts');
   var tmp = this;
-  var tmp_0 = add(this.n2a_1, 'input', 'cad-cmd-input', CadCommandLine$input$lambda);
-  tmp.q2a_1 = tmp_0 instanceof HTMLInputElement ? tmp_0 : THROW_CCE();
-  this.r2a_1 = div(this.l2a_1, 'cad-cmd-sug');
+  var tmp_0 = add(this.q2a_1, 'input', 'cad-cmd-input', CadCommandLine$input$lambda);
+  tmp.t2a_1 = tmp_0 instanceof HTMLInputElement ? tmp_0 : THROW_CCE();
+  this.u2a_1 = div(this.o2a_1, 'cad-cmd-sug');
   var tmp_1 = this;
-  tmp_1.s2a_1 = button(this.n2a_1, 'icon-btn cad-cmd-more', null, 'expand_less', CadCommandLine$toggle$lambda(this));
+  tmp_1.v2a_1 = button(this.q2a_1, 'icon-btn cad-cmd-more', null, 'expand_less', CadCommandLine$toggle$lambda(this));
   var tmp_2 = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp_2.t2a_1 = ArrayList_init_$Create$();
-  this.u2a_1 = false;
-  this.v2a_1 = null;
-  this.w2a_1 = null;
+  tmp_2.w2a_1 = ArrayList_init_$Create$();
+  this.x2a_1 = false;
+  this.y2a_1 = null;
+  this.z2a_1 = null;
   var tmp_3 = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp_3.x2a_1 = ArrayList_init_$Create$();
-  this.y2a_1 = -1;
-  this.z2a_1 = emptyList();
-  this.a2b_1 = -1;
-  attr(this.s2a_1, 'title', '\u0416\u0443\u0440\u043D\u0430\u043B \u043A\u043E\u043C\u0430\u043D\u0434');
-  this.q2a_1.addEventListener('input', CadCommandLine$lambda(this));
-  this.q2a_1.addEventListener('keydown', CadCommandLine$lambda_0(this));
-  this.q2a_1.addEventListener('blur', CadCommandLine$lambda_1(this));
-  this.c2b('\u041A\u043E\u043C\u0430\u043D\u0434\u043D\u0430\u044F \u0441\u0442\u0440\u043E\u043A\u0430: \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443 (\u041B \u2014 \u043E\u0442\u0440\u0435\u0437\u043E\u043A, \u041F\u041B \u2014 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u044F, \u041E\u041A \u2014 \u043E\u043A\u0440\u0443\u0436\u043D\u043E\u0441\u0442\u044C\u2026) \u0438\u043B\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442 \u043D\u0430 \u0432\u043A\u043B\u0430\u0434\u043A\u0435 \xAB\u0427\u0435\u0440\u0447\u0435\u043D\u0438\u0435\xBB');
+  tmp_3.a2b_1 = ArrayList_init_$Create$();
+  this.b2b_1 = -1;
+  this.c2b_1 = emptyList();
+  this.d2b_1 = -1;
+  attr(this.v2a_1, 'title', '\u0416\u0443\u0440\u043D\u0430\u043B \u043A\u043E\u043C\u0430\u043D\u0434');
+  this.t2a_1.addEventListener('input', CadCommandLine$lambda(this));
+  this.t2a_1.addEventListener('keydown', CadCommandLine$lambda_0(this));
+  this.t2a_1.addEventListener('blur', CadCommandLine$lambda_1(this));
+  this.f2b('\u041A\u043E\u043C\u0430\u043D\u0434\u043D\u0430\u044F \u0441\u0442\u0440\u043E\u043A\u0430: \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443 (\u041B \u2014 \u043E\u0442\u0440\u0435\u0437\u043E\u043A, \u041F\u041B \u2014 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u044F, \u041E\u041A \u2014 \u043E\u043A\u0440\u0443\u0436\u043D\u043E\u0441\u0442\u044C\u2026) \u0438\u043B\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442 \u043D\u0430 \u0432\u043A\u043B\u0430\u0434\u043A\u0435 \xAB\u0427\u0435\u0440\u0447\u0435\u043D\u0438\u0435\xBB');
   var tmp_4 = this;
-  tmp_4.b2b_1 = lazy(CadCommandLine$commands$delegate$lambda(this));
+  tmp_4.e2b_1 = lazy(CadCommandLine$commands$delegate$lambda(this));
 }
-protoOf(CadCommandLine).c2b = function (text) {
+protoOf(CadCommandLine).f2b = function (text) {
   if (isBlank(text))
     return Unit_instance;
   // Inline function 'kotlin.collections.plusAssign' call
-  this.t2a_1.f(text);
-  if (this.t2a_1.o() > 300) {
-    this.t2a_1.v3(0);
+  this.w2a_1.f(text);
+  if (this.w2a_1.o() > 300) {
+    this.w2a_1.v3(0);
   }
   drawLog(this);
 };
-protoOf(CadCommandLine).d2c = function () {
+protoOf(CadCommandLine).g2c = function () {
   drawLog(this);
 };
-protoOf(CadCommandLine).e2c = function () {
-  return this.v2a_1 == null ? numericStep(this) : null;
+protoOf(CadCommandLine).h2c = function () {
+  return this.y2a_1 == null ? numericStep(this) : null;
 };
-protoOf(CadCommandLine).f2c = function () {
+protoOf(CadCommandLine).i2c = function () {
   return wantsPoint(this);
 };
-protoOf(CadCommandLine).g2c = function () {
-  return !(this.v2a_1 == null);
+protoOf(CadCommandLine).j2c = function () {
+  return !(this.y2a_1 == null);
 };
-protoOf(CadCommandLine).h2c = function (text) {
+protoOf(CadCommandLine).k2c = function (text) {
   return submit(this, text);
 };
 protoOf(CadCommandLine).i22 = function () {
-  var a = this.v2a_1;
-  clear(this.o2a_1);
-  clear(this.p2a_1);
+  var a = this.y2a_1;
+  clear(this.r2a_1);
+  clear(this.s2a_1);
   if (!(a == null)) {
-    text(this.o2a_1, a.i2a_1 + ':');
+    text(this.r2a_1, a.l2a_1 + ':');
     return Unit_instance;
   }
-  if (this.k2a_1.i2c()) {
-    text(this.o2a_1, '\u0412\u0441\u0442\u0430\u0432\u043A\u0430: \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u043C\u0435\u0441\u0442\u043E \u043D\u0430 \u0447\u0435\u0440\u0442\u0435\u0436\u0435 \u0438\u043B\u0438 \u043D\u0430\u0436\u043C\u0438\u0442\u0435 Esc \u0434\u043B\u044F \u043E\u0442\u043C\u0435\u043D\u044B');
+  if (this.n2a_1.l2c()) {
+    text(this.r2a_1, '\u0412\u0441\u0442\u0430\u0432\u043A\u0430: \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u043C\u0435\u0441\u0442\u043E \u043D\u0430 \u0447\u0435\u0440\u0442\u0435\u0436\u0435 \u0438\u043B\u0438 \u043D\u0430\u0436\u043C\u0438\u0442\u0435 Esc \u0434\u043B\u044F \u043E\u0442\u043C\u0435\u043D\u044B');
     return Unit_instance;
   }
   var numeric = numericStep(this);
@@ -6082,10 +6082,10 @@ protoOf(CadCommandLine).i22 = function () {
   } else {
     // Inline function 'kotlin.text.uppercase' call
     // Inline function 'kotlin.js.asDynamic' call
-    tmp = this.k2a_1.j2c().toUpperCase() + ':';
+    tmp = this.n2a_1.m2c().toUpperCase() + ':';
   }
   var head = tmp;
-  var body = this.k2a_1.d2b() ? '\u0423\u043A\u0430\u0436\u0438\u0442\u0435 \u043B\u0438\u043D\u0438\u044E, ' + (this.k2a_1.k2c() ? '\u043F\u0435\u0440\u043F\u0435\u043D\u0434\u0438\u043A\u0443\u043B\u044F\u0440\u043D\u043E' : '\u043F\u0430\u0440\u0430\u043B\u043B\u0435\u043B\u044C\u043D\u043E') + ' \u043A\u043E\u0442\u043E\u0440\u043E\u0439 \u0441\u0442\u0440\u043E\u0438\u0442\u044C' : !(numeric == null) ? numeric.vb_1 : _get_tool__debvsj(this).equals(CadTool_SELECT_getInstance()) ? this.k2a_1.b27_1.n() ? '\u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443 \u0438\u043B\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043E\u0431\u044A\u0435\u043A\u0442\u044B' : '\u0432\u044B\u0431\u0440\u0430\u043D\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432: ' + this.k2a_1.b27_1.o() + ' \u2014 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443 (\u041F\u0415\u0420\u0415\u041D\u0415\u0421\u0422\u0418, \u041A\u041E\u041F\u0418\u0420\u041E\u0412\u0410\u0422\u042C, \u0423\u0414\u0410\u041B\u0418\u0422\u042C\u2026)' : replace_0(replace_0(_get_s__7mlovy(this).n15(), '\u041A\u043E\u0441\u043D\u0438\u0442\u0435\u0441\u044C', '\u0423\u043A\u0430\u0436\u0438\u0442\u0435'), '\u0414\u043E\u043B\u0433\u043E\u0435 \u043D\u0430\u0436\u0430\u0442\u0438\u0435 \u0438 \u043F\u0440\u043E\u0442\u044F\u0436\u043A\u0430 \u2014 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0440\u0430\u043C\u043A\u043E\u0439', '\u0440\u0430\u043C\u043A\u0430 \u2014 \u043F\u0440\u043E\u0442\u044F\u0436\u043A\u043E\u0439');
+  var body = this.n2a_1.g2b() ? '\u0423\u043A\u0430\u0436\u0438\u0442\u0435 \u043B\u0438\u043D\u0438\u044E, ' + (this.n2a_1.n2c() ? '\u043F\u0435\u0440\u043F\u0435\u043D\u0434\u0438\u043A\u0443\u043B\u044F\u0440\u043D\u043E' : '\u043F\u0430\u0440\u0430\u043B\u043B\u0435\u043B\u044C\u043D\u043E') + ' \u043A\u043E\u0442\u043E\u0440\u043E\u0439 \u0441\u0442\u0440\u043E\u0438\u0442\u044C' : !(numeric == null) ? numeric.vb_1 : _get_tool__debvsj(this).equals(CadTool_SELECT_getInstance()) ? this.n2a_1.b27_1.n() ? '\u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443 \u0438\u043B\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043E\u0431\u044A\u0435\u043A\u0442\u044B' : '\u0432\u044B\u0431\u0440\u0430\u043D\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432: ' + this.n2a_1.b27_1.o() + ' \u2014 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443 (\u041F\u0415\u0420\u0415\u041D\u0415\u0421\u0422\u0418, \u041A\u041E\u041F\u0418\u0420\u041E\u0412\u0410\u0422\u042C, \u0423\u0414\u0410\u041B\u0418\u0422\u042C\u2026)' : replace_0(replace_0(_get_s__7mlovy(this).n15(), '\u041A\u043E\u0441\u043D\u0438\u0442\u0435\u0441\u044C', '\u0423\u043A\u0430\u0436\u0438\u0442\u0435'), '\u0414\u043E\u043B\u0433\u043E\u0435 \u043D\u0430\u0436\u0430\u0442\u0438\u0435 \u0438 \u043F\u0440\u043E\u0442\u044F\u0436\u043A\u0430 \u2014 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0440\u0430\u043C\u043A\u043E\u0439', '\u0440\u0430\u043C\u043A\u0430 \u2014 \u043F\u0440\u043E\u0442\u044F\u0436\u043A\u043E\u0439');
   var opts = options(this);
   var tmp_0;
   // Inline function 'kotlin.collections.isNotEmpty' call
@@ -6094,10 +6094,10 @@ protoOf(CadCommandLine).i22 = function () {
   } else {
     tmp_0 = body;
   }
-  text(this.o2a_1, head + ' ' + tmp_0);
+  text(this.r2a_1, head + ' ' + tmp_0);
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!opts.n()) {
-    span(this.p2a_1, 'br', CadCommandLine$render$lambda);
+    span(this.s2a_1, 'br', CadCommandLine$render$lambda);
     // Inline function 'kotlin.collections.forEachIndexed' call
     var index = 0;
     var _iterator__ex2g4s = opts.j();
@@ -6106,23 +6106,23 @@ protoOf(CadCommandLine).i22 = function () {
       var _unary__edvuaz = index;
       index = _unary__edvuaz + 1 | 0;
       if (checkIndexOverflow(_unary__edvuaz) > 0) {
-        span(this.p2a_1, 'sl', CadCommandLine$render$lambda_0);
+        span(this.s2a_1, 'sl', CadCommandLine$render$lambda_0);
       }
-      add(this.p2a_1, 'button', 'cad-cmd-opt', CadCommandLine$render$lambda_1(item, this));
+      add(this.s2a_1, 'button', 'cad-cmd-opt', CadCommandLine$render$lambda_1(item, this));
     }
-    span(this.p2a_1, 'br', CadCommandLine$render$lambda_2);
+    span(this.s2a_1, 'br', CadCommandLine$render$lambda_2);
   }
 };
-protoOf(CadCommandLine).l2c = function (initial) {
-  this.q2a_1.focus();
+protoOf(CadCommandLine).o2c = function (initial) {
+  this.t2a_1.focus();
   // Inline function 'kotlin.text.isNotEmpty' call
   if (charSequenceLength(initial) > 0) {
-    var _receiver__tnumb7 = this.q2a_1;
+    var _receiver__tnumb7 = this.t2a_1;
     _receiver__tnumb7.value = _receiver__tnumb7.value + initial;
     refreshSuggestions(this);
   }
-  var n = this.q2a_1.value.length;
-  this.q2a_1.setSelectionRange(n, n);
+  var n = this.t2a_1.value.length;
+  this.t2a_1.setSelectionRange(n, n);
 };
 function CadCoordinateDialogs$segment$lambda$lambda($this$p) {
   text($this$p, '\u041A\u043E\u043D\u0435\u0446 \u043E\u0442\u0440\u0435\u0437\u043A\u0430 \u0437\u0430\u0434\u0430\u0451\u0442\u0441\u044F \u043E\u0442 \u0435\u0433\u043E \u043D\u0430\u0447\u0430\u043B\u044C\u043D\u043E\u0439 \u0442\u043E\u0447\u043A\u0438.');
@@ -6197,15 +6197,15 @@ function CadCoordinateDialogs$segment$lambda($line, $geodetic, $angleText, $s, $
   };
 }
 function CadCoordinateDialogs$vertices$Vertex(x, y) {
-  this.m2c_1 = x;
-  this.n2c_1 = y;
+  this.p2c_1 = x;
+  this.q2c_1 = y;
 }
 protoOf(CadCoordinateDialogs$vertices$Vertex).toString = function () {
-  return 'Vertex(x=' + this.m2c_1 + ', y=' + this.n2c_1 + ')';
+  return 'Vertex(x=' + this.p2c_1 + ', y=' + this.q2c_1 + ')';
 };
 protoOf(CadCoordinateDialogs$vertices$Vertex).hashCode = function () {
-  var result = getStringHashCode(this.m2c_1);
-  result = imul(result, 31) + getStringHashCode(this.n2c_1) | 0;
+  var result = getStringHashCode(this.p2c_1);
+  result = imul(result, 31) + getStringHashCode(this.q2c_1) | 0;
   return result;
 };
 protoOf(CadCoordinateDialogs$vertices$Vertex).equals = function (other) {
@@ -6214,9 +6214,9 @@ protoOf(CadCoordinateDialogs$vertices$Vertex).equals = function (other) {
   if (!(other instanceof CadCoordinateDialogs$vertices$Vertex))
     return false;
   var tmp0_other_with_cast = other instanceof CadCoordinateDialogs$vertices$Vertex ? other : THROW_CCE();
-  if (!(this.m2c_1 === tmp0_other_with_cast.m2c_1))
+  if (!(this.p2c_1 === tmp0_other_with_cast.p2c_1))
     return false;
-  if (!(this.n2c_1 === tmp0_other_with_cast.n2c_1))
+  if (!(this.q2c_1 === tmp0_other_with_cast.q2c_1))
     return false;
   return true;
 };
@@ -6280,7 +6280,7 @@ function CadCoordinateDialogs$vertices$lambda$lambda_2($rows, $minCount, $error,
       index = index + 1 | 0;
       var vertex = iterator.l();
       // Inline function 'kotlin.getOrElse' call
-      var this_0 = CadInput_instance.d15(CoordInputMode_ABSOLUTE_getInstance(), vertex.m2c_1, vertex.n2c_1, null, $order);
+      var this_0 = CadInput_instance.d15(CoordInputMode_ABSOLUTE_getInstance(), vertex.p2c_1, vertex.q2c_1, null, $order);
       var exception = Result__exceptionOrNull_impl_p6xea9(this_0);
       var tmp_0;
       if (exception == null) {
@@ -6308,13 +6308,13 @@ function CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda($n) {
 }
 function CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda_0($vertex) {
   return function (it) {
-    $vertex.m2c_1 = it;
+    $vertex.p2c_1 = it;
     return Unit_instance;
   };
 }
 function CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda_1($vertex) {
   return function (it) {
-    $vertex.n2c_1 = it;
+    $vertex.q2c_1 = it;
     return Unit_instance;
   };
 }
@@ -6329,9 +6329,9 @@ function CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda_2($rows, 
 function CadCoordinateDialogs$vertices$lambda$renderRows$lambda($vertex, $n, $rows, $minCount, $index, $error, $list) {
   return function ($this$div) {
     span($this$div, 'muted small', CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda($n));
-    var tmp = $vertex.m2c_1;
+    var tmp = $vertex.p2c_1;
     attr(field($this$div, 'X', VOID, VOID, VOID, VOID, tmp, CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda_0($vertex)).x21_1, 'aria-label', 'X \u0432\u0435\u0440\u0448\u0438\u043D\u044B ' + $n);
-    var tmp_0 = $vertex.n2c_1;
+    var tmp_0 = $vertex.q2c_1;
     attr(field($this$div, 'Y', VOID, VOID, VOID, VOID, tmp_0, CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda_1($vertex)).x21_1, 'aria-label', 'Y \u0432\u0435\u0440\u0448\u0438\u043D\u044B ' + $n);
     // Inline function 'kotlin.apply' call
     var this_0 = button($this$div, 'icon-btn', null, 'delete', CadCoordinateDialogs$vertices$lambda$renderRows$lambda$lambda_2($rows, $index, $error, $list, $minCount));
@@ -6355,13 +6355,13 @@ function CadCoordinateDialogs$vertices$lambda($rows, $minCount, $order, $poly, $
 }
 function CadCoordinateDialogs() {
 }
-protoOf(CadCoordinateDialogs).o2c = function (line, s, apply) {
+protoOf(CadCoordinateDialogs).r2c = function (line, s, apply) {
   var geodetic = s.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
   var direction = CadGeometry_instance.zo(line.xm_1, line.ym_1);
   var angleText = CadRender_instance.ru(geodetic ? direction : CadGeometry_instance.bp(direction), s);
   dialog('\u0414\u043B\u0438\u043D\u0430 \u0438 \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435', VOID, CadCoordinateDialogs$segment$lambda(line, geodetic, angleText, s, apply));
 };
-protoOf(CadCoordinateDialogs).p2c = function (poly, order, apply) {
+protoOf(CadCoordinateDialogs).s2c = function (poly, order, apply) {
   // Inline function 'kotlin.collections.map' call
   var this_0 = poly.ci_1;
   // Inline function 'kotlin.collections.mapTo' call
@@ -6408,9 +6408,9 @@ function PaperSize_initEntries() {
 var $ENTRIES_1;
 function PaperSize(name, ordinal, label, widthMm, heightMm) {
   Enum.call(this, name, ordinal);
-  this.s2c_1 = label;
-  this.t2c_1 = widthMm;
-  this.u2c_1 = heightMm;
+  this.v2c_1 = label;
+  this.w2c_1 = widthMm;
+  this.x2c_1 = heightMm;
 }
 function PdfOptions(paper, landscape, fitToPage, frame, title) {
   paper = paper === VOID ? PaperSize_A4_getInstance() : paper;
@@ -6418,11 +6418,11 @@ function PdfOptions(paper, landscape, fitToPage, frame, title) {
   fitToPage = fitToPage === VOID ? false : fitToPage;
   frame = frame === VOID ? true : frame;
   title = title === VOID ? '' : title;
-  this.v2c_1 = paper;
-  this.w2c_1 = landscape;
-  this.x2c_1 = fitToPage;
-  this.y2c_1 = frame;
-  this.z2c_1 = title;
+  this.y2c_1 = paper;
+  this.z2c_1 = landscape;
+  this.a2d_1 = fitToPage;
+  this.b2d_1 = frame;
+  this.c2d_1 = title;
 }
 var Format_DXF_instance;
 var Format_PDF_instance;
@@ -6449,20 +6449,20 @@ function Format_initEntries() {
 var $ENTRIES_2;
 function Format(name, ordinal, label, description) {
   Enum.call(this, name, ordinal);
-  this.c2d_1 = label;
-  this.d2d_1 = description;
+  this.f2d_1 = label;
+  this.g2d_1 = description;
 }
 function sam$kotlin_Comparator$0_1(function_0) {
-  this.e2d_1 = function_0;
+  this.h2d_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_1).ia = function (a, b) {
-  return this.e2d_1(a, b);
+  return this.h2d_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_1).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_1).c3 = function () {
-  return this.e2d_1;
+  return this.h2d_1;
 };
 protoOf(sam$kotlin_Comparator$0_1).equals = function (other) {
   var tmp;
@@ -6503,19 +6503,19 @@ function invoke$renderOpts(opts, format, pdf, $d) {
     var _iterator__ex2g4s = this_0.j();
     while (_iterator__ex2g4s.k()) {
       var item = _iterator__ex2g4s.l();
-      var tmp$ret$0 = to(item, item.s2c_1);
+      var tmp$ret$0 = to(item, item.v2c_1);
       destination.f(tmp$ret$0);
     }
     var tmp = destination;
-    var tmp_0 = pdf.v2c_1;
+    var tmp_0 = pdf.y2c_1;
     chips(opts, tmp, tmp_0, CadDialogs$export$lambda$renderOpts$lambda(pdf));
     var tmp_1 = listOf([to(true, '\u0410\u043B\u044C\u0431\u043E\u043C\u043D\u0430\u044F'), to(false, '\u041A\u043D\u0438\u0436\u043D\u0430\u044F')]);
-    var tmp_2 = pdf.w2c_1;
+    var tmp_2 = pdf.z2c_1;
     chips(opts, tmp_1, tmp_2, CadDialogs$export$lambda$renderOpts$lambda_0(pdf));
     var tmp_3 = listOf([to(false, '\u041C\u0430\u0441\u0448\u0442\u0430\u0431 1:' + numberToLong($d.al_1.sf_1).toString()), to(true, '\u041F\u043E \u0440\u0430\u0437\u043C\u0435\u0440\u0443 \u043B\u0438\u0441\u0442\u0430')]);
-    var tmp_4 = pdf.x2c_1;
+    var tmp_4 = pdf.a2d_1;
     chips(opts, tmp_3, tmp_4, CadDialogs$export$lambda$renderOpts$lambda_1(pdf));
-    var tmp_5 = pdf.y2c_1;
+    var tmp_5 = pdf.b2d_1;
     checkbox(opts, '\u0420\u0430\u043C\u043A\u0430 \u0438 \u0448\u0442\u0430\u043C\u043F', tmp_5, CadDialogs$export$lambda$renderOpts$lambda_2(pdf));
   }
   if (format._v.equals(Format_DXF_getInstance())) {
@@ -6576,13 +6576,13 @@ function CadDialogs$export$lambda$lambda$lambda$lambda_0($format, $f, $opts, $pd
 }
 function CadDialogs$export$lambda$lambda$lambda$lambda$lambda($f) {
   return function ($this$div) {
-    text($this$div, $f.c2d_1);
+    text($this$div, $f.f2d_1);
     return Unit_instance;
   };
 }
 function CadDialogs$export$lambda$lambda$lambda$lambda$lambda_0($f) {
   return function ($this$div) {
-    text($this$div, $f.d2d_1);
+    text($this$div, $f.g2d_1);
     return Unit_instance;
   };
 }
@@ -6625,19 +6625,19 @@ function CadDialogs$export$lambda$lambda_1($dlg, $format, $d, $name, $pdf) {
     var tmp;
     switch ($format._v.m2_1) {
       case 0:
-        CadFiles_instance.f2d($d, $name);
+        CadFiles_instance.i2d($d, $name);
         tmp = Unit_instance;
         break;
       case 2:
-        CadFiles_instance.g2d($d, $name);
+        CadFiles_instance.j2d($d, $name);
         tmp = Unit_instance;
         break;
       case 3:
-        CadFiles_instance.h2d($d, $name);
+        CadFiles_instance.k2d($d, $name);
         tmp = Unit_instance;
         break;
       case 1:
-        CadFiles_instance.i2d($d, $pdf);
+        CadFiles_instance.l2d($d, $pdf);
         tmp = Unit_instance;
         break;
       default:
@@ -6649,25 +6649,25 @@ function CadDialogs$export$lambda$lambda_1($dlg, $format, $d, $name, $pdf) {
 }
 function CadDialogs$export$lambda$renderOpts$lambda($pdf) {
   return function (it) {
-    $pdf.v2c_1 = it;
+    $pdf.y2c_1 = it;
     return Unit_instance;
   };
 }
 function CadDialogs$export$lambda$renderOpts$lambda_0($pdf) {
   return function (it) {
-    $pdf.w2c_1 = it;
+    $pdf.z2c_1 = it;
     return Unit_instance;
   };
 }
 function CadDialogs$export$lambda$renderOpts$lambda_1($pdf) {
   return function (it) {
-    $pdf.x2c_1 = it;
+    $pdf.a2d_1 = it;
     return Unit_instance;
   };
 }
 function CadDialogs$export$lambda$renderOpts$lambda_2($pdf) {
   return function (it) {
-    $pdf.y2c_1 = it;
+    $pdf.b2d_1 = it;
     return Unit_instance;
   };
 }
@@ -6740,7 +6740,7 @@ function CadDialogs$importPoints$lambda$lambda$lambda($this_dialog, $ta) {
 function CadDialogs$importPoints$lambda$lambda_0($this_dialog, $ta) {
   return function (it) {
     var tmp = CadFiles_instance;
-    tmp.j2d('.txt,.csv,.pts,.xyz,.dat', CadDialogs$importPoints$lambda$lambda$lambda($this_dialog, $ta));
+    tmp.m2d('.txt,.csv,.pts,.xyz,.dat', CadDialogs$importPoints$lambda$lambda$lambda($this_dialog, $ta));
     return Unit_instance;
   };
 }
@@ -6788,7 +6788,7 @@ function CadDialogs$importPoints$lambda$lambda_5($parsed, $ed, $symbol, $connect
       toast('\u0412 \u0442\u0435\u043A\u0441\u0442\u0435 \u043D\u0435\u0442 \u0442\u043E\u0447\u0435\u043A');
       return Unit_instance;
     }
-    var d = $ed.x29();
+    var d = $ed.a2a();
     var layer = d.zk_1;
     // Inline function 'kotlin.collections.map' call
     var this_0 = $parsed._v.cn_1;
@@ -6817,8 +6817,8 @@ function CadDialogs$importPoints$lambda$lambda_5($parsed, $ed, $symbol, $connect
       nd = tmp_1.rv([new CadPolyline(VOID, layer, destination_0, $close._v && pts.o() >= 3)]);
       tmp_0 = Unit_instance;
     }
-    $ed.z29(nd);
-    $ed.u2b(true);
+    $ed.c2a(nd);
+    $ed.x2b(true);
     toast('\u0414\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u043E \u0442\u043E\u0447\u0435\u043A: ' + pts.o());
     $dlg.r26();
     return Unit_instance;
@@ -6979,7 +6979,7 @@ function CadDialogs$stakeout$lambda$lambda_5($station, $back, $s, $d, $ed, $dlg,
       return Unit_instance;
     }
     var items = CadStakeout_instance.c14($station._v.xl_1, stakeout$label($d, $station._v), stakeout$label($d, $back._v), rs, $s, $d.el());
-    $ed.z29($ed.x29().xv(new CadLayer('\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', 30)).sv(items));
+    $ed.c2a($ed.a2a().xv(new CadLayer('\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', 30)).sv(items));
     toast('\u041B\u0443\u0447\u0438 \u0438 \u0432\u0435\u0434\u043E\u043C\u043E\u0441\u0442\u044C \u2014 \u043D\u0430 \u0441\u043B\u043E\u0435 \xAB\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430\xBB');
     $dlg.r26();
     return Unit_instance;
@@ -7129,16 +7129,16 @@ function Format_PNG_getInstance() {
 }
 function CadDialogs() {
 }
-protoOf(CadDialogs).k2d = function (d, name) {
+protoOf(CadDialogs).n2d = function (d, name) {
   dialog('\u042D\u043A\u0441\u043F\u043E\u0440\u0442 \u0447\u0435\u0440\u0442\u0435\u0436\u0430', VOID, CadDialogs$export$lambda(name, d));
 };
-protoOf(CadDialogs).l2d = function (ed) {
-  var d0 = ed.x29();
+protoOf(CadDialogs).o2d = function (ed) {
+  var d0 = ed.a2a();
   var geo = d0.al_1.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
   dialog('\u0418\u043C\u043F\u043E\u0440\u0442 \u043A\u0430\u0442\u0430\u043B\u043E\u0433\u0430 \u0442\u043E\u0447\u0435\u043A', VOID, CadDialogs$importPoints$lambda(geo, ed));
 };
-protoOf(CadDialogs).m2d = function (ed) {
-  var d = ed.x29();
+protoOf(CadDialogs).p2d = function (ed) {
+  var d = ed.a2a();
   var s = d.al_1;
   // Inline function 'kotlin.collections.filterIsInstance' call
   var tmp0 = d.yk_1;
@@ -7231,7 +7231,7 @@ protoOf(CadDialogs).m2d = function (ed) {
   var candidates = tmp_2;
   dialog('\u0420\u0430\u0437\u0431\u0438\u0432\u043E\u0447\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435', false, CadDialogs$stakeout$lambda_1(candidates, points, d, s, selected, ed));
 };
-protoOf(CadDialogs).c2c = function () {
+protoOf(CadDialogs).f2c = function () {
   var items = listOf([to('\u041C\u044B\u0448\u044C', '\u041B\u0435\u0432\u043E\u0439 \u043A\u043D\u043E\u043F\u043A\u043E\u0439 \u043F\u043E\u0441\u0442\u0430\u0432\u044C\u0442\u0435 \u0442\u043E\u0447\u043A\u0443 \u0438\u043B\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u043E\u0431\u044A\u0435\u043A\u0442. \u041A\u043E\u043B\u0435\u0441\u043E \u043C\u0435\u043D\u044F\u0435\u0442 \u043C\u0430\u0441\u0448\u0442\u0430\u0431. \u0427\u0442\u043E\u0431\u044B \u0441\u0434\u0432\u0438\u043D\u0443\u0442\u044C \u0447\u0435\u0440\u0442\u0451\u0436, \u0442\u044F\u043D\u0438\u0442\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\u0439 \u0438\u043B\u0438 \u043F\u0440\u0430\u0432\u043E\u0439 \u043A\u043D\u043E\u043F\u043A\u043E\u0439 \u043B\u0438\u0431\u043E \u0437\u0430\u0436\u043C\u0438\u0442\u0435 \u041F\u0440\u043E\u0431\u0435\u043B \u0438 \u0442\u044F\u043D\u0438\u0442\u0435 \u043B\u0435\u0432\u043E\u0439. \u041F\u0440\u0430\u0432\u044B\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043C\u0435\u043D\u044E \u043F\u0440\u0430\u0432\u043A\u0438, \u0430 \u0432\u043E \u0432\u0440\u0435\u043C\u044F \u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0439 \u043A\u043E\u043C\u0430\u043D\u0434\u044B \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u0435\u0442 \u043A\u0430\u043A \xAB\u0413\u043E\u0442\u043E\u0432\u043E\xBB.'), to('\u0412\u044B\u0431\u043E\u0440 \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432', '\u041A\u043E\u0433\u0434\u0430 \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442 \u043D\u0435 \u0430\u043A\u0442\u0438\u0432\u0435\u043D, \u0449\u0451\u043B\u043A\u043D\u0438\u0442\u0435 \u043F\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u0443 \u0438\u043B\u0438 \u043E\u0431\u0432\u0435\u0434\u0438\u0442\u0435 \u0435\u0433\u043E \u0440\u0430\u043C\u043A\u043E\u0439. \u0421\u043B\u0435\u0432\u0430 \u043D\u0430\u043F\u0440\u0430\u0432\u043E \u0432\u044B\u0434\u0435\u043B\u044F\u044E\u0442\u0441\u044F \u043E\u0431\u044A\u0435\u043A\u0442\u044B \u0446\u0435\u043B\u0438\u043A\u043E\u043C \u0432\u043D\u0443\u0442\u0440\u0438 \u0440\u0430\u043C\u043A\u0438, \u0441\u043F\u0440\u0430\u0432\u0430 \u043D\u0430\u043B\u0435\u0432\u043E \u2014 \u0432\u0441\u0451, \u0447\u0435\u0433\u043E \u0440\u0430\u043C\u043A\u0430 \u043A\u0430\u0441\u0430\u0435\u0442\u0441\u044F. Shift \u0438\u043B\u0438 Ctrl \u0434\u043E\u0431\u0430\u0432\u043B\u044F\u0435\u0442 \u043A \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u044E. \u0427\u0442\u043E\u0431\u044B \u0432\u0435\u0440\u043D\u0443\u0442\u044C\u0441\u044F \u043A \u0432\u044B\u0431\u043E\u0440\u0443, \u043D\u0430\u0436\u043C\u0438\u0442\u0435 \u0430\u043A\u0442\u0438\u0432\u043D\u044B\u0439 \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442 \u0435\u0449\u0451 \u0440\u0430\u0437 \u0438\u043B\u0438 \u0432\u044B\u0439\u0434\u0438\u0442\u0435 \u0438\u0437 \u043A\u043E\u043C\u0430\u043D\u0434\u044B \u043A\u043B\u0430\u0432\u0438\u0448\u0435\u0439 Esc.'), to('\u0420\u0443\u0447\u043A\u0438', '\u0443 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u043E\u0433\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u0430 \u2014 \u043A\u0432\u0430\u0434\u0440\u0430\u0442\u0438\u043A\u0438 \u0432 \u0432\u0435\u0440\u0448\u0438\u043D\u0430\u0445: \u043F\u0435\u0440\u0435\u0442\u0430\u0449\u0438\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043F\u0440\u0430\u0432\u0438\u0442\u044C. \u0423 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u0438 \u0438 \u043A\u043E\u043D\u0442\u0443\u0440\u0430 \u043D\u0430 \u0441\u0442\u043E\u0440\u043E\u043D\u0430\u0445 \u2014 \xAB+\xBB: \u0449\u0435\u043B\u0447\u043E\u043A \u0432\u0441\u0442\u0430\u0432\u043B\u044F\u0435\u0442 \u0432\u0435\u0440\u0448\u0438\u043D\u0443 \u0432 \u0441\u0435\u0440\u0435\u0434\u0438\u043D\u0443 \u0441\u0442\u043E\u0440\u043E\u043D\u044B, \u043F\u0440\u043E\u0442\u044F\u0436\u043A\u0430 \u2014 \u043A\u0443\u0434\u0430 \u043D\u0443\u0436\u043D\u043E. \u0414\u0432\u043E\u0439\u043D\u043E\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u043F\u043E \u0432\u0435\u0440\u0448\u0438\u043D\u0435 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u0438 \u0443\u0434\u0430\u043B\u044F\u0435\u0442 \u0435\u0451.'), to('\u0412\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u043E\u0435', '\u041F\u0440\u0430\u0432\u044B\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u043D\u0430 \u0447\u0435\u0440\u0442\u0435\u0436\u0435 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043C\u0435\u043D\u044E \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u0430, \u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F, \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430, \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0438 \u043E\u0442\u0440\u0430\u0436\u0435\u043D\u0438\u044F. \u042D\u0442\u0438 \u043A\u043E\u043C\u0430\u043D\u0434\u044B \u0442\u0430\u043A\u0436\u0435 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u0432 \u043D\u0438\u0436\u043D\u0435\u0439 \u043F\u0430\u043D\u0435\u043B\u0438, \u0433\u0434\u0435 \u043C\u043E\u0436\u043D\u043E \u0432\u044B\u0434\u0435\u043B\u0438\u0442\u044C \u043F\u043E\u0445\u043E\u0436\u0438\u0435 \u043E\u0431\u044A\u0435\u043A\u0442\u044B, \u0440\u0430\u0437\u0431\u0438\u0442\u044C, \u0441\u043E\u0435\u0434\u0438\u043D\u0438\u0442\u044C \u0438 \u0443\u0434\u0430\u043B\u0438\u0442\u044C \u0438\u0445. \u0421\u0432\u043E\u0439\u0441\u0442\u0432\u0430 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u043E\u0433\u043E \u043F\u043E\u043A\u0430\u0437\u0430\u043D\u044B \u0441\u043F\u0440\u0430\u0432\u0430 \u043D\u0430 \u0432\u043A\u043B\u0430\u0434\u043A\u0435 \xAB\u041E\u0431\u044A\u0435\u043A\u0442\xBB.'), to('\u041A\u043E\u043C\u0430\u043D\u0434\u043D\u0430\u044F \u0441\u0442\u0440\u043E\u043A\u0430', '\u0432\u043D\u0438\u0437\u0443, \u043A\u0430\u043A \u0432 AutoCAD: \u0436\u0443\u0440\u043D\u0430\u043B \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0439, \u043F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430 \u0448\u0430\u0433\u0430 \u0441 \u0432\u0430\u0440\u0438\u0430\u043D\u0442\u0430\u043C\u0438 \u0432 [\u0441\u043A\u043E\u0431\u043A\u0430\u0445] (\u0438\u0445 \u043C\u043E\u0436\u043D\u043E \u043D\u0430\u0436\u0430\u0442\u044C \u0438\u043B\u0438 \u043D\u0430\u0431\u0440\u0430\u0442\u044C) \u0438 \u043F\u043E\u043B\u0435 \u0432\u0432\u043E\u0434\u0430. \u0411\u0443\u043A\u0432\u0443, \u043D\u0430\u0436\u0430\u0442\u0443\u044E \u043D\u0430 \u0445\u043E\u043B\u0441\u0442\u0435, \u0441\u0442\u0440\u043E\u043A\u0430 \u043F\u043E\u0434\u0445\u0432\u0430\u0442\u044B\u0432\u0430\u0435\u0442 \u0441\u0430\u043C\u0430. \u041A\u043E\u043C\u0430\u043D\u0434\u044B: \u041B/L \u2014 \u043E\u0442\u0440\u0435\u0437\u043E\u043A, \u041F\u041B/PL \u2014 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u044F, \u041F\u0420/REC \u2014 \u043F\u0440\u044F\u043C\u043E\u0443\u0433\u043E\u043B\u044C\u043D\u0438\u043A, \u041E\u041A/C \u2014 \u043E\u043A\u0440\u0443\u0436\u043D\u043E\u0441\u0442\u044C, \u0414\u0423\u0413\u0410, \u0422 \u2014 \u0442\u0435\u043A\u0441\u0442, \u0420\u0417/D \u2014 \u0440\u0430\u0437\u043C\u0435\u0440, \u041F\u0415\u0420\u0415\u041D\u0415\u0421\u0422\u0418/M, \u041A\u041E\u041F\u0418\u0420\u041E\u0412\u0410\u0422\u042C, \u041F\u041E\u0412\u0415\u0420\u041D\u0423\u0422\u042C, \u041C\u0410\u0421\u0428\u0422\u0410\u0411, \u0423\u0414\u0410\u041B\u0418\u0422\u042C, U \u2014 \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C, \u0412\u0421\u0401 \u2014 \u043F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u0432\u0441\u0451. \u0414\u043E\u0441\u0442\u0430\u0442\u043E\u0447\u043D\u043E \u043E\u0434\u043D\u043E\u0437\u043D\u0430\u0447\u043D\u043E\u0433\u043E \u043D\u0430\u0447\u0430\u043B\u0430 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044F.'), to('\u0412\u0432\u043E\u0434 \u0442\u043E\u0447\u0435\u043A', '\u0432 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u043E\u0439 \u0441\u0442\u0440\u043E\u043A\u0435: \xAB100,200\xBB \u2014 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B (\u043F\u0440\u0438 \u0433\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u043E\u043C \u043F\u043E\u0440\u044F\u0434\u043A\u0435 \u0441\u043D\u0430\u0447\u0430\u043B\u0430 X \u2014 \u0441\u0435\u0432\u0435\u0440), \xAB@10,5\xBB \u2014 \u043F\u0440\u0438\u0440\u0430\u0449\u0435\u043D\u0438\u044F \u043E\u0442 \u043F\u0440\u0435\u0434\u044B\u0434\u0443\u0449\u0435\u0439 \u0442\u043E\u0447\u043A\u0438, \xAB@25<45\xBB \u2014 \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0435 \u0438 \u0443\u0433\u043E\u043B (\u0434\u0438\u0440\u0435\u043A\u0446\u0438\u043E\u043D\u043D\u044B\u0439), \u043F\u0440\u043E\u0441\u0442\u043E \xAB15\xBB \u2014 \u0442\u043E\u0447\u043A\u0430 \u0432 15 \u043C \u043E\u0442 \u043F\u0440\u0435\u0434\u044B\u0434\u0443\u0449\u0435\u0439 \u0432 \u0441\u0442\u043E\u0440\u043E\u043D\u0443 \u043A\u0443\u0440\u0441\u043E\u0440\u0430. \u0414\u043B\u044F \u043E\u043A\u0440\u0443\u0436\u043D\u043E\u0441\u0442\u0438 \u2014 \u0440\u0430\u0434\u0438\u0443\u0441, \u0434\u043B\u044F \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430 \u2014 \u0443\u0433\u043E\u043B, \u0434\u043B\u044F \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0430 \u2014 \u043A\u043E\u044D\u0444\u0444\u0438\u0446\u0438\u0435\u043D\u0442.'), to('\u041E\u0440\u0442\u043E \u0438 \u2225 \u22A5', 'F8 \u2014 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439 \u043E\u0442\u0440\u0435\u0437\u043E\u043A \u0441\u0442\u0440\u043E\u0433\u043E \u043F\u043E \u043E\u0441\u044F\u043C. \xAB\u2225\xBB \u0438 \xAB\u22A5\xBB \u043D\u0430\u0434 \u0447\u0435\u0440\u0442\u0435\u0436\u043E\u043C: \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u043B\u0438\u043D\u0438\u044E \u2014 \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0438\u0439 \u043E\u0442\u0440\u0435\u0437\u043E\u043A \u043F\u043E\u0439\u0434\u0451\u0442 \u043F\u0430\u0440\u0430\u043B\u043B\u0435\u043B\u044C\u043D\u043E \u0438\u043B\u0438 \u043F\u0435\u0440\u043F\u0435\u043D\u0434\u0438\u043A\u0443\u043B\u044F\u0440\u043D\u043E \u0435\u0439; \u0434\u043B\u0438\u043D\u0443 \u043C\u043E\u0436\u043D\u043E \u0432\u0432\u0435\u0441\u0442\u0438 \u0447\u0438\u0441\u043B\u043E\u043C.'), to('\u041F\u0440\u0438\u0432\u044F\u0437\u043A\u0438', 'F3 \u2014 \u0432\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0438 \u0432\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u044C; \u043A\u043D\u043E\u043F\u043A\u0430-\u043C\u0430\u0433\u043D\u0438\u0442 \u2014 \u043A\u0430\u043A\u0438\u0435 \u043F\u0440\u0438\u0432\u044F\u0437\u043A\u0438 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u044E\u0442: \u043A\u043E\u043D\u0446\u044B, \u0441\u0435\u0440\u0435\u0434\u0438\u043D\u044B, \u0446\u0435\u043D\u0442\u0440\u044B, \u043F\u0435\u0440\u0435\u0441\u0435\u0447\u0435\u043D\u0438\u044F, \u043F\u0435\u0440\u043F\u0435\u043D\u0434\u0438\u043A\u0443\u043B\u044F\u0440\u2026 \u0417\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u044E\u0442\u0441\u044F \u0434\u043B\u044F \u0432\u0441\u0435\u0445 \u0447\u0435\u0440\u0442\u0435\u0436\u0435\u0439.'), to('\u0411\u0443\u0444\u0435\u0440 \u043E\u0431\u043C\u0435\u043D\u0430', 'Ctrl+C \u2014 \u0441\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0435 \u043E\u0431\u044A\u0435\u043A\u0442\u044B. \u0418\u0445 \u043C\u043E\u0436\u043D\u043E \u0432\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0432 \u0434\u0440\u0443\u0433\u043E\u043C \u0447\u0435\u0440\u0442\u0435\u0436\u0435 Nivel. Ctrl+V \u2014 \u0443\u043A\u0430\u0437\u0430\u0442\u044C \u043C\u0435\u0441\u0442\u043E \u0432\u0441\u0442\u0430\u0432\u043A\u0438 \u043D\u0430 \u0445\u043E\u043B\u0441\u0442\u0435, Ctrl+Shift+V \u2014 \u0432\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0432 \u0438\u0441\u0445\u043E\u0434\u043D\u044B\u0435 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B.'), to('\u041A\u043B\u0430\u0432\u0438\u0448\u0438', 'Enter \u2014 \xAB\u0413\u043E\u0442\u043E\u0432\u043E\xBB, \u043F\u043E\u0432\u0442\u043E\u0440 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0439 \u043A\u043E\u043C\u0430\u043D\u0434\u044B \u0438\u043B\u0438 \u043F\u0435\u0440\u0435\u0445\u043E\u0434 \u0432 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u0443\u044E \u0441\u0442\u0440\u043E\u043A\u0443; Esc \u2014 \u0448\u0430\u0433 \u043D\u0430\u0437\u0430\u0434; Del \u2014 \u0443\u0434\u0430\u043B\u0438\u0442\u044C; Ctrl+Z / Ctrl+Y \u2014 \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u044C; Ctrl+A \u2014 \u0432\u044B\u0434\u0435\u043B\u0438\u0442\u044C \u0432\u0441\u0451; F3 \u2014 \u043F\u0440\u0438\u0432\u044F\u0437\u043A\u0438; F7 \u2014 \u0441\u0435\u0442\u043A\u0430; F8 \u2014 \u043E\u0440\u0442\u043E.'), to('\u041F\u043E\u0441\u0442\u0440\u043E\u0435\u043D\u0438\u044F', '\u041F\u0435\u0440\u043F\u0435\u043D\u0434\u0438\u043A\u0443\u043B\u044F\u0440 \u0438\u0437 \u0442\u043E\u0447\u043A\u0438 \u043D\u0430 \u043B\u0438\u043D\u0438\u044E, \u043F\u0430\u0440\u0430\u043B\u043B\u0435\u043B\u044C\u043D\u0430\u044F \u0447\u0435\u0440\u0435\u0437 \u0442\u043E\u0447\u043A\u0443, \u0441\u043C\u0435\u0449\u0435\u043D\u0438\u0435 \u043D\u0430 \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0435, \u043E\u0431\u0440\u0435\u0437\u043A\u0430 \u0438 \u0443\u0434\u043B\u0438\u043D\u0435\u043D\u0438\u0435 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u043D\u0430 \u0432\u043A\u043B\u0430\u0434\u043A\u0435 \xAB\u0427\u0435\u0440\u0447\u0435\u043D\u0438\u0435\xBB.'), to('\u041F\u0440\u044F\u043C\u0430\u044F \u0438 \u043B\u0443\u0447', '\u041D\u0430 \u0432\u043A\u043B\u0430\u0434\u043A\u0435 \xAB\u0427\u0435\u0440\u0447\u0435\u043D\u0438\u0435\xBB \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \xAB\u041F\u0440\u044F\u043C\u0430\u044F\xBB \u0438\u043B\u0438 \xAB\u041B\u0443\u0447\xBB. \u0414\u043B\u044F \u043F\u0440\u044F\u043C\u043E\u0439 \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u0434\u0432\u0435 \u0442\u043E\u0447\u043A\u0438. \u0414\u043B\u044F \u043B\u0443\u0447\u0430 \u0443\u043A\u0430\u0436\u0438\u0442\u0435 \u043D\u0430\u0447\u0430\u043B\u043E \u0438 \u0442\u043E\u0447\u043A\u0443 \u0432 \u0435\u0433\u043E \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0438. \u0412 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u043E\u0439 \u0441\u0442\u0440\u043E\u043A\u0435 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u043A\u043E\u043C\u0430\u043D\u0434\u044B \u041F\u0420\u042F\u041C\u0410\u042F (XLINE) \u0438 \u041B\u0423\u0427 (RAY).'), to('\u0417\u0430\u043B\u0438\u0432\u043A\u0430 \u0438 \u0448\u0442\u0440\u0438\u0445\u043E\u0432\u043A\u0430', '\u0412\u044B\u0434\u0435\u043B\u0438\u0442\u0435 \u0437\u0430\u043C\u043A\u043D\u0443\u0442\u044B\u0435 \u043A\u043E\u043D\u0442\u0443\u0440\u044B \u0438\u043B\u0438 \u043E\u043A\u0440\u0443\u0436\u043D\u043E\u0441\u0442\u0438 \u0438 \u043D\u0430\u0436\u043C\u0438\u0442\u0435 \xAB\u0428\u0442\u0440\u0438\u0445\u043E\u0432\u043A\u0430\xBB \u0432 \u0433\u0440\u0443\u043F\u043F\u0435 \xAB\u041E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435\xBB \u043B\u0438\u0431\u043E \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u0428\u0422\u0420\u0418\u0425\u041E\u0412\u041A\u0410 (HATCH). \u041C\u043E\u0436\u043D\u043E \u0432\u044B\u0431\u0440\u0430\u0442\u044C \u0437\u0430\u043B\u0438\u0432\u043A\u0443, \u0448\u0442\u0440\u0438\u0445\u043E\u0432\u043A\u0443 \u0438\u043B\u0438 \u0441\u0435\u0442\u043A\u0443 \u0438 \u0437\u0430\u0434\u0430\u0442\u044C \u0443\u0433\u043E\u043B \u0438 \u0448\u0430\u0433 \u0432 \u043C\u0438\u043B\u043B\u0438\u043C\u0435\u0442\u0440\u0430\u0445 \u0431\u0443\u043C\u0430\u0433\u0438.'), to('\u0423\u0433\u043B\u043E\u0432\u043E\u0439 \u0440\u0430\u0437\u043C\u0435\u0440', '\u041E\u0442\u043A\u0440\u043E\u0439\u0442\u0435 \xAB\u0420\u0430\u0437\u043C\u0435\u0440\u044B\xBB \u0432 \u0433\u0440\u0443\u043F\u043F\u0435 \xAB\u041E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435\xBB \u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \xAB\u0423\u0433\u043B\u043E\u0432\u043E\u0439 \u0440\u0430\u0437\u043C\u0435\u0440\xBB \u0438\u043B\u0438 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 DIMANGULAR. \u0423\u043A\u0430\u0436\u0438\u0442\u0435 \u0432\u0435\u0440\u0448\u0438\u043D\u0443, \u043F\u043E \u0442\u043E\u0447\u043A\u0435 \u043D\u0430 \u043A\u0430\u0436\u0434\u043E\u0439 \u0441\u0442\u043E\u0440\u043E\u043D\u0435 \u0438 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0434\u0443\u0433\u0438. \u041F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u0434\u0443\u0433\u0438 \u0437\u0430\u0434\u0430\u0451\u0442 \u0440\u0430\u0434\u0438\u0443\u0441 \u0438 \u0441\u0435\u043A\u0442\u043E\u0440. \u0412\u0435\u0440\u0448\u0438\u043D\u0443 \u043C\u043E\u0436\u043D\u043E \u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u0432 \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430\u0445 \u043E\u0431\u044A\u0435\u043A\u0442\u0430, \u0430 \u0441\u0442\u043E\u0440\u043E\u043D\u044B \u0438\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0440\u0443\u0447\u043A\u0430\u043C\u0438 \u043D\u0430 \u0445\u043E\u043B\u0441\u0442\u0435.'), to('\u0423\u0441\u043B\u043E\u0432\u043D\u044B\u0435 \u0437\u043D\u0430\u043A\u0438', '\u0443 \u0442\u043E\u0447\u043A\u0438 \u2014 \u0437\u043D\u0430\u043A: \u043F\u0443\u043D\u043A\u0442 \u0413\u0413\u0421, \u043F\u043E\u043B\u0438\u0433\u043E\u043D\u043E\u043C\u0435\u0442\u0440\u0438\u044F, \u0440\u0435\u043F\u0435\u0440, \u043A\u043E\u043B\u043E\u0434\u0435\u0446, \u043E\u043F\u043E\u0440\u0430, \u0434\u0435\u0440\u0435\u0432\u043E. \u0412 DXF \u0437\u043D\u0430\u043A\u0438 \u2014 \u0431\u043B\u043E\u043A\u0438: \u0432 CAD \u0434\u0432\u0438\u0433\u0430\u044E\u0442\u0441\u044F \u0446\u0435\u043B\u0438\u043A\u043E\u043C.'), to('\u0420\u0430\u0437\u0431\u0438\u0432\u043E\u0447\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435', '\u043C\u0435\u043D\u044E \u22EE: \u0441\u0442\u0430\u043D\u0446\u0438\u044F, \u043E\u0440\u0438\u0435\u043D\u0442\u0438\u0440 \u2014 \u0438 \u0443\u0433\u043B\u044B \u043E\u0442 \u043E\u0440\u0438\u0435\u043D\u0442\u0438\u0440\u0430 \u0441 \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u044F\u043C\u0438 \u043D\u0430 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0435 \u0442\u043E\u0447\u043A\u0438; \u043D\u0430 \u0447\u0435\u0440\u0442\u0451\u0436 \u0438\u043B\u0438 \u0432 CSV.'), to('\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C \u0438\u0437 \u0436\u0443\u0440\u043D\u0430\u043B\u0430', '\u043C\u0435\u043D\u044E \u22EE \u0443 \u0447\u0435\u0440\u0442\u0435\u0436\u0430, \u043F\u043E\u0441\u0442\u0440\u043E\u0435\u043D\u043D\u043E\u0433\u043E \u0438\u0437 \u0436\u0443\u0440\u043D\u0430\u043B\u0430: \u043F\u0435\u0440\u0435\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u043F\u043E \u0438\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u043D\u044B\u043C \u0434\u0430\u043D\u043D\u044B\u043C, \u0434\u043E\u0440\u0438\u0441\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u043E\u0441\u0442\u0430\u043D\u0435\u0442\u0441\u044F.'), to('\u042D\u043A\u0441\u043F\u043E\u0440\u0442', '\u043A\u043D\u043E\u043F\u043A\u0430 \xAB\u042D\u043A\u0441\u043F\u043E\u0440\u0442\xBB: DXF \u0434\u043B\u044F AutoCAD/nanoCAD/\u041A\u041E\u041C\u041F\u0410\u0421, PDF \u0434\u043B\u044F \u043F\u0435\u0447\u0430\u0442\u0438, SVG, PNG.')]);
   dialog('\u041A\u0430\u043A \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C\u0441\u044F', VOID, CadDialogs$help$lambda(items));
 };
@@ -7273,14 +7273,14 @@ function Kind_0(name, ordinal) {
   Enum.call(this, name, ordinal);
 }
 function Field(input, hint) {
-  this.n2d_1 = input;
-  this.o2d_1 = hint;
+  this.q2d_1 = input;
+  this.r2d_1 = hint;
 }
 function _get_settings__lbkut4($this) {
-  return $this.p2d_1.x29().al_1;
+  return $this.s2d_1.a2a().al_1;
 }
 function build($this, k, key, numLabel) {
-  var tmp0 = $this.r2d_1;
+  var tmp0 = $this.u2d_1;
   var tmp$ret$0;
   $l$block_0: {
     // Inline function 'kotlin.collections.any' call
@@ -7297,7 +7297,7 @@ function build($this, k, key, numLabel) {
     var _iterator__ex2g4s = tmp0.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      if (element.n2d_1 === document.activeElement) {
+      if (element.q2d_1 === document.activeElement) {
         tmp$ret$0 = true;
         break $l$block_0;
       }
@@ -7305,7 +7305,7 @@ function build($this, k, key, numLabel) {
     tmp$ret$0 = false;
   }
   var hadFocus = tmp$ret$0;
-  clear($this.q2d_1);
+  clear($this.t2d_1);
   var geo = _get_settings__lbkut4($this).rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
   var tmp_0;
   switch (k.m2_1) {
@@ -7335,7 +7335,7 @@ function build($this, k, key, numLabel) {
     var label = item.xb();
     var hint = item.yb();
     var inp = {_v: null};
-    div($this.q2d_1, 'cad-dyn-row', CadDynInput$build$lambda(inp, label, hint, i));
+    div($this.t2d_1, 'cad-dyn-row', CadDynInput$build$lambda(inp, label, hint, i));
     var tmp_3;
     if (inp._v == null) {
       throwUninitializedPropertyAccessException('inp');
@@ -7361,12 +7361,12 @@ function build($this, k, key, numLabel) {
     var tmp$ret$2 = new Field(tmp_7, hint);
     destination.f(tmp$ret$2);
   }
-  tmp_2.r2d_1 = destination;
-  $this.s2d_1 = k;
-  $this.t2d_1 = key;
+  tmp_2.u2d_1 = destination;
+  $this.v2d_1 = k;
+  $this.w2d_1 = key;
   if (hadFocus) {
-    var tmp3_safe_receiver = firstOrNull($this.r2d_1);
-    var tmp4_safe_receiver = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.n2d_1;
+    var tmp3_safe_receiver = firstOrNull($this.u2d_1);
+    var tmp4_safe_receiver = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.q2d_1;
     if (tmp4_safe_receiver == null)
       null;
     else {
@@ -7379,19 +7379,19 @@ function onKey_0($this, e, i) {
   var key = (!(tmp == null) ? typeof tmp === 'string' : false) ? tmp : THROW_CCE();
   if (key === 'Tab') {
     e.preventDefault();
-    $this.r2d_1.m((i + (e.shiftKey == true ? $this.r2d_1.o() - 1 | 0 : 1) | 0) % $this.r2d_1.o() | 0).n2d_1.focus();
+    $this.u2d_1.m((i + (e.shiftKey == true ? $this.u2d_1.o() - 1 | 0 : 1) | 0) % $this.u2d_1.o() | 0).q2d_1.focus();
   } else {
     var tmp_0;
-    if (key === ',' && $this.s2d_1.equals(Kind_ABS_getInstance()) && i === 0) {
+    if (key === ',' && $this.v2d_1.equals(Kind_ABS_getInstance()) && i === 0) {
       // Inline function 'kotlin.text.isNotBlank' call
-      var this_0 = $this.r2d_1.m(0).n2d_1.value;
+      var this_0 = $this.u2d_1.m(0).q2d_1.value;
       tmp_0 = !isBlank(this_0);
     } else {
       tmp_0 = false;
     }
     if (tmp_0) {
       e.preventDefault();
-      $this.r2d_1.m(1).n2d_1.focus();
+      $this.u2d_1.m(1).q2d_1.focus();
     } else {
       if (key === 'Enter') {
         e.preventDefault();
@@ -7400,14 +7400,14 @@ function onKey_0($this, e, i) {
         if (key === 'Escape') {
           e.preventDefault();
           clearValues($this);
-          var tmp0_safe_receiver = firstOrNull($this.r2d_1);
-          var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.n2d_1;
+          var tmp0_safe_receiver = firstOrNull($this.u2d_1);
+          var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.q2d_1;
           if (tmp1_safe_receiver == null)
             null;
           else {
             tmp1_safe_receiver.blur();
           }
-          $this.p2d_1.v2d();
+          $this.s2d_1.y2d();
         }
       }
     }
@@ -7416,15 +7416,15 @@ function onKey_0($this, e, i) {
 }
 function clearValues($this) {
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = $this.r2d_1.j();
+  var _iterator__ex2g4s = $this.u2d_1.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    element.n2d_1.value = '';
+    element.q2d_1.value = '';
   }
 }
 function value($this, i) {
-  var tmp0_safe_receiver = getOrNull($this.r2d_1, i);
-  var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.n2d_1;
+  var tmp0_safe_receiver = getOrNull($this.u2d_1, i);
+  var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.q2d_1;
   var tmp2_safe_receiver = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.value;
   var tmp;
   if (tmp2_safe_receiver == null) {
@@ -7438,17 +7438,17 @@ function value($this, i) {
   return tmp0_elvis_lhs == null ? '' : tmp0_elvis_lhs;
 }
 function submit_0($this) {
-  var cur = $this.p2d_1.l2b();
+  var cur = $this.s2d_1.o2b();
   var dec = 6;
   var tmp;
-  switch ($this.s2d_1.m2_1) {
+  switch ($this.v2d_1.m2_1) {
     case 3:
       tmp = value($this, 0);
       break;
     case 1:
       var s = value($this, 0);
       var a = value($this, 1);
-      var base = $this.p2d_1.a27_1.l15();
+      var base = $this.s2d_1.a27_1.l15();
       var tmp_0;
       var tmp_1;
       // Inline function 'kotlin.text.isNotEmpty' call
@@ -7548,16 +7548,16 @@ function submit_0($this) {
   }
   var text = tmp;
   clearValues($this);
-  $this.u2d_1 = null;
-  var tmp1_safe_receiver = firstOrNull($this.r2d_1);
-  var tmp2_safe_receiver = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.n2d_1;
+  $this.x2d_1 = null;
+  var tmp1_safe_receiver = firstOrNull($this.u2d_1);
+  var tmp2_safe_receiver = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.q2d_1;
   if (tmp2_safe_receiver == null)
     null;
   else {
     tmp2_safe_receiver.blur();
   }
-  $this.p2d_1.w2d().h2c(text);
-  $this.p2d_1.v2d();
+  $this.s2d_1.z2d().k2c(text);
+  $this.s2d_1.y2d();
 }
 function previewPoint($this, k, cursor) {
   var order = _get_settings__lbkut4($this).rf_1;
@@ -7565,7 +7565,7 @@ function previewPoint($this, k, cursor) {
   var tmp;
   switch (k.m2_1) {
     case 1:
-      var tmp1_elvis_lhs = $this.p2d_1.a27_1.l15();
+      var tmp1_elvis_lhs = $this.s2d_1.a27_1.l15();
       var tmp_0;
       if (tmp1_elvis_lhs == null) {
         return null;
@@ -7731,7 +7731,7 @@ function CadDynInput$build$lambda($inp, $label, $hint, $i) {
 }
 function CadDynInput$build$lambda_0(this$0) {
   return function (it) {
-    this$0.p2d_1.v2d();
+    this$0.s2d_1.y2d();
     return Unit_instance;
   };
 }
@@ -7759,78 +7759,78 @@ function Kind_NUM_getInstance() {
   return Kind_NUM_instance;
 }
 function CadDynInput(ed, parent) {
-  this.p2d_1 = ed;
-  this.q2d_1 = div(parent, 'cad-dyn');
-  this.r2d_1 = emptyList();
-  this.s2d_1 = Kind_NONE_getInstance();
-  this.t2d_1 = '';
-  this.u2d_1 = null;
+  this.s2d_1 = ed;
+  this.t2d_1 = div(parent, 'cad-dyn');
+  this.u2d_1 = emptyList();
+  this.v2d_1 = Kind_NONE_getInstance();
+  this.w2d_1 = '';
+  this.x2d_1 = null;
 }
-protoOf(CadDynInput).x2d = function () {
-  return !this.s2d_1.equals(Kind_NONE_getInstance()) && !(this.q2d_1.style.display === 'none');
+protoOf(CadDynInput).a2e = function () {
+  return !this.v2d_1.equals(Kind_NONE_getInstance()) && !(this.t2d_1.style.display === 'none');
 };
-protoOf(CadDynInput).y2d = function (cursor, sx, sy, w, h) {
-  var s = this.p2d_1.a27_1;
-  var cmd = this.p2d_1.w2d();
-  var num = cmd.e2c();
-  var k = !this.p2d_1.e28_1 || cursor == null || cmd.g2c() ? Kind_NONE_getInstance() : !(num == null) ? Kind_NUM_getInstance() : cmd.f2c() ? !(s.l15() == null) ? Kind_REL_getInstance() : Kind_ABS_getInstance() : Kind_NONE_getInstance();
+protoOf(CadDynInput).b2e = function (cursor, sx, sy, w, h) {
+  var s = this.s2d_1.a27_1;
+  var cmd = this.s2d_1.z2d();
+  var num = cmd.h2c();
+  var k = !this.s2d_1.h28_1 || cursor == null || cmd.j2c() ? Kind_NONE_getInstance() : !(num == null) ? Kind_NUM_getInstance() : cmd.i2c() ? !(s.l15() == null) ? Kind_REL_getInstance() : Kind_ABS_getInstance() : Kind_NONE_getInstance();
   if (k.equals(Kind_NONE_getInstance())) {
-    this.s2d_1 = Kind_NONE_getInstance();
-    this.u2d_1 = null;
-    this.q2d_1.style.display = 'none';
+    this.v2d_1 = Kind_NONE_getInstance();
+    this.x2d_1 = null;
+    this.t2d_1.style.display = 'none';
     return Unit_instance;
   }
   var tmp = k.toString();
-  var tmp_0 = this.p2d_1.z26_1.toString();
+  var tmp_0 = this.s2d_1.z26_1.toString();
   var tmp_1 = s.xu_1.o();
   var key = tmp + '|' + tmp_0 + '|' + tmp_1 + '|' + (num == null ? null : num.vb_1) + '|' + _get_settings__lbkut4(this).rf_1.toString();
-  if (!(key === this.t2d_1) || this.r2d_1.n()) {
+  if (!(key === this.w2d_1) || this.u2d_1.n()) {
     build(this, k, key, num == null ? null : num.vb_1);
   }
-  this.s2d_1 = k;
+  this.v2d_1 = k;
   ensureNotNull(cursor);
   var dec = _get_settings__lbkut4(this).tf_1;
   var base = s.l15();
   switch (k.m2_1) {
     case 1:
       ensureNotNull(base);
-      this.r2d_1.m(0).n2d_1.placeholder = CadRender_instance.v10(base.hh(cursor), dec);
-      this.r2d_1.m(1).n2d_1.placeholder = CadRender_instance.ru(CadGeometry_instance.zo(base, cursor), _get_settings__lbkut4(this));
+      this.u2d_1.m(0).q2d_1.placeholder = CadRender_instance.v10(base.hh(cursor), dec);
+      this.u2d_1.m(1).q2d_1.placeholder = CadRender_instance.ru(CadGeometry_instance.zo(base, cursor), _get_settings__lbkut4(this));
       break;
     case 2:
       var _destruct__k2r9zo = CadInput_instance.su(cursor, _get_settings__lbkut4(this).rf_1);
       var a = _destruct__k2r9zo.xb();
       var b = _destruct__k2r9zo.yb();
-      this.r2d_1.m(0).n2d_1.placeholder = CadRender_instance.v10(a, dec);
-      this.r2d_1.m(1).n2d_1.placeholder = CadRender_instance.v10(b, dec);
+      this.u2d_1.m(0).q2d_1.placeholder = CadRender_instance.v10(a, dec);
+      this.u2d_1.m(1).q2d_1.placeholder = CadRender_instance.v10(b, dec);
       break;
     default:
       break;
   }
-  this.u2d_1 = previewPoint(this, k, cursor);
-  this.q2d_1.style.display = 'flex';
-  var tmp_2 = this.q2d_1.style;
+  this.x2d_1 = previewPoint(this, k, cursor);
+  this.t2d_1.style.display = 'flex';
+  var tmp_2 = this.t2d_1.style;
   var tmp0 = sx + 18;
   // Inline function 'kotlin.comparisons.minOf' call
   var b_0 = w - 190;
   tmp_2.left = '' + Math.min(tmp0, b_0) + 'px';
-  var tmp_3 = this.q2d_1.style;
+  var tmp_3 = this.t2d_1.style;
   var tmp0_0 = sy + 18;
   // Inline function 'kotlin.comparisons.minOf' call
-  var b_1 = h - (imul(this.r2d_1.o(), 28) + 12 | 0);
+  var b_1 = h - (imul(this.u2d_1.o(), 28) + 12 | 0);
   tmp_3.top = '' + Math.min(tmp0_0, b_1) + 'px';
 };
-protoOf(CadDynInput).z2d = function (key) {
-  return this.x2d() && key.length === 1 && (isDigit(charCodeAt(key, 0)) || key === '-' || key === '.' || key === ',');
+protoOf(CadDynInput).c2e = function (key) {
+  return this.a2e() && key.length === 1 && (isDigit(charCodeAt(key, 0)) || key === '-' || key === '.' || key === ',');
 };
-protoOf(CadDynInput).a2e = function () {
-  if (!this.x2d())
+protoOf(CadDynInput).d2e = function () {
+  if (!this.a2e())
     return false;
-  first(this.r2d_1).n2d_1.focus();
+  first(this.u2d_1).q2d_1.focus();
   return true;
 };
-protoOf(CadDynInput).b2e = function (key) {
-  var tmp0 = this.r2d_1;
+protoOf(CadDynInput).e2e = function (key) {
+  var tmp0 = this.u2d_1;
   var tmp$ret$2;
   $l$block: {
     // Inline function 'kotlin.collections.firstOrNull' call
@@ -7838,7 +7838,7 @@ protoOf(CadDynInput).b2e = function (key) {
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
       // Inline function 'kotlin.text.isEmpty' call
-      var this_0 = element.n2d_1.value;
+      var this_0 = element.q2d_1.value;
       if (charSequenceLength(this_0) === 0) {
         tmp$ret$2 = element;
         break $l$block;
@@ -7847,11 +7847,11 @@ protoOf(CadDynInput).b2e = function (key) {
     tmp$ret$2 = null;
   }
   var tmp0_elvis_lhs = tmp$ret$2;
-  var f = tmp0_elvis_lhs == null ? first(this.r2d_1) : tmp0_elvis_lhs;
-  f.n2d_1.focus();
-  var _receiver__tnumb7 = f.n2d_1;
+  var f = tmp0_elvis_lhs == null ? first(this.u2d_1) : tmp0_elvis_lhs;
+  f.q2d_1.focus();
+  var _receiver__tnumb7 = f.q2d_1;
   _receiver__tnumb7.value = _receiver__tnumb7.value + key;
-  this.p2d_1.v2d();
+  this.s2d_1.y2d();
 };
 var Drag_NONE_instance;
 var Drag_PAN_instance;
@@ -7883,7 +7883,7 @@ function _get_selectedRasters__vfmvii($this) {
   var _iterator__ex2g4s = tmp0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var tmp0_safe_receiver = $this.x29().ew(element);
+    var tmp0_safe_receiver = $this.a2a().ew(element);
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -7908,20 +7908,20 @@ function _get_editableRasters__526zwh($this) {
   return destination;
 }
 function Paste(objects, bounds) {
-  this.c2e_1 = objects;
-  this.d2e_1 = bounds;
+  this.f2e_1 = objects;
+  this.g2e_1 = bounds;
 }
-protoOf(Paste).e2e = function (at) {
-  var tmp0_safe_receiver = this.d2e_1;
+protoOf(Paste).h2e = function (at) {
+  var tmp0_safe_receiver = this.g2e_1;
   var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.ml();
   return at.kh(tmp1_elvis_lhs == null ? Companion_getInstance_0().rh_1 : tmp1_elvis_lhs);
 };
 protoOf(Paste).toString = function () {
-  return 'Paste(objects=' + this.c2e_1.toString() + ', bounds=' + toString_0(this.d2e_1) + ')';
+  return 'Paste(objects=' + this.f2e_1.toString() + ', bounds=' + toString_0(this.g2e_1) + ')';
 };
 protoOf(Paste).hashCode = function () {
-  var result = this.c2e_1.hashCode();
-  result = imul(result, 31) + (this.d2e_1 == null ? 0 : this.d2e_1.hashCode()) | 0;
+  var result = this.f2e_1.hashCode();
+  result = imul(result, 31) + (this.g2e_1 == null ? 0 : this.g2e_1.hashCode()) | 0;
   return result;
 };
 protoOf(Paste).equals = function (other) {
@@ -7930,9 +7930,9 @@ protoOf(Paste).equals = function (other) {
   if (!(other instanceof Paste))
     return false;
   var tmp0_other_with_cast = other instanceof Paste ? other : THROW_CCE();
-  if (!this.c2e_1.equals(tmp0_other_with_cast.c2e_1))
+  if (!this.f2e_1.equals(tmp0_other_with_cast.f2e_1))
     return false;
-  if (!equals(this.d2e_1, tmp0_other_with_cast.d2e_1))
+  if (!equals(this.g2e_1, tmp0_other_with_cast.g2e_1))
     return false;
   return true;
 };
@@ -7969,7 +7969,7 @@ function _get_gRasters__7rzzi4($this) {
   }
 }
 function _get_gGrid__hlyxgc($this) {
-  var tmp = $this.b28_1;
+  var tmp = $this.e28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -7977,7 +7977,7 @@ function _get_gGrid__hlyxgc($this) {
   }
 }
 function _get_axesBox__owmycr($this) {
-  var tmp = $this.c28_1;
+  var tmp = $this.f28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -7985,7 +7985,7 @@ function _get_axesBox__owmycr($this) {
   }
 }
 function _get_dyn__e67ewo($this) {
-  var tmp = $this.d28_1;
+  var tmp = $this.g28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -7993,7 +7993,7 @@ function _get_dyn__e67ewo($this) {
   }
 }
 function _get_gWorld__tv251c($this) {
-  var tmp = $this.g28_1;
+  var tmp = $this.j28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8001,7 +8001,7 @@ function _get_gWorld__tv251c($this) {
   }
 }
 function _get_gUnbounded__emhwk2($this) {
-  var tmp = $this.h28_1;
+  var tmp = $this.k28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8009,7 +8009,7 @@ function _get_gUnbounded__emhwk2($this) {
   }
 }
 function _get_gSel__d6oh14($this) {
-  var tmp = $this.j28_1;
+  var tmp = $this.m28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8017,7 +8017,7 @@ function _get_gSel__d6oh14($this) {
   }
 }
 function _get_gPrev__hh0und($this) {
-  var tmp = $this.k28_1;
+  var tmp = $this.n28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8025,7 +8025,7 @@ function _get_gPrev__hh0und($this) {
   }
 }
 function _get_gOvl__d6m9ot($this) {
-  var tmp = $this.l28_1;
+  var tmp = $this.o28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8033,7 +8033,7 @@ function _get_gOvl__d6m9ot($this) {
   }
 }
 function _get_optsBox__xzfffq($this) {
-  var tmp = $this.m28_1;
+  var tmp = $this.p28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8041,7 +8041,7 @@ function _get_optsBox__xzfffq($this) {
   }
 }
 function _get_selBar__je5ny($this) {
-  var tmp = $this.n28_1;
+  var tmp = $this.q28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8049,7 +8049,7 @@ function _get_selBar__je5ny($this) {
   }
 }
 function _get_liveBox__cflqvi($this) {
-  var tmp = $this.o28_1;
+  var tmp = $this.r28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8057,7 +8057,7 @@ function _get_liveBox__cflqvi($this) {
   }
 }
 function _get_statusBox__hj9tzc($this) {
-  var tmp = $this.p28_1;
+  var tmp = $this.s28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8065,7 +8065,7 @@ function _get_statusBox__hj9tzc($this) {
   }
 }
 function _get_toolsBox__hwpdcr($this) {
-  var tmp = $this.r28_1;
+  var tmp = $this.u28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8073,7 +8073,7 @@ function _get_toolsBox__hwpdcr($this) {
   }
 }
 function _get_rasterActions__2fayhd($this) {
-  var tmp = $this.s28_1;
+  var tmp = $this.v28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8081,7 +8081,7 @@ function _get_rasterActions__2fayhd($this) {
   }
 }
 function _get_sideBox__wadsgz($this) {
-  var tmp = $this.t28_1;
+  var tmp = $this.w28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8089,7 +8089,7 @@ function _get_sideBox__wadsgz($this) {
   }
 }
 function _get_undoBtn__rv8k6x($this) {
-  var tmp = $this.u28_1;
+  var tmp = $this.x28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8097,7 +8097,7 @@ function _get_undoBtn__rv8k6x($this) {
   }
 }
 function _get_redoBtn__me4qxf($this) {
-  var tmp = $this.v28_1;
+  var tmp = $this.y28_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8105,7 +8105,7 @@ function _get_redoBtn__me4qxf($this) {
   }
 }
 function _get_dimensionsButton__8pmab8($this) {
-  var tmp = $this.x28_1;
+  var tmp = $this.a29_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8113,7 +8113,7 @@ function _get_dimensionsButton__8pmab8($this) {
   }
 }
 function _get_dimensionsMenu__emyv9b($this) {
-  var tmp = $this.y28_1;
+  var tmp = $this.b29_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8121,7 +8121,7 @@ function _get_dimensionsMenu__emyv9b($this) {
   }
 }
 function _get_dimensionOptions__gngkul($this) {
-  var tmp = $this.z28_1;
+  var tmp = $this.c29_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8129,7 +8129,7 @@ function _get_dimensionOptions__gngkul($this) {
   }
 }
 function _get_measureOption__3uqypu($this) {
-  var tmp = $this.a29_1;
+  var tmp = $this.d29_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8137,7 +8137,7 @@ function _get_measureOption__3uqypu($this) {
   }
 }
 function _get_editMenu__6mw5ge($this) {
-  var tmp = $this.b29_1;
+  var tmp = $this.e29_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8145,7 +8145,7 @@ function _get_editMenu__6mw5ge($this) {
   }
 }
 function _get_editOptions__2yxxcz($this) {
-  var tmp = $this.c29_1;
+  var tmp = $this.f29_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8153,7 +8153,7 @@ function _get_editOptions__2yxxcz($this) {
   }
 }
 function _get_clipboardCopy__euz30a($this) {
-  var tmp = $this.d29_1;
+  var tmp = $this.g29_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -8171,7 +8171,7 @@ function buildRibbon($this) {
   var buttons = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.mutableListOf' call
   var panels = ArrayList_init_$Create$();
-  $this.r28_1 = buildRibbon$tab(buttons, tabs, ribbon, panels, 'drawing', '\u0427\u0435\u0440\u0447\u0435\u043D\u0438\u0435');
+  $this.u28_1 = buildRibbon$tab(buttons, tabs, ribbon, panels, 'drawing', '\u0427\u0435\u0440\u0447\u0435\u043D\u0438\u0435');
   var rasters = buildRibbon$tab(buttons, tabs, ribbon, panels, 'raster', '\u0420\u0430\u0441\u0442\u0440');
   buildRasterTools($this, rasters);
   var clipboard = buildRibbon$tab(buttons, tabs, ribbon, panels, 'clipboard', '\u0411\u0443\u0444\u0435\u0440 \u043E\u0431\u043C\u0435\u043D\u0430');
@@ -8207,12 +8207,12 @@ function buildRibbon($this) {
     }
     buildRibbon$group($this, btns, element_0.x14_1, destination_0, element_0.equals(CadToolGroup_ANNOTATE_getInstance()));
   }
-  $this.w28_1 = btns;
+  $this.z28_1 = btns;
 }
 function ribbonButton($this, _this__u8e3s4, label, icon, onClick) {
   // Inline function 'kotlin.apply' call
   var this_0 = button(_this__u8e3s4, 'cad-tool', VOID, VOID, onClick);
-  this_0.appendChild(CadIcons_getInstance().g2e(icon));
+  this_0.appendChild(CadIcons_getInstance().j2e(icon));
   span(this_0, 'cad-tool-name', CadEditor$ribbonButton$lambda(label));
   return this_0;
 }
@@ -8223,12 +8223,12 @@ function buildDimensionsMenu($this, parent) {
   var this_0 = ribbonButton($this, parent, '\u0420\u0430\u0437\u043C\u0435\u0440\u044B', 'dimension', CadEditor$buildDimensionsMenu$lambda($this));
   attr(this_0, 'popovertarget', menuId);
   on(this_0, 'keydown', CadEditor$buildDimensionsMenu$lambda_0);
-  tmp.x28_1 = this_0;
+  tmp.a29_1 = this_0;
   var tmp_0 = $this;
   // Inline function 'kotlin.apply' call
   var this_1 = toolMenu($this, parent, '\u0420\u0430\u0437\u043C\u0435\u0440\u044B');
   attr(this_1, 'id', menuId);
-  tmp_0.y28_1 = this_1;
+  tmp_0.b29_1 = this_1;
   var tmp_1 = $this;
   // Inline function 'kotlin.collections.associateWith' call
   var this_2 = get_entries_6();
@@ -8247,12 +8247,12 @@ function buildDimensionsMenu($this, parent) {
     }
     result.l3(element, this_3);
   }
-  tmp_1.z28_1 = result;
+  tmp_1.c29_1 = result;
   var tmp_4 = $this;
   var tmp_5 = _get_dimensionsMenu__emyv9b($this);
   var tmp_6 = CadTool_MEASURE_getInstance().n14_1;
-  var tmp_7 = CadIcons_getInstance().h2e(CadTool_MEASURE_getInstance());
-  tmp_4.a29_1 = toolMenuOption($this, tmp_5, tmp_6, tmp_7, CadEditor$buildDimensionsMenu$lambda_2($this));
+  var tmp_7 = CadIcons_getInstance().k2e(CadTool_MEASURE_getInstance());
+  tmp_4.d29_1 = toolMenuOption($this, tmp_5, tmp_6, tmp_7, CadEditor$buildDimensionsMenu$lambda_2($this));
   var tmp_8 = _get_toolsBox__hwpdcr($this);
   on(tmp_8, 'scroll', CadEditor$buildDimensionsMenu$lambda_3($this));
 }
@@ -8262,7 +8262,7 @@ function toolMenu($this, _this__u8e3s4, label) {
 function toolMenuOption($this, _this__u8e3s4, label, icon, run) {
   // Inline function 'kotlin.apply' call
   var this_0 = button(_this__u8e3s4, 'cad-menu-option', VOID, VOID, CadEditor$toolMenuOption$lambda($this, _this__u8e3s4, run));
-  this_0.appendChild(CadIcons_getInstance().g2e(icon));
+  this_0.appendChild(CadIcons_getInstance().j2e(icon));
   text(this_0, label);
   var tmp = this_0;
   return tmp instanceof HTMLButtonElement ? tmp : THROW_CCE();
@@ -8275,9 +8275,9 @@ function closeToolMenu($this, _this__u8e3s4) {
 }
 function toggleRibbonTool($this, t, dimMode) {
   if ($this.z26_1.equals(t) && (dimMode == null || $this.a27_1.dv_1.equals(dimMode))) {
-    $this.j2b(CadTool_SELECT_getInstance());
+    $this.m2b(CadTool_SELECT_getInstance());
   } else {
-    $this.n2b(t, dimMode);
+    $this.q2b(t, dimMode);
   }
 }
 function toggleRibbonTool$default($this, t, dimMode, $super) {
@@ -8291,7 +8291,7 @@ function buildRasterTools($this, parent) {
   var crop = buildRasterTools$action(buttons, '\u041E\u0431\u0440\u0435\u0437\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u0430', 'crop', CadEditor$buildRasterTools$lambda_0($this));
   var georef = buildRasterTools$action(buttons, '\u041F\u0440\u0438\u0432\u044F\u0437\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u0430', 'georef', CadEditor$buildRasterTools$lambda_1($this));
   buildRasterTools$action(buttons, '\u0421\u043F\u0438\u0441\u043E\u043A \u0440\u0430\u0441\u0442\u0440\u043E\u0432', 'raster-list', CadEditor$buildRasterTools$lambda_2($this));
-  $this.s28_1 = listOf([crop, georef]);
+  $this.v28_1 = listOf([crop, georef]);
   div(group, 'cad-tool-label', CadEditor$buildRasterTools$lambda_3);
 }
 function buildCanvas($this) {
@@ -8300,19 +8300,19 @@ function buildCanvas($this) {
   _get_svg__e6gxbh($this).setAttribute('class', 'cad-svg');
   _get_svg__e6gxbh($this).setAttribute('tabindex', '0');
   $this.y27_1 = buildCanvas$g(ns, $this, 'cad-rasters');
-  $this.b28_1 = buildCanvas$g(ns, $this, 'cad-grid');
-  $this.g28_1 = buildCanvas$g(ns, $this, 'cad-world');
-  $this.j28_1 = buildCanvas$g(ns, $this, 'cad-sel');
-  $this.k28_1 = buildCanvas$g(ns, $this, 'cad-prev');
-  $this.l28_1 = buildCanvas$g(ns, $this, 'cad-ovl');
-  $this.h28_1 = document.createElementNS(ns, 'g');
+  $this.e28_1 = buildCanvas$g(ns, $this, 'cad-grid');
+  $this.j28_1 = buildCanvas$g(ns, $this, 'cad-world');
+  $this.m28_1 = buildCanvas$g(ns, $this, 'cad-sel');
+  $this.n28_1 = buildCanvas$g(ns, $this, 'cad-prev');
+  $this.o28_1 = buildCanvas$g(ns, $this, 'cad-ovl');
+  $this.k28_1 = document.createElementNS(ns, 'g');
   _get_canvasBox__2k9kda($this).appendChild(_get_svg__e6gxbh($this));
-  $this.m28_1 = div(_get_canvasBox__2k9kda($this), 'cad-opts');
-  $this.n28_1 = div(_get_canvasBox__2k9kda($this), 'cad-selbar');
-  $this.o28_1 = div(_get_canvasBox__2k9kda($this), 'cad-live');
-  $this.c28_1 = div(_get_canvasBox__2k9kda($this), 'cad-axes');
-  $this.d28_1 = new CadDynInput($this, _get_canvasBox__2k9kda($this));
-  $this.b29_1 = toolMenu($this, _get_canvasBox__2k9kda($this), CadToolGroup_MODIFY_getInstance().x14_1);
+  $this.p28_1 = div(_get_canvasBox__2k9kda($this), 'cad-opts');
+  $this.q28_1 = div(_get_canvasBox__2k9kda($this), 'cad-selbar');
+  $this.r28_1 = div(_get_canvasBox__2k9kda($this), 'cad-live');
+  $this.f28_1 = div(_get_canvasBox__2k9kda($this), 'cad-axes');
+  $this.g28_1 = new CadDynInput($this, _get_canvasBox__2k9kda($this));
+  $this.e29_1 = toolMenu($this, _get_canvasBox__2k9kda($this), CadToolGroup_MODIFY_getInstance().x14_1);
   var tmp = $this;
   // Inline function 'kotlin.collections.associateWith' call
   var this_0 = CadToolGroup_MODIFY_getInstance().y14_1;
@@ -8322,7 +8322,7 @@ function buildCanvas($this) {
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     var tmp_0 = _get_editMenu__6mw5ge($this);
-    var tmp_1 = CadIcons_getInstance().h2e(element);
+    var tmp_1 = CadIcons_getInstance().k2e(element);
     // Inline function 'kotlin.apply' call
     var this_1 = toolMenuOption($this, tmp_0, element.n14_1, tmp_1, CadEditor$buildCanvas$lambda($this, element));
     if (element.equals(CadTool_MOVE_getInstance())) {
@@ -8330,7 +8330,7 @@ function buildCanvas($this) {
     }
     result.l3(element, this_1);
   }
-  tmp.c29_1 = result;
+  tmp.f29_1 = result;
   var tmp_2 = _get_canvasBox__2k9kda($this);
   div(tmp_2, 'cad-float', CadEditor$buildCanvas$lambda_0($this));
   var tmp_3 = _get_canvasBox__2k9kda($this);
@@ -8363,9 +8363,9 @@ function floatIcon($this, name) {
 }
 function Grip(entity, index, inserted) {
   inserted = inserted === VOID ? false : inserted;
-  this.i2e_1 = entity;
-  this.j2e_1 = index;
-  this.k2e_1 = inserted;
+  this.l2e_1 = entity;
+  this.m2e_1 = index;
+  this.n2e_1 = inserted;
 }
 function Drag(name, ordinal) {
   Enum.call(this, name, ordinal);
@@ -8398,7 +8398,7 @@ function wireCanvasEvents($this) {
   tmp_5.addEventListener('dblclick', CadEditor$wireCanvasEvents$lambda_7($this));
 }
 function pinchSpan($this) {
-  var v = toList($this.v29_1.k2());
+  var v = toList($this.y29_1.k2());
   if (v.o() < 2)
     return 0.0;
   var tmp0 = v.m(0).vb_1 - v.m(1).vb_1;
@@ -8407,33 +8407,33 @@ function pinchSpan($this) {
   return hypot(tmp0, y);
 }
 function pinchCenter($this) {
-  var v = toList($this.v29_1.k2());
+  var v = toList($this.y29_1.k2());
   if (v.o() < 2)
-    return $this.n29_1;
+    return $this.q29_1;
   return new Pair((v.m(0).vb_1 + v.m(1).vb_1) / 2, (v.m(0).wb_1 + v.m(1).wb_1) / 2);
 }
 function hover($this, p) {
-  if ($this.z26_1.equals(CadTool_SELECT_getInstance()) && $this.q27_1 == null && !$this.i2c()) {
-    $this.m27_1 = $this.c27_1.s2e(p.vb_1, p.wb_1);
+  if ($this.z26_1.equals(CadTool_SELECT_getInstance()) && $this.q27_1 == null && !$this.l2c()) {
+    $this.m27_1 = $this.c27_1.v2e(p.vb_1, p.wb_1);
     $this.n27_1 = null;
     $this.h27_1 = null;
   } else if ($this.a27_1.k15() || !($this.q27_1 == null)) {
-    $this.m27_1 = $this.c27_1.s2e(p.vb_1, p.wb_1);
+    $this.m27_1 = $this.c27_1.v2e(p.vb_1, p.wb_1);
     $this.n27_1 = null;
     $this.h27_1 = null;
   } else {
     var r = resolve($this, p);
     $this.m27_1 = r.j11_1;
     $this.n27_1 = r;
-    trackAcquire($this, $this.c27_1.s2e(p.vb_1, p.wb_1));
+    trackAcquire($this, $this.c27_1.v2e(p.vb_1, p.wb_1));
   }
   renderOverlay($this);
   updateStatus($this);
 }
 function resolve($this, p) {
-  var world = $this.c27_1.s2e(p.vb_1, p.wb_1);
-  var tol = 14.0 / $this.c27_1.p2e_1;
-  var res = CadSnapPlus_getInstance().c13($this.x29(), world, tol, $this.d27_1 ? $this.e27_1 : emptySet(), $this.d27_1 ? $this.g27_1 : emptySet(), $this.a27_1.l15(), emptySet(), $this.i27_1, setOf_0([CadTool_LINE_getInstance(), CadTool_POLYLINE_getInstance(), CadTool_MEASURE_getInstance()]).r($this.z26_1) ? $this.a27_1.xu_1 : emptyList());
+  var world = $this.c27_1.v2e(p.vb_1, p.wb_1);
+  var tol = 14.0 / $this.c27_1.s2e_1;
+  var res = CadSnapPlus_getInstance().c13($this.a2a(), world, tol, $this.d27_1 ? $this.e27_1 : emptySet(), $this.d27_1 ? $this.g27_1 : emptySet(), $this.a27_1.l15(), emptySet(), $this.i27_1, setOf_0([CadTool_LINE_getInstance(), CadTool_POLYLINE_getInstance(), CadTool_MEASURE_getInstance()]).r($this.z26_1) ? $this.a27_1.xu_1 : emptyList());
   var s = res.w12_1;
   $this.h27_1 = res.x12_1;
   var constrained = !($this.a27_1.jv_1 == null) ? $this.a27_1.o15(s.j11_1) : $this.a27_1.iv_1 && (s.k11_1 == null || equals(s.k11_1, SnapMode_GRID_getInstance())) ? $this.a27_1.o15(s.j11_1) : s.j11_1;
@@ -8442,8 +8442,8 @@ function resolve($this, p) {
   return constrained === s.j11_1 ? s : new SnapResult(constrained, !($this.a27_1.jv_1 == null) ? null : s.k11_1, s.l11_1);
 }
 function pickAt($this, world) {
-  var d = $this.x29();
-  var tol = 9.0 / $this.c27_1.p2e_1;
+  var d = $this.a2a();
+  var tol = 9.0 / $this.c27_1.s2e_1;
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = d.yk_1;
   // Inline function 'kotlin.collections.filterTo' call
@@ -8558,7 +8558,7 @@ function pickSelectableId($this, world) {
   var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.et();
   var tmp;
   if (tmp1_elvis_lhs == null) {
-    var tmp2_safe_receiver = $this.x29().hw(world);
+    var tmp2_safe_receiver = $this.a2a().hw(world);
     tmp = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.st_1;
   } else {
     tmp = tmp1_elvis_lhs;
@@ -8569,22 +8569,22 @@ function onClick($this, p, additive) {
   if (!(document.querySelector('.cad-snap-panel') == null)) {
     closeSnapPanel($this);
   }
-  var world = $this.c27_1.s2e(p.vb_1, p.wb_1);
+  var world = $this.c27_1.v2e(p.vb_1, p.wb_1);
   if (!$this.z26_1.equals(CadTool_MEASURE_getInstance()))
     $this.o27_1 = null;
-  if ($this.i2c()) {
-    placeClipboard$default($this, ensureNotNull($this.t27_1).e2e(resolve($this, p).j11_1));
+  if ($this.l2c()) {
+    placeClipboard$default($this, ensureNotNull($this.t27_1).h2e(resolve($this, p).j11_1));
   } else if ($this.p27_1) {
-    var boundary = CadHatchRegion_instance.gs($this.x29(), world);
+    var boundary = CadHatchRegion_instance.gs($this.a2a(), world);
     if (boundary == null) {
-      $this.u2e('\u0412 \u044D\u0442\u043E\u0439 \u0442\u043E\u0447\u043A\u0435 \u043D\u0435\u0442 \u0437\u0430\u043C\u043A\u043D\u0443\u0442\u043E\u0439 \u043E\u0431\u043B\u0430\u0441\u0442\u0438');
+      $this.x2e('\u0412 \u044D\u0442\u043E\u0439 \u0442\u043E\u0447\u043A\u0435 \u043D\u0435\u0442 \u0437\u0430\u043C\u043A\u043D\u0443\u0442\u043E\u0439 \u043E\u0431\u043B\u0430\u0441\u0442\u0438');
     } else {
-      $this.j2b(CadTool_SELECT_getInstance());
+      $this.m2b(CadTool_SELECT_getInstance());
       showCadHatch($this, boundary);
     }
   } else if ($this.z26_1.equals(CadTool_SELECT_getInstance())) {
     var id = pickSelectableId($this, world);
-    $this.t2e(id == null ? additive ? $this.b27_1 : emptySet() : additive ? $this.b27_1.r(id) ? minus($this.b27_1, id) : plus_1($this.b27_1, id) : setOf(id));
+    $this.w2e(id == null ? additive ? $this.b27_1 : emptySet() : additive ? $this.b27_1.r(id) ? minus($this.b27_1, id) : plus_1($this.b27_1, id) : setOf(id));
   } else if (!($this.q27_1 == null)) {
     var e = pickAt($this, world);
     if (e == null || !lockDirection($this, e, world, $this.q27_1 === true))
@@ -8594,30 +8594,30 @@ function onClick($this, p, additive) {
     if (e_0 == null)
       $this.o27_1 = '\u0420\u044F\u0434\u043E\u043C \u043D\u0435\u0442 \u043E\u0431\u044A\u0435\u043A\u0442\u0430';
     else {
-      $this.m2b($this.a27_1.s15(e_0, world, $this.x29().yk_1));
+      $this.p2b($this.a27_1.s15(e_0, world, $this.a2a().yk_1));
     }
   } else {
-    $this.i2b(resolve($this, p).j11_1);
+    $this.l2b(resolve($this, p).j11_1);
   }
-  $this.h2b(true);
+  $this.k2b(true);
 }
 function onRightClick($this, p) {
-  if ($this.p27_1 || $this.i2c()) {
-    $this.f2b();
+  if ($this.p27_1 || $this.l2c()) {
+    $this.i2b();
   } else if ($this.z26_1.equals(CadTool_SELECT_getInstance())) {
     showEditMenu($this, p);
   } else {
-    $this.k2b(false);
+    $this.n2b(false);
   }
 }
 function showEditMenu($this, p) {
   if ($this.b27_1.n()) {
-    var tmp0_safe_receiver = pickSelectableId($this, $this.c27_1.s2e(p.vb_1, p.wb_1));
+    var tmp0_safe_receiver = pickSelectableId($this, $this.c27_1.v2e(p.vb_1, p.wb_1));
     if (tmp0_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      $this.t2e(setOf(tmp0_safe_receiver));
+      $this.w2e(setOf(tmp0_safe_receiver));
     }
   }
   var rect = _get_svg__e6gxbh($this).getBoundingClientRect();
@@ -8631,7 +8631,7 @@ function showEditMenu($this, p) {
   _get_editMenu__6mw5ge($this).style.top = '' + coerceIn(rect.top + p.wb_1, 8.0, maxTop) + 'px';
 }
 function gripAt($this, p) {
-  var d = $this.x29();
+  var d = $this.a2a();
   var best = null;
   var bestD = 11.0;
   // Inline function 'kotlin.collections.mapNotNull' call
@@ -8673,9 +8673,9 @@ function gripAt($this, p) {
       var _unary__edvuaz = index;
       index = _unary__edvuaz + 1 | 0;
       var i = checkIndexOverflow(_unary__edvuaz);
-      var tmp0_1 = $this.c27_1.v2e(item.pf_1) - p.vb_1;
+      var tmp0_1 = $this.c27_1.y2e(item.pf_1) - p.vb_1;
       // Inline function 'kotlin.math.hypot' call
-      var y = $this.c27_1.w2e(item.qf_1) - p.wb_1;
+      var y = $this.c27_1.z2e(item.qf_1) - p.wb_1;
       var dist = hypot(tmp0_1, y);
       if (dist < bestD) {
         bestD = dist;
@@ -8718,10 +8718,10 @@ function gripAt($this, p) {
   return best;
 }
 function gripBases($this, g) {
-  return CadGripSnap_instance.sr(g.i2e_1, g.j2e_1);
+  return CadGripSnap_instance.sr(g.l2e_1, g.m2e_1);
 }
 function gripChains($this, g, base) {
-  return CadGripSnap_instance.tr(g.i2e_1, g.j2e_1, base);
+  return CadGripSnap_instance.tr(g.l2e_1, g.m2e_1, base);
 }
 function insertGripsScreen($this, e) {
   // Inline function 'kotlin.collections.mapIndexedNotNull' call
@@ -8738,10 +8738,10 @@ function insertGripsScreen($this, e) {
     var i = checkIndexOverflow(_unary__edvuaz);
     var a = item.xb();
     var b = item.yb();
-    var ax = $this.c27_1.v2e(a.pf_1);
-    var ay = $this.c27_1.w2e(a.qf_1);
-    var bx = $this.c27_1.v2e(b.pf_1);
-    var by = $this.c27_1.w2e(b.qf_1);
+    var ax = $this.c27_1.y2e(a.pf_1);
+    var ay = $this.c27_1.z2e(a.qf_1);
+    var bx = $this.c27_1.y2e(b.pf_1);
+    var by = $this.c27_1.z2e(b.qf_1);
     var tmp;
     var tmp0_0 = bx - ax;
     // Inline function 'kotlin.math.hypot' call
@@ -8762,7 +8762,7 @@ function insertGripsScreen($this, e) {
   return destination;
 }
 function finishGrip($this) {
-  var tmp0_elvis_lhs = $this.q29_1;
+  var tmp0_elvis_lhs = $this.t29_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -8770,13 +8770,13 @@ function finishGrip($this) {
     tmp = tmp0_elvis_lhs;
   }
   var g = tmp;
-  var tmp1_elvis_lhs = $this.r29_1;
+  var tmp1_elvis_lhs = $this.u29_1;
   var tmp_0;
   if (tmp1_elvis_lhs == null) {
     // Inline function 'kotlin.takeIf' call
-    var this_0 = g.i2e_1;
+    var this_0 = g.l2e_1;
     var tmp_1;
-    if (g.k2e_1) {
+    if (g.n2e_1) {
       tmp_1 = this_0;
     } else {
       tmp_1 = null;
@@ -8786,8 +8786,8 @@ function finishGrip($this) {
     tmp_0 = tmp1_elvis_lhs;
   }
   var result = tmp_0;
-  if (!(result == null) && ($this.o29_1 || g.k2e_1)) {
-    $this.z29($this.x29().uv(result));
+  if (!(result == null) && ($this.r29_1 || g.n2e_1)) {
+    $this.c2a($this.a2a().uv(result));
   }
 }
 function rasterGripAt($this, p, pointerId) {
@@ -8806,20 +8806,20 @@ function rasterGripAt($this, p, pointerId) {
       var _unary__edvuaz = index;
       index = _unary__edvuaz + 1 | 0;
       var i = checkIndexOverflow(_unary__edvuaz);
-      var tmp0 = $this.c27_1.v2e(item.pf_1) - p.vb_1;
+      var tmp0 = $this.c27_1.y2e(item.pf_1) - p.vb_1;
       // Inline function 'kotlin.math.hypot' call
-      var y = $this.c27_1.w2e(item.qf_1) - p.wb_1;
+      var y = $this.c27_1.z2e(item.qf_1) - p.wb_1;
       var d = hypot(tmp0, y);
       if (d < distance) {
         distance = d;
-        nearest = new CadRasterGrip(raster, get_entries_37().m(i), pointerId, $this.c27_1.s2e(p.vb_1, p.wb_1));
+        nearest = new CadRasterGrip(raster, get_entries_37().m(i), pointerId, $this.c27_1.v2e(p.vb_1, p.wb_1));
       }
     }
   }
   return nearest;
 }
 function rasterGripResult($this, p, stretch) {
-  var tmp0_elvis_lhs = $this.s29_1;
+  var tmp0_elvis_lhs = $this.v29_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return null;
@@ -8828,27 +8828,27 @@ function rasterGripResult($this, p, stretch) {
   }
   var grip = tmp;
   var tmp_0;
-  if (!$this.o29_1) {
-    var tmp0 = p.vb_1 - $this.m29_1.vb_1;
+  if (!$this.r29_1) {
+    var tmp0 = p.vb_1 - $this.p29_1.vb_1;
     // Inline function 'kotlin.math.hypot' call
-    var y = p.wb_1 - $this.m29_1.wb_1;
+    var y = p.wb_1 - $this.p29_1.wb_1;
     tmp_0 = hypot(tmp0, y) <= 3;
   } else {
     tmp_0 = false;
   }
   if (tmp_0)
     return null;
-  $this.o29_1 = true;
-  var at = $this.c27_1.s2e(p.vb_1, p.wb_1);
+  $this.r29_1 = true;
+  var at = $this.c27_1.v2e(p.vb_1, p.wb_1);
   $this.m27_1 = at;
-  return grip.d2f(at, stretch);
+  return grip.g2f(at, stretch);
 }
 function clearRasterGrip($this) {
-  var preview = $this.t29_1;
-  $this.s29_1 = null;
-  $this.t29_1 = null;
+  var preview = $this.w29_1;
+  $this.v29_1 = null;
+  $this.w29_1 = null;
   if (!(preview == null)) {
-    var tmp0_safe_receiver = $this.x29().ew(preview.st_1);
+    var tmp0_safe_receiver = $this.a2a().ew(preview.st_1);
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -8859,7 +8859,7 @@ function clearRasterGrip($this) {
   }
 }
 function finishBox($this, additive) {
-  var tmp0_elvis_lhs = $this.u29_1;
+  var tmp0_elvis_lhs = $this.x29_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -8867,8 +8867,8 @@ function finishBox($this, additive) {
     tmp = tmp0_elvis_lhs;
   }
   var r = tmp;
-  var a = $this.c27_1.s2e(r[0], r[1]);
-  var b = $this.c27_1.s2e(r[2], r[3]);
+  var a = $this.c27_1.v2e(r[0], r[1]);
+  var b = $this.c27_1.v2e(r[2], r[3]);
   var tmp0 = a.pf_1;
   // Inline function 'kotlin.comparisons.minOf' call
   var b_0 = b.pf_1;
@@ -8887,7 +8887,7 @@ function finishBox($this, additive) {
   var tmp$ret$3 = Math.max(tmp0_2, b_3);
   var box = new Box(tmp_0, tmp_1, tmp_2, tmp$ret$3);
   var crossing = r[2] < r[0];
-  var d = $this.x29();
+  var d = $this.a2a();
   // Inline function 'kotlin.collections.filter' call
   var tmp0_3 = d.yk_1;
   // Inline function 'kotlin.collections.filterTo' call
@@ -8951,10 +8951,10 @@ function finishBox($this, additive) {
     destination_2.f(tmp$ret$13);
   }
   var rasterHits = destination_2;
-  $this.t2e(additive ? plus_2(plus_2($this.b27_1, hit), rasterHits) : plus_2(hit, rasterHits));
+  $this.w2e(additive ? plus_2(plus_2($this.b27_1, hit), rasterHits) : plus_2(hit, rasterHits));
 }
 function restartSession($this) {
-  return $this.j2b($this.z26_1.o14_1 && !$this.e2b() && _get_editableRasters__526zwh($this).n() ? CadTool_SELECT_getInstance() : $this.z26_1);
+  return $this.m2b($this.z26_1.o14_1 && !$this.h2b() && _get_editableRasters__526zwh($this).n() ? CadTool_SELECT_getInstance() : $this.z26_1);
 }
 function lockDirection($this, e, at, perpendicular) {
   var tmp0_elvis_lhs = CadGeometry_instance.pr(e, at);
@@ -8971,18 +8971,18 @@ function lockDirection($this, e, at, perpendicular) {
 }
 function trackAcquire($this, world) {
   $this.l27_1 = world;
-  if (!$this.d27_1 || !$this.g27_1.r(SnapPlus_EXTENSION_getInstance()) || ($this.z26_1.equals(CadTool_SELECT_getInstance()) && !$this.l29_1.equals(Drag_GRIP_getInstance())) || $this.a27_1.k15()) {
+  if (!$this.d27_1 || !$this.g27_1.r(SnapPlus_EXTENSION_getInstance()) || ($this.z26_1.equals(CadTool_SELECT_getInstance()) && !$this.o29_1.equals(Drag_GRIP_getInstance())) || $this.a27_1.k15()) {
     $this.j27_1 = null;
     return Unit_instance;
   }
-  var tmp0_safe_receiver = $this.q29_1;
+  var tmp0_safe_receiver = $this.t29_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
   } else {
     // Inline function 'kotlin.takeIf' call
     var tmp_0;
-    if ($this.l29_1.equals(Drag_GRIP_getInstance())) {
+    if ($this.o29_1.equals(Drag_GRIP_getInstance())) {
       tmp_0 = tmp0_safe_receiver;
     } else {
       tmp_0 = null;
@@ -8995,19 +8995,19 @@ function trackAcquire($this, world) {
     tmp_1 = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp_1 = setOf(tmp1_safe_receiver.i2e_1.et());
+    tmp_1 = setOf(tmp1_safe_receiver.l2e_1.et());
   }
   var tmp2_elvis_lhs = tmp_1;
   var own = tmp2_elvis_lhs == null ? emptySet() : tmp2_elvis_lhs;
-  var tol = 14.0 / $this.c27_1.p2e_1;
-  var end = CadSnapPlus_getInstance().f13($this.x29(), world, tol, own);
+  var tol = 14.0 / $this.c27_1.s2e_1;
+  var end = CadSnapPlus_getInstance().f13($this.a2a(), world, tol, own);
   var ends;
   var key;
   if (!(end == null)) {
     ends = listOf_0(end);
     key = 'p' + end.pf_1 + ',' + end.qf_1;
   } else {
-    var obj = CadSnapPlus_getInstance().e13($this.x29(), world, tol, own);
+    var obj = CadSnapPlus_getInstance().e13($this.a2a(), world, tol, own);
     if (obj == null) {
       $this.j27_1 = null;
       return Unit_instance;
@@ -9114,11 +9114,11 @@ function trackAcquire($this, world) {
 }
 function finishSelectionTool($this) {
   var keep = $this.b27_1;
-  $this.j2b(CadTool_SELECT_getInstance());
+  $this.m2b(CadTool_SELECT_getInstance());
   $this.b27_1 = keep;
   renderSel($this);
   renderSelBar($this);
-  var tmp0_safe_receiver = $this.e29_1;
+  var tmp0_safe_receiver = $this.h29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -9130,7 +9130,7 @@ function askText($this, at, leaderAnchor) {
   dialog(tmp, VOID, CadEditor$askText$lambda($this, at, leaderAnchor));
 }
 function copyToClipboard($this) {
-  var tmp0_elvis_lhs = clipboardSelection($this.x29(), $this.b27_1);
+  var tmp0_elvis_lhs = clipboardSelection($this.a2a(), $this.b27_1);
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -9138,14 +9138,14 @@ function copyToClipboard($this) {
     tmp = tmp0_elvis_lhs;
   }
   var snapshot = tmp;
-  var tmp_0 = CadStore_instance.h2f(snapshot);
+  var tmp_0 = CadStore_instance.k2f(snapshot);
   var tmp_1 = tmp_0.then(CadEditor$copyToClipboard$lambda($this, snapshot));
   tmp_1.catch(CadEditor$copyToClipboard$lambda_0($this));
 }
 function beginPaste($this, original) {
   $this.u27_1 = $this.u27_1 + 1 | 0;
   var request = $this.u27_1;
-  var tmp = CadStore_instance.i2f();
+  var tmp = CadStore_instance.l2f();
   var tmp_0 = tmp.then(CadEditor$beginPaste$lambda($this, request, original));
   tmp_0.catch(CadEditor$beginPaste$lambda_0($this, request));
 }
@@ -9159,20 +9159,20 @@ function placeClipboard($this, offset, reveal) {
   }
   var pending = tmp;
   $this.t27_1 = null;
-  var firstId = $this.x29().bl_1;
-  var updated = pasteClipboard($this.x29(), pending.c2e_1, offset);
-  $this.z29(updated);
-  $this.t2e(toSet(until(firstId, updated.bl_1)));
-  $this.w2d().c2b('\u0412\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432: ' + updated.bl_1.d1(firstId).toString());
+  var firstId = $this.a2a().bl_1;
+  var updated = pasteClipboard($this.a2a(), pending.f2e_1, offset);
+  $this.c2a(updated);
+  $this.w2e(toSet(until(firstId, updated.bl_1)));
+  $this.z2d().f2b('\u0412\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432: ' + updated.bl_1.d1(firstId).toString());
   if (reveal) {
-    var tmp1_safe_receiver = pending.d2e_1;
+    var tmp1_safe_receiver = pending.g2e_1;
     var tmp_0;
     if (tmp1_safe_receiver == null) {
       tmp_0 = null;
     } else {
       // Inline function 'kotlin.takeUnless' call
       var tmp_1;
-      if (!$this.c27_1.j2f().js(tmp1_safe_receiver)) {
+      if (!$this.c27_1.m2f().js(tmp1_safe_receiver)) {
         tmp_1 = tmp1_safe_receiver;
       } else {
         tmp_1 = null;
@@ -9188,7 +9188,7 @@ function placeClipboard($this, offset, reveal) {
       fitView($this, tmp2_safe_receiver);
     }
   }
-  $this.h2b(true);
+  $this.k2b(true);
 }
 function placeClipboard$default($this, offset, reveal, $super) {
   reveal = reveal === VOID ? false : reveal;
@@ -9203,19 +9203,19 @@ function retainSelection($this) {
   var _iterator__ex2g4s = tmp0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    if (!($this.x29().qv(element) == null) || !($this.x29().ew(element) == null)) {
+    if (!($this.a2a().qv(element) == null) || !($this.a2a().ew(element) == null)) {
       destination.f(element);
     }
   }
   tmp.b27_1 = toSet(destination);
 }
 function scheduleSave($this) {
-  if ($this.g29_1 >= 0) {
-    window.clearTimeout($this.g29_1);
+  if ($this.j29_1 >= 0) {
+    window.clearTimeout($this.j29_1);
   }
   var tmp = $this;
   var tmp_0 = window;
-  tmp.g29_1 = tmp_0.setTimeout(CadEditor$scheduleSave$lambda($this), 600);
+  tmp.j29_1 = tmp_0.setTimeout(CadEditor$scheduleSave$lambda($this), 600);
 }
 function markSaved($this) {
   _get_wrap__dg0w8x($this).setAttribute('data-saved', '1');
@@ -9223,24 +9223,24 @@ function markSaved($this) {
 }
 function fitView($this, ext) {
   var c = ext.ml();
-  $this.c27_1.l2e_1 = c.pf_1;
-  $this.c27_1.m2e_1 = c.qf_1;
-  $this.c27_1.k2f(ext);
+  $this.c27_1.o2e_1 = c.pf_1;
+  $this.c27_1.p2e_1 = c.qf_1;
+  $this.c27_1.n2f(ext);
   renderWorld($this);
   renderSel($this);
   applyView($this);
 }
 function zoomBy($this, f) {
-  $this.c27_1.l2f($this.c27_1.q2e_1 / 2, $this.c27_1.r2e_1 / 2, f);
+  $this.c27_1.o2f($this.c27_1.t2e_1 / 2, $this.c27_1.u2e_1 / 2, f);
   applyView($this);
 }
 function renderAxes($this) {
-  toggleClass(_get_axesBox__owmycr($this), 'off', !$this.f28_1);
-  if (!$this.f28_1) {
+  toggleClass(_get_axesBox__owmycr($this), 'off', !$this.i28_1);
+  if (!$this.i28_1) {
     _get_axesBox__owmycr($this).innerHTML = '';
     return Unit_instance;
   }
-  var geo = $this.x29().al_1.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
+  var geo = $this.a2a().al_1.rf_1.equals(CadCoordOrder_GEODETIC_getInstance());
   var up = geo ? 'X (\u0421)' : 'Y (\u0421)';
   var right = geo ? 'Y (\u0412)' : 'X (\u0412)';
   var cu = geo ? 'ax-x' : 'ax-y';
@@ -9249,18 +9249,18 @@ function renderAxes($this) {
 }
 function updateCursorStyle($this) {
   var tmp;
-  if ($this.r27_1 || $this.l29_1.equals(Drag_PAN_getInstance())) {
+  if ($this.r27_1 || $this.o29_1.equals(Drag_PAN_getInstance())) {
     tmp = 'grabbing';
-  } else if ($this.l29_1.equals(Drag_RASTER_GRIP_getInstance())) {
+  } else if ($this.o29_1.equals(Drag_RASTER_GRIP_getInstance())) {
     var tmp_0;
-    var tmp0_safe_receiver = $this.s29_1;
-    if (equals(tmp0_safe_receiver == null ? null : tmp0_safe_receiver.y2e_1, RasterCorner_TOP_RIGHT_getInstance())) {
+    var tmp0_safe_receiver = $this.v29_1;
+    if (equals(tmp0_safe_receiver == null ? null : tmp0_safe_receiver.b2f_1, RasterCorner_TOP_RIGHT_getInstance())) {
       tmp_0 = 'nwse-resize';
     } else {
       tmp_0 = 'grabbing';
     }
     tmp = tmp_0;
-  } else if ($this.z26_1.equals(CadTool_SELECT_getInstance()) && $this.q27_1 == null && !$this.p27_1 && !$this.i2c()) {
+  } else if ($this.z26_1.equals(CadTool_SELECT_getInstance()) && $this.q27_1 == null && !$this.p27_1 && !$this.l2c()) {
     tmp = 'default';
   } else {
     tmp = 'crosshair';
@@ -9272,7 +9272,7 @@ function updateCursorStyle($this) {
 function renderToolState($this) {
   // Inline function 'kotlin.collections.forEach' call
   // Inline function 'kotlin.collections.iterator' call
-  var _iterator__ex2g4s = $this.w28_1.x().j();
+  var _iterator__ex2g4s = $this.z28_1.x().j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     // Inline function 'kotlin.collections.component1' call
@@ -9299,7 +9299,7 @@ function renderToolState($this) {
   }
   attr(_get_measureOption__3uqypu($this), 'aria-pressed', measureActive.toString());
   var tmp;
-  if ($this.e2b()) {
+  if ($this.h2b()) {
     tmp = true;
   } else {
     // Inline function 'kotlin.collections.isNotEmpty' call
@@ -9316,7 +9316,7 @@ function renderToolState($this) {
     var tool = element_1.y();
     // Inline function 'kotlin.collections.component2' call
     var button_0 = element_1.z();
-    button_0.disabled = !canTransform || (tool.equals(CadTool_COPY_getInstance()) && !$this.e2b());
+    button_0.disabled = !canTransform || (tool.equals(CadTool_COPY_getInstance()) && !$this.h2b());
   }
   var tmp0_safe_receiver = _get_toolsBox__hwpdcr($this).querySelector('[data-act=hatch]');
   if (tmp0_safe_receiver == null)
@@ -9345,21 +9345,21 @@ function renderToolState($this) {
     null;
   else {
     // Inline function 'kotlin.let' call
-    toggleClass(tmp3_safe_receiver instanceof HTMLElement ? tmp3_safe_receiver : THROW_CCE(), 'on', $this.x29().al_1.yf_1);
+    toggleClass(tmp3_safe_receiver instanceof HTMLElement ? tmp3_safe_receiver : THROW_CCE(), 'on', $this.a2a().al_1.yf_1);
   }
   var tmp4_safe_receiver = _get_wrap__dg0w8x($this).querySelector('[data-act=dyn]');
   if (tmp4_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    toggleClass(tmp4_safe_receiver instanceof HTMLElement ? tmp4_safe_receiver : THROW_CCE(), 'on', $this.e28_1);
+    toggleClass(tmp4_safe_receiver instanceof HTMLElement ? tmp4_safe_receiver : THROW_CCE(), 'on', $this.h28_1);
   }
   var tmp5_safe_receiver = _get_wrap__dg0w8x($this).querySelector('[data-act=axes]');
   if (tmp5_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
-    toggleClass(tmp5_safe_receiver instanceof HTMLElement ? tmp5_safe_receiver : THROW_CCE(), 'on', $this.f28_1);
+    toggleClass(tmp5_safe_receiver instanceof HTMLElement ? tmp5_safe_receiver : THROW_CCE(), 'on', $this.i28_1);
   }
 }
 function updateUndo($this) {
@@ -9373,7 +9373,7 @@ function updateUndo($this) {
   }
   toggleClass(tmp, 'disabled', !tmp_0);
   toggleClass(_get_redoBtn__me4qxf($this), 'disabled', !$this.y26_1.nn());
-  _get_wrap__dg0w8x($this).setAttribute('data-count', $this.x29().yk_1.o().toString());
+  _get_wrap__dg0w8x($this).setAttribute('data-count', $this.a2a().yk_1.o().toString());
   _get_wrap__dg0w8x($this).setAttribute('data-active-tool', $this.z26_1.l2_1);
   _get_wrap__dg0w8x($this).setAttribute('data-sel', $this.b27_1.o().toString());
   _get_wrap__dg0w8x($this).setAttribute('data-points', $this.a27_1.xu_1.o().toString());
@@ -9382,14 +9382,14 @@ function updateUndo($this) {
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     // Inline function 'kotlin.js.asDynamic' call
-    element.disabled = $this.x29().cl_1.n();
+    element.disabled = $this.a2a().cl_1.n();
   }
 }
 function renderWorld($this) {
   renderRasters($this);
   var tmp = $this;
   // Inline function 'kotlin.collections.filterIsInstance' call
-  var tmp0 = $this.x29().yk_1;
+  var tmp0 = $this.a2a().yk_1;
   // Inline function 'kotlin.collections.filterIsInstanceTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.j();
@@ -9399,13 +9399,13 @@ function renderWorld($this) {
       destination.f(element);
     }
   }
-  tmp.i28_1 = destination;
+  tmp.l28_1 = destination;
   var tmp_0;
-  if ($this.i28_1.n()) {
-    tmp_0 = $this.x29().yk_1;
+  if ($this.l28_1.n()) {
+    tmp_0 = $this.a2a().yk_1;
   } else {
     // Inline function 'kotlin.collections.filterNot' call
-    var tmp0_0 = $this.x29().yk_1;
+    var tmp0_0 = $this.a2a().yk_1;
     // Inline function 'kotlin.collections.filterNotTo' call
     var destination_0 = ArrayList_init_$Create$();
     var _iterator__ex2g4s_0 = tmp0_0.j();
@@ -9418,17 +9418,16 @@ function renderWorld($this) {
     tmp_0 = destination_0;
   }
   var finite = tmp_0;
-  _get_gWorld__tv251c($this).innerHTML = CadSceneSvg_instance.m2f($this.x29(), $this.c27_1, finite);
+  _get_gWorld__tv251c($this).innerHTML = CadSceneSvg_instance.p2f($this.a2a(), $this.c27_1, finite);
   _get_gWorld__tv251c($this).appendChild(_get_gUnbounded__emhwk2($this));
   renderUnbounded($this);
 }
 function renderUnbounded($this) {
-  _get_gUnbounded__emhwk2($this).innerHTML = $this.i28_1.n() ? '' : CadSceneSvg_instance.m2f($this.x29(), $this.c27_1, $this.i28_1);
+  _get_gUnbounded__emhwk2($this).innerHTML = $this.l28_1.n() ? '' : CadSceneSvg_instance.p2f($this.a2a(), $this.c27_1, $this.l28_1);
 }
 function renderRasters($this) {
-  var tmp = _get_gRasters__7rzzi4($this);
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = $this.x29().cl_1;
+  var tmp0 = $this.a2a().cl_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.j();
@@ -9438,12 +9437,186 @@ function renderRasters($this) {
       destination.f(element);
     }
   }
-  var tmp_0 = destination;
-  tmp.innerHTML = joinToString(tmp_0, '', VOID, VOID, VOID, VOID, CadEditor$renderRasters$lambda($this));
+  var visible = destination;
+  // Inline function 'kotlin.collections.filter' call
+  // Inline function 'kotlin.collections.filterTo' call
+  var destination_0 = ArrayList_init_$Create$();
+  var _iterator__ex2g4s_0 = visible.j();
+  while (_iterator__ex2g4s_0.k()) {
+    var element_0 = _iterator__ex2g4s_0.l();
+    var tmp0_0 = $this.z27_1;
+    // Inline function 'kotlin.collections.contains' call
+    // Inline function 'kotlin.collections.containsKey' call
+    var key = element_0.ut_1;
+    if ((isInterface(tmp0_0, KtMap) ? tmp0_0 : THROW_CCE()).g2(key)) {
+      destination_0.f(element_0);
+    }
+  }
+  // Inline function 'kotlin.collections.map' call
+  // Inline function 'kotlin.collections.mapTo' call
+  var destination_1 = ArrayList_init_$Create$_0(collectionSizeOrDefault(destination_0, 10));
+  var _iterator__ex2g4s_1 = destination_0.j();
+  while (_iterator__ex2g4s_1.k()) {
+    var item = _iterator__ex2g4s_1.l();
+    var tmp$ret$8 = item.st_1;
+    destination_1.f(tmp$ret$8);
+  }
+  var readyIds = toSet(destination_1);
+  // Inline function 'kotlin.collections.filterNot' call
+  var tmp0_1 = $this.d28_1.j2();
+  // Inline function 'kotlin.collections.filterNotTo' call
+  var destination_2 = ArrayList_init_$Create$();
+  var _iterator__ex2g4s_2 = tmp0_1.j();
+  while (_iterator__ex2g4s_2.k()) {
+    var element_1 = _iterator__ex2g4s_2.l();
+    if (!readyIds.r(element_1)) {
+      destination_2.f(element_1);
+    }
+  }
+  // Inline function 'kotlin.collections.forEach' call
+  var _iterator__ex2g4s_3 = destination_2.j();
+  while (_iterator__ex2g4s_3.k()) {
+    var element_2 = _iterator__ex2g4s_3.l();
+    var tmp0_safe_receiver = $this.d28_1.t4(element_2);
+    if (tmp0_safe_receiver == null)
+      null;
+    else {
+      tmp0_safe_receiver.remove();
+    }
+  }
+  var next = _get_gRasters__7rzzi4($this).firstChild;
+  var _iterator__ex2g4s_4 = visible.j();
+  $l$loop: while (_iterator__ex2g4s_4.k()) {
+    var raster = _iterator__ex2g4s_4.l();
+    var url = $this.z27_1.i2(raster.ut_1);
+    if (url == null) {
+      loadRaster($this, raster);
+      continue $l$loop;
+    }
+    var tmp0_2 = $this.d28_1;
+    // Inline function 'kotlin.collections.getOrPut' call
+    var key_0 = raster.st_1;
+    var value = tmp0_2.i2(key_0);
+    var tmp;
+    if (value == null) {
+      // Inline function 'kotlin.also' call
+      var this_0 = document.createElementNS(_get_gRasters__7rzzi4($this).namespaceURI, 'g');
+      var image = document.createElementNS(_get_gRasters__7rzzi4($this).namespaceURI, 'image');
+      image.setAttribute('data-raster', raster.st_1.toString());
+      image.setAttribute('preserveAspectRatio', 'none');
+      this_0.appendChild(image);
+      var answer = this_0;
+      tmp0_2.l3(key_0, answer);
+      tmp = answer;
+    } else {
+      tmp = value;
+    }
+    var node = tmp;
+    var image_0 = ensureNotNull(node.firstElementChild);
+    if (!(image_0.getAttribute('href') == url)) {
+      image_0.removeAttribute('data-raster-loaded');
+      // Inline function 'kotlin.js.asDynamic' call
+      image_0.onload = CadEditor$renderRasters$lambda(image_0, $this, raster);
+      // Inline function 'kotlin.js.asDynamic' call
+      image_0.onerror = CadEditor$renderRasters$lambda_0($this, image_0, raster, url);
+      image_0.setAttribute('href', url);
+    }
+    image_0.setAttribute('opacity', raster.au_1.toString());
+    var tmp0_safe_receiver_0 = node.lastElementChild;
+    var tmp_0;
+    if (tmp0_safe_receiver_0 == null) {
+      tmp_0 = null;
+    } else {
+      // Inline function 'kotlin.takeUnless' call
+      var tmp_1;
+      if (!(tmp0_safe_receiver_0 === image_0)) {
+        tmp_1 = tmp0_safe_receiver_0;
+      } else {
+        tmp_1 = null;
+      }
+      tmp_0 = tmp_1;
+    }
+    var frame = tmp_0;
+    if (raster.du_1 && frame == null) {
+      var border = document.createElementNS(_get_gRasters__7rzzi4($this).namespaceURI, 'rect');
+      border.setAttribute('class', 'cad-raster-frame');
+      border.setAttribute('data-raster-frame', raster.st_1.toString());
+      node.appendChild(border);
+    } else if (!raster.du_1) {
+      if (frame == null)
+        null;
+      else {
+        frame.remove();
+      }
+    }
+    var tmp2_safe_receiver = $this.w29_1;
+    var tmp_2;
+    if (tmp2_safe_receiver == null) {
+      tmp_2 = null;
+    } else {
+      // Inline function 'kotlin.takeIf' call
+      var tmp_3;
+      if (tmp2_safe_receiver.st_1.equals(raster.st_1)) {
+        tmp_3 = tmp2_safe_receiver;
+      } else {
+        tmp_3 = null;
+      }
+      tmp_2 = tmp_3;
+    }
+    var tmp3_elvis_lhs = tmp_2;
+    var placement = rasterPlacement($this, tmp3_elvis_lhs == null ? raster : tmp3_elvis_lhs);
+    var children = node.children;
+    var inductionVariable = 0;
+    var last = children.length;
+    if (inductionVariable < last)
+      do {
+        var i = inductionVariable;
+        inductionVariable = inductionVariable + 1 | 0;
+        var part = ensureNotNull(children.item(i));
+        part.setAttribute('width', raster.vt_1.toString());
+        part.setAttribute('height', raster.wt_1.toString());
+        part.setAttribute('transform', placement);
+      }
+       while (inductionVariable < last);
+    if (node === next) {
+      next = node.nextSibling;
+    } else
+      _get_gRasters__7rzzi4($this).insertBefore(node, next);
+  }
+}
+function loadRaster($this, raster) {
+  var file = raster.ut_1;
+  if ($this.c28_1.r(file) || !$this.a28_1.f(file))
+    return Unit_instance;
+  var tmp0 = CadRasterStore_instance.r9(file);
+  // Inline function 'kotlin.js.then' call
+  var onFulfilled = CadEditor$loadRaster$lambda;
+  // Inline function 'kotlin.js.unsafeCast' call
+  // Inline function 'kotlin.js.asDynamic' call
+  // Inline function 'kotlin.js.unsafeCast' call
+  // Inline function 'kotlin.js.asDynamic' call
+  var tmp0_0 = tmp0.then(onFulfilled);
+  // Inline function 'kotlin.js.then' call
+  var onFulfilled_0 = CadEditor$loadRaster$lambda_0($this, file);
+  // Inline function 'kotlin.js.unsafeCast' call
+  // Inline function 'kotlin.js.asDynamic' call
+  var tmp = tmp0_0.then(onFulfilled_0);
+  tmp.catch(CadEditor$loadRaster$lambda_1($this, file, raster));
+}
+function rasterLoadFailed($this, raster, message) {
+  var file = raster.ut_1;
+  if ($this.b28_1.f(file)) {
+    $this.a28_1.f(file);
+    var tmp = window;
+    tmp.setTimeout(CadEditor$rasterLoadFailed$lambda($this, file), 200);
+  } else {
+    $this.c28_1.f(file);
+    toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043F\u043E\u0434\u043B\u043E\u0436\u043A\u0443 \xAB' + raster.tt_1 + '\xBB: ' + message + '. \u041F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u0447\u0435\u0440\u0435\u0437 \xAB\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043D\u0430 \u0447\u0435\u0440\u0442\u0435\u0436\u0435\xBB.');
+  }
 }
 function rasterPlacement($this, raster) {
   var t = raster.xt_1;
-  return 'matrix(' + t.gu_1 + ' ' + -t.ju_1 + ' ' + t.hu_1 + ' ' + -t.ku_1 + ' ' + (t.iu_1 - $this.c27_1.l2e_1) + ' ' + ($this.c27_1.m2e_1 - t.lu_1) + ')';
+  return 'matrix(' + t.gu_1 + ' ' + -t.ju_1 + ' ' + t.hu_1 + ' ' + -t.ku_1 + ' ' + (t.iu_1 - $this.c27_1.o2e_1) + ' ' + ($this.c27_1.p2e_1 - t.lu_1) + ')';
 }
 function updateRasterPlacement($this, raster) {
   var placement = rasterPlacement($this, raster);
@@ -9461,7 +9634,7 @@ function updateRasterPlacement($this, raster) {
   }
 }
 function renderSel($this) {
-  var d = $this.x29();
+  var d = $this.a2a();
   // Inline function 'kotlin.collections.mapNotNull' call
   var tmp0 = $this.b27_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
@@ -9492,10 +9665,10 @@ function renderSel($this) {
   }
   var tmp = destination_0;
   var rasterOutlines = joinToString(tmp, '', VOID, VOID, VOID, VOID, CadEditor$renderSel$lambda($this));
-  _get_gSel__d6oh14($this).innerHTML = rasterOutlines + CadSceneSvg_instance.m2f(d, $this.c27_1, list, 'var(--cad-sel)', '--sw-sel');
+  _get_gSel__d6oh14($this).innerHTML = rasterOutlines + CadSceneSvg_instance.p2f(d, $this.c27_1, list, 'var(--cad-sel)', '--sw-sel');
 }
 function applyView($this) {
-  var tf = 'translate(' + $this.c27_1.n2e_1 + ' ' + $this.c27_1.o2e_1 + ') scale(' + $this.c27_1.p2e_1 + ')';
+  var tf = 'translate(' + $this.c27_1.q2e_1 + ' ' + $this.c27_1.r2e_1 + ') scale(' + $this.c27_1.s2e_1 + ')';
   // Inline function 'kotlin.collections.forEach' call
   var _iterator__ex2g4s = listOf([_get_gRasters__7rzzi4($this), _get_gGrid__hlyxgc($this), _get_gWorld__tv251c($this), _get_gSel__d6oh14($this), _get_gPrev__hh0und($this)]).j();
   while (_iterator__ex2g4s.k()) {
@@ -9503,9 +9676,9 @@ function applyView($this) {
     element.setAttribute('transform', tf);
   }
   // Inline function 'kotlin.collections.isNotEmpty' call
-  if (!$this.i28_1.n()) {
+  if (!$this.l28_1.n()) {
     renderUnbounded($this);
-    var tmp0 = $this.i28_1;
+    var tmp0 = $this.l28_1;
     var tmp$ret$3;
     $l$block_0: {
       // Inline function 'kotlin.collections.any' call
@@ -9533,7 +9706,7 @@ function applyView($this) {
       renderSel($this);
     }
   }
-  var sw = 1.4 / $this.c27_1.p2e_1;
+  var sw = 1.4 / $this.c27_1.s2e_1;
   // Inline function 'kotlin.js.asDynamic' call
   _get_svg__e6gxbh($this).style.setProperty('--sw', sw.toString());
   // Inline function 'kotlin.js.asDynamic' call
@@ -9542,14 +9715,14 @@ function applyView($this) {
   _get_svg__e6gxbh($this).style.setProperty('--sw-prev', (sw * 1.3).toString());
   // Inline function 'kotlin.js.asDynamic' call
   _get_svg__e6gxbh($this).style.setProperty('--sw-pick', (sw * 2.2).toString());
-  var s = $this.x29().al_1;
-  _get_gGrid__hlyxgc($this).innerHTML = s.yf_1 && $this.c27_1.q2e_1 > 0 ? CadSceneSvg_instance.n2f($this.c27_1, s.xf_1, s) : '';
+  var s = $this.a2a().al_1;
+  _get_gGrid__hlyxgc($this).innerHTML = s.yf_1 && $this.c27_1.t2e_1 > 0 ? CadSceneSvg_instance.r2f($this.c27_1, s.xf_1, s) : '';
   renderAxes($this);
   renderOverlay($this);
   updateStatus($this);
 }
 function renderOverlay($this) {
-  var d = $this.x29();
+  var d = $this.a2a();
   var tmp = _get_dyn__e67ewo($this);
   var tmp_0 = $this.m27_1;
   var tmp0_safe_receiver = $this.m27_1;
@@ -9558,7 +9731,7 @@ function renderOverlay($this) {
     tmp_1 = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp_1 = $this.c27_1.v2e(tmp0_safe_receiver.pf_1);
+    tmp_1 = $this.c27_1.y2e(tmp0_safe_receiver.pf_1);
   }
   var tmp1_elvis_lhs = tmp_1;
   var tmp_2 = tmp1_elvis_lhs == null ? 0.0 : tmp1_elvis_lhs;
@@ -9568,16 +9741,16 @@ function renderOverlay($this) {
     tmp_3 = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp_3 = $this.c27_1.w2e(tmp2_safe_receiver.qf_1);
+    tmp_3 = $this.c27_1.z2e(tmp2_safe_receiver.qf_1);
   }
   var tmp3_elvis_lhs = tmp_3;
-  tmp.y2d(tmp_0, tmp_2, tmp3_elvis_lhs == null ? 0.0 : tmp3_elvis_lhs, $this.c27_1.q2e_1, $this.c27_1.r2e_1);
-  var tmp4_elvis_lhs = _get_dyn__e67ewo($this).u2d_1;
+  tmp.b2e(tmp_0, tmp_2, tmp3_elvis_lhs == null ? 0.0 : tmp3_elvis_lhs, $this.c27_1.t2e_1, $this.c27_1.u2e_1);
+  var tmp4_elvis_lhs = _get_dyn__e67ewo($this).x2d_1;
   var cur = tmp4_elvis_lhs == null ? $this.m27_1 : tmp4_elvis_lhs;
   var prev = StringBuilder_init_$Create$();
-  var gp = $this.r29_1;
+  var gp = $this.u29_1;
   if (!(gp == null)) {
-    prev.t7(CadSceneSvg_instance.m2f(d, $this.c27_1, listOf_0(gp), 'var(--cad-sel)', '--sw-sel'));
+    prev.t7(CadSceneSvg_instance.p2f(d, $this.c27_1, listOf_0(gp), 'var(--cad-sel)', '--sw-sel'));
   }
   if (!(cur == null)) {
     var tmp5_safe_receiver = $this.t27_1;
@@ -9585,9 +9758,9 @@ function renderOverlay($this) {
       null;
     else {
       // Inline function 'kotlin.let' call
-      var offset = tmp5_safe_receiver.e2e(cur);
+      var offset = tmp5_safe_receiver.h2e(cur);
       // Inline function 'kotlin.collections.map' call
-      var this_0 = tmp5_safe_receiver.c2e_1.yk_1;
+      var this_0 = tmp5_safe_receiver.f2e_1.yk_1;
       // Inline function 'kotlin.collections.mapTo' call
       var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
       var _iterator__ex2g4s = this_0.j();
@@ -9597,9 +9770,9 @@ function renderOverlay($this) {
         destination.f(tmp$ret$4);
       }
       var items = destination;
-      prev.t7(CadSceneSvg_instance.m2f(tmp5_safe_receiver.c2e_1.tv(VOID, VOID, VOID, d.al_1), $this.c27_1, items, 'var(--cad-preview)', '--sw-prev'));
+      prev.t7(CadSceneSvg_instance.p2f(tmp5_safe_receiver.f2e_1.tv(VOID, VOID, VOID, d.al_1), $this.c27_1, items, 'var(--cad-preview)', '--sw-prev'));
       // Inline function 'kotlin.collections.forEach' call
-      var _iterator__ex2g4s_0 = tmp5_safe_receiver.c2e_1.cl_1.j();
+      var _iterator__ex2g4s_0 = tmp5_safe_receiver.f2e_1.cl_1.j();
       while (_iterator__ex2g4s_0.k()) {
         var element = _iterator__ex2g4s_0.l();
         var tmp_4 = element.zz();
@@ -9612,14 +9785,14 @@ function renderOverlay($this) {
     var items_0 = $this.a27_1.c16(cur, d.zk_1);
     // Inline function 'kotlin.collections.isNotEmpty' call
     if (!items_0.n()) {
-      prev.t7(CadSceneSvg_instance.m2f(d, $this.c27_1, items_0, 'var(--cad-preview)', '--sw-prev'));
+      prev.t7(CadSceneSvg_instance.p2f(d, $this.c27_1, items_0, 'var(--cad-preview)', '--sw-prev'));
     }
     var tmp6_safe_receiver = $this.a27_1.kv_1;
     if (tmp6_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      prev.t7(CadSceneSvg_instance.m2f(d, $this.c27_1, listOf_0(tmp6_safe_receiver), 'var(--cad-preview)', '--sw-pick'));
+      prev.t7(CadSceneSvg_instance.p2f(d, $this.c27_1, listOf_0(tmp6_safe_receiver), 'var(--cad-preview)', '--sw-pick'));
     }
   }
   _get_gPrev__hh0und($this).innerHTML = prev.toString();
@@ -9640,7 +9813,7 @@ function renderOverlay($this) {
     var _iterator__ex2g4s_2 = destination_0.j();
     while (_iterator__ex2g4s_2.k()) {
       var element_1 = _iterator__ex2g4s_2.l();
-      var tmp0_safe_receiver_0 = $this.t29_1;
+      var tmp0_safe_receiver_0 = $this.w29_1;
       var tmp_5;
       if (tmp0_safe_receiver_0 == null) {
         tmp_5 = null;
@@ -9665,7 +9838,7 @@ function renderOverlay($this) {
         index = _unary__edvuaz + 1 | 0;
         var i = checkIndexOverflow(_unary__edvuaz);
         var corner = get_entries_37().m(i);
-        o.t7('<g class="cad-raster-grip" data-raster-grip="' + corner.y() + '" role="img" aria-label="' + corner.q2f_1 + '" style="cursor:' + corner.r2f_1 + '" transform="translate(' + renderOverlay$sx($this, item_0) + ' ' + renderOverlay$sy($this, item_0) + ')">\n                        <title>' + corner.q2f_1 + '<\/title><circle class="cad-raster-grip-hit" r="' + 11.0 + '"/><g class="grip">' + corner.s2f_1 + '<\/g><\/g>');
+        o.t7('<g class="cad-raster-grip" data-raster-grip="' + corner.y() + '" role="img" aria-label="' + corner.u2f_1 + '" style="cursor:' + corner.v2f_1 + '" transform="translate(' + renderOverlay$sx($this, item_0) + ' ' + renderOverlay$sy($this, item_0) + ')">\n                        <title>' + corner.u2f_1 + '<\/title><circle class="cad-raster-grip-hit" r="' + 11.0 + '"/><g class="grip">' + corner.w2f_1 + '<\/g><\/g>');
       }
     }
     var hidden = gp == null ? null : gp.et();
@@ -9747,7 +9920,7 @@ function renderOverlay($this) {
     var element_5 = _iterator__ex2g4s_8.l();
     o.t7('<circle class="sp" cx="' + renderOverlay$sx($this, element_5) + '" cy="' + renderOverlay$sy($this, element_5) + '" r="4"/>');
   }
-  var tmp8_safe_receiver = $this.u29_1;
+  var tmp8_safe_receiver = $this.x29_1;
   if (tmp8_safe_receiver == null)
     null;
   else {
@@ -9768,14 +9941,14 @@ function renderOverlay($this) {
     var h = Math.abs(x_3);
     o.t7('<rect class="box' + (tmp8_safe_receiver[2] < tmp8_safe_receiver[0] ? ' cross' : '') + '" x="' + x_1 + '" y="' + y_1 + '" width="' + w + '" height="' + h + '"/>');
   }
-  var tmp9_safe_receiver = $this.q29_1;
+  var tmp9_safe_receiver = $this.t29_1;
   var tmp_10;
   if (tmp9_safe_receiver == null) {
     tmp_10 = null;
   } else {
     // Inline function 'kotlin.takeIf' call
     var tmp_11;
-    if ($this.l29_1.equals(Drag_GRIP_getInstance())) {
+    if ($this.o29_1.equals(Drag_GRIP_getInstance())) {
       tmp_11 = tmp9_safe_receiver;
     } else {
       tmp_11 = null;
@@ -9784,10 +9957,10 @@ function renderOverlay($this) {
   }
   var gripNow = tmp_10;
   if ((!$this.z26_1.equals(CadTool_SELECT_getInstance()) || !(gripNow == null)) && $this.d27_1 && $this.g27_1.r(SnapPlus_EXTENSION_getInstance()) && !$this.a27_1.k15()) {
-    var tmp0_3 = $this.c27_1.q2e_1;
+    var tmp0_3 = $this.c27_1.t2e_1;
     // Inline function 'kotlin.math.hypot' call
-    var y_2 = $this.c27_1.r2e_1;
-    var far = hypot(tmp0_3, y_2) / $this.c27_1.p2e_1 * 1.5;
+    var y_2 = $this.c27_1.u2e_1;
+    var far = hypot(tmp0_3, y_2) / $this.c27_1.s2e_1 * 1.5;
     var tmp_12;
     if (!(gripNow == null)) {
       // Inline function 'kotlin.collections.flatMap' call
@@ -9874,12 +10047,12 @@ function renderOverlay($this) {
     tmp_17 = false;
   }
   if (tmp_17) {
-    tmp_16 = !$this.l29_1.equals(Drag_PAN_getInstance());
+    tmp_16 = !$this.o29_1.equals(Drag_PAN_getInstance());
   } else {
     tmp_16 = false;
   }
   if (tmp_16) {
-    tmp_15 = !_get_dyn__e67ewo($this).x2d();
+    tmp_15 = !_get_dyn__e67ewo($this).a2e();
   } else {
     tmp_15 = false;
   }
@@ -9905,11 +10078,11 @@ function renderOverlay($this) {
       _get_liveBox__cflqvi($this).style.display = 'block';
       var tmp_20 = _get_liveBox__cflqvi($this).style;
       // Inline function 'kotlin.comparisons.minOf' call
-      var b_1 = $this.c27_1.q2e_1 - 190;
+      var b_1 = $this.c27_1.t2e_1 - 190;
       tmp_20.left = '' + Math.min(x_5, b_1) + 'px';
       var tmp_21 = _get_liveBox__cflqvi($this).style;
       // Inline function 'kotlin.comparisons.minOf' call
-      var b_2 = $this.c27_1.r2e_1 - 70;
+      var b_2 = $this.c27_1.u2e_1 - 70;
       tmp_21.top = '' + Math.min(y_4, b_2) + 'px';
     } else {
       _get_liveBox__cflqvi($this).style.display = 'none';
@@ -10005,7 +10178,7 @@ function renderOptions($this) {
       renderOptions$row($this, CadEditor$renderOptions$lambda_6(s, $this));
       break;
     case 23:
-      if ($this.e2b()) {
+      if ($this.h2b()) {
         renderOptions$row($this, CadEditor$renderOptions$lambda_7(s));
       }
 
@@ -10019,7 +10192,7 @@ function addClass($this, _this__u8e3s4, c) {
 }
 function renderSelBar($this) {
   clear(_get_selBar__je5ny($this));
-  var d = $this.x29();
+  var d = $this.a2a();
   // Inline function 'kotlin.collections.mapNotNull' call
   var tmp0 = $this.b27_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
@@ -10038,7 +10211,7 @@ function renderSelBar($this) {
   }
   var ents = destination;
   var rasters = _get_selectedRasters__vfmvii($this);
-  if (!$this.z26_1.equals(CadTool_SELECT_getInstance()) || (ents.n() && rasters.n()) || setOf_0([Drag_GRIP_getInstance(), Drag_RASTER_GRIP_getInstance()]).r($this.l29_1)) {
+  if (!$this.z26_1.equals(CadTool_SELECT_getInstance()) || (ents.n() && rasters.n()) || setOf_0([Drag_GRIP_getInstance(), Drag_RASTER_GRIP_getInstance()]).r($this.o29_1)) {
     _get_selBar__je5ny($this).style.display = 'none';
     return Unit_instance;
   }
@@ -10205,7 +10378,7 @@ function saveSnap($this) {
   tmp.u23('cad.snapPlus', joinToString(tmp_0, ',', VOID, VOID, VOID, VOID, CadEditor$saveSnap$lambda));
 }
 function updateStatus($this) {
-  var d = $this.x29();
+  var d = $this.a2a();
   clear(_get_statusBox__hj9tzc($this));
   var cur = $this.m27_1;
   var tmp = _get_statusBox__hj9tzc($this);
@@ -10249,7 +10422,7 @@ function updateStatus($this) {
 function onKey_1($this, e0) {
   // Inline function 'kotlin.js.asDynamic' call
   var e = e0;
-  if ($this.j29_1)
+  if ($this.m29_1)
     return Unit_instance;
   var tmp = e.target;
   var target = tmp instanceof HTMLElement ? tmp : null;
@@ -10295,7 +10468,7 @@ function onKey_1($this, e0) {
   }
   if (tmp_2) {
     e0.preventDefault();
-    $this.g2b();
+    $this.j2b();
     return Unit_instance;
   }
   if (typing)
@@ -10328,37 +10501,37 @@ function onKey_1($this, e0) {
       }
       if (tmp_6) {
         e0.preventDefault();
-        $this.p2b();
+        $this.s2b();
       } else {
         if (ctrl && (key === 'y' || key === '\u043D' || ((key === 'z' || key === '\u044F') && e.shiftKey == true))) {
           e0.preventDefault();
-          $this.t2b();
+          $this.w2b();
         } else {
           if (ctrl && (key === 'a' || key === '\u0444')) {
             e0.preventDefault();
-            $this.w2b();
+            $this.z2b();
           } else {
             if (key === 'Escape') {
-              $this.f2b();
+              $this.i2b();
             } else {
               switch (key) {
                 case 'Delete':
                 case 'Backspace':
                   if ($this.z26_1.equals(CadTool_SELECT_getInstance())) {
                     e0.preventDefault();
-                    $this.s2b();
+                    $this.v2b();
                   } else if ($this.a27_1.b16()) {
-                    $this.h2b(true);
+                    $this.k2b(true);
                   }
 
                   break;
                 default:
                   if (key === 'Enter') {
                     e0.preventDefault();
-                    if ($this.i2c()) {
+                    if ($this.l2c()) {
                       var tmp_8 = ensureNotNull($this.t27_1);
                       var tmp3_elvis_lhs = $this.m27_1;
-                      placeClipboard$default($this, tmp_8.e2e(tmp3_elvis_lhs == null ? $this.c27_1.j2f().ml() : tmp3_elvis_lhs));
+                      placeClipboard$default($this, tmp_8.h2e(tmp3_elvis_lhs == null ? $this.c27_1.m2f().ml() : tmp3_elvis_lhs));
                     } else {
                       var tmp_9;
                       if (setOf_0([CadTool_POLYLINE_getInstance(), CadTool_LINE_getInstance(), CadTool_MEASURE_getInstance()]).r($this.z26_1)) {
@@ -10368,15 +10541,15 @@ function onKey_1($this, e0) {
                         tmp_9 = false;
                       }
                       if (tmp_9) {
-                        $this.k2b(false);
+                        $this.n2b(false);
                       } else {
-                        $this.w2d().l2c('');
+                        $this.z2d().o2c('');
                       }
                     }
                   } else {
                     if (key === 'F8') {
                       e0.preventDefault();
-                      $this.q2b();
+                      $this.t2b();
                     } else {
                       if (key === 'F3') {
                         e0.preventDefault();
@@ -10386,15 +10559,15 @@ function onKey_1($this, e0) {
                       } else {
                         if (key === 'F7') {
                           e0.preventDefault();
-                          $this.x2b();
+                          $this.a2c();
                         } else {
                           if (key === 'F12') {
                             e0.preventDefault();
-                            $this.z2b();
+                            $this.c2c();
                           } else {
-                            if (!ctrl && _get_dyn__e67ewo($this).z2d(key)) {
+                            if (!ctrl && _get_dyn__e67ewo($this).c2e(key)) {
                               e0.preventDefault();
-                              _get_dyn__e67ewo($this).b2e(key);
+                              _get_dyn__e67ewo($this).e2e(key);
                             } else {
                               var tmp_10;
                               var tmp_11;
@@ -10417,7 +10590,7 @@ function onKey_1($this, e0) {
                               }
                               if (tmp_10) {
                                 e0.preventDefault();
-                                $this.w2d().l2c(key);
+                                $this.z2d().o2c(key);
                               }
                             }
                           }
@@ -10436,11 +10609,11 @@ function onKey_1($this, e0) {
   }
 }
 function Companion() {
-  this.t2f_1 = 14.0;
-  this.u2f_1 = 9.0;
-  this.v2f_1 = 11.0;
+  this.x2f_1 = 14.0;
+  this.y2f_1 = 9.0;
+  this.z2f_1 = 11.0;
 }
-protoOf(Companion).w2f = function (ents, d) {
+protoOf(Companion).a2g = function (ents, d) {
   if (ents.o() === 1)
     return entityInfo(ents.m(0), d);
   // Inline function 'kotlin.collections.groupBy' call
@@ -10478,11 +10651,11 @@ function build$resize(this$0) {
   var b = window.innerHeight - top;
   tmp.height = '' + Math.max(360.0, b) + 'px';
   var r = _get_canvasBox__2k9kda(this$0).getBoundingClientRect();
-  this$0.c27_1.q2e_1 = r.width;
-  this$0.c27_1.r2e_1 = r.height;
+  this$0.c27_1.t2e_1 = r.width;
+  this$0.c27_1.u2e_1 = r.height;
   if (!this$0.s27_1 && r.width > 50) {
     this$0.s27_1 = true;
-    this$0.u2b(false);
+    this$0.x2b(false);
   }
   applyView(this$0);
 }
@@ -10527,7 +10700,7 @@ function buildRibbon$group(this$0, btns, label, tools, includeHatch) {
 function buildRasterTools$action(buttons, label, icon, run) {
   // Inline function 'kotlin.apply' call
   var this_0 = button(buttons, 'cad-tool', VOID, VOID, CadEditor$buildRasterTools$action$lambda(run));
-  this_0.appendChild(CadIcons_getInstance().g2e(icon));
+  this_0.appendChild(CadIcons_getInstance().j2e(icon));
   span(this_0, VOID, CadEditor$buildRasterTools$action$lambda_0(label));
   on(this_0, 'keydown', CadEditor$buildRasterTools$action$lambda_1);
   return this_0;
@@ -10540,13 +10713,13 @@ function buildCanvas$g(ns, this$0, id) {
   return this_0;
 }
 function renderOverlay$sx(this$0, v) {
-  return this$0.c27_1.v2e(v.pf_1);
+  return this$0.c27_1.y2e(v.pf_1);
 }
 function renderOverlay$sy(this$0, v) {
-  return this$0.c27_1.w2e(v.qf_1);
+  return this$0.c27_1.z2e(v.qf_1);
 }
 function renderOptions$rerender(this$0) {
-  this$0.h2b(true);
+  this$0.k2b(true);
 }
 function renderOptions$row(this$0, block) {
   _get_optsBox__xzfffq(this$0).style.display = 'flex';
@@ -10556,7 +10729,7 @@ function renderSelBar$act(acts, iconName, title, onClick) {
   return add(acts, 'button', 'cad-fb', CadEditor$renderSelBar$act$lambda(title, iconName, onClick));
 }
 function renderSelBar$toolAct(this$0, acts, t, title) {
-  var tmp = CadIcons_getInstance().h2e(t);
+  var tmp = CadIcons_getInstance().k2e(t);
   return renderSelBar$act(acts, tmp, title, CadEditor$renderSelBar$toolAct$lambda(this$0, t));
 }
 function joinSelected$ends(e) {
@@ -10580,20 +10753,20 @@ function joinSelected$find(group, i) {
 }
 function CadEditor$build$lambda(this$0) {
   return function () {
-    this$0.w2d().d2c();
+    this$0.z2d().g2c();
     return Unit_instance;
   };
 }
 function CadEditor$build$lambda_0($layout) {
   return function () {
-    $layout.d2g();
+    $layout.h2g();
     return Unit_instance;
   };
 }
 function CadEditor$build$lambda_1(this$0) {
   return function (_unused_var__etf5q3, _unused_var__etf5q3_0) {
     var tmp;
-    if (!this$0.j29_1) {
+    if (!this$0.m29_1) {
       build$resize(this$0);
       tmp = Unit_instance;
     }
@@ -10610,7 +10783,7 @@ function CadEditor$build$lambda_3(this$0, $layout) {
   return function (it) {
     closeToolMenu(this$0, _get_dimensionsMenu__emyv9b(this$0));
     closeToolMenu(this$0, _get_editMenu__6mw5ge(this$0));
-    $layout.e2g();
+    $layout.i2g();
     build$resize(this$0);
     return Unit_instance;
   };
@@ -10660,7 +10833,7 @@ function CadEditor$build$lambda_9($kd, $ku) {
 }
 function CadEditor$build$lambda_10(this$0) {
   return function (it) {
-    this$0.f2g();
+    this$0.j2g();
     return Unit_instance;
   };
 }
@@ -10673,7 +10846,7 @@ function CadEditor$build$lambda_11($bu) {
 }
 function CadEditor$build$lambda_12(this$0) {
   return function () {
-    this$0.d2g();
+    this$0.h2g();
     return Unit_instance;
   };
 }
@@ -10728,7 +10901,7 @@ function CadEditor$buildRibbon$lambda$action$lambda_0(e) {
 function CadEditor$buildRibbon$lambda_0(this$0) {
   return function ($this$div) {
     var tmp = this$0;
-    tmp.d29_1 = invoke$action(this$0, $this$div, '\u041A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0432 \u0431\u0443\u0444\u0435\u0440', 'copy', 'Ctrl+C', CadEditor$copyToClipboard$ref(this$0));
+    tmp.g29_1 = invoke$action(this$0, $this$div, '\u041A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0432 \u0431\u0443\u0444\u0435\u0440', 'copy', 'Ctrl+C', CadEditor$copyToClipboard$ref(this$0));
     invoke$action(this$0, $this$div, '\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C', 'paste', 'Ctrl+V', CadEditor$buildRibbon$lambda$lambda(this$0));
     // Inline function 'kotlin.apply' call
     var this_0 = invoke$action(this$0, $this$div, '\u0418\u0441\u0445\u043E\u0434\u043D\u044B\u0435 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B', 'point', 'Ctrl+Shift+V', CadEditor$buildRibbon$lambda$lambda_0(this$0));
@@ -10814,39 +10987,39 @@ function CadEditor$toolMenuOption$lambda(this$0, $this_toolMenuOption, $run) {
 }
 function CadEditor$buildRasterTools$lambda(this$0) {
   return function () {
-    CadRasters_instance.g2g(this$0);
+    CadRasters_instance.k2g(this$0);
     return Unit_instance;
   };
 }
 function CadEditor$buildRasterTools$lambda$lambda(this$0) {
   return function (it) {
-    CadRasters_instance.h2g(this$0, it);
+    CadRasters_instance.l2g(this$0, it);
     return Unit_instance;
   };
 }
 function CadEditor$buildRasterTools$lambda_0(this$0) {
   return function () {
     var tmp = CadRasters_instance;
-    tmp.i2g(this$0, '\u041E\u0431\u0440\u0435\u0437\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u0430', CadEditor$buildRasterTools$lambda$lambda(this$0));
+    tmp.m2g(this$0, '\u041E\u0431\u0440\u0435\u0437\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u0430', CadEditor$buildRasterTools$lambda$lambda(this$0));
     return Unit_instance;
   };
 }
 function CadEditor$buildRasterTools$lambda$lambda_0(this$0) {
   return function (it) {
-    CadRasters_instance.j2g(this$0, it);
+    CadRasters_instance.n2g(this$0, it);
     return Unit_instance;
   };
 }
 function CadEditor$buildRasterTools$lambda_1(this$0) {
   return function () {
     var tmp = CadRasters_instance;
-    tmp.i2g(this$0, '\u041F\u0440\u0438\u0432\u044F\u0437\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u0430', CadEditor$buildRasterTools$lambda$lambda_0(this$0));
+    tmp.m2g(this$0, '\u041F\u0440\u0438\u0432\u044F\u0437\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u0430', CadEditor$buildRasterTools$lambda$lambda_0(this$0));
     return Unit_instance;
   };
 }
 function CadEditor$buildRasterTools$lambda_2(this$0) {
   return function () {
-    CadRasters_instance.k2g(this$0);
+    CadRasters_instance.o2g(this$0);
     return Unit_instance;
   };
 }
@@ -10857,25 +11030,25 @@ function CadEditor$buildRasterTools$lambda_3($this$div) {
 }
 function CadEditor$buildCanvas$lambda(this$0, $tool) {
   return function () {
-    this$0.j2b($tool);
+    this$0.m2b($tool);
     return Unit_instance;
   };
 }
 function CadEditor$buildCanvas$lambda$lambda(this$0) {
   return function () {
-    this$0.p2b();
+    this$0.s2b();
     return Unit_instance;
   };
 }
 function CadEditor$buildCanvas$lambda$lambda_0(this$0) {
   return function () {
-    this$0.t2b();
+    this$0.w2b();
     return Unit_instance;
   };
 }
 function CadEditor$buildCanvas$lambda$lambda_1(this$0) {
   return function () {
-    this$0.u2b(true);
+    this$0.x2b(true);
     return Unit_instance;
   };
 }
@@ -10903,13 +11076,13 @@ function CadEditor$buildCanvas$lambda$lambda_5(this$0, $snapBtn) {
 }
 function CadEditor$buildCanvas$lambda$lambda_6(this$0) {
   return function () {
-    this$0.q2b();
+    this$0.t2b();
     return Unit_instance;
   };
 }
 function CadEditor$buildCanvas$lambda$lambda_7(this$0) {
   return function () {
-    this$0.x2b();
+    this$0.a2c();
     return Unit_instance;
   };
 }
@@ -10922,9 +11095,9 @@ function CadEditor$buildCanvas$lambda$lambda_8(this$0) {
 function CadEditor$buildCanvas$lambda_0(this$0) {
   return function ($this$div) {
     var tmp = this$0;
-    tmp.u28_1 = floatBtn(this$0, $this$div, 'undo', '\u041E\u0442\u043C\u0435\u043D\u0438\u0442\u044C (Ctrl+Z)', CadEditor$buildCanvas$lambda$lambda(this$0));
+    tmp.x28_1 = floatBtn(this$0, $this$div, 'undo', '\u041E\u0442\u043C\u0435\u043D\u0438\u0442\u044C (Ctrl+Z)', CadEditor$buildCanvas$lambda$lambda(this$0));
     var tmp_0 = this$0;
-    tmp_0.v28_1 = floatBtn(this$0, $this$div, 'redo', '\u041F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u044C (Ctrl+Y)', CadEditor$buildCanvas$lambda$lambda_0(this$0));
+    tmp_0.y28_1 = floatBtn(this$0, $this$div, 'redo', '\u041F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u044C (Ctrl+Y)', CadEditor$buildCanvas$lambda$lambda_0(this$0));
     div($this$div, 'cad-float-sep');
     attr(floatBtn(this$0, $this$div, 'fit', '\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u0432\u0441\u0451', CadEditor$buildCanvas$lambda$lambda_1(this$0)), 'data-act', 'fit');
     floatBtn(this$0, $this$div, 'zoomin', '\u041F\u0440\u0438\u0431\u043B\u0438\u0437\u0438\u0442\u044C', CadEditor$buildCanvas$lambda$lambda_2(this$0));
@@ -10944,13 +11117,13 @@ function CadEditor$buildCanvas$lambda_0(this$0) {
 }
 function CadEditor$buildCanvas$lambda$lambda_9(this$0) {
   return function () {
-    this$0.z2b();
+    this$0.c2c();
     return Unit_instance;
   };
 }
 function CadEditor$buildCanvas$lambda$lambda_10(this$0) {
   return function () {
-    this$0.y2b();
+    this$0.b2c();
     return Unit_instance;
   };
 }
@@ -10972,7 +11145,7 @@ function CadEditor$floatBtn$lambda($title, $iconName, this$0, $onClick) {
     attr($this$add, 'type', 'button');
     attr($this$add, 'title', $title);
     attr($this$add, 'aria-label', $title);
-    $this$add.appendChild(setOf_0(['fit', 'zoomin', 'zoomout', 'keyboard', 'layers']).r($iconName) ? floatIcon(this$0, $iconName) : CadIcons_getInstance().g2e($iconName));
+    $this$add.appendChild(setOf_0(['fit', 'zoomin', 'zoomout', 'keyboard', 'layers']).r($iconName) ? floatIcon(this$0, $iconName) : CadIcons_getInstance().j2e($iconName));
     on($this$add, 'click', CadEditor$floatBtn$lambda$lambda($onClick));
     return Unit_instance;
   };
@@ -11007,7 +11180,7 @@ function CadEditor$wireCanvasEvents$lambda_0(this$0) {
     var e = e0;
     e0.preventDefault();
     var tmp;
-    if (!(this$0.s29_1 == null)) {
+    if (!(this$0.v29_1 == null)) {
       return Unit_instance;
     }
     var p = pos(this$0, e);
@@ -11016,7 +11189,7 @@ function CadEditor$wireCanvasEvents$lambda_0(this$0) {
     // Inline function 'kotlin.math.exp' call
     var x = -dy * 0.0016;
     var tmp$ret$1 = Math.exp(x);
-    this$0.c27_1.l2f(p.vb_1, p.wb_1, tmp$ret$1);
+    this$0.c27_1.o2f(p.vb_1, p.wb_1, tmp$ret$1);
     applyView(this$0);
     return Unit_instance;
   };
@@ -11030,7 +11203,7 @@ function CadEditor$wireCanvasEvents$lambda_1(this$0) {
     var p = pos(this$0, e);
     var touch = e.pointerType == 'touch';
     var tmp;
-    if (!(this$0.s29_1 == null) && !touch) {
+    if (!(this$0.v29_1 == null) && !touch) {
       return Unit_instance;
     }
     var tmp_0;
@@ -11038,7 +11211,7 @@ function CadEditor$wireCanvasEvents$lambda_1(this$0) {
       closeToolMenu(this$0, _get_editMenu__6mw5ge(this$0));
       tmp_0 = Unit_instance;
     }
-    var tmp0 = this$0.v29_1;
+    var tmp0 = this$0.y29_1;
     var tmp_1 = e.pointerId;
     // Inline function 'kotlin.collections.set' call
     var key = (!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE();
@@ -11054,54 +11227,54 @@ function CadEditor$wireCanvasEvents$lambda_1(this$0) {
       }
     }
     var tmp_2;
-    if (touch && this$0.v29_1.o() >= 2) {
-      this$0.l29_1 = Drag_PAN_getInstance();
-      this$0.o29_1 = true;
+    if (touch && this$0.y29_1.o() >= 2) {
+      this$0.o29_1 = Drag_PAN_getInstance();
+      this$0.r29_1 = true;
+      this$0.x29_1 = null;
       this$0.u29_1 = null;
-      this$0.r29_1 = null;
-      this$0.q29_1 = null;
+      this$0.t29_1 = null;
       clearRasterGrip(this$0);
-      this$0.w29_1 = pinchSpan(this$0);
+      this$0.z29_1 = pinchSpan(this$0);
       renderSelBar(this$0);
       updateCursorStyle(this$0);
       renderOverlay(this$0);
       return Unit_instance;
     }
-    this$0.m29_1 = p;
-    this$0.n29_1 = p;
-    this$0.o29_1 = false;
+    this$0.p29_1 = p;
+    this$0.q29_1 = p;
+    this$0.r29_1 = false;
     var tmp_3 = this$0;
     var tmp_4 = e.button;
-    tmp_3.p29_1 = (!(tmp_4 == null) ? typeof tmp_4 === 'number' : false) ? tmp_4 : THROW_CCE();
-    var pan = this$0.p29_1 === 1 || this$0.p29_1 === 2 || (this$0.p29_1 === 0 && this$0.r27_1);
+    tmp_3.s29_1 = (!(tmp_4 == null) ? typeof tmp_4 === 'number' : false) ? tmp_4 : THROW_CCE();
+    var pan = this$0.s29_1 === 1 || this$0.s29_1 === 2 || (this$0.s29_1 === 0 && this$0.r27_1);
     var tmp_5 = this$0;
     var tmp_6;
     if (pan) {
       tmp_6 = Drag_PAN_getInstance();
-    } else if (!(this$0.p29_1 === 0)) {
+    } else if (!(this$0.s29_1 === 0)) {
       tmp_6 = Drag_NONE_getInstance();
     } else {
-      var canEdit = this$0.z26_1.equals(CadTool_SELECT_getInstance()) && !this$0.p27_1 && !this$0.i2c();
-      this$0.q29_1 = canEdit ? gripAt(this$0, p) : null;
+      var canEdit = this$0.z26_1.equals(CadTool_SELECT_getInstance()) && !this$0.p27_1 && !this$0.l2c();
+      this$0.t29_1 = canEdit ? gripAt(this$0, p) : null;
       var tmp_7 = this$0;
       var tmp_8;
-      if (canEdit && this$0.q29_1 == null) {
+      if (canEdit && this$0.t29_1 == null) {
         var tmp_9 = e.pointerId;
         tmp_8 = rasterGripAt(this$0, p, (!(tmp_9 == null) ? typeof tmp_9 === 'number' : false) ? tmp_9 : THROW_CCE());
       } else {
         tmp_8 = null;
       }
-      tmp_7.s29_1 = tmp_8;
-      tmp_6 = !(this$0.q29_1 == null) ? Drag_GRIP_getInstance() : !(this$0.s29_1 == null) ? Drag_RASTER_GRIP_getInstance() : Drag_PENDING_getInstance();
+      tmp_7.v29_1 = tmp_8;
+      tmp_6 = !(this$0.t29_1 == null) ? Drag_GRIP_getInstance() : !(this$0.v29_1 == null) ? Drag_RASTER_GRIP_getInstance() : Drag_PENDING_getInstance();
     }
-    tmp_5.l29_1 = tmp_6;
+    tmp_5.o29_1 = tmp_6;
     var tmp_10;
-    if (this$0.l29_1.equals(Drag_RASTER_GRIP_getInstance())) {
+    if (this$0.o29_1.equals(Drag_RASTER_GRIP_getInstance())) {
       renderSelBar(this$0);
       tmp_10 = Unit_instance;
     }
     var tmp_11;
-    if (this$0.l29_1.equals(Drag_PAN_getInstance()) || this$0.l29_1.equals(Drag_RASTER_GRIP_getInstance())) {
+    if (this$0.o29_1.equals(Drag_PAN_getInstance()) || this$0.o29_1.equals(Drag_RASTER_GRIP_getInstance())) {
       updateCursorStyle(this$0);
       tmp_11 = Unit_instance;
     }
@@ -11119,43 +11292,43 @@ function CadEditor$wireCanvasEvents$lambda_2(this$0) {
     var tmp_0;
     // Inline function 'kotlin.collections.contains' call
     // Inline function 'kotlin.collections.containsKey' call
-    var this_0 = this$0.v29_1;
+    var this_0 = this$0.y29_1;
     if ((isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).g2(id)) {
       // Inline function 'kotlin.collections.set' call
-      this$0.v29_1.l3(id, p);
+      this$0.y29_1.l3(id, p);
       tmp_0 = Unit_instance;
     }
     var tmp_1;
-    if (touch && this$0.v29_1.o() >= 2) {
+    if (touch && this$0.y29_1.o() >= 2) {
       var d = pinchSpan(this$0);
       var c = pinchCenter(this$0);
-      if (this$0.w29_1 > 0 && d > 0) {
-        this$0.c27_1.l2f(c.vb_1, c.wb_1, d / this$0.w29_1);
+      if (this$0.z29_1 > 0 && d > 0) {
+        this$0.c27_1.o2f(c.vb_1, c.wb_1, d / this$0.z29_1);
       }
-      this$0.w29_1 = d;
-      var prev = this$0.n29_1;
-      this$0.c27_1.l2g(c.vb_1 - prev.vb_1, c.wb_1 - prev.wb_1);
-      this$0.n29_1 = c;
+      this$0.z29_1 = d;
+      var prev = this$0.q29_1;
+      this$0.c27_1.p2g(c.vb_1 - prev.vb_1, c.wb_1 - prev.wb_1);
+      this$0.q29_1 = c;
       applyView(this$0);
       return Unit_instance;
     }
     var tmp_2;
-    switch (this$0.l29_1.m2_1) {
+    switch (this$0.o29_1.m2_1) {
       case 1:
-        this$0.c27_1.l2g(p.vb_1 - this$0.n29_1.vb_1, p.wb_1 - this$0.n29_1.wb_1);
-        this$0.n29_1 = p;
-        this$0.o29_1 = true;
+        this$0.c27_1.p2g(p.vb_1 - this$0.q29_1.vb_1, p.wb_1 - this$0.q29_1.wb_1);
+        this$0.q29_1 = p;
+        this$0.r29_1 = true;
         applyView(this$0);
         tmp_2 = Unit_instance;
         break;
       case 2:
-        var tmp0 = p.vb_1 - this$0.m29_1.vb_1;
+        var tmp0 = p.vb_1 - this$0.p29_1.vb_1;
         // Inline function 'kotlin.math.hypot' call
 
-        var y = p.wb_1 - this$0.m29_1.wb_1;
+        var y = p.wb_1 - this$0.p29_1.wb_1;
         if (hypot(tmp0, y) > 3)
-          this$0.o29_1 = true;
-        var tmp1_elvis_lhs = this$0.q29_1;
+          this$0.r29_1 = true;
+        var tmp1_elvis_lhs = this$0.t29_1;
         var tmp_3;
         if (tmp1_elvis_lhs == null) {
           return Unit_instance;
@@ -11164,8 +11337,8 @@ function CadEditor$wireCanvasEvents$lambda_2(this$0) {
         }
 
         var g = tmp_3;
-        var w = this$0.c27_1.s2e(p.vb_1, p.wb_1);
-        var tol = 14.0 / this$0.c27_1.p2e_1;
+        var w = this$0.c27_1.v2e(p.vb_1, p.wb_1);
+        var tol = 14.0 / this$0.c27_1.s2e_1;
         trackAcquire(this$0, w);
         // Inline function 'kotlin.collections.ifEmpty' call
 
@@ -11186,7 +11359,7 @@ function CadEditor$wireCanvasEvents$lambda_2(this$0) {
         var _iterator__ex2g4s = this_2.j();
         while (_iterator__ex2g4s.k()) {
           var item = _iterator__ex2g4s.l();
-          var tmp$ret$7 = CadSnapPlus_getInstance().c13(this$0.x29(), w, tol, this$0.d27_1 ? this$0.e27_1 : emptySet(), this$0.d27_1 ? this$0.g27_1 : emptySet(), item, setOf(g.i2e_1.et()), this$0.i27_1, VOID, !(item == null) ? gripChains(this$0, g, item) : emptyList());
+          var tmp$ret$7 = CadSnapPlus_getInstance().c13(this$0.a2a(), w, tol, this$0.d27_1 ? this$0.e27_1 : emptySet(), this$0.d27_1 ? this$0.g27_1 : emptySet(), item, setOf(g.l2e_1.et()), this$0.i27_1, VOID, !(item == null) ? gripChains(this$0, g, item) : emptyList());
           destination.f(tmp$ret$7);
         }
 
@@ -11235,15 +11408,15 @@ function CadEditor$wireCanvasEvents$lambda_2(this$0) {
         var s = res.w12_1;
         this$0.h27_1 = res.x12_1;
         this$0.n27_1 = s;
-        this$0.r29_1 = CadOps_instance.py(g.i2e_1, g.j2e_1, s.j11_1, this$0.x29().al_1);
+        this$0.u29_1 = CadOps_instance.py(g.l2e_1, g.m2e_1, s.j11_1, this$0.a2a().al_1);
         this$0.m27_1 = s.j11_1;
         renderOverlay(this$0);
         updateStatus(this$0);
         tmp_2 = Unit_instance;
         break;
       case 3:
-        var tmp3_safe_receiver = this$0.s29_1;
-        if (!((tmp3_safe_receiver == null ? null : tmp3_safe_receiver.z2e_1) === id))
+        var tmp3_safe_receiver = this$0.v29_1;
+        if (!((tmp3_safe_receiver == null ? null : tmp3_safe_receiver.c2f_1) === id))
           return Unit_instance;
         var tmp4_elvis_lhs = rasterGripResult(this$0, p, e.shiftKey == true);
         var tmp_5;
@@ -11254,7 +11427,7 @@ function CadEditor$wireCanvasEvents$lambda_2(this$0) {
         }
 
         var result = tmp_5;
-        this$0.t29_1 = result;
+        this$0.w29_1 = result;
         updateRasterPlacement(this$0, result);
         renderSel(this$0);
         renderOverlay(this$0);
@@ -11262,27 +11435,27 @@ function CadEditor$wireCanvasEvents$lambda_2(this$0) {
         tmp_2 = Unit_instance;
         break;
       case 5:
-        var tmp0_0 = p.vb_1 - this$0.m29_1.vb_1;
+        var tmp0_0 = p.vb_1 - this$0.p29_1.vb_1;
         // Inline function 'kotlin.math.hypot' call
 
-        var y_0 = p.wb_1 - this$0.m29_1.wb_1;
+        var y_0 = p.wb_1 - this$0.p29_1.wb_1;
         var dist = hypot(tmp0_0, y_0);
         var tmp_6;
         if (dist > 4) {
-          this$0.o29_1 = true;
+          this$0.r29_1 = true;
           var tmp_7;
           if (touch) {
-            this$0.l29_1 = Drag_PAN_getInstance();
-            this$0.n29_1 = this$0.m29_1;
-            this$0.c27_1.l2g(p.vb_1 - this$0.n29_1.vb_1, p.wb_1 - this$0.n29_1.wb_1);
-            this$0.n29_1 = p;
+            this$0.o29_1 = Drag_PAN_getInstance();
+            this$0.q29_1 = this$0.p29_1;
+            this$0.c27_1.p2g(p.vb_1 - this$0.q29_1.vb_1, p.wb_1 - this$0.q29_1.wb_1);
+            this$0.q29_1 = p;
             applyView(this$0);
             tmp_7 = Unit_instance;
-          } else if (this$0.z26_1.equals(CadTool_SELECT_getInstance()) && this$0.q27_1 == null && !this$0.i2c()) {
-            this$0.l29_1 = Drag_BOX_getInstance();
+          } else if (this$0.z26_1.equals(CadTool_SELECT_getInstance()) && this$0.q27_1 == null && !this$0.l2c()) {
+            this$0.o29_1 = Drag_BOX_getInstance();
             var tmp_8 = this$0;
             // Inline function 'kotlin.doubleArrayOf' call
-            tmp_8.u29_1 = new Float64Array([this$0.m29_1.vb_1, this$0.m29_1.wb_1, p.vb_1, p.wb_1]);
+            tmp_8.x29_1 = new Float64Array([this$0.p29_1.vb_1, this$0.p29_1.wb_1, p.vb_1, p.wb_1]);
             renderOverlay(this$0);
             tmp_7 = Unit_instance;
           }
@@ -11298,7 +11471,7 @@ function CadEditor$wireCanvasEvents$lambda_2(this$0) {
         var tmp_9 = this$0;
         // Inline function 'kotlin.doubleArrayOf' call
 
-        tmp_9.u29_1 = new Float64Array([this$0.m29_1.vb_1, this$0.m29_1.wb_1, p.vb_1, p.wb_1]);
+        tmp_9.x29_1 = new Float64Array([this$0.p29_1.vb_1, this$0.p29_1.wb_1, p.vb_1, p.wb_1]);
         renderOverlay(this$0);
         tmp_2 = Unit_instance;
         break;
@@ -11321,18 +11494,18 @@ function CadEditor$wireCanvasEvents$lambda_3(this$0) {
     var tmp = e.pointerId;
     var id = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE();
     var tmp_0;
-    var tmp0_safe_receiver = this$0.s29_1;
+    var tmp0_safe_receiver = this$0.v29_1;
     var tmp_1;
     if (tmp0_safe_receiver == null) {
       tmp_1 = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp_1 = !(tmp0_safe_receiver.z2e_1 === id);
+      tmp_1 = !(tmp0_safe_receiver.c2f_1 === id);
     }
     if (tmp_1 === true) {
       return Unit_instance;
     }
-    this$0.v29_1.t4(id);
+    this$0.y29_1.t4(id);
     try {
       // Inline function 'kotlin.js.asDynamic' call
       _get_svg__e6gxbh(this$0).releasePointerCapture(id);
@@ -11343,17 +11516,17 @@ function CadEditor$wireCanvasEvents$lambda_3(this$0) {
         throw $p;
       }
     }
-    var mode = this$0.l29_1;
+    var mode = this$0.o29_1;
     var tmp_2;
-    if (this$0.v29_1.n()) {
-      this$0.l29_1 = Drag_NONE_getInstance();
+    if (this$0.y29_1.n()) {
+      this$0.o29_1 = Drag_NONE_getInstance();
       tmp_2 = Unit_instance;
     }
     var tmp_3;
     switch (mode.m2_1) {
       case 5:
         var tmp_4;
-        if (!this$0.o29_1 && this$0.p29_1 === 0) {
+        if (!this$0.r29_1 && this$0.s29_1 === 0) {
           onClick(this$0, p, e.shiftKey == true || e.ctrlKey == true || e.metaKey == true);
           tmp_4 = Unit_instance;
         }
@@ -11367,12 +11540,12 @@ function CadEditor$wireCanvasEvents$lambda_3(this$0) {
         tmp_3 = Unit_instance;
         break;
       case 3:
-        var tmp2_safe_receiver = this$0.s29_1;
-        var original = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.x2e_1;
+        var tmp2_safe_receiver = this$0.v29_1;
+        var original = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.a2f_1;
         var result = rasterGripResult(this$0, p, e.shiftKey == true);
         clearRasterGrip(this$0);
-        if (!(result == null) && !equals(result, original) && equals(this$0.x29().ew(result.st_1), original)) {
-          this$0.z29(this$0.x29().fw(result));
+        if (!(result == null) && !equals(result, original) && equals(this$0.a2a().ew(result.st_1), original)) {
+          this$0.c2a(this$0.a2a().fw(result));
         }
 
         renderSelBar(this$0);
@@ -11385,7 +11558,7 @@ function CadEditor$wireCanvasEvents$lambda_3(this$0) {
       case 1:
       case 0:
         var tmp_5;
-        if (!this$0.o29_1 && this$0.p29_1 === 2 && e.pointerType != 'touch') {
+        if (!this$0.r29_1 && this$0.s29_1 === 2 && e.pointerType != 'touch') {
           onRightClick(this$0, p);
           tmp_5 = Unit_instance;
         }
@@ -11396,11 +11569,11 @@ function CadEditor$wireCanvasEvents$lambda_3(this$0) {
         noWhenBranchMatchedException();
         break;
     }
-    this$0.r29_1 = null;
     this$0.u29_1 = null;
-    this$0.q29_1 = null;
+    this$0.x29_1 = null;
+    this$0.t29_1 = null;
     var tmp_6;
-    if (this$0.v29_1.n()) {
+    if (this$0.y29_1.n()) {
       updateCursorStyle(this$0);
       tmp_6 = Unit_instance;
     }
@@ -11414,11 +11587,11 @@ function CadEditor$wireCanvasEvents$lambda_4(this$0) {
     // Inline function 'kotlin.js.asDynamic' call
     var tmp = e0.pointerId;
     var id = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE();
-    this$0.v29_1.t4(id);
-    this$0.l29_1 = Drag_NONE_getInstance();
+    this$0.y29_1.t4(id);
+    this$0.o29_1 = Drag_NONE_getInstance();
+    this$0.x29_1 = null;
     this$0.u29_1 = null;
-    this$0.r29_1 = null;
-    this$0.q29_1 = null;
+    this$0.t29_1 = null;
     clearRasterGrip(this$0);
     renderSelBar(this$0);
     updateCursorStyle(this$0);
@@ -11435,10 +11608,10 @@ function CadEditor$wireCanvasEvents$lambda_5(this$0, $cancelPointer) {
     var tmp_1;
     // Inline function 'kotlin.collections.contains' call
     // Inline function 'kotlin.collections.containsKey' call
-    var this_0 = this$0.v29_1;
+    var this_0 = this$0.y29_1;
     if ((isInterface(this_0, KtMap) ? this_0 : THROW_CCE()).g2(id)) {
-      var tmp0_safe_receiver = this$0.s29_1;
-      tmp_1 = (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.z2e_1) === id;
+      var tmp0_safe_receiver = this$0.v29_1;
+      tmp_1 = (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.c2f_1) === id;
     } else {
       tmp_1 = false;
     }
@@ -11451,7 +11624,7 @@ function CadEditor$wireCanvasEvents$lambda_5(this$0, $cancelPointer) {
 function CadEditor$wireCanvasEvents$lambda_6(this$0) {
   return function (_unused_var__etf5q3) {
     var tmp;
-    if (this$0.l29_1.equals(Drag_NONE_getInstance()) || this$0.l29_1.equals(Drag_PENDING_getInstance())) {
+    if (this$0.o29_1.equals(Drag_NONE_getInstance()) || this$0.o29_1.equals(Drag_PENDING_getInstance())) {
       this$0.m27_1 = null;
       this$0.n27_1 = null;
       this$0.h27_1 = null;
@@ -11468,16 +11641,16 @@ function CadEditor$wireCanvasEvents$lambda_7(this$0) {
     // Inline function 'kotlin.js.asDynamic' call
     var p = pos(this$0, e0);
     var g = this$0.z26_1.equals(CadTool_SELECT_getInstance()) ? gripAt(this$0, p) : null;
-    var tmp = g == null ? null : g.i2e_1;
+    var tmp = g == null ? null : g.l2e_1;
     var pl = tmp instanceof CadPolyline ? tmp : null;
     var tmp_0;
-    if (!(g == null) && !(pl == null) && !g.k2e_1) {
-      var tmp1_safe_receiver = CadOps_instance.yy(pl, g.j2e_1);
+    if (!(g == null) && !(pl == null) && !g.n2e_1) {
+      var tmp1_safe_receiver = CadOps_instance.yy(pl, g.m2e_1);
       if (tmp1_safe_receiver == null)
         null;
       else {
         // Inline function 'kotlin.let' call
-        this$0.z29(this$0.x29().uv(tmp1_safe_receiver));
+        this$0.c2a(this$0.a2a().uv(tmp1_safe_receiver));
       }
       tmp_0 = Unit_instance;
     }
@@ -11526,14 +11699,14 @@ function invoke$ok(ta, $d, h, this$0, $at, rot, $leaderAnchor) {
     tmp = tmp_0;
   }
   var tmp1_elvis_lhs = tmp;
-  var hMm = tmp1_elvis_lhs == null ? this$0.x29().al_1.vf_1 : tmp1_elvis_lhs;
-  var tmp_1 = this$0.x29();
-  var tmp_2 = this$0.x29().zk_1;
-  var tmp_3 = this$0.x29().al_1.ag(hMm);
+  var hMm = tmp1_elvis_lhs == null ? this$0.a2a().al_1.vf_1 : tmp1_elvis_lhs;
+  var tmp_1 = this$0.a2a();
+  var tmp_2 = this$0.a2a().zk_1;
+  var tmp_3 = this$0.a2a().al_1.ag(hMm);
   var tmp2_elvis_lhs = rot.f22();
-  this$0.z29(tmp_1.rv([new CadText(VOID, tmp_2, $at, txt, tmp_3, tmp2_elvis_lhs == null ? 0.0 : tmp2_elvis_lhs, VOID, VOID, VOID, $leaderAnchor)]));
+  this$0.c2a(tmp_1.rv([new CadText(VOID, tmp_2, $at, txt, tmp_3, tmp2_elvis_lhs == null ? 0.0 : tmp2_elvis_lhs, VOID, VOID, VOID, $leaderAnchor)]));
   $d.r26();
-  this$0.h2b(true);
+  this$0.k2b(true);
 }
 function CadEditor$askText$lambda$lambda($d) {
   return function (it) {
@@ -11570,7 +11743,7 @@ function CadEditor$askText$lambda$lambda_1($ta, $d, $h, this$0, $at, $rot, $lead
 function CadEditor$askText$lambda(this$0, $at, $leaderAnchor) {
   return function ($this$dialog, d) {
     var ta = textArea($this$dialog, '\u041D\u0430\u0434\u043F\u0438\u0441\u044C', '', 3);
-    var h = field($this$dialog, '\u0412\u044B\u0441\u043E\u0442\u0430 \u0442\u0435\u043A\u0441\u0442\u0430', '\u043C\u043C', VOID, VOID, VOID, trimEnd(trimEnd(fmt(this$0.x29().al_1.vf_1, 1), charArrayOf([_Char___init__impl__6a9atx(48)])), charArrayOf([_Char___init__impl__6a9atx(46)])));
+    var h = field($this$dialog, '\u0412\u044B\u0441\u043E\u0442\u0430 \u0442\u0435\u043A\u0441\u0442\u0430', '\u043C\u043C', VOID, VOID, VOID, trimEnd(trimEnd(fmt(this$0.a2a().al_1.vf_1, 1), charArrayOf([_Char___init__impl__6a9atx(48)])), charArrayOf([_Char___init__impl__6a9atx(46)])));
     var rot = field($this$dialog, '\u041F\u043E\u0432\u043E\u0440\u043E\u0442', '\xB0', VOID, VOID, VOID, '0');
     ta.focus();
     button(d.q26_1, 'btn text', '\u041E\u0442\u043C\u0435\u043D\u0430', VOID, CadEditor$askText$lambda$lambda(d));
@@ -11581,29 +11754,29 @@ function CadEditor$askText$lambda(this$0, $at, $leaderAnchor) {
 }
 function CadEditor$copyToClipboard$lambda(this$0, $snapshot) {
   return function (it) {
-    this$0.u2e('\u0421\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432: ' + ($snapshot.yk_1.o() + $snapshot.cl_1.o() | 0));
+    this$0.x2e('\u0421\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432: ' + ($snapshot.yk_1.o() + $snapshot.cl_1.o() | 0));
     return Unit_instance;
   };
 }
 function CadEditor$copyToClipboard$lambda_0(this$0) {
   return function (it) {
-    this$0.u2e('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043E\u0431\u044A\u0435\u043A\u0442\u044B: ' + it.message);
+    this$0.x2e('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043E\u0431\u044A\u0435\u043A\u0442\u044B: ' + it.message);
     return Unit_instance;
   };
 }
 function CadEditor$beginPaste$lambda(this$0, $request, $original) {
   return function (snapshot) {
     var tmp;
-    if (this$0.j29_1 || !($request === this$0.u27_1)) {
+    if (this$0.m29_1 || !($request === this$0.u27_1)) {
       return Unit_instance;
     }
     var tmp_0;
     if (snapshot == null || (snapshot.yk_1.n() && snapshot.cl_1.n())) {
-      this$0.u2e('\u0412 \u0431\u0443\u0444\u0435\u0440\u0435 \u043D\u0435\u0442 \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 \u0447\u0435\u0440\u0442\u0435\u0436\u0430');
+      this$0.x2e('\u0412 \u0431\u0443\u0444\u0435\u0440\u0435 \u043D\u0435\u0442 \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 \u0447\u0435\u0440\u0442\u0435\u0436\u0430');
       return Unit_instance;
     }
-    this$0.j2b(CadTool_SELECT_getInstance());
-    this$0.t2e(emptySet());
+    this$0.m2b(CadTool_SELECT_getInstance());
+    this$0.w2e(emptySet());
     this$0.t27_1 = new Paste(snapshot, snapshot.el());
     // Inline function 'kotlin.js.asDynamic' call
     _get_svg__e6gxbh(this$0).focus();
@@ -11612,7 +11785,7 @@ function CadEditor$beginPaste$lambda(this$0, $request, $original) {
       placeClipboard(this$0, Companion_getInstance_0().rh_1, true);
       tmp_1 = Unit_instance;
     } else {
-      this$0.h2b(true);
+      this$0.k2b(true);
       tmp_1 = Unit_instance;
     }
     return Unit_instance;
@@ -11621,8 +11794,8 @@ function CadEditor$beginPaste$lambda(this$0, $request, $original) {
 function CadEditor$beginPaste$lambda_0(this$0, $request) {
   return function (it) {
     var tmp;
-    if (!this$0.j29_1 && $request === this$0.u27_1) {
-      this$0.u2e('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u0440\u043E\u0447\u0438\u0442\u0430\u0442\u044C \u0431\u0443\u0444\u0435\u0440: ' + it.message);
+    if (!this$0.m29_1 && $request === this$0.u27_1) {
+      this$0.x2e('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u0440\u043E\u0447\u0438\u0442\u0430\u0442\u044C \u0431\u0443\u0444\u0435\u0440: ' + it.message);
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -11630,17 +11803,17 @@ function CadEditor$beginPaste$lambda_0(this$0, $request) {
 }
 function CadEditor$scheduleSave$lambda(this$0) {
   return function () {
-    this$0.g29_1 = -1;
-    this$0.f2g();
+    this$0.j29_1 = -1;
+    this$0.j2g();
     return Unit_instance;
   };
 }
 function CadEditor$flush$lambda(this$0, $d) {
   return function (it) {
-    this$0.h29_1 = $d;
-    this$0.i29_1 = false;
+    this$0.k29_1 = $d;
+    this$0.l29_1 = false;
     var tmp;
-    if (!(this$0.x29() === this$0.h29_1)) {
+    if (!(this$0.a2a() === this$0.k29_1)) {
       scheduleSave(this$0);
       tmp = Unit_instance;
     }
@@ -11650,26 +11823,43 @@ function CadEditor$flush$lambda(this$0, $d) {
 }
 function CadEditor$flush$lambda_0(this$0) {
   return function (it) {
-    this$0.i29_1 = false;
+    this$0.l29_1 = false;
     toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u0447\u0435\u0440\u0442\u0451\u0436: ' + it.message);
     return Unit_instance;
   };
 }
-function CadEditor$renderRasters$lambda$lambda($r) {
-  return function (blob) {
-    var tmp;
-    if (blob == null) {
-      throw IllegalStateException_init_$Create$('\u041D\u0435\u0442 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u043F\u043E\u0434\u043B\u043E\u0436\u043A\u0438 \xAB' + $r.tt_1 + '\xBB');
-    }
-    return CadRasterStore_instance.n2g(blob);
+function CadEditor$renderRasters$lambda($image, this$0, $raster) {
+  return function (_unused_var__etf5q3) {
+    $image.setAttribute('data-raster-loaded', '1');
+    return this$0.b28_1.m3($raster.ut_1);
   };
 }
-function CadEditor$renderRasters$lambda$lambda_0(this$0, $r) {
-  return function (blob) {
+function CadEditor$renderRasters$lambda_0(this$0, $image, $raster, $url) {
+  return function (_unused_var__etf5q3) {
     var tmp;
-    if (!this$0.j29_1) {
+    if (!this$0.m29_1 && $image.isConnected && this$0.z27_1.i2($raster.ut_1) == $url) {
+      this$0.z27_1.t4($raster.ut_1);
+      // Inline function 'kotlin.js.asDynamic' call
+      window.URL.revokeObjectURL($url);
+      rasterLoadFailed(this$0, $raster, '\u0431\u0440\u0430\u0443\u0437\u0435\u0440 \u043D\u0435 \u0441\u043C\u043E\u0433 \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435');
+      renderRasters(this$0);
+      tmp = Unit_instance;
+    }
+    return Unit_instance;
+  };
+}
+function CadEditor$loadRaster$lambda(blob) {
+  if (blob == null)
+    throw IllegalStateException_init_$Create$('\u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 \u0432 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E\u043C \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0435');
+  return blob.type == 'image/png' ? blob : CadRasterStore_instance.q2g(blob);
+}
+function CadEditor$loadRaster$lambda_0(this$0, $file) {
+  return function (blob) {
+    this$0.a28_1.m3($file);
+    var tmp;
+    if (!this$0.m29_1) {
       var tmp0 = this$0.z27_1;
-      var tmp2 = $r.ut_1;
+      var tmp2 = $file;
       // Inline function 'kotlin.js.asDynamic' call
       var tmp_0 = window.URL.createObjectURL(blob);
       // Inline function 'kotlin.collections.set' call
@@ -11681,71 +11871,37 @@ function CadEditor$renderRasters$lambda$lambda_0(this$0, $r) {
     return Unit_instance;
   };
 }
-function CadEditor$renderRasters$lambda$lambda_1(this$0) {
+function CadEditor$loadRaster$lambda_1(this$0, $file, $raster) {
   return function (it) {
+    this$0.a28_1.m3($file);
     var tmp;
-    if (!this$0.j29_1) {
-      toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043F\u043E\u0434\u043B\u043E\u0436\u043A\u0443: ' + it.message);
+    if (!this$0.m29_1) {
+      var tmp0_elvis_lhs = it.message;
+      rasterLoadFailed(this$0, $raster, tmp0_elvis_lhs == null ? '\u043E\u0448\u0438\u0431\u043A\u0430 \u0447\u0442\u0435\u043D\u0438\u044F \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F' : tmp0_elvis_lhs);
       tmp = Unit_instance;
     }
     return Unit_instance;
   };
 }
-function CadEditor$renderRasters$lambda(this$0) {
-  return function (r) {
-    var url = this$0.z27_1.i2(r.ut_1);
+function CadEditor$rasterLoadFailed$lambda(this$0, $file) {
+  return function () {
+    this$0.a28_1.m3($file);
     var tmp;
-    if (url == null && this$0.a28_1.f(r.ut_1)) {
-      var tmp0 = CadRasterStore_instance.r9(r.ut_1);
-      // Inline function 'kotlin.js.then' call
-      var onFulfilled = CadEditor$renderRasters$lambda$lambda(r);
-      // Inline function 'kotlin.js.unsafeCast' call
-      // Inline function 'kotlin.js.asDynamic' call
-      // Inline function 'kotlin.js.unsafeCast' call
-      // Inline function 'kotlin.js.asDynamic' call
-      var tmp0_0 = tmp0.then(onFulfilled);
-      // Inline function 'kotlin.js.then' call
-      var onFulfilled_0 = CadEditor$renderRasters$lambda$lambda_0(this$0, r);
-      // Inline function 'kotlin.js.unsafeCast' call
-      // Inline function 'kotlin.js.asDynamic' call
-      var tmp_0 = tmp0_0.then(onFulfilled_0);
-      tmp_0.catch(CadEditor$renderRasters$lambda$lambda_1(this$0));
+    if (!this$0.m29_1) {
+      renderRasters(this$0);
       tmp = Unit_instance;
     }
-    var tmp_1;
-    if (url == null) {
-      tmp_1 = '';
-    } else {
-      var tmp0_safe_receiver = this$0.t29_1;
-      var tmp_2;
-      if (tmp0_safe_receiver == null) {
-        tmp_2 = null;
-      } else {
-        // Inline function 'kotlin.takeIf' call
-        var tmp_3;
-        if (tmp0_safe_receiver.st_1.equals(r.st_1)) {
-          tmp_3 = tmp0_safe_receiver;
-        } else {
-          tmp_3 = null;
-        }
-        tmp_2 = tmp_3;
-      }
-      var tmp1_elvis_lhs = tmp_2;
-      var placement = rasterPlacement(this$0, tmp1_elvis_lhs == null ? r : tmp1_elvis_lhs);
-      var size = 'width="' + r.vt_1 + '" height="' + r.wt_1 + '" transform="' + placement + '"';
-      tmp_1 = '<image data-raster="' + r.st_1.toString() + '" href="' + CadSceneSvg_instance.o2g(url) + '" ' + size + ' preserveAspectRatio="none" opacity="' + r.au_1 + '"/>' + (r.du_1 ? '<rect class="cad-raster-frame" data-raster-frame="' + r.st_1.toString() + '" ' + size + '/>' : '');
-    }
-    return tmp_1;
+    return Unit_instance;
   };
 }
 function CadEditor$renderSel$lambda$lambda(this$0) {
   return function (it) {
-    return '' + (it.pf_1 - this$0.c27_1.l2e_1) + ',' + (this$0.c27_1.m2e_1 - it.qf_1);
+    return '' + (it.pf_1 - this$0.c27_1.o2e_1) + ',' + (this$0.c27_1.p2e_1 - it.qf_1);
   };
 }
 function CadEditor$renderSel$lambda(this$0) {
   return function (selected) {
-    var tmp0_safe_receiver = this$0.t29_1;
+    var tmp0_safe_receiver = this$0.w29_1;
     var tmp;
     if (tmp0_safe_receiver == null) {
       tmp = null;
@@ -11768,7 +11924,7 @@ function CadEditor$renderSel$lambda(this$0) {
 }
 function CadEditor$renderOverlay$lambda($offset, this$0) {
   return function (it) {
-    return '' + (it.pf_1 + $offset.pf_1 - this$0.c27_1.l2e_1) + ',' + (this$0.c27_1.m2e_1 - it.qf_1 - $offset.qf_1);
+    return '' + (it.pf_1 + $offset.pf_1 - this$0.c27_1.o2e_1) + ',' + (this$0.c27_1.p2e_1 - it.qf_1 - $offset.qf_1);
   };
 }
 function CadEditor$renderOverlay$lambda_0(this$0) {
@@ -12059,7 +12215,7 @@ function CadEditor$renderSelBar$lambda($raster, $rasters, $ents, $d) {
       if (!$rasters.n()) {
         tmp = '\u0412\u044B\u0431\u0440\u0430\u043D\u043E: ' + ($ents.o() + $rasters.o() | 0) + ' \xB7 \u043F\u043E\u0434\u043B\u043E\u0436\u0435\u043A: ' + $rasters.o();
       } else {
-        tmp = Companion_instance_5.w2f($ents, $d);
+        tmp = Companion_instance_5.a2g($ents, $d);
       }
     }
     text($this$div, tmp);
@@ -12068,19 +12224,19 @@ function CadEditor$renderSelBar$lambda($raster, $rasters, $ents, $d) {
 }
 function CadEditor$renderSelBar$lambda_0(this$0, $raster) {
   return function (it) {
-    this$0.p2g($raster);
+    this$0.r2g($raster);
     return Unit_instance;
   };
 }
 function CadEditor$renderSelBar$lambda_1(this$0, $similar) {
   return function () {
-    this$0.t2e($similar);
+    this$0.w2e($similar);
     return Unit_instance;
   };
 }
 function CadEditor$renderSelBar$lambda_2(this$0, $explodable) {
   return function () {
-    var tmp = this$0.x29();
+    var tmp = this$0.a2a();
     // Inline function 'kotlin.collections.map' call
     var this_0 = $explodable;
     // Inline function 'kotlin.collections.mapTo' call
@@ -12099,24 +12255,24 @@ function CadEditor$renderSelBar$lambda_2(this$0, $explodable) {
     var _iterator__ex2g4s_0 = tmp0.j();
     while (_iterator__ex2g4s_0.k()) {
       var element = _iterator__ex2g4s_0.l();
-      var list = CadOps_instance.ry(element, this$0.x29().al_1);
+      var list = CadOps_instance.ry(element, this$0.a2a().al_1);
       addAll(destination_0, list);
     }
-    this$0.z29(tmp_0.sv(destination_0));
+    this$0.c2a(tmp_0.sv(destination_0));
     this$0.b27_1 = emptySet();
-    this$0.y29();
+    this$0.b2a();
     return Unit_instance;
   };
 }
 function CadEditor$renderSelBar$lambda_3(this$0) {
   return function () {
-    this$0.v2b();
+    this$0.y2b();
     return Unit_instance;
   };
 }
 function CadEditor$renderSelBar$lambda_4(this$0) {
   return function () {
-    this$0.s2b();
+    this$0.v2b();
     return Unit_instance;
   };
 }
@@ -12214,7 +12370,7 @@ function CadEditor$updateStatus$lambda_3($d) {
 }
 function CadEditor$updateStatus$lambda_4(this$0, $d) {
   return function ($this$span) {
-    text($this$span, this$0.i29_1 ? '\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u0435\u2026' : $d === this$0.h29_1 ? '\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043E' : '\u041D\u0435 \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043E');
+    text($this$span, this$0.l29_1 ? '\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u0435\u2026' : $d === this$0.k29_1 ? '\u0421\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043E' : '\u041D\u0435 \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u043E');
     return Unit_instance;
   };
 }
@@ -12275,7 +12431,7 @@ function CadEditor$buildRibbon$group$lambda$lambda$lambda_0(this$0) {
   return function (it) {
     var tmp;
     if (this$0.p27_1) {
-      this$0.j2b(CadTool_SELECT_getInstance());
+      this$0.m2b(CadTool_SELECT_getInstance());
       tmp = Unit_instance;
     } else {
       showCadHatch(this$0);
@@ -12308,11 +12464,11 @@ function CadEditor$buildRibbon$group$lambda$lambda($tools, this$0, $btns, $inclu
         buildDimensionsMenu(this$0, $this$div);
       } else {
         var tmp0 = $btns;
-        var tmp = CadIcons_getInstance().h2e(element);
+        var tmp = CadIcons_getInstance().k2e(element);
         // Inline function 'kotlin.apply' call
         var this_0 = ribbonButton(this$0, $this$div, element.n14_1, tmp, CadEditor$buildRibbon$group$lambda$lambda$lambda(this$0, element));
         attr(this_0, 'data-tool', element.l2_1);
-        var tmp0_safe_receiver = CadIcons_getInstance().q2g(element);
+        var tmp0_safe_receiver = CadIcons_getInstance().s2g(element);
         var tmp_0;
         if (tmp0_safe_receiver == null) {
           tmp_0 = null;
@@ -12392,14 +12548,14 @@ function CadEditor$renderSelBar$act$lambda($title, $iconName, $onClick) {
     attr($this$add, 'title', $title);
     attr($this$add, 'aria-label', $title);
     attr($this$add, 'data-act', $title);
-    $this$add.appendChild(CadIcons_getInstance().g2e($iconName));
+    $this$add.appendChild(CadIcons_getInstance().j2e($iconName));
     on($this$add, 'click', CadEditor$renderSelBar$act$lambda$lambda($onClick));
     return Unit_instance;
   };
 }
 function CadEditor$renderSelBar$toolAct$lambda(this$0, $t) {
   return function () {
-    this$0.j2b($t);
+    this$0.m2b($t);
     return Unit_instance;
   };
 }
@@ -12502,65 +12658,74 @@ function CadEditor(rec, initial, main) {
   // Inline function 'kotlin.collections.mutableSetOf' call
   tmp_3.a28_1 = LinkedHashSet_init_$Create$();
   var tmp_4 = this;
-  var tmp_5;
-  try {
-    tmp_5 = !(window.localStorage.getItem('nivel.cad.dyn') === '0');
-  } catch ($p) {
-    var tmp_6;
-    if ($p instanceof Error) {
-      var e = $p;
-      tmp_6 = true;
-    } else {
-      throw $p;
-    }
-    tmp_5 = tmp_6;
-  }
-  tmp_4.e28_1 = tmp_5;
+  // Inline function 'kotlin.collections.mutableSetOf' call
+  tmp_4.b28_1 = LinkedHashSet_init_$Create$();
+  var tmp_5 = this;
+  // Inline function 'kotlin.collections.mutableSetOf' call
+  tmp_5.c28_1 = LinkedHashSet_init_$Create$();
+  var tmp_6 = this;
+  // Inline function 'kotlin.collections.mutableMapOf' call
+  tmp_6.d28_1 = LinkedHashMap_init_$Create$();
   var tmp_7 = this;
   var tmp_8;
   try {
-    tmp_8 = !(window.localStorage.getItem('nivel.cad.axes') === '0');
+    tmp_8 = !(window.localStorage.getItem('nivel.cad.dyn') === '0');
   } catch ($p) {
     var tmp_9;
     if ($p instanceof Error) {
-      var e_0 = $p;
+      var e = $p;
       tmp_9 = true;
     } else {
       throw $p;
     }
     tmp_8 = tmp_9;
   }
-  tmp_7.f28_1 = tmp_8;
-  this.i28_1 = emptyList();
+  tmp_7.h28_1 = tmp_8;
   var tmp_10 = this;
+  var tmp_11;
+  try {
+    tmp_11 = !(window.localStorage.getItem('nivel.cad.axes') === '0');
+  } catch ($p) {
+    var tmp_12;
+    if ($p instanceof Error) {
+      var e_0 = $p;
+      tmp_12 = true;
+    } else {
+      throw $p;
+    }
+    tmp_11 = tmp_12;
+  }
+  tmp_10.i28_1 = tmp_11;
+  this.l28_1 = emptyList();
+  var tmp_13 = this;
   // Inline function 'kotlin.collections.mapOf' call
-  tmp_10.w28_1 = emptyMap();
-  this.e29_1 = null;
-  this.f29_1 = null;
-  this.g29_1 = -1;
-  this.h29_1 = initial;
-  this.i29_1 = false;
-  this.j29_1 = false;
-  var tmp_11 = this;
+  tmp_13.z28_1 = emptyMap();
+  this.h29_1 = null;
+  this.i29_1 = null;
+  this.j29_1 = -1;
+  this.k29_1 = initial;
+  this.l29_1 = false;
+  this.m29_1 = false;
+  var tmp_14 = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp_11.k29_1 = ArrayList_init_$Create$();
-  this.l29_1 = Drag_NONE_getInstance();
-  this.m29_1 = new Pair(0.0, 0.0);
-  this.n29_1 = new Pair(0.0, 0.0);
-  this.o29_1 = false;
-  this.p29_1 = 0;
-  this.q29_1 = null;
-  this.r29_1 = null;
-  this.s29_1 = null;
+  tmp_14.n29_1 = ArrayList_init_$Create$();
+  this.o29_1 = Drag_NONE_getInstance();
+  this.p29_1 = new Pair(0.0, 0.0);
+  this.q29_1 = new Pair(0.0, 0.0);
+  this.r29_1 = false;
+  this.s29_1 = 0;
   this.t29_1 = null;
   this.u29_1 = null;
-  this.v29_1 = HashMap_init_$Create$();
-  this.w29_1 = 0.0;
+  this.v29_1 = null;
+  this.w29_1 = null;
+  this.x29_1 = null;
+  this.y29_1 = HashMap_init_$Create$();
+  this.z29_1 = 0.0;
 }
-protoOf(CadEditor).x29 = function () {
+protoOf(CadEditor).a2a = function () {
   return this.y26_1.jn_1;
 };
-protoOf(CadEditor).e2b = function () {
+protoOf(CadEditor).h2b = function () {
   var tmp0 = this.b27_1;
   var tmp$ret$0;
   $l$block_0: {
@@ -12578,7 +12743,7 @@ protoOf(CadEditor).e2b = function () {
     var _iterator__ex2g4s = tmp0.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      if (!(this.x29().qv(element) == null)) {
+      if (!(this.a2a().qv(element) == null)) {
         tmp$ret$0 = true;
         break $l$block_0;
       }
@@ -12587,62 +12752,62 @@ protoOf(CadEditor).e2b = function () {
   }
   return tmp$ret$0;
 };
-protoOf(CadEditor).l2b = function () {
+protoOf(CadEditor).o2b = function () {
   return this.m27_1;
 };
-protoOf(CadEditor).i2c = function () {
+protoOf(CadEditor).l2c = function () {
   return !(this.t27_1 == null);
 };
-protoOf(CadEditor).w2d = function () {
-  var tmp = this.q28_1;
+protoOf(CadEditor).z2d = function () {
+  var tmp = this.t28_1;
   if (!(tmp == null))
     return tmp;
   else {
     throwUninitializedPropertyAccessException('cmd');
   }
 };
-protoOf(CadEditor).o2b = function () {
-  var tmp0_safe_receiver = this.f29_1;
+protoOf(CadEditor).r2b = function () {
+  var tmp0_safe_receiver = this.i29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.r2g();
+    tmp0_safe_receiver.t2g();
   }
 };
-protoOf(CadEditor).s2g = function () {
-  return !this.j29_1;
+protoOf(CadEditor).u2g = function () {
+  return !this.m29_1;
 };
 protoOf(CadEditor).v7 = function () {
   expose(this);
   buildRibbon(this);
   this.v27_1 = div(this.x26_1, 'cad-ed');
   this.w27_1 = div(_get_wrap__dg0w8x(this), 'cad-canvas');
-  this.t28_1 = div(_get_wrap__dg0w8x(this), 'cad-side');
+  this.w28_1 = div(_get_wrap__dg0w8x(this), 'cad-side');
   buildCanvas(this);
   var tmp = this;
   // Inline function 'kotlin.also' call
   var this_0 = new CadPanel(this, _get_sideBox__wadsgz(this));
   this_0.i22();
-  tmp.e29_1 = this_0;
-  this.q28_1 = new CadCommandLine(this, _get_wrap__dg0w8x(this));
-  this.p28_1 = div(_get_wrap__dg0w8x(this), 'cad-status');
+  tmp.h29_1 = this_0;
+  this.t28_1 = new CadCommandLine(this, _get_wrap__dg0w8x(this));
+  this.s28_1 = div(_get_wrap__dg0w8x(this), 'cad-status');
   var tmp_0 = _get_wrap__dg0w8x(this);
   var layout = new CadLayout(tmp_0, CadEditor$build$lambda(this));
-  this.f29_1 = layout;
-  var tmp0 = this.k29_1;
+  this.i29_1 = layout;
+  var tmp0 = this.n29_1;
   // Inline function 'kotlin.collections.plusAssign' call
   var element = CadEditor$build$lambda_0(layout);
   tmp0.f(element);
   var onCanvasResize = CadEditor$build$lambda_1(this);
   var canvasObserver = new ResizeObserver(onCanvasResize);
   canvasObserver.observe(_get_canvasBox__2k9kda(this));
-  var tmp0_0 = this.k29_1;
+  var tmp0_0 = this.n29_1;
   // Inline function 'kotlin.collections.plusAssign' call
   var element_0 = CadEditor$build$lambda_2(canvasObserver);
   tmp0_0.f(element_0);
   var onResize = CadEditor$build$lambda_3(this, layout);
   window.addEventListener('resize', onResize);
-  var tmp0_1 = this.k29_1;
+  var tmp0_1 = this.n29_1;
   // Inline function 'kotlin.collections.plusAssign' call
   var element_1 = CadEditor$build$lambda_4(onResize);
   tmp0_1.f(element_1);
@@ -12654,25 +12819,25 @@ protoOf(CadEditor).v7 = function () {
   var ku = CadEditor$build$lambda_8(this);
   document.addEventListener('keydown', kd);
   document.addEventListener('keyup', ku);
-  var tmp0_2 = this.k29_1;
+  var tmp0_2 = this.n29_1;
   // Inline function 'kotlin.collections.plusAssign' call
   var element_2 = CadEditor$build$lambda_9(kd, ku);
   tmp0_2.f(element_2);
   var bu = CadEditor$build$lambda_10(this);
   window.addEventListener('beforeunload', bu);
   window.addEventListener('pagehide', bu);
-  var tmp0_3 = this.k29_1;
+  var tmp0_3 = this.n29_1;
   // Inline function 'kotlin.collections.plusAssign' call
   var element_3 = CadEditor$build$lambda_11(bu);
   tmp0_3.f(element_3);
   var tmp_3 = App_getInstance();
   tmp_3.k22(CadEditor$build$lambda_12(this));
-  this.y29();
+  this.b2a();
 };
-protoOf(CadEditor).j2c = function () {
+protoOf(CadEditor).m2c = function () {
   return this.z26_1.equals(CadTool_DIMENSION_getInstance()) && this.a27_1.dv_1.equals(DimMode_ANGULAR_getInstance()) ? '\u0423\u0433\u043B\u043E\u0432\u043E\u0439 \u0440\u0430\u0437\u043C\u0435\u0440' : this.z26_1.n14_1;
 };
-protoOf(CadEditor).n2b = function (t, dimMode) {
+protoOf(CadEditor).q2b = function (t, dimMode) {
   var rasters = _get_editableRasters__526zwh(this);
   var tmp;
   var tmp_0;
@@ -12684,7 +12849,7 @@ protoOf(CadEditor).n2b = function (t, dimMode) {
     tmp_1 = false;
   }
   if (tmp_1) {
-    tmp_0 = !this.e2b();
+    tmp_0 = !this.h2b();
   } else {
     tmp_0 = false;
   }
@@ -12694,7 +12859,7 @@ protoOf(CadEditor).n2b = function (t, dimMode) {
     tmp = false;
   }
   if (tmp) {
-    this.u2e('\u0414\u043B\u044F \u043F\u0440\u0430\u0432\u043A\u0438 \u043F\u043E\u043A\u0430\u0436\u0438\u0442\u0435 \u0438 \u0440\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u0443\u0439\u0442\u0435 \u0440\u0430\u0441\u0442\u0440 \u0432 \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430\u0445');
+    this.x2e('\u0414\u043B\u044F \u043F\u0440\u0430\u0432\u043A\u0438 \u043F\u043E\u043A\u0430\u0436\u0438\u0442\u0435 \u0438 \u0440\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u0443\u0439\u0442\u0435 \u0440\u0430\u0441\u0442\u0440 \u0432 \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430\u0445');
     return Unit_instance;
   }
   var tmp_2;
@@ -12706,25 +12871,25 @@ protoOf(CadEditor).n2b = function (t, dimMode) {
     tmp_3 = false;
   }
   if (tmp_3) {
-    tmp_2 = !this.e2b();
+    tmp_2 = !this.h2b();
   } else {
     tmp_2 = false;
   }
   if (tmp_2) {
-    this.u2e('\u041F\u043E\u0434\u043B\u043E\u0436\u043A\u0438 \u043C\u043E\u0436\u043D\u043E \u043F\u0435\u0440\u0435\u043C\u0435\u0449\u0430\u0442\u044C, \u043F\u043E\u0432\u043E\u0440\u0430\u0447\u0438\u0432\u0430\u0442\u044C, \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0438 \u043E\u0442\u0440\u0430\u0436\u0430\u0442\u044C');
+    this.x2e('\u041F\u043E\u0434\u043B\u043E\u0436\u043A\u0438 \u043C\u043E\u0436\u043D\u043E \u043F\u0435\u0440\u0435\u043C\u0435\u0449\u0430\u0442\u044C, \u043F\u043E\u0432\u043E\u0440\u0430\u0447\u0438\u0432\u0430\u0442\u044C, \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u0438 \u043E\u0442\u0440\u0430\u0436\u0430\u0442\u044C');
     return Unit_instance;
   }
   this.u27_1 = this.u27_1 + 1 | 0;
   this.t27_1 = null;
   var keep = this.a27_1;
-  if (this.l29_1.equals(Drag_RASTER_GRIP_getInstance())) {
-    this.l29_1 = Drag_NONE_getInstance();
+  if (this.o29_1.equals(Drag_RASTER_GRIP_getInstance())) {
+    this.o29_1 = Drag_NONE_getInstance();
     clearRasterGrip(this);
   }
   if (keep.uu_1.equals(CadTool_POLYLINE_getInstance()) && keep.xu_1.o() >= 2) {
-    var out = keep.a16(this.x29().zk_1);
+    var out = keep.a16(this.a2a().zk_1);
     if (out instanceof Add) {
-      this.z29(this.x29().sv(out.p16_1));
+      this.c2a(this.a2a().sv(out.p16_1));
     }
   }
   this.p27_1 = false;
@@ -12748,7 +12913,7 @@ protoOf(CadEditor).n2b = function (t, dimMode) {
   var _iterator__ex2g4s = tmp0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var tmp0_safe_receiver = this.x29().qv(element);
+    var tmp0_safe_receiver = this.a2a().qv(element);
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -12789,50 +12954,50 @@ protoOf(CadEditor).n2b = function (t, dimMode) {
   tmp_4.a27_1 = this_0;
   if (!t.equals(CadTool_SELECT_getInstance()) && !t.o14_1)
     this.b27_1 = emptySet();
-  var tmp_9 = this.w2d();
+  var tmp_9 = this.z2d();
   // Inline function 'kotlin.text.uppercase' call
   // Inline function 'kotlin.js.asDynamic' call
-  var tmp$ret$13 = this.j2c().toUpperCase();
-  tmp_9.c2b('\u041A\u043E\u043C\u0430\u043D\u0434\u0430: ' + tmp$ret$13);
-  this.h2b(true);
+  var tmp$ret$13 = this.m2c().toUpperCase();
+  tmp_9.f2b('\u041A\u043E\u043C\u0430\u043D\u0434\u0430: ' + tmp$ret$13);
+  this.k2b(true);
 };
-protoOf(CadEditor).j2b = function (t, dimMode, $super) {
+protoOf(CadEditor).m2b = function (t, dimMode, $super) {
   dimMode = dimMode === VOID ? null : dimMode;
   var tmp;
   if ($super === VOID) {
-    this.n2b(t, dimMode);
+    this.q2b(t, dimMode);
     tmp = Unit_instance;
   } else {
-    tmp = $super.n2b.call(this, t, dimMode);
+    tmp = $super.q2b.call(this, t, dimMode);
   }
   return tmp;
 };
-protoOf(CadEditor).t2g = function () {
-  var layer = this.x29().ul(this.x29().zk_1);
+protoOf(CadEditor).v2g = function () {
+  var layer = this.a2a().ul(this.a2a().zk_1);
   if (!layer.sl_1 || layer.tl_1) {
-    this.u2e('\u0414\u043B\u044F \u0448\u0442\u0440\u0438\u0445\u043E\u0432\u043A\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0438\u0434\u0438\u043C\u044B\u0439 \u043D\u0435\u0437\u0430\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0441\u043B\u043E\u0439');
+    this.x2e('\u0414\u043B\u044F \u0448\u0442\u0440\u0438\u0445\u043E\u0432\u043A\u0438 \u0432\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0438\u0434\u0438\u043C\u044B\u0439 \u043D\u0435\u0437\u0430\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0441\u043B\u043E\u0439');
     return Unit_instance;
   }
-  this.j2b(CadTool_SELECT_getInstance());
-  this.t2e(emptySet());
+  this.m2b(CadTool_SELECT_getInstance());
+  this.w2e(emptySet());
   this.p27_1 = true;
   // Inline function 'kotlin.js.asDynamic' call
   _get_svg__e6gxbh(this).focus();
-  this.h2b(true);
+  this.k2b(true);
 };
-protoOf(CadEditor).i2b = function (p) {
+protoOf(CadEditor).l2b = function (p) {
   this.i27_1.q3();
   this.j27_1 = null;
-  var _destruct__k2r9zo = CadInput_instance.su(p, this.x29().al_1.rf_1);
+  var _destruct__k2r9zo = CadInput_instance.su(p, this.a2a().al_1.rf_1);
   var a = _destruct__k2r9zo.xb();
   var b = _destruct__k2r9zo.yb();
-  this.w2d().c2b('\u0422\u043E\u0447\u043A\u0430: ' + fmt(a, this.x29().al_1.tf_1) + ', ' + fmt(b, this.x29().al_1.tf_1));
-  this.m2b(this.a27_1.t15(p, this.x29().zk_1));
+  this.z2d().f2b('\u0422\u043E\u0447\u043A\u0430: ' + fmt(a, this.a2a().al_1.tf_1) + ', ' + fmt(b, this.a2a().al_1.tf_1));
+  this.p2b(this.a27_1.t15(p, this.a2a().zk_1));
 };
-protoOf(CadEditor).m2b = function (out) {
+protoOf(CadEditor).p2b = function (out) {
   if (!equals(out, None_getInstance())) {
     if (out instanceof Add) {
-      var tmp = this.w2d();
+      var tmp = this.z2d();
       // Inline function 'kotlin.collections.groupBy' call
       var tmp0 = out.p16_1;
       // Inline function 'kotlin.collections.groupByTo' call
@@ -12855,8 +13020,8 @@ protoOf(CadEditor).m2b = function (out) {
         list.f(element);
       }
       var tmp_1 = destination.x();
-      tmp.c2b('\u0421\u043E\u0437\u0434\u0430\u043D\u043E: ' + joinToString(tmp_1, ', ', VOID, VOID, VOID, VOID, CadEditor$apply$lambda));
-      this.z29(this.x29().sv(out.p16_1));
+      tmp.f2b('\u0421\u043E\u0437\u0434\u0430\u043D\u043E: ' + joinToString(tmp_1, ', ', VOID, VOID, VOID, VOID, CadEditor$apply$lambda));
+      this.c2a(this.a2a().sv(out.p16_1));
       if (this.z26_1.equals(CadTool_MIRROR_getInstance())) {
         finishSelectionTool(this);
       }
@@ -12870,7 +13035,7 @@ protoOf(CadEditor).m2b = function (out) {
         var _iterator__ex2g4s_0 = tmp0_0.j();
         while (_iterator__ex2g4s_0.k()) {
           var element_0 = _iterator__ex2g4s_0.l();
-          var tmp0_safe_receiver = this.x29().ew(element_0.st_1);
+          var tmp0_safe_receiver = this.a2a().ew(element_0.st_1);
           var tmp_2;
           if (tmp0_safe_receiver == null) {
             tmp_2 = null;
@@ -12894,7 +13059,7 @@ protoOf(CadEditor).m2b = function (out) {
           }
         }
         var rasters = destination_0;
-        var tmp_4 = this.w2d();
+        var tmp_4 = this.z2d();
         var tmp_5 = '\u0418\u0437\u043C\u0435\u043D\u0435\u043D\u043E \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432: ' + ((out.q16_1.o() + out.s16_1.o() | 0) + rasters.o() | 0);
         var tmp_6;
         // Inline function 'kotlin.collections.isNotEmpty' call
@@ -12903,19 +13068,19 @@ protoOf(CadEditor).m2b = function (out) {
         } else {
           tmp_6 = '';
         }
-        tmp_4.c2b(tmp_5 + tmp_6);
-        var d = this.x29().vv(out.q16_1).gw(rasters).wv(out.r16_1);
+        tmp_4.f2b(tmp_5 + tmp_6);
+        var d = this.a2a().vv(out.q16_1).gw(rasters).wv(out.r16_1);
         // Inline function 'kotlin.collections.isNotEmpty' call
         if (!out.s16_1.n())
           d = d.sv(out.s16_1);
-        this.z29(d);
+        this.c2a(d);
         if (this.z26_1.o14_1) {
           finishSelectionTool(this);
         }
       } else {
         if (out instanceof Message) {
           this.o27_1 = out.u16_1;
-          this.w2d().c2b(out.u16_1);
+          this.z2d().f2b(out.u16_1);
         } else {
           if (out instanceof RequestText) {
             askText(this, out.v16_1, out.w16_1);
@@ -12926,13 +13091,13 @@ protoOf(CadEditor).m2b = function (out) {
       }
     }
   }
-  this.h2b(true);
+  this.k2b(true);
 };
-protoOf(CadEditor).k2b = function (close) {
-  var out = this.a27_1.z15(this.x29().zk_1, close);
-  this.m2b(out);
+protoOf(CadEditor).n2b = function (close) {
+  var out = this.a27_1.z15(this.a2a().zk_1, close);
+  this.p2b(out);
 };
-protoOf(CadEditor).t2e = function (ids) {
+protoOf(CadEditor).w2e = function (ids) {
   this.b27_1 = ids;
   var tmp1_safe_receiver = singleOrNull_0(ids);
   var tmp;
@@ -12940,17 +13105,17 @@ protoOf(CadEditor).t2e = function (ids) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = this.x29().ew(tmp1_safe_receiver);
+    tmp = this.a2a().ew(tmp1_safe_receiver);
   }
   if (!(tmp == null)) {
-    var tmp0_safe_receiver = this.e29_1;
+    var tmp0_safe_receiver = this.h29_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
-      tmp0_safe_receiver.u2g('object');
+      tmp0_safe_receiver.w2g('object');
     }
   } else {
-    var tmp2_safe_receiver = this.e29_1;
+    var tmp2_safe_receiver = this.h29_1;
     if (tmp2_safe_receiver == null)
       null;
     else {
@@ -12964,15 +13129,15 @@ protoOf(CadEditor).t2e = function (ids) {
   updateUndo(this);
   renderToolState(this);
 };
-protoOf(CadEditor).z29 = function (d) {
-  var rastersChanged = !equals(d.cl_1, this.x29().cl_1);
+protoOf(CadEditor).c2a = function (d) {
+  var rastersChanged = !equals(d.cl_1, this.a2a().cl_1);
   this.y26_1 = this.y26_1.on(d);
   retainSelection(this);
   scheduleSave(this);
   renderWorld(this);
   renderSel(this);
   renderSelBar(this);
-  var tmp0_safe_receiver = this.e29_1;
+  var tmp0_safe_receiver = this.h29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -12984,21 +13149,21 @@ protoOf(CadEditor).z29 = function (d) {
     renderToolState(this);
   }
 };
-protoOf(CadEditor).v2g = function (d) {
+protoOf(CadEditor).x2g = function (d) {
   this.y26_1 = this.y26_1.rn(d);
   scheduleSave(this);
   renderWorld(this);
   renderSel(this);
-  var tmp0_safe_receiver = this.e29_1;
+  var tmp0_safe_receiver = this.h29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     tmp0_safe_receiver.i22();
   }
 };
-protoOf(CadEditor).p2b = function () {
+protoOf(CadEditor).s2b = function () {
   if (this.a27_1.b16()) {
-    this.h2b(true);
+    this.k2b(true);
     return Unit_instance;
   }
   if (!this.y26_1.mn())
@@ -13007,30 +13172,30 @@ protoOf(CadEditor).p2b = function () {
   retainSelection(this);
   scheduleSave(this);
   restartSession(this);
-  this.y29();
-  var tmp0_safe_receiver = this.e29_1;
+  this.b2a();
+  var tmp0_safe_receiver = this.h29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     tmp0_safe_receiver.i22();
   }
 };
-protoOf(CadEditor).t2b = function () {
+protoOf(CadEditor).w2b = function () {
   if (!this.y26_1.nn())
     return Unit_instance;
   this.y26_1 = this.y26_1.qn();
   retainSelection(this);
   scheduleSave(this);
   restartSession(this);
-  this.y29();
-  var tmp0_safe_receiver = this.e29_1;
+  this.b2a();
+  var tmp0_safe_receiver = this.h29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     tmp0_safe_receiver.i22();
   }
 };
-protoOf(CadEditor).s2b = function () {
+protoOf(CadEditor).v2b = function () {
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = this.b27_1;
   // Inline function 'kotlin.collections.filterTo' call
@@ -13038,7 +13203,7 @@ protoOf(CadEditor).s2b = function () {
   var _iterator__ex2g4s = tmp0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    if (!(this.x29().qv(element) == null)) {
+    if (!(this.a2a().qv(element) == null)) {
       destination.f(element);
     }
   }
@@ -13056,44 +13221,44 @@ protoOf(CadEditor).s2b = function () {
   var ids = plus_2(tmp, destination_0);
   if (ids.n())
     return Unit_instance;
-  this.z29(this.x29().wv(ids));
-  this.y29();
+  this.c2a(this.a2a().wv(ids));
+  this.b2a();
 };
-protoOf(CadEditor).u2e = function (msg) {
+protoOf(CadEditor).x2e = function (msg) {
   toast(msg);
 };
-protoOf(CadEditor).w2g = function () {
-  var tmp0_safe_receiver = this.e29_1;
+protoOf(CadEditor).y2g = function () {
+  var tmp0_safe_receiver = this.h29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.u2g('settings');
+    tmp0_safe_receiver.w2g('settings');
   }
 };
-protoOf(CadEditor).f2g = function () {
-  if (this.g29_1 >= 0) {
-    window.clearTimeout(this.g29_1);
-    this.g29_1 = -1;
+protoOf(CadEditor).j2g = function () {
+  if (this.j29_1 >= 0) {
+    window.clearTimeout(this.j29_1);
+    this.j29_1 = -1;
   }
-  var d = this.x29();
-  if (d === this.h29_1 || this.i29_1) {
-    if (this.i29_1 && !(d === this.h29_1)) {
+  var d = this.a2a();
+  if (d === this.k29_1 || this.l29_1) {
+    if (this.l29_1 && !(d === this.k29_1)) {
       scheduleSave(this);
     }
     return Unit_instance;
   }
-  this.i29_1 = true;
-  var tmp = CadStore_instance.x2g(this.w26_1, d);
+  this.l29_1 = true;
+  var tmp = CadStore_instance.z2g(this.w26_1, d);
   var tmp_0 = tmp.then(CadEditor$flush$lambda(this, d));
   tmp_0.catch(CadEditor$flush$lambda_0(this));
 };
-protoOf(CadEditor).d2g = function () {
-  if (this.j29_1)
+protoOf(CadEditor).h2g = function () {
+  if (this.m29_1)
     return Unit_instance;
-  this.j29_1 = true;
-  this.f2g();
+  this.m29_1 = true;
+  this.j2g();
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = this.k29_1.j();
+  var _iterator__ex2g4s = this.n29_1.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     // Inline function 'kotlin.runCatching' call
@@ -13114,7 +13279,7 @@ protoOf(CadEditor).d2g = function () {
       tmp = tmp_0;
     }
   }
-  this.k29_1.q3();
+  this.n29_1.q3();
   // Inline function 'kotlin.collections.forEach' call
   var _iterator__ex2g4s_0 = this.z27_1.k2().j();
   while (_iterator__ex2g4s_0.k()) {
@@ -13130,56 +13295,59 @@ protoOf(CadEditor).d2g = function () {
     window.nivelCad = null;
   }
 };
-protoOf(CadEditor).u2b = function (render) {
-  var tmp0_elvis_lhs = CadOps_instance.gl(this.x29().el(), 20.0);
+protoOf(CadEditor).x2b = function (render) {
+  var tmp0_elvis_lhs = CadOps_instance.gl(this.a2a().el(), 20.0);
   var ext = tmp0_elvis_lhs == null ? new Box(-50.0, -50.0, 50.0, 50.0) : tmp0_elvis_lhs;
   fitView(this, ext);
 };
-protoOf(CadEditor).y2g = function (render, $super) {
+protoOf(CadEditor).a2h = function (render, $super) {
   render = render === VOID ? true : render;
   var tmp;
   if ($super === VOID) {
-    this.u2b(render);
+    this.x2b(render);
     tmp = Unit_instance;
   } else {
-    tmp = $super.u2b.call(this, render);
+    tmp = $super.x2b.call(this, render);
   }
   return tmp;
 };
-protoOf(CadEditor).z2g = function (raster) {
+protoOf(CadEditor).b2h = function (raster) {
   if (!raster.bu_1)
     return Unit_instance;
-  fitView(this, raster.bw());
-  this.a2h(raster);
-};
-protoOf(CadEditor).a2h = function (raster) {
-  if (!this.z26_1.equals(CadTool_SELECT_getInstance()) || this.p27_1) {
-    this.j2b(CadTool_SELECT_getInstance());
+  if (this.c28_1.m3(raster.ut_1)) {
+    this.b28_1.m3(raster.ut_1);
   }
-  this.t2e(setOf(raster.st_1));
+  fitView(this, raster.bw());
+  this.c2h(raster);
 };
-protoOf(CadEditor).p2g = function (raster) {
-  this.a2h(raster);
+protoOf(CadEditor).c2h = function (raster) {
+  if (!this.z26_1.equals(CadTool_SELECT_getInstance()) || this.p27_1) {
+    this.m2b(CadTool_SELECT_getInstance());
+  }
+  this.w2e(setOf(raster.st_1));
+};
+protoOf(CadEditor).r2g = function (raster) {
+  this.c2h(raster);
   _get_wrap__dg0w8x(this).classList.add('side-open');
 };
-protoOf(CadEditor).q2b = function () {
+protoOf(CadEditor).t2b = function () {
   this.a27_1.iv_1 = !this.a27_1.iv_1;
-  this.h2b(true);
+  this.k2b(true);
 };
-protoOf(CadEditor).g2b = function () {
-  if (!this.e28_1 || this.z26_1.equals(CadTool_SELECT_getInstance()) || this.a27_1.k15())
+protoOf(CadEditor).j2b = function () {
+  if (!this.h28_1 || this.z26_1.equals(CadTool_SELECT_getInstance()) || this.a27_1.k15())
     return false;
-  if (!_get_dyn__e67ewo(this).x2d()) {
+  if (!_get_dyn__e67ewo(this).a2e()) {
     if (this.m27_1 == null)
-      this.m27_1 = this.c27_1.s2e(this.c27_1.q2e_1 / 2, this.c27_1.r2e_1 / 2);
+      this.m27_1 = this.c27_1.v2e(this.c27_1.t2e_1 / 2, this.c27_1.u2e_1 / 2);
     renderOverlay(this);
   }
-  return _get_dyn__e67ewo(this).a2e();
+  return _get_dyn__e67ewo(this).d2e();
 };
-protoOf(CadEditor).z2b = function () {
-  this.e28_1 = !this.e28_1;
+protoOf(CadEditor).c2c = function () {
+  this.h28_1 = !this.h28_1;
   try {
-    window.localStorage.setItem('nivel.cad.dyn', this.e28_1 ? '1' : '0');
+    window.localStorage.setItem('nivel.cad.dyn', this.h28_1 ? '1' : '0');
   } catch ($p) {
     if ($p instanceof Error) {
       var e = $p;
@@ -13190,13 +13358,13 @@ protoOf(CadEditor).z2b = function () {
   renderOverlay(this);
   renderToolState(this);
 };
-protoOf(CadEditor).v2d = function () {
+protoOf(CadEditor).y2d = function () {
   return renderOverlay(this);
 };
-protoOf(CadEditor).y2b = function () {
-  this.f28_1 = !this.f28_1;
+protoOf(CadEditor).b2c = function () {
+  this.i28_1 = !this.i28_1;
   try {
-    window.localStorage.setItem('nivel.cad.axes', this.f28_1 ? '1' : '0');
+    window.localStorage.setItem('nivel.cad.axes', this.i28_1 ? '1' : '0');
   } catch ($p) {
     if ($p instanceof Error) {
       var e = $p;
@@ -13207,57 +13375,57 @@ protoOf(CadEditor).y2b = function () {
   renderAxes(this);
   renderToolState(this);
 };
-protoOf(CadEditor).x2b = function () {
-  this.z29(this.x29().tv(VOID, VOID, VOID, this.x29().al_1.nw(VOID, VOID, VOID, VOID, VOID, VOID, VOID, !this.x29().al_1.yf_1)));
+protoOf(CadEditor).a2c = function () {
+  this.c2a(this.a2a().tv(VOID, VOID, VOID, this.a2a().al_1.nw(VOID, VOID, VOID, VOID, VOID, VOID, VOID, !this.a2a().al_1.yf_1)));
   applyView(this);
 };
-protoOf(CadEditor).h2b = function (keepWorld) {
+protoOf(CadEditor).k2b = function (keepWorld) {
   if (!keepWorld) {
     renderWorld(this);
   }
   renderSel(this);
   renderOptions(this);
   renderSelBar(this);
-  this.w2d().i22();
+  this.z2d().i22();
   renderToolState(this);
   updateUndo(this);
   updateCursorStyle(this);
   applyView(this);
 };
-protoOf(CadEditor).y29 = function (keepWorld, $super) {
+protoOf(CadEditor).b2a = function (keepWorld, $super) {
   keepWorld = keepWorld === VOID ? false : keepWorld;
   var tmp;
   if ($super === VOID) {
-    this.h2b(keepWorld);
+    this.k2b(keepWorld);
     tmp = Unit_instance;
   } else {
-    tmp = $super.h2b.call(this, keepWorld);
+    tmp = $super.k2b.call(this, keepWorld);
   }
   return tmp;
 };
-protoOf(CadEditor).f2b = function () {
+protoOf(CadEditor).i2b = function () {
   this.u27_1 = this.u27_1 + 1 | 0;
-  if (this.i2c()) {
+  if (this.l2c()) {
     this.t27_1 = null;
-    this.h2b(true);
+    this.k2b(true);
   } else {
-    if (this.l29_1.equals(Drag_RASTER_GRIP_getInstance())) {
-      this.l29_1 = Drag_NONE_getInstance();
+    if (this.o29_1.equals(Drag_RASTER_GRIP_getInstance())) {
+      this.o29_1 = Drag_NONE_getInstance();
       clearRasterGrip(this);
       renderSelBar(this);
       updateCursorStyle(this);
       renderOverlay(this);
     } else {
       if (this.p27_1) {
-        this.j2b(CadTool_SELECT_getInstance());
+        this.m2b(CadTool_SELECT_getInstance());
       } else {
         if (!(this.q27_1 == null)) {
           this.q27_1 = null;
-          this.h2b(true);
+          this.k2b(true);
         } else {
           if (!(this.a27_1.jv_1 == null)) {
             this.a27_1.jv_1 = null;
-            this.h2b(true);
+            this.k2b(true);
           } else {
             // Inline function 'kotlin.collections.isNotEmpty' call
             if (!this.i27_1.n()) {
@@ -13273,14 +13441,14 @@ protoOf(CadEditor).f2b = function () {
               }
               if (tmp) {
                 this.a27_1.m15();
-                this.h2b(true);
+                this.k2b(true);
               } else {
                 if (!this.z26_1.equals(CadTool_SELECT_getInstance())) {
-                  this.j2b(CadTool_SELECT_getInstance());
+                  this.m2b(CadTool_SELECT_getInstance());
                 } else {
                   // Inline function 'kotlin.collections.isNotEmpty' call
                   if (!this.b27_1.n()) {
-                    this.t2e(emptySet());
+                    this.w2e(emptySet());
                   }
                 }
               }
@@ -13291,18 +13459,18 @@ protoOf(CadEditor).f2b = function () {
     }
   }
 };
-protoOf(CadEditor).d2b = function () {
+protoOf(CadEditor).g2b = function () {
   return !(this.q27_1 == null);
 };
-protoOf(CadEditor).k2c = function () {
+protoOf(CadEditor).n2c = function () {
   return this.q27_1 === true;
 };
-protoOf(CadEditor).r2b = function (perpendicular) {
+protoOf(CadEditor).u2b = function (perpendicular) {
   this.q27_1 = perpendicular;
-  this.h2b(true);
+  this.k2b(true);
 };
-protoOf(CadEditor).v2b = function () {
-  var d = this.x29();
+protoOf(CadEditor).y2b = function () {
+  var d = this.a2a();
   // Inline function 'kotlin.collections.mapNotNull' call
   var tmp0 = this.b27_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
@@ -13355,7 +13523,7 @@ protoOf(CadEditor).v2b = function () {
   }
   var items = destination_0;
   if (items.o() < 2) {
-    this.w2d().c2b('!\u0412\u044B\u0434\u0435\u043B\u0438\u0442\u0435 \u043C\u0438\u043D\u0438\u043C\u0443\u043C \u0434\u0432\u0430 \u043E\u0442\u0440\u0435\u0437\u043A\u0430 \u0438\u043B\u0438 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u0438');
+    this.z2d().f2b('!\u0412\u044B\u0434\u0435\u043B\u0438\u0442\u0435 \u043C\u0438\u043D\u0438\u043C\u0443\u043C \u0434\u0432\u0430 \u043E\u0442\u0440\u0435\u0437\u043A\u0430 \u0438\u043B\u0438 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u0438');
     return false;
   }
   // Inline function 'kotlin.comparisons.maxOf' call
@@ -13513,7 +13681,7 @@ protoOf(CadEditor).v2b = function () {
     }
   }
   if (joined.n()) {
-    this.w2d().c2b(broken > 0 ? '!\u041E\u0431\u044A\u0435\u043A\u0442\u044B \u0432\u0435\u0442\u0432\u044F\u0442\u0441\u044F (\u0432 \u043E\u0434\u043D\u043E\u0439 \u0442\u043E\u0447\u043A\u0435 \u0441\u0445\u043E\u0434\u0438\u0442\u0441\u044F \u0431\u043E\u043B\u044C\u0448\u0435 \u0434\u0432\u0443\u0445) \u2014 \u043E\u0431\u044A\u0435\u0434\u0438\u043D\u0438\u0442\u044C \u0432 \u043E\u0434\u043D\u0443 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u044E \u043D\u0435\u043B\u044C\u0437\u044F' : '!\u041A\u043E\u043D\u0446\u044B \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0445 \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 \u043D\u0435 \u0441\u0442\u044B\u043A\u0443\u044E\u0442\u0441\u044F (\u0434\u043E\u043F\u0443\u0441\u043A ' + fmt(tol * 1000, 1) + ' \u043C\u043C)');
+    this.z2d().f2b(broken > 0 ? '!\u041E\u0431\u044A\u0435\u043A\u0442\u044B \u0432\u0435\u0442\u0432\u044F\u0442\u0441\u044F (\u0432 \u043E\u0434\u043D\u043E\u0439 \u0442\u043E\u0447\u043A\u0435 \u0441\u0445\u043E\u0434\u0438\u0442\u0441\u044F \u0431\u043E\u043B\u044C\u0448\u0435 \u0434\u0432\u0443\u0445) \u2014 \u043E\u0431\u044A\u0435\u0434\u0438\u043D\u0438\u0442\u044C \u0432 \u043E\u0434\u043D\u0443 \u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u044E \u043D\u0435\u043B\u044C\u0437\u044F' : '!\u041A\u043E\u043D\u0446\u044B \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0445 \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 \u043D\u0435 \u0441\u0442\u044B\u043A\u0443\u044E\u0442\u0441\u044F (\u0434\u043E\u043F\u0443\u0441\u043A ' + fmt(tol * 1000, 1) + ' \u043C\u043C)');
     return false;
   }
   var nd = d.wv(used).sv(joined);
@@ -13528,13 +13696,13 @@ protoOf(CadEditor).v2b = function () {
     destination_5.f(tmp$ret$36);
   }
   var newIds = toSet(destination_5);
-  this.z29(nd);
-  this.t2e(newIds);
-  this.w2d().c2b('\u041E\u0431\u044A\u0435\u0434\u0438\u043D\u0435\u043D\u043E: ' + used.o() + ' \u2192 ' + joined.o() + ' ' + (joined.o() === 1 ? '\u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u044F' : '\u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u0439') + (broken > 0 ? ' (\u0432\u0435\u0442\u0432\u044F\u0449\u0438\u0445\u0441\u044F \u0433\u0440\u0443\u043F\u043F \u043F\u0440\u043E\u043F\u0443\u0449\u0435\u043D\u043E: ' + broken + ')' : ''));
+  this.c2a(nd);
+  this.w2e(newIds);
+  this.z2d().f2b('\u041E\u0431\u044A\u0435\u0434\u0438\u043D\u0435\u043D\u043E: ' + used.o() + ' \u2192 ' + joined.o() + ' ' + (joined.o() === 1 ? '\u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u044F' : '\u043F\u043E\u043B\u0438\u043B\u0438\u043D\u0438\u0439') + (broken > 0 ? ' (\u0432\u0435\u0442\u0432\u044F\u0449\u0438\u0445\u0441\u044F \u0433\u0440\u0443\u043F\u043F \u043F\u0440\u043E\u043F\u0443\u0449\u0435\u043D\u043E: ' + broken + ')' : ''));
   return true;
 };
-protoOf(CadEditor).w2b = function () {
-  var d = this.x29();
+protoOf(CadEditor).z2b = function () {
+  var d = this.a2a();
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = d.yk_1;
   // Inline function 'kotlin.collections.filterTo' call
@@ -13577,17 +13745,17 @@ protoOf(CadEditor).w2b = function () {
     destination_2.f(tmp$ret$9);
   }
   var rasters = destination_2;
-  this.t2e(toSet(plus_0(entities, rasters)));
+  this.w2e(toSet(plus_0(entities, rasters)));
 };
-protoOf(CadEditor).b2c = function (tab) {
-  var tmp0_safe_receiver = this.e29_1;
+protoOf(CadEditor).e2c = function (tab) {
+  var tmp0_safe_receiver = this.h29_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
-    tmp0_safe_receiver.u2g(tab);
+    tmp0_safe_receiver.w2g(tab);
   }
 };
-protoOf(CadEditor).a2c = function (on) {
+protoOf(CadEditor).d2c = function (on) {
   this.d27_1 = on;
   saveSnap(this);
   renderToolState(this);
@@ -13725,8 +13893,8 @@ function coordText(p, d) {
   return 'X ' + fmt(a, dec) + '  Y ' + fmt(b, dec);
 }
 function Imported(drawing, skipped) {
-  this.b2h_1 = drawing;
-  this.c2h_1 = skipped;
+  this.d2h_1 = drawing;
+  this.e2h_1 = skipped;
 }
 function withRasters($this, d, margin) {
   var svg = SvgWriter_instance.d14(d, margin);
@@ -13819,7 +13987,7 @@ function CadFiles$pick$lambda($input, $onFile) {
     var file = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.item(0);
     var tmp;
     if (!(file == null)) {
-      CadFiles_instance.d2h(file, $onFile);
+      CadFiles_instance.f2h(file, $onFile);
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -13843,7 +14011,7 @@ function CadFiles$fromDxf$lambda(it) {
 }
 function CadFiles$exportSvg$lambda($name) {
   return function (svg) {
-    download(CadFiles_instance.e2h($name) + '.svg', svg, 'image/svg+xml;charset=utf-8');
+    download(CadFiles_instance.g2h($name) + '.svg', svg, 'image/svg+xml;charset=utf-8');
     return Unit_instance;
   };
 }
@@ -13857,7 +14025,7 @@ function CadFiles$withRasters$lambda($r) {
     if (blob == null) {
       throw IllegalStateException_init_$Create$('\u041D\u0435\u0442 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F ' + $r.tt_1);
     }
-    return CadRasterStore_instance.n2g(blob);
+    return CadRasterStore_instance.q2g(blob);
   };
 }
 function CadFiles$withRasters$lambda_0(blob) {
@@ -13911,7 +14079,7 @@ function CadFiles$renderPng$lambda$lambda($name) {
   return function (b) {
     var tmp;
     if (b != null) {
-      downloadBlob(CadFiles_instance.e2h($name) + '.png', b);
+      downloadBlob(CadFiles_instance.g2h($name) + '.png', b);
       tmp = Unit_instance;
     } else {
       toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043E\u0431\u0440\u0430\u0442\u044C PNG');
@@ -13946,13 +14114,13 @@ function CadFiles$print$lambda$lambda($w) {
 }
 function CadFiles$print$lambda($d, $o, $w, $wMm, $hMm) {
   return function (content) {
-    var _destruct__k2r9zo = CadFiles_instance.f2h($d, $o, content);
+    var _destruct__k2r9zo = CadFiles_instance.h2h($d, $o, content);
     var svg = _destruct__k2r9zo.xb();
     var note = _destruct__k2r9zo.yb();
     var tmp = $w.document;
     var tmp_0 = CadSceneSvg_instance;
     // Inline function 'kotlin.text.ifBlank' call
-    var this_0 = $o.z2c_1;
+    var this_0 = $o.c2d_1;
     var tmp_1;
     if (isBlank(this_0)) {
       tmp_1 = '\u0427\u0435\u0440\u0442\u0451\u0436';
@@ -13960,7 +14128,7 @@ function CadFiles$print$lambda($d, $o, $w, $wMm, $hMm) {
       tmp_1 = this_0;
     }
     var tmp$ret$1 = tmp_1;
-    tmp.write('<!doctype html><html><head><meta charset="utf-8"><title>' + tmp_0.o2g(tmp$ret$1) + '<\/title>' + ('<style>@page{size:' + $wMm + 'mm ' + $hMm + 'mm;margin:0}html,body{margin:0;padding:0;background:#fff}svg{display:block}<\/style><\/head><body>' + svg + '<\/body><\/html>'));
+    tmp.write('<!doctype html><html><head><meta charset="utf-8"><title>' + tmp_0.i2h(tmp$ret$1) + '<\/title>' + ('<style>@page{size:' + $wMm + 'mm ' + $hMm + 'mm;margin:0}html,body{margin:0;padding:0;background:#fff}svg{display:block}<\/style><\/head><body>' + svg + '<\/body><\/html>'));
     $w.document.close();
     $w.setTimeout(CadFiles$print$lambda$lambda($w), 300);
     var tmp_2;
@@ -13983,7 +14151,7 @@ function CadFiles$print$lambda_0($w) {
 }
 function CadFiles() {
 }
-protoOf(CadFiles).j2d = function (accept, onFile) {
+protoOf(CadFiles).m2d = function (accept, onFile) {
   var tmp = document.createElement('input');
   var input = tmp instanceof HTMLInputElement ? tmp : THROW_CCE();
   input.type = 'file';
@@ -13991,7 +14159,7 @@ protoOf(CadFiles).j2d = function (accept, onFile) {
   input.addEventListener('change', CadFiles$pick$lambda(input, onFile));
   input.click();
 };
-protoOf(CadFiles).d2h = function (file, onFile) {
+protoOf(CadFiles).f2h = function (file, onFile) {
   // Inline function 'kotlin.js.asDynamic' call
   // Inline function 'kotlin.js.unsafeCast' call
   var p = file.arrayBuffer();
@@ -14002,7 +14170,7 @@ protoOf(CadFiles).d2h = function (file, onFile) {
   var tmp = p.then(onFulfilled);
   tmp.catch(CadFiles$read$lambda_0);
 };
-protoOf(CadFiles).g2h = function (bytes) {
+protoOf(CadFiles).j2h = function (bytes) {
   var imported = DxfReader_instance.uh(bytes);
   if (imported.ch_1.n()) {
     // Inline function 'kotlin.error' call
@@ -14037,7 +14205,7 @@ protoOf(CadFiles).g2h = function (bytes) {
   var tmp_2 = imported.dh_1.x();
   return new Imported(tmp_1, joinToString(tmp_2, VOID, VOID, VOID, VOID, VOID, CadFiles$fromDxf$lambda));
 };
-protoOf(CadFiles).e2h = function (name) {
+protoOf(CadFiles).g2h = function (name) {
   // Inline function 'kotlin.text.replace' call
   // Inline function 'kotlin.text.trim' call
   var this_0 = Regex_init_$Create$('[\\\\/:*?"<>|]').g9(name, '_');
@@ -14052,30 +14220,30 @@ protoOf(CadFiles).e2h = function (name) {
   }
   return tmp;
 };
-protoOf(CadFiles).f2d = function (d, name) {
+protoOf(CadFiles).i2d = function (d, name) {
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!d.cl_1.n()) {
     toast('DXF \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u0442 \u0442\u043E\u043B\u044C\u043A\u043E \u0432\u0435\u043A\u0442\u043E\u0440\u043D\u044B\u0435 \u043E\u0431\u044A\u0435\u043A\u0442\u044B. \u041F\u043E\u0434\u043B\u043E\u0436\u043A\u0438 \u0441 \u043F\u0440\u0438\u0432\u044F\u0437\u043A\u043E\u0439 \u0441\u043E\u0445\u0440\u0430\u043D\u044F\u044E\u0442\u0441\u044F \u0432 .nivel');
   }
   var bytes = DxfWriter_getInstance().uk(d);
-  downloadBlob(this.e2h(name) + '.dxf', new Blob([bytes], {type: 'application/dxf'}));
+  downloadBlob(this.g2h(name) + '.dxf', new Blob([bytes], {type: 'application/dxf'}));
 };
-protoOf(CadFiles).g2d = function (d, name) {
+protoOf(CadFiles).j2d = function (d, name) {
   var tmp = withRasters$default(this, d);
   var tmp_0 = tmp.then(CadFiles$exportSvg$lambda(name));
   tmp_0.catch(CadFiles$exportSvg$lambda_0);
 };
-protoOf(CadFiles).h2d = function (d, name) {
+protoOf(CadFiles).k2d = function (d, name) {
   var tmp = withRasters$default(this, d);
   var tmp_0 = tmp.then(CadFiles$exportPng$lambda(name));
   tmp_0.catch(CadFiles$exportPng$lambda_0);
 };
-protoOf(CadFiles).f2h = function (d, o, content) {
-  var wMm = o.w2c_1 ? o.v2c_1.u2c_1 : o.v2c_1.t2c_1;
-  var hMm = o.w2c_1 ? o.v2c_1.t2c_1 : o.v2c_1.u2c_1;
-  var left = o.y2c_1 ? 20.0 : 10.0;
-  var other = o.y2c_1 ? 5.0 : 10.0;
-  var stampH = o.y2c_1 ? 15.0 : 0.0;
+protoOf(CadFiles).h2h = function (d, o, content) {
+  var wMm = o.z2c_1 ? o.y2c_1.x2c_1 : o.y2c_1.w2c_1;
+  var hMm = o.z2c_1 ? o.y2c_1.w2c_1 : o.y2c_1.x2c_1;
+  var left = o.b2d_1 ? 20.0 : 10.0;
+  var other = o.b2d_1 ? 5.0 : 10.0;
+  var stampH = o.b2d_1 ? 15.0 : 0.0;
   var pad = 4.0;
   var areaLeft = left + pad;
   var areaTop = other + pad;
@@ -14096,9 +14264,9 @@ protoOf(CadFiles).f2h = function (d, o, content) {
   var b = areaH / ch;
   var fitK = Math.min(tmp0, b);
   var note = null;
-  var atScale = !o.x2c_1 && cw <= areaW + 1.0E-6 && ch <= areaH + 1.0E-6;
-  if (!o.x2c_1 && !atScale)
-    note = '\u0412 \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0435 1:' + numberToLong(d.al_1.sf_1).toString() + ' \u0447\u0435\u0440\u0442\u0451\u0436 \u043D\u0435 \u043F\u043E\u043C\u0435\u0449\u0430\u0435\u0442\u0441\u044F \u043D\u0430 ' + o.v2c_1.s2c_1 + ' \u2014 \u0432\u043F\u0438\u0441\u0430\u043D \u0432 \u043B\u0438\u0441\u0442';
+  var atScale = !o.a2d_1 && cw <= areaW + 1.0E-6 && ch <= areaH + 1.0E-6;
+  if (!o.a2d_1 && !atScale)
+    note = '\u0412 \u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0435 1:' + numberToLong(d.al_1.sf_1).toString() + ' \u0447\u0435\u0440\u0442\u0451\u0436 \u043D\u0435 \u043F\u043E\u043C\u0435\u0449\u0430\u0435\u0442\u0441\u044F \u043D\u0430 ' + o.y2c_1.v2c_1 + ' \u2014 \u0432\u043F\u0438\u0441\u0430\u043D \u0432 \u043B\u0438\u0441\u0442';
   var k = atScale ? 1.0 : fitK;
   var pw = cw * k;
   var ph = ch * k;
@@ -14118,7 +14286,7 @@ protoOf(CadFiles).f2h = function (d, o, content) {
   sb.t7('<svg xmlns="http://www.w3.org/2000/svg" width="' + sheet$f(wMm) + 'mm" height="' + sheet$f(hMm) + 'mm" viewBox="0 0 ' + sheet$f(wMm) + ' ' + sheet$f(hMm) + '">');
   sb.t7('<rect width="' + sheet$f(wMm) + '" height="' + sheet$f(hMm) + '" fill="white"/>');
   sb.t7(inner);
-  if (o.y2c_1) {
+  if (o.b2d_1) {
     var r = wMm - other;
     var b_0 = hMm - other;
     // Inline function 'kotlin.comparisons.minOf' call
@@ -14136,7 +14304,7 @@ protoOf(CadFiles).f2h = function (d, o, content) {
     var tmp_0 = sheet$f(st + 6);
     var tmp_1 = CadSceneSvg_instance;
     // Inline function 'kotlin.text.ifBlank' call
-    var this_1 = o.z2c_1;
+    var this_1 = o.c2d_1;
     var tmp_2;
     if (isBlank(this_1)) {
       tmp_2 = '\u0427\u0435\u0440\u0442\u0451\u0436';
@@ -14144,16 +14312,16 @@ protoOf(CadFiles).f2h = function (d, o, content) {
       tmp_2 = this_1;
     }
     var tmp$ret$5 = tmp_2;
-    sb.t7('<text x="' + tmp + '" y="' + tmp_0 + '" font-family="Arial,sans-serif" font-size="3.5">' + tmp_1.o2g(take_0(tmp$ret$5, 60)) + '<\/text>');
+    sb.t7('<text x="' + tmp + '" y="' + tmp_0 + '" font-family="Arial,sans-serif" font-size="3.5">' + tmp_1.i2h(take_0(tmp$ret$5, 60)) + '<\/text>');
     sb.t7('<text x="' + sheet$f(sl + 2) + '" y="' + sheet$f(b_0 - 2.2) + '" font-family="Arial,sans-serif" font-size="2.5">\u041C\u0430\u0441\u0448\u0442\u0430\u0431 ' + scaleText + '<\/text>');
     sb.t7('<text x="' + sheet$f(r - 38) + '" y="' + sheet$f(b_0 - 2.2) + '" font-family="Arial,sans-serif" font-size="2.5">' + dateText + ' \xB7 Nivel<\/text>');
   }
   sb.t7('<\/svg>');
   return to(sb.toString(), note);
 };
-protoOf(CadFiles).i2d = function (d, o) {
-  var wMm = o.w2c_1 ? o.v2c_1.u2c_1 : o.v2c_1.t2c_1;
-  var hMm = o.w2c_1 ? o.v2c_1.t2c_1 : o.v2c_1.u2c_1;
+protoOf(CadFiles).l2d = function (d, o) {
+  var wMm = o.z2c_1 ? o.y2c_1.x2c_1 : o.y2c_1.w2c_1;
+  var hMm = o.z2c_1 ? o.y2c_1.w2c_1 : o.y2c_1.x2c_1;
   var w = window.open('', '_blank');
   if (w == null) {
     toast('\u0411\u0440\u0430\u0443\u0437\u0435\u0440 \u0437\u0430\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u043B \u043E\u043A\u043D\u043E \u043F\u0435\u0447\u0430\u0442\u0438 \u2014 \u0440\u0430\u0437\u0440\u0435\u0448\u0438\u0442\u0435 \u0432\u0441\u043F\u043B\u044B\u0432\u0430\u044E\u0449\u0438\u0435 \u043E\u043A\u043D\u0430 \u0434\u043B\u044F \u0441\u0430\u0439\u0442\u0430');
@@ -14203,7 +14371,7 @@ function cadPercent(_this__u8e3s4, label, percent, inputLabel, sliderLabel, onCh
 function showCadHatch(ed, boundary) {
   boundary = boundary === VOID ? null : boundary;
   _init_properties_CadHatch_kt__vvxmwq();
-  var drawing = ed.x29();
+  var drawing = ed.a2a();
   // Inline function 'kotlin.collections.mapNotNull' call
   var tmp0 = ed.b27_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
@@ -14232,11 +14400,11 @@ function showCadHatch(ed, boundary) {
   }
   var targets = destination_0;
   if (targets.n() && boundary == null) {
-    ed.t2g();
+    ed.v2g();
     return Unit_instance;
   }
   if (!ed.z26_1.equals(CadTool_SELECT_getInstance())) {
-    ed.j2b(CadTool_SELECT_getInstance());
+    ed.m2b(CadTool_SELECT_getInstance());
   }
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
@@ -14526,7 +14694,7 @@ function showCadHatch$lambda$lambda$lambda_1($pattern, $parameters, $transparenc
 function showCadHatch$lambda$lambda$lambda_2($dlg, $ed) {
   return function (it) {
     $dlg.r26();
-    $ed.t2g();
+    $ed.v2g();
     return Unit_instance;
   };
 }
@@ -14569,7 +14737,7 @@ function showCadHatch$lambda$lambda$lambda_4($pattern, $transparency, $notice, $
           attr($transparency.x21_1, 'aria-invalid', 'true');
           $notice.textContent = '\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0446\u0435\u043B\u043E\u0435 \u0447\u0438\u0441\u043B\u043E \u043E\u0442 0 \u0434\u043E 100 %.';
           $notice.style.display = '';
-          $transparency.h2h();
+          $transparency.k2h();
           return Unit_instance;
         }
 
@@ -14694,14 +14862,14 @@ function showCadHatch$lambda$lambda$lambda_4($pattern, $transparency, $notice, $
     $dlg.r26();
     var tmp_11;
     if (!(added == null)) {
-      var d = $ed.x29();
-      $ed.z29(d.sv(listOf_0(added)));
-      $ed.t2e(setOf(d.bl_1));
+      var d = $ed.a2a();
+      $ed.c2a(d.sv(listOf_0(added)));
+      $ed.w2e(setOf(d.bl_1));
       tmp_11 = Unit_instance;
     } else {
       // Inline function 'kotlin.collections.isNotEmpty' call
       if (!changed.n()) {
-        $ed.z29($ed.x29().vv(changed));
+        $ed.c2a($ed.a2a().vv(changed));
         tmp_11 = Unit_instance;
       }
     }
@@ -14761,17 +14929,17 @@ function _init_properties_CadHatch_kt__vvxmwq() {
 }
 function CadIcons() {
   CadIcons_instance = this;
-  this.f2e_1 = mapOf([to('select', '<path d="M5 3l14 7-6 2-2 6z"/>'), to('point', '<circle cx="12" cy="12" r="2.2"/><path d="M12 4v4M12 16v4M4 12h4M16 12h4"/>'), to('line', '<path d="M5 19L19 5"/><circle cx="5" cy="19" r="1.7"/><circle cx="19" cy="5" r="1.7"/>'), to('xline', '<path d="M3 21L21 3M3 16v5h5M16 3h5v5"/>'), to('ray', '<path d="M6 18L21 3M16 3h5v5"/><circle cx="5" cy="19" r="1.7"/>'), to('polyline', '<path d="M3 18l5-10 5 6 5-9 3 4"/>'), to('rect', '<rect x="4" y="6" width="16" height="12"/>'), to('polygon', '<path d="M12 3l8 6-3 10H7L4 9z"/>'), to('circle', '<circle cx="12" cy="12" r="8"/>'), to('arc', '<path d="M4 17a9 9 0 0 1 16 0"/>'), to('text', '<path d="M5 6h14M12 6v13M9 19h6"/>'), to('leader', '<path d="M4 19l8-8h8M4 14v5h5M13 7h6"/>'), to('dimension', '<path d="M4 7v10M20 7v10M4 12h16M8 10l-4 2 4 2M16 10l4 2-4 2"/>'), to('angle-dimension', '<path d="M5 4v15h15M5 10a9 9 0 0 1 9 9M8 8l-3 2 2 3M12 16l2 3 3-2"/>'), to('measure', '<path d="M4 16L16 4l4 4L8 20z"/><path d="M8 12l2 2M11 9l2 2M14 6l2 2"/>'), to('perpendicular', '<path d="M4 20h16M12 20V5M12 15h5v5"/>'), to('parallel', '<path d="M5 18L15 4M10 20L20 6"/>'), to('offset', '<path d="M4 18V9a5 5 0 0 1 5-5h9"/><path d="M9 18v-6a3 3 0 0 1 3-3h6"/>'), to('trim', '<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 7.5L20 18M8 16.5L20 6"/>'), to('extend', '<path d="M4 12h11M12 8l4 4-4 4M20 5v14"/>'), to('move', '<path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/>'), to('copy', '<rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>'), to('paste', '<rect x="8" y="3" width="8" height="4" rx="1"/><path d="M8 5H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2M9 12h6m-6 4h6"/>'), to('rotate', '<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>'), to('scale', '<rect x="4" y="10" width="10" height="10"/><path d="M14 10l6-6M15 4h5v5"/>'), to('mirror', '<path d="M12 3v18" stroke-dasharray="2 2"/><path d="M9 7L3 17h6zM15 7l6 10h-6z"/>'), to('undo', '<path d="M4 9h11a5 5 0 0 1 0 10h-4"/><path d="M8 5L4 9l4 4"/>'), to('redo', '<path d="M20 9H9a5 5 0 0 0 0 10h4"/><path d="M16 5l4 4-4 4"/>'), to('grid', '<path d="M4 4h16v16H4zM4 12h16M12 4v16"/>'), to('hatch', '<rect x="4" y="4" width="16" height="16"/><path d="M4 12l8-8M4 20L20 4M12 20l8-8"/>'), to('raster', '<rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="8" cy="9" r="1"/><path d="M3 17l5-4 3 3 4-5 6 6"/>'), to('crop', '<path d="M6 3v15h15M3 6h15v15"/>'), to('georef', '<circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/>'), to('raster-list', '<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 8h1m3 0h6M7 12h1m3 0h6M7 16h1m3 0h6"/>'), to('snap', '<path d="M6 4v8a6 6 0 0 0 12 0V4h-4v8a2 2 0 0 1-4 0V4z"/><path d="M6 8h4M14 8h4"/>'), to('ortho', '<path d="M5 5v14h14"/><path d="M5 12h5M12 19v-5"/>'), to('explode', '<path d="M4 4l5 5M20 4l-5 5M4 20l5-5M20 20l-5-5"/><rect x="9" y="9" width="6" height="6"/>'), to('join', '<path d="M3 17l6-6 3 3 9-9"/><circle cx="9" cy="11" r="1.4"/><circle cx="12" cy="14" r="1.4"/>'), to('similar', '<circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><rect x="14" y="14" width="6" height="6"/>'), to('all', '<rect x="4" y="4" width="16" height="16" stroke-dasharray="3 2"/><path d="M8 12l3 3 5-6"/>'), to('dyn', '<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 12h2M11 12h2M15 12h2"/>'), to('delete', '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/>'), to('axes', '<path d="M5 19V5M5 19h14M5 5l-2 3M5 5l2 3M19 19l-3-2M19 19l-3 2"/>'), to('ruler', '<path d="M4 16L16 4l4 4L8 20z"/>'), to('hand', '<path d="M9 11V5a1.5 1.5 0 0 1 3 0v5M12 10V4a1.5 1.5 0 0 1 3 0v6M15 10V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-2-4a1.5 1.5 0 0 1 2.5-1.5L9 15"/>'), to('sym_dot', '<circle cx="12" cy="12" r="2.5" fill="currentColor"/>'), to('sym_cross', '<path d="M12 5v14M5 12h14"/>'), to('sym_circle', '<circle cx="12" cy="12" r="6"/>'), to('sym_triangle', '<path d="M12 5l7 12H5z"/><circle cx="12" cy="14" r="1" fill="currentColor"/>'), to('sym_square', '<rect x="6" y="6" width="12" height="12"/><circle cx="12" cy="12" r="1" fill="currentColor"/>'), to('sym_benchmark', '<circle cx="12" cy="12" r="6"/><path d="M6 12h12"/>'), to('sym_well', '<circle cx="12" cy="12" r="6"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"/>'), to('sym_pole', '<circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>'), to('sym_tree', '<circle cx="12" cy="8" r="4"/><path d="M12 12v8"/>')]);
+  this.i2e_1 = mapOf([to('select', '<path d="M5 3l14 7-6 2-2 6z"/>'), to('point', '<circle cx="12" cy="12" r="2.2"/><path d="M12 4v4M12 16v4M4 12h4M16 12h4"/>'), to('line', '<path d="M5 19L19 5"/><circle cx="5" cy="19" r="1.7"/><circle cx="19" cy="5" r="1.7"/>'), to('xline', '<path d="M3 21L21 3M3 16v5h5M16 3h5v5"/>'), to('ray', '<path d="M6 18L21 3M16 3h5v5"/><circle cx="5" cy="19" r="1.7"/>'), to('polyline', '<path d="M3 18l5-10 5 6 5-9 3 4"/>'), to('rect', '<rect x="4" y="6" width="16" height="12"/>'), to('polygon', '<path d="M12 3l8 6-3 10H7L4 9z"/>'), to('circle', '<circle cx="12" cy="12" r="8"/>'), to('arc', '<path d="M4 17a9 9 0 0 1 16 0"/>'), to('text', '<path d="M5 6h14M12 6v13M9 19h6"/>'), to('leader', '<path d="M4 19l8-8h8M4 14v5h5M13 7h6"/>'), to('dimension', '<path d="M4 7v10M20 7v10M4 12h16M8 10l-4 2 4 2M16 10l4 2-4 2"/>'), to('angle-dimension', '<path d="M5 4v15h15M5 10a9 9 0 0 1 9 9M8 8l-3 2 2 3M12 16l2 3 3-2"/>'), to('measure', '<path d="M4 16L16 4l4 4L8 20z"/><path d="M8 12l2 2M11 9l2 2M14 6l2 2"/>'), to('perpendicular', '<path d="M4 20h16M12 20V5M12 15h5v5"/>'), to('parallel', '<path d="M5 18L15 4M10 20L20 6"/>'), to('offset', '<path d="M4 18V9a5 5 0 0 1 5-5h9"/><path d="M9 18v-6a3 3 0 0 1 3-3h6"/>'), to('trim', '<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 7.5L20 18M8 16.5L20 6"/>'), to('extend', '<path d="M4 12h11M12 8l4 4-4 4M20 5v14"/>'), to('move', '<path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/>'), to('copy', '<rect x="8" y="8" width="12" height="12" rx="1"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/>'), to('paste', '<rect x="8" y="3" width="8" height="4" rx="1"/><path d="M8 5H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2M9 12h6m-6 4h6"/>'), to('rotate', '<path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/>'), to('scale', '<rect x="4" y="10" width="10" height="10"/><path d="M14 10l6-6M15 4h5v5"/>'), to('mirror', '<path d="M12 3v18" stroke-dasharray="2 2"/><path d="M9 7L3 17h6zM15 7l6 10h-6z"/>'), to('undo', '<path d="M4 9h11a5 5 0 0 1 0 10h-4"/><path d="M8 5L4 9l4 4"/>'), to('redo', '<path d="M20 9H9a5 5 0 0 0 0 10h4"/><path d="M16 5l4 4-4 4"/>'), to('grid', '<path d="M4 4h16v16H4zM4 12h16M12 4v16"/>'), to('hatch', '<rect x="4" y="4" width="16" height="16"/><path d="M4 12l8-8M4 20L20 4M12 20l8-8"/>'), to('raster', '<rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="8" cy="9" r="1"/><path d="M3 17l5-4 3 3 4-5 6 6"/>'), to('crop', '<path d="M6 3v15h15M3 6h15v15"/>'), to('georef', '<circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/>'), to('raster-list', '<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M7 8h1m3 0h6M7 12h1m3 0h6M7 16h1m3 0h6"/>'), to('snap', '<path d="M6 4v8a6 6 0 0 0 12 0V4h-4v8a2 2 0 0 1-4 0V4z"/><path d="M6 8h4M14 8h4"/>'), to('ortho', '<path d="M5 5v14h14"/><path d="M5 12h5M12 19v-5"/>'), to('explode', '<path d="M4 4l5 5M20 4l-5 5M4 20l5-5M20 20l-5-5"/><rect x="9" y="9" width="6" height="6"/>'), to('join', '<path d="M3 17l6-6 3 3 9-9"/><circle cx="9" cy="11" r="1.4"/><circle cx="12" cy="14" r="1.4"/>'), to('similar', '<circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><rect x="14" y="14" width="6" height="6"/>'), to('all', '<rect x="4" y="4" width="16" height="16" stroke-dasharray="3 2"/><path d="M8 12l3 3 5-6"/>'), to('dyn', '<rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 12h2M11 12h2M15 12h2"/>'), to('delete', '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/>'), to('axes', '<path d="M5 19V5M5 19h14M5 5l-2 3M5 5l2 3M19 19l-3-2M19 19l-3 2"/>'), to('ruler', '<path d="M4 16L16 4l4 4L8 20z"/>'), to('hand', '<path d="M9 11V5a1.5 1.5 0 0 1 3 0v5M12 10V4a1.5 1.5 0 0 1 3 0v6M15 10V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-3l-2-4a1.5 1.5 0 0 1 2.5-1.5L9 15"/>'), to('sym_dot', '<circle cx="12" cy="12" r="2.5" fill="currentColor"/>'), to('sym_cross', '<path d="M12 5v14M5 12h14"/>'), to('sym_circle', '<circle cx="12" cy="12" r="6"/>'), to('sym_triangle', '<path d="M12 5l7 12H5z"/><circle cx="12" cy="14" r="1" fill="currentColor"/>'), to('sym_square', '<rect x="6" y="6" width="12" height="12"/><circle cx="12" cy="12" r="1" fill="currentColor"/>'), to('sym_benchmark', '<circle cx="12" cy="12" r="6"/><path d="M6 12h12"/>'), to('sym_well', '<circle cx="12" cy="12" r="6"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"/>'), to('sym_pole', '<circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>'), to('sym_tree', '<circle cx="12" cy="8" r="4"/><path d="M12 12v8"/>')]);
 }
-protoOf(CadIcons).g2e = function (name) {
+protoOf(CadIcons).j2e = function (name) {
   var tmp = document.createElement('span');
   var box = tmp instanceof HTMLElement ? tmp : THROW_CCE();
   box.className = 'cad-ic';
-  var tmp0_elvis_lhs = this.f2e_1.i2(name);
+  var tmp0_elvis_lhs = this.i2e_1.i2(name);
   box.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (tmp0_elvis_lhs == null ? '' : tmp0_elvis_lhs) + '<\/svg>';
   return box;
 };
-protoOf(CadIcons).h2e = function (t) {
+protoOf(CadIcons).k2e = function (t) {
   var tmp;
   switch (t.m2_1) {
     case 0:
@@ -14852,7 +15020,7 @@ protoOf(CadIcons).h2e = function (t) {
   }
   return tmp;
 };
-protoOf(CadIcons).i2h = function (s) {
+protoOf(CadIcons).l2h = function (s) {
   var tmp;
   switch (s.m2_1) {
     case 0:
@@ -14888,7 +15056,7 @@ protoOf(CadIcons).i2h = function (s) {
   }
   return tmp;
 };
-protoOf(CadIcons).q2g = function (t) {
+protoOf(CadIcons).s2g = function (t) {
   switch (t.m2_1) {
     case 0:
       return 'V';
@@ -14951,8 +15119,8 @@ function read($this, key) {
 }
 function save_0($this) {
   try {
-    window.localStorage.setItem('nivel.cad.sideWidth', $this.z2f_1.toString());
-    var tmp0_safe_receiver = $this.a2g_1;
+    window.localStorage.setItem('nivel.cad.sideWidth', $this.d2g_1.toString());
+    var tmp0_safe_receiver = $this.e2g_1;
     var tmp;
     if (tmp0_safe_receiver == null) {
       tmp = null;
@@ -14974,24 +15142,24 @@ function save_0($this) {
 }
 function maxWidth($this) {
   // Inline function 'kotlin.comparisons.minOf' call
-  var b = $this.x2f_1.clientWidth - 240.0;
+  var b = $this.b2g_1.clientWidth - 240.0;
   // Inline function 'kotlin.comparisons.maxOf' call
   var b_0 = Math.min(600.0, b);
   return Math.max(240.0, b_0);
 }
 function maxHeight($this) {
   // Inline function 'kotlin.comparisons.maxOf' call
-  var b = $this.x2f_1.clientHeight * 0.55;
+  var b = $this.b2g_1.clientHeight * 0.55;
   return Math.max(100.0, b);
 }
 function handle($this, kind, label, orientation) {
   var horizontal = kind === 'command';
   var tmp;
   if (horizontal) {
-    var tmp_0 = $this.x2f_1.querySelector('.cad-cmd');
+    var tmp_0 = $this.b2g_1.querySelector('.cad-cmd');
     tmp = tmp_0 instanceof HTMLElement ? tmp_0 : THROW_CCE();
   } else {
-    tmp = $this.x2f_1;
+    tmp = $this.b2g_1;
   }
   var parent = tmp;
   var tmp_1 = 'cad-resize cad-resize-' + kind;
@@ -15012,17 +15180,17 @@ function handle($this, kind, label, orientation) {
 }
 function handle$change(horizontal, this$0, value) {
   if (horizontal)
-    this$0.a2g_1 = coerceIn(value, 100.0, maxHeight(this$0));
+    this$0.e2g_1 = coerceIn(value, 100.0, maxHeight(this$0));
   else
-    this$0.z2f_1 = coerceIn(value, 240.0, maxWidth(this$0));
-  this$0.e2g();
+    this$0.d2g_1 = coerceIn(value, 240.0, maxWidth(this$0));
+  this$0.i2g();
 }
 function handle$reset(horizontal, this$0) {
   if (horizontal)
-    this$0.a2g_1 = null;
+    this$0.e2g_1 = null;
   else
-    this$0.z2f_1 = 300.0;
-  this$0.e2g();
+    this$0.d2g_1 = 300.0;
+  this$0.i2g();
   save_0(this$0);
 }
 function CadLayout$handle$lambda($label, $orientation) {
@@ -15058,7 +15226,7 @@ function CadLayout$handle$lambda_0($pointer, $start, $horizontal, $size, $parent
       if ($horizontal) {
         tmp_4 = $parent.getBoundingClientRect().height;
       } else {
-        var tmp_5 = this$0.x2f_1.querySelector('.cad-side');
+        var tmp_5 = this$0.b2g_1.querySelector('.cad-side');
         tmp_4 = (tmp_5 instanceof HTMLElement ? tmp_5 : THROW_CCE()).getBoundingClientRect().width;
       }
       $size._v = tmp_4;
@@ -15142,7 +15310,7 @@ function CadLayout$handle$lambda_4($horizontal, $parent, this$0) {
         handle$reset($horizontal, this$0);
         tmp_1 = Unit_instance;
       } else {
-        handle$change($horizontal, this$0, ($horizontal ? $parent.getBoundingClientRect().height : this$0.z2f_1) + delta);
+        handle$change($horizontal, this$0, ($horizontal ? $parent.getBoundingClientRect().height : this$0.d2g_1) + delta);
         save_0(this$0);
         tmp_1 = Unit_instance;
       }
@@ -15152,50 +15320,50 @@ function CadLayout$handle$lambda_4($horizontal, $parent, this$0) {
   };
 }
 function CadLayout(wrap, onChange) {
-  this.x2f_1 = wrap;
-  this.y2f_1 = onChange;
+  this.b2g_1 = wrap;
+  this.c2g_1 = onChange;
   var tmp = this;
   var tmp0_elvis_lhs = read(this, 'sideWidth');
-  tmp.z2f_1 = tmp0_elvis_lhs == null ? 300.0 : tmp0_elvis_lhs;
-  this.a2g_1 = read(this, 'cmdHeight');
-  this.b2g_1 = handle(this, 'side', '\u0428\u0438\u0440\u0438\u043D\u0430 \u043F\u0430\u043D\u0435\u043B\u0438 \u0441\u0432\u043E\u0439\u0441\u0442\u0432', 'vertical');
-  this.c2g_1 = handle(this, 'command', '\u0412\u044B\u0441\u043E\u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u043E\u0439 \u0441\u0442\u0440\u043E\u043A\u0438', 'horizontal');
-  this.e2g();
+  tmp.d2g_1 = tmp0_elvis_lhs == null ? 300.0 : tmp0_elvis_lhs;
+  this.e2g_1 = read(this, 'cmdHeight');
+  this.f2g_1 = handle(this, 'side', '\u0428\u0438\u0440\u0438\u043D\u0430 \u043F\u0430\u043D\u0435\u043B\u0438 \u0441\u0432\u043E\u0439\u0441\u0442\u0432', 'vertical');
+  this.g2g_1 = handle(this, 'command', '\u0412\u044B\u0441\u043E\u0442\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u043D\u043E\u0439 \u0441\u0442\u0440\u043E\u043A\u0438', 'horizontal');
+  this.i2g();
 }
-protoOf(CadLayout).e2g = function () {
-  var w = coerceIn(this.z2f_1, 240.0, maxWidth(this));
-  this.x2f_1.style.setProperty('--cad-side-width', '' + w + 'px');
-  attr(this.b2g_1, 'aria-valuenow', numberToInt(w).toString());
-  attr(this.b2g_1, 'aria-valuemin', '240');
-  attr(this.b2g_1, 'aria-valuemax', numberToInt(maxWidth(this)).toString());
-  var tmp0_safe_receiver = this.a2g_1;
+protoOf(CadLayout).i2g = function () {
+  var w = coerceIn(this.d2g_1, 240.0, maxWidth(this));
+  this.b2g_1.style.setProperty('--cad-side-width', '' + w + 'px');
+  attr(this.f2g_1, 'aria-valuenow', numberToInt(w).toString());
+  attr(this.f2g_1, 'aria-valuemin', '240');
+  attr(this.f2g_1, 'aria-valuemax', numberToInt(maxWidth(this)).toString());
+  var tmp0_safe_receiver = this.e2g_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    this.x2f_1.style.setProperty('--cad-cmd-height', '' + coerceIn(tmp0_safe_receiver, 100.0, maxHeight(this)) + 'px');
+    this.b2g_1.style.setProperty('--cad-cmd-height', '' + coerceIn(tmp0_safe_receiver, 100.0, maxHeight(this)) + 'px');
     tmp = Unit_instance;
   }
   if (tmp == null)
-    this.x2f_1.style.removeProperty('--cad-cmd-height');
-  toggleClass(this.x2f_1, 'cad-sized-command', !(this.a2g_1 == null));
-  this.y2f_1();
-  var tmp2_safe_receiver = this.a2g_1;
+    this.b2g_1.style.removeProperty('--cad-cmd-height');
+  toggleClass(this.b2g_1, 'cad-sized-command', !(this.e2g_1 == null));
+  this.c2g_1();
+  var tmp2_safe_receiver = this.e2g_1;
   var tmp3_elvis_lhs = tmp2_safe_receiver == null ? null : coerceIn(tmp2_safe_receiver, 100.0, maxHeight(this));
-  var h = tmp3_elvis_lhs == null ? ensureNotNull(this.x2f_1.querySelector('.cad-cmd')).getBoundingClientRect().height : tmp3_elvis_lhs;
-  attr(this.c2g_1, 'aria-valuenow', numberToInt(h).toString());
-  attr(this.c2g_1, 'aria-valuemin', '100');
-  attr(this.c2g_1, 'aria-valuemax', numberToInt(maxHeight(this)).toString());
+  var h = tmp3_elvis_lhs == null ? ensureNotNull(this.b2g_1.querySelector('.cad-cmd')).getBoundingClientRect().height : tmp3_elvis_lhs;
+  attr(this.g2g_1, 'aria-valuenow', numberToInt(h).toString());
+  attr(this.g2g_1, 'aria-valuemin', '100');
+  attr(this.g2g_1, 'aria-valuemax', numberToInt(maxHeight(this)).toString());
 };
-protoOf(CadLayout).r2g = function () {
-  this.a2g_1 = null;
-  this.e2g();
+protoOf(CadLayout).t2g = function () {
+  this.e2g_1 = null;
+  this.i2g();
   save_0(this);
 };
-protoOf(CadLayout).d2g = function () {
-  this.b2g_1.remove();
-  this.c2g_1.remove();
+protoOf(CadLayout).h2g = function () {
+  this.f2g_1.remove();
+  this.g2g_1.remove();
 };
 var listQuery;
 var listKind;
@@ -15306,7 +15474,7 @@ function rowMenu(r) {
   dialog(tmp, VOID, rowMenu$lambda(r));
 }
 function withDrawing(r, block) {
-  var tmp = CadStore_instance.j2h(r.y24_1);
+  var tmp = CadStore_instance.m2h(r.y24_1);
   tmp.then(withDrawing$lambda(block));
 }
 function renameDialog(r, after) {
@@ -15327,14 +15495,14 @@ function newEmptyDialog() {
 }
 function importDxf() {
   var tmp = CadFiles_instance;
-  tmp.j2d('.dxf', importDxf$lambda);
+  tmp.m2d('.dxf', importDxf$lambda);
 }
 function importDxfBytes(fileName, bytes) {
   // Inline function 'kotlin.runCatching' call
   var tmp;
   try {
     // Inline function 'kotlin.Companion.success' call
-    var value = CadFiles_instance.g2h(bytes);
+    var value = CadFiles_instance.j2h(bytes);
     tmp = _Result___init__impl__xyqfz8(value);
   } catch ($p) {
     var tmp_0;
@@ -15372,7 +15540,7 @@ function importDxfBytes(fileName, bytes) {
     tmp_2 = this_0;
   }
   var name = tmp_2;
-  var tmp_3 = CadStore_instance.j26(name, imp.b2h_1, '\u0418\u043C\u043F\u043E\u0440\u0442 DXF');
+  var tmp_3 = CadStore_instance.j26(name, imp.d2h_1, '\u0418\u043C\u043F\u043E\u0440\u0442 DXF');
   var tmp_4 = tmp_3.then(importDxfBytes$lambda(imp));
   tmp_4.catch(importDxfBytes$lambda_0);
 }
@@ -15381,7 +15549,7 @@ function enableDxfDrop(zone) {
   on(zone, 'drop', enableDxfDrop$lambda_0);
 }
 function cadEditorScreen(id) {
-  var rec = CadStore_instance.k2h(id);
+  var rec = CadStore_instance.n2h(id);
   if (rec == null) {
     var main = Page_instance.z21('\u0427\u0435\u0440\u0442\u0451\u0436 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D', VOID, 'cad');
     emptyState(main, 'architecture', '\u0422\u0430\u043A\u043E\u0433\u043E \u0447\u0435\u0440\u0442\u0435\u0436\u0430 \u043D\u0435\u0442 \u0432 \u044D\u0442\u043E\u043C \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435. \u0412\u043E\u0437\u043C\u043E\u0436\u043D\u043E, \u043E\u043D \u0443\u0434\u0430\u043B\u0451\u043D.');
@@ -15393,12 +15561,12 @@ function cadEditorScreen(id) {
   var tmp_1 = cadEditorScreen$lambda(rec);
   var main_0 = tmp.z21(tmp_0, null, 'cad', VOID, true, tmp_1, cadEditorScreen$lambda_0(editor, rec));
   div(main_0, 'cad-loading', cadEditorScreen$lambda_1);
-  var tmp_2 = CadStore_instance.j2h(id);
+  var tmp_2 = CadStore_instance.m2h(id);
   var tmp_3 = tmp_2.then(cadEditorScreen$lambda_2(main_0, rec, editor));
   tmp_3.catch(cadEditorScreen$lambda_3(main_0));
 }
 function exportDialog(ed, rec) {
-  return CadDialogs_instance.k2d(ed.x29(), rec.z24_1);
+  return CadDialogs_instance.n2d(ed.a2a(), rec.z24_1);
 }
 function editorMenu(ed, rec) {
   dialog('\u0427\u0435\u0440\u0442\u0451\u0436', VOID, editorMenu$lambda(ed, rec));
@@ -15602,7 +15770,7 @@ function cadRow$lambda$lambda($accent, $ic, $r) {
 function cadRow$lambda$lambda_0($r) {
   return function (e) {
     e.stopPropagation();
-    CadStore_instance.l2h($r);
+    CadStore_instance.o2h($r);
     App_getInstance().i22();
     return Unit_instance;
   };
@@ -15651,14 +15819,14 @@ function rowMenu$lambda$lambda$lambda$lambda(it) {
 function rowMenu$lambda$lambda$lambda_1($d, $r) {
   return function (it) {
     $d.r26();
-    var tmp = CadStore_instance.m2h($r);
+    var tmp = CadStore_instance.p2h($r);
     tmp.then(rowMenu$lambda$lambda$lambda$lambda);
     return Unit_instance;
   };
 }
 function rowMenu$lambda$lambda$lambda$lambda_0($r) {
   return function (it) {
-    CadFiles_instance.f2d(it, $r.z24_1);
+    CadFiles_instance.i2d(it, $r.z24_1);
     return Unit_instance;
   };
 }
@@ -15671,7 +15839,7 @@ function rowMenu$lambda$lambda$lambda_2($d, $r) {
 }
 function rowMenu$lambda$lambda$lambda$lambda_1($r) {
   return function (it) {
-    CadFiles_instance.g2d(it, $r.z24_1);
+    CadFiles_instance.j2d(it, $r.z24_1);
     return Unit_instance;
   };
 }
@@ -15685,7 +15853,7 @@ function rowMenu$lambda$lambda$lambda_3($d, $r) {
 function rowMenu$lambda$lambda$lambda_4($d, $r) {
   return function (it) {
     $d.r26();
-    DataFiles_instance.n2h($r);
+    DataFiles_instance.q2h($r);
     return Unit_instance;
   };
 }
@@ -15712,7 +15880,7 @@ function rowMenu$lambda$lambda$lambda$lambda_2($r) {
 function rowMenu$lambda$lambda$lambda_5($d, $r) {
   return function (it) {
     $d.r26();
-    var tmp = CadStore_instance.o2h($r);
+    var tmp = CadStore_instance.r2h($r);
     tmp.then(rowMenu$lambda$lambda$lambda$lambda_2($r));
     return Unit_instance;
   };
@@ -15775,7 +15943,7 @@ function invoke$ok_0(f, $r, $d, $after) {
     null;
   else {
     // Inline function 'kotlin.let' call
-    CadStore_instance.p2h($r, tmp0_safe_receiver);
+    CadStore_instance.s2h($r, tmp0_safe_receiver);
   }
   $d.r26();
   $after();
@@ -15931,7 +16099,7 @@ function invoke$create(order, scale, name, $d) {
     tmp_0 = this_1;
   }
   var tmp$ret$3 = tmp_0;
-  var tmp_1 = tmp.q2h(tmp$ret$3, dr);
+  var tmp_1 = tmp.t2h(tmp$ret$3, dr);
   tmp_1.then(newEmptyDialog$lambda$create$lambda($d));
 }
 function newEmptyDialog$lambda$lambda($scale) {
@@ -15984,9 +16152,9 @@ function importDxfBytes$lambda($imp) {
   return function (r) {
     var tmp;
     // Inline function 'kotlin.text.isNotEmpty' call
-    var this_0 = $imp.c2h_1;
+    var this_0 = $imp.e2h_1;
     if (charSequenceLength(this_0) > 0) {
-      toast('\u041D\u0435 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u044E\u0442\u0441\u044F \u0438 \u043F\u0440\u043E\u043F\u0443\u0449\u0435\u043D\u044B: ' + $imp.c2h_1);
+      toast('\u041D\u0435 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u044E\u0442\u0441\u044F \u0438 \u043F\u0440\u043E\u043F\u0443\u0449\u0435\u043D\u044B: ' + $imp.e2h_1);
       tmp = Unit_instance;
     }
     App_getInstance().m22('cad/' + r.y24_1.toString());
@@ -16020,7 +16188,7 @@ function enableDxfDrop$lambda_0(e) {
   var tmp$ret$2 = file.name.toLowerCase();
   if (endsWith(tmp$ret$2, '.dxf')) {
     var tmp_1 = CadFiles_instance;
-    tmp_1.d2h(file, enableDxfDrop$lambda$lambda);
+    tmp_1.f2h(file, enableDxfDrop$lambda$lambda);
   } else {
     toast('\u041D\u0443\u0436\u0435\u043D \u0444\u0430\u0439\u043B .dxf');
   }
@@ -16098,14 +16266,14 @@ function cadEditorScreen$lambda_3($main) {
 function editorMenu$lambda$lambda$lambda($d, $rec, $ed) {
   return function (it) {
     $d.r26();
-    NivelFile_instance.x2h(emptyList(), emptyList(), $rec.z24_1, VOID, listOf_0(new DrawingOut($rec, CadJson_instance.nt($ed.x29()))));
+    NivelFile_instance.a2i(emptyList(), emptyList(), $rec.z24_1, VOID, listOf_0(new DrawingOut($rec, CadJson_instance.nt($ed.a2a()))));
     return Unit_instance;
   };
 }
 function editorMenu$lambda$lambda$lambda_0($d, $ed) {
   return function (it) {
     $d.r26();
-    CadDialogs_instance.l2d($ed);
+    CadDialogs_instance.o2d($ed);
     return Unit_instance;
   };
 }
@@ -16132,14 +16300,14 @@ function editorMenu$lambda$lambda$lambda_2($d) {
 function editorMenu$lambda$lambda$lambda_3($d, $ed) {
   return function (it) {
     $d.r26();
-    CadDialogs_instance.m2d($ed);
+    CadDialogs_instance.p2d($ed);
     return Unit_instance;
   };
 }
 function editorMenu$lambda$lambda$lambda_4($d, $ed) {
   return function (it) {
     $d.r26();
-    $ed.w2g();
+    $ed.y2g();
     return Unit_instance;
   };
 }
@@ -16157,7 +16325,7 @@ function editorMenu$lambda$lambda$lambda_5($d, $rec) {
 function editorMenu$lambda$lambda$lambda_6($d) {
   return function (it) {
     $d.r26();
-    CadDialogs_instance.c2c();
+    CadDialogs_instance.f2c();
     return Unit_instance;
   };
 }
@@ -16165,7 +16333,7 @@ function editorMenu$lambda$lambda($ed, $d, $rec) {
   return function ($this$div) {
     button($this$div, 'btn tonal', '\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u0444\u0430\u0439\u043B .nivel', 'upload', editorMenu$lambda$lambda$lambda($d, $rec, $ed));
     button($this$div, 'btn tonal', '\u0418\u043C\u043F\u043E\u0440\u0442 \u0442\u043E\u0447\u0435\u043A (\u043A\u0430\u0442\u0430\u043B\u043E\u0433)', 'list', editorMenu$lambda$lambda$lambda_0($d, $ed));
-    var tmp0_safe_receiver = $ed.x29().dl_1;
+    var tmp0_safe_receiver = $ed.a2a().dl_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -16202,10 +16370,10 @@ function cadListScreen$draw$lambda($list, $kindsBox, $all, $sort) {
   };
 }
 function _get_d__7mloj1($this) {
-  return $this.e2f_1.x29();
+  return $this.h2f_1.a2a();
 }
 function replace_1($this, e) {
-  return $this.e2f_1.z29($this.e2f_1.x29().uv(e));
+  return $this.h2f_1.c2a($this.h2f_1.a2a().uv(e));
 }
 function num($this, _this__u8e3s4, label, value, dec, unit, onSet) {
   var f = field(_this__u8e3s4, label, unit, VOID, VOID, VOID, fmt(value, dec));
@@ -16238,7 +16406,7 @@ function xy($this, _this__u8e3s4, title, v, onSet) {
 }
 function objectTab($this, body) {
   // Inline function 'kotlin.collections.mapNotNull' call
-  var tmp0 = $this.e2f_1.b27_1;
+  var tmp0 = $this.h2f_1.b27_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
   var destination = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
@@ -16255,7 +16423,7 @@ function objectTab($this, body) {
   }
   var ents = destination;
   // Inline function 'kotlin.collections.mapNotNull' call
-  var tmp0_0 = $this.e2f_1.b27_1;
+  var tmp0_0 = $this.h2f_1.b27_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
   var destination_0 = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
@@ -16324,12 +16492,12 @@ function preserveSliderFocus($this, update) {
     tmp_0 = false;
   }
   if (tmp_0) {
-    tmp = !$this.f2f_1.contains(focused);
+    tmp = !$this.i2f_1.contains(focused);
   } else {
     tmp = false;
   }
   if (tmp) {
-    var tmp_1 = $this.f2f_1.querySelector('.cad-fill-transparency input[type=range]');
+    var tmp_1 = $this.i2f_1.querySelector('.cad-fill-transparency input[type=range]');
     var tmp0_safe_receiver = tmp_1 instanceof HTMLInputElement ? tmp_1 : null;
     if (tmp0_safe_receiver == null)
       null;
@@ -16658,10 +16826,10 @@ function replaceLayer($this, l) {
     var tmp$ret$0 = item.pl_1 === l.pl_1 ? l : item;
     destination.f(tmp$ret$0);
   }
-  return $this.e2f_1.v2g(tmp.tv(destination));
+  return $this.h2f_1.x2g(tmp.tv(destination));
 }
 function replaceQuietlyCurrent($this, name) {
-  return $this.e2f_1.v2g(_get_d__7mloj1($this).tv(VOID, VOID, name));
+  return $this.h2f_1.x2g(_get_d__7mloj1($this).tv(VOID, VOID, name));
 }
 function pickColor($this, l) {
   var tmp = '\u0426\u0432\u0435\u0442 \u0441\u043B\u043E\u044F \xAB' + l.pl_1 + '\xBB';
@@ -16694,7 +16862,7 @@ function renameLayer($this, old, new_0) {
     var tmp$ret$3 = item_0.oj() === old ? item_0.nv(new_0) : item_0;
     destination_0.f(tmp$ret$3);
   }
-  $this.e2f_1.z29(tmp.tv(tmp_0, destination_0, _get_d__7mloj1($this).zk_1 === old ? new_0 : _get_d__7mloj1($this).zk_1));
+  $this.h2f_1.c2a(tmp.tv(tmp_0, destination_0, _get_d__7mloj1($this).zk_1 === old ? new_0 : _get_d__7mloj1($this).zk_1));
 }
 function deleteLayer($this, name) {
   // Inline function 'kotlin.collections.filter' call
@@ -16738,7 +16906,7 @@ function deleteLayer($this, name) {
     tmp = destination_1;
   }
   var tmp$ret$10 = tmp;
-  $this.e2f_1.z29(nd.tv(tmp$ret$10, VOID, nd.zk_1 === name ? '0' : nd.zk_1));
+  $this.h2f_1.c2a(nd.tv(tmp$ret$10, VOID, nd.zk_1 === name ? '0' : nd.zk_1));
 }
 function settingsTab($this, body) {
   var s = _get_d__7mloj1($this).al_1;
@@ -16826,16 +16994,16 @@ function settingsTab($this, body) {
   checkbox(body, '\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u0441\u0435\u0442\u043A\u0443', s.yf_1, CadPanel$settingsTab$lambda_12(s, $this));
 }
 function sam$kotlin_Comparator$0_2(function_0) {
-  this.y2h_1 = function_0;
+  this.b2i_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_2).ia = function (a, b) {
-  return this.y2h_1(a, b);
+  return this.b2i_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_2).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_2).c3 = function () {
-  return this.y2h_1;
+  return this.b2i_1;
 };
 protoOf(sam$kotlin_Comparator$0_2).equals = function (other) {
   var tmp;
@@ -16857,7 +17025,7 @@ protoOf(sam$kotlin_Comparator$0_2).hashCode = function () {
 };
 function rasterProperties$update($raster, this$0, next) {
   if (!next.equals($raster)) {
-    this$0.e2f_1.z29(_get_d__7mloj1(this$0).fw(next));
+    this$0.h2f_1.c2a(_get_d__7mloj1(this$0).fw(next));
   }
 }
 function specific$setPoints(this$0, $e, a, b) {
@@ -16869,11 +17037,11 @@ function specific$setPoints(this$0, $e, a, b) {
   }
 }
 function settingsTab$set(this$0, n) {
-  return this$0.e2f_1.z29(_get_d__7mloj1(this$0).tv(VOID, VOID, VOID, n));
+  return this$0.h2f_1.c2a(_get_d__7mloj1(this$0).tv(VOID, VOID, VOID, n));
 }
 function CadPanel$render$lambda(this$0) {
   return function (it) {
-    this$0.g2f_1 = it;
+    this$0.j2f_1 = it;
     Store_instance.u23('cad.tab', it);
     this$0.i22();
     return Unit_instance;
@@ -16957,7 +17125,7 @@ function CadPanel$objectTab$lambda$lambda($this$p) {
 }
 function CadPanel$objectTab$lambda_1($ents, this$0) {
   return function ($this$div) {
-    text($this$div, Companion_instance_5.w2f($ents, _get_d__7mloj1(this$0)));
+    text($this$div, Companion_instance_5.a2g($ents, _get_d__7mloj1(this$0)));
     return Unit_instance;
   };
 }
@@ -17020,7 +17188,7 @@ function CadPanel$rasterProperties$lambda_6(this$0, $raster) {
   return function (visible) {
     var tmp;
     if (!visible) {
-      this$0.e2f_1.j2b(CadTool_SELECT_getInstance());
+      this$0.h2f_1.m2b(CadTool_SELECT_getInstance());
       tmp = Unit_instance;
     }
     rasterProperties$update($raster, this$0, $raster.dw(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, visible));
@@ -17044,16 +17212,16 @@ function CadPanel$rasterProperties$lambda_9($this$p) {
   return Unit_instance;
 }
 function CadPanel$summary$$inlined$groupingBy$1($this) {
-  this.z2h_1 = $this;
+  this.c2i_1 = $this;
 }
 protoOf(CadPanel$summary$$inlined$groupingBy$1).j3 = function () {
-  return this.z2h_1.j();
+  return this.c2i_1.j();
 };
-protoOf(CadPanel$summary$$inlined$groupingBy$1).a2i = function (element) {
+protoOf(CadPanel$summary$$inlined$groupingBy$1).d2i = function (element) {
   return entityTypeName(element);
 };
 protoOf(CadPanel$summary$$inlined$groupingBy$1).k3 = function (element) {
-  return this.a2i((element == null ? true : !(element == null)) ? element : THROW_CCE());
+  return this.d2i((element == null ? true : !(element == null)) ? element : THROW_CCE());
 };
 function CadPanel$summary$lambda($this$div) {
   text($this$div, '\u0421\u043E\u0441\u0442\u0430\u0432 \u0447\u0435\u0440\u0442\u0435\u0436\u0430');
@@ -17082,7 +17250,7 @@ function CadPanel$common$lambda_0(this$0, $ents) {
       var tmp$ret$0 = item.nv(name);
       destination.f(tmp$ret$0);
     }
-    this$0.e2f_1.z29(tmp.vv(destination).xv(new CadLayer(name)));
+    this$0.h2f_1.c2a(tmp.vv(destination).xv(new CadLayer(name)));
     return Unit_instance;
   };
 }
@@ -17103,7 +17271,7 @@ function CadPanel$common$lambda$sw$lambda$lambda(this$0, $ents, $aci) {
       var tmp$ret$0 = item.nv(VOID, $aci);
       destination.f(tmp$ret$0);
     }
-    this$0.e2f_1.z29(tmp.vv(destination));
+    this$0.h2f_1.c2a(tmp.vv(destination));
     return Unit_instance;
   };
 }
@@ -17119,7 +17287,7 @@ function CadPanel$common$lambda$sw$lambda($title, $aci, this$0, $ents) {
       $this$add.classList.add('bylayer');
       tmp = Unit_instance;
     } else {
-      $this$add.style.background = $aci === 7 ? 'linear-gradient(135deg,#14181c 50%,#e9edf2 50%)' : CadSceneSvg_instance.b2i($aci);
+      $this$add.style.background = $aci === 7 ? 'linear-gradient(135deg,#14181c 50%,#e9edf2 50%)' : CadSceneSvg_instance.e2i($aci);
       tmp = Unit_instance;
     }
     on($this$add, 'click', CadPanel$common$lambda$sw$lambda$lambda(this$0, $ents, $aci));
@@ -17153,7 +17321,7 @@ function CadPanel$common$lambda_2(this$0, $ents) {
       var tmp$ret$0 = item.nv(VOID, VOID, lt);
       destination.f(tmp$ret$0);
     }
-    this$0.e2f_1.z29(tmp.vv(destination));
+    this$0.h2f_1.c2a(tmp.vv(destination));
     return Unit_instance;
   };
 }
@@ -17223,7 +17391,7 @@ function CadPanel$specific$lambda$lambda($s, this$0, $e) {
     attr($this$add, 'type', 'button');
     attr($this$add, 'title', $s.fx_1);
     attr($this$add, 'aria-label', $s.fx_1);
-    $this$add.appendChild(CadIcons_getInstance().g2e(CadIcons_getInstance().i2h($s)));
+    $this$add.appendChild(CadIcons_getInstance().j2e(CadIcons_getInstance().l2h($s)));
     on($this$add, 'click', CadPanel$specific$lambda$lambda$lambda(this$0, $e, $s));
     return Unit_instance;
   };
@@ -17268,7 +17436,7 @@ function CadPanel$specific$lambda_8($e, this$0) {
   return function (it) {
     var tmp = CadCoordinateDialogs_instance;
     var tmp_0 = _get_d__7mloj1(this$0).al_1;
-    tmp.o2c($e, tmp_0, CadPanel$specific$lambda$lambda_0(this$0));
+    tmp.r2c($e, tmp_0, CadPanel$specific$lambda$lambda_0(this$0));
     return Unit_instance;
   };
 }
@@ -17348,7 +17516,7 @@ function CadPanel$specific$lambda_14($e, this$0) {
   return function (it) {
     var tmp = CadCoordinateDialogs_instance;
     var tmp_0 = _get_d__7mloj1(this$0).al_1.rf_1;
-    tmp.p2c($e, tmp_0, CadPanel$specific$lambda$lambda_1(this$0));
+    tmp.s2c($e, tmp_0, CadPanel$specific$lambda$lambda_1(this$0));
     return Unit_instance;
   };
 }
@@ -17653,16 +17821,16 @@ function CadPanel$fillEditor$lambda_2($onSet, $fill, $hatchOnly) {
   };
 }
 function CadPanel$layersTab$$inlined$groupingBy$1($this) {
-  this.c2i_1 = $this;
+  this.f2i_1 = $this;
 }
 protoOf(CadPanel$layersTab$$inlined$groupingBy$1).j3 = function () {
-  return this.c2i_1.j();
+  return this.f2i_1.j();
 };
-protoOf(CadPanel$layersTab$$inlined$groupingBy$1).a2i = function (element) {
+protoOf(CadPanel$layersTab$$inlined$groupingBy$1).d2i = function (element) {
   return element.oj();
 };
 protoOf(CadPanel$layersTab$$inlined$groupingBy$1).k3 = function (element) {
-  return this.a2i((element == null ? true : !(element == null)) ? element : THROW_CCE());
+  return this.d2i((element == null ? true : !(element == null)) ? element : THROW_CCE());
 };
 function CadPanel$layersTab$lambda$lambda$lambda(this$0, $l) {
   return function (it) {
@@ -17721,7 +17889,7 @@ function CadPanel$layersTab$lambda$lambda($l, this$0, $counts) {
       this_1.classList.add('dim');
     }
     var sw = button($this$div, 'cad-sw small', null, null, CadPanel$layersTab$lambda$lambda$lambda_1);
-    sw.style.background = $l.ql_1 === 7 ? 'linear-gradient(135deg,#14181c 50%,#e9edf2 50%)' : CadSceneSvg_instance.b2i($l.ql_1);
+    sw.style.background = $l.ql_1 === 7 ? 'linear-gradient(135deg,#14181c 50%,#e9edf2 50%)' : CadSceneSvg_instance.e2i($l.ql_1);
     attr(sw, 'title', '\u0426\u0432\u0435\u0442 \u0441\u043B\u043E\u044F');
     on(sw, 'click', CadPanel$layersTab$lambda$lambda$lambda_2(this$0, $l));
     var nameBtn = button($this$div, 'name', $l.pl_1, null, CadPanel$layersTab$lambda$lambda$lambda_3(this$0, $l));
@@ -17786,7 +17954,7 @@ function CadPanel$layersTab$lambda_1($f, $layers, this$0) {
         toast('\u0422\u0430\u043A\u043E\u0439 \u0441\u043B\u043E\u0439 \u0443\u0436\u0435 \u0435\u0441\u0442\u044C');
         tmp = Unit_instance;
       } else {
-        this$0.e2f_1.z29(_get_d__7mloj1(this$0).tv(plus($layers, new CadLayer(n)), VOID, n));
+        this$0.h2f_1.c2a(_get_d__7mloj1(this$0).tv(plus($layers, new CadLayer(n)), VOID, n));
         tmp = Unit_instance;
       }
     }
@@ -17812,7 +17980,7 @@ function CadPanel$pickColor$lambda$lambda$lambda($name, $aci, this$0, $l, $dlg) 
   return function ($this$add) {
     attr($this$add, 'type', 'button');
     attr($this$add, 'title', $name);
-    $this$add.style.background = $aci === 7 ? 'linear-gradient(135deg,#14181c 50%,#e9edf2 50%)' : CadSceneSvg_instance.b2i($aci);
+    $this$add.style.background = $aci === 7 ? 'linear-gradient(135deg,#14181c 50%,#e9edf2 50%)' : CadSceneSvg_instance.e2i($aci);
     on($this$add, 'click', CadPanel$pickColor$lambda$lambda$lambda$lambda(this$0, $l, $aci, $dlg));
     return Unit_instance;
   };
@@ -17946,7 +18114,7 @@ function CadPanel$layerMenu$lambda$lambda$lambda_1($dlg, this$0, $l) {
       var tmp$ret$3 = item.et();
       destination_0.f(tmp$ret$3);
     }
-    this$0.e2f_1.t2e(toSet(destination_0));
+    this$0.h2f_1.w2e(toSet(destination_0));
     return Unit_instance;
   };
 }
@@ -18140,8 +18308,8 @@ function CadPanel$settingsTab$lambda_12($s, this$0) {
   };
 }
 function CadPanel(ed, box) {
-  this.e2f_1 = ed;
-  this.f2f_1 = box;
+  this.h2f_1 = ed;
+  this.i2f_1 = box;
   var tmp = this;
   var tmp0_safe_receiver = Store_instance.r9('cad.tab');
   var tmp_0;
@@ -18158,20 +18326,20 @@ function CadPanel(ed, box) {
     tmp_0 = tmp_1;
   }
   var tmp1_elvis_lhs = tmp_0;
-  tmp.g2f_1 = tmp1_elvis_lhs == null ? 'object' : tmp1_elvis_lhs;
+  tmp.j2f_1 = tmp1_elvis_lhs == null ? 'object' : tmp1_elvis_lhs;
 }
-protoOf(CadPanel).u2g = function (t) {
-  this.g2f_1 = t;
+protoOf(CadPanel).w2g = function (t) {
+  this.j2f_1 = t;
   Store_instance.u23('cad.tab', t);
   this.i22();
 };
 protoOf(CadPanel).i22 = function () {
-  clear(this.f2f_1);
+  clear(this.i2f_1);
   var tmp = listOf([to('object', '\u041E\u0431\u044A\u0435\u043A\u0442'), to('layers', '\u0421\u043B\u043E\u0438'), to('settings', '\u0427\u0435\u0440\u0442\u0451\u0436')]);
-  var tmp_0 = this.g2f_1;
-  tabs(this.f2f_1, tmp, tmp_0, CadPanel$render$lambda(this));
-  var body = div(this.f2f_1, 'cad-side-body');
-  switch (this.g2f_1) {
+  var tmp_0 = this.j2f_1;
+  tabs(this.i2f_1, tmp, tmp_0, CadPanel$render$lambda(this));
+  var body = div(this.i2f_1, 'cad-side-body');
+  switch (this.j2f_1) {
     case 'object':
       objectTab(this, body);
       break;
@@ -18189,7 +18357,7 @@ function invoke$angle(rotation) {
 }
 function invoke$rotate(rotation, refresh, step) {
   var tmp0_elvis_lhs = invoke$angle(rotation);
-  rotation.d2i((((tmp0_elvis_lhs == null ? 0.0 : tmp0_elvis_lhs) + step) % 360.0).toString());
+  rotation.g2i((((tmp0_elvis_lhs == null ? 0.0 : tmp0_elvis_lhs) + step) % 360.0).toString());
   var tmp;
   if (refresh._v == null) {
     throwUninitializedPropertyAccessException('refresh');
@@ -18199,7 +18367,7 @@ function invoke$rotate(rotation, refresh, step) {
   tmp();
 }
 function invoke$setRect(width, height, fields, refresh, rect) {
-  var values = listOf([rect.e2i_1, rect.f2i_1, width - rect.g2i_1 | 0, height - rect.h2i_1 | 0]);
+  var values = listOf([rect.h2i_1, rect.i2i_1, width - rect.j2i_1 | 0, height - rect.k2i_1 | 0]);
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
   var _iterator__ex2g4s = fields.j();
@@ -18208,7 +18376,7 @@ function invoke$setRect(width, height, fields, refresh, rect) {
     var _unary__edvuaz = index;
     index = _unary__edvuaz + 1 | 0;
     var i = checkIndexOverflow(_unary__edvuaz);
-    item.d2i(values.m(i).toString());
+    item.g2i(values.m(i).toString());
   }
   var tmp;
   if (refresh._v == null) {
@@ -18341,26 +18509,26 @@ function CadRasterCrop$show$lambda$lambda_8($dlg) {
   };
 }
 function invoke$save($dlg, $ed, $raster, degrees, result) {
-  if (!$dlg.o26_1.isConnected || !$ed.s2g())
+  if (!$dlg.o26_1.isConnected || !$ed.u2g())
     return Unit_instance;
-  if (CadRasters_instance.i2i($ed, $raster)) {
+  if (CadRasters_instance.l2i($ed, $raster)) {
     var center = result.xt_1.a10(result.vt_1 / 2.0, result.wt_1 / 2.0);
-    $ed.z29($ed.x29().fw(degrees === 0.0 ? result : CadOps_instance.ly(result, center, -degrees)));
+    $ed.c2a($ed.a2a().fw(degrees === 0.0 ? result : CadOps_instance.ly(result, center, -degrees)));
   } else {
-    $ed.u2e('\u0420\u0430\u0441\u0442\u0440 \u0438\u0437\u043C\u0435\u043D\u0438\u043B\u0441\u044F. \u041E\u0442\u043A\u0440\u043E\u0439\u0442\u0435 \u043E\u0431\u0440\u0435\u0437\u043A\u0443 \u0437\u0430\u043D\u043E\u0432\u043E.');
+    $ed.x2e('\u0420\u0430\u0441\u0442\u0440 \u0438\u0437\u043C\u0435\u043D\u0438\u043B\u0441\u044F. \u041E\u0442\u043A\u0440\u043E\u0439\u0442\u0435 \u043E\u0431\u0440\u0435\u0437\u043A\u0443 \u0437\u0430\u043D\u043E\u0432\u043E.');
   }
   $dlg.r26();
 }
 function CadRasterCrop$show$lambda$lambda$lambda($raster, $rect, $dlg, $ed, $degrees) {
   return function (file) {
-    invoke$save($dlg, $ed, $raster, $degrees, $raster.c10(file, $rect.e2i_1, $rect.f2i_1, $rect.g2i_1, $rect.h2i_1));
+    invoke$save($dlg, $ed, $raster, $degrees, $raster.c10(file, $rect.h2i_1, $rect.i2i_1, $rect.j2i_1, $rect.k2i_1));
     return Unit_instance;
   };
 }
 function CadRasterCrop$show$lambda$lambda$lambda_0($dlg, $ed, $applying, $refresh) {
   return function (error) {
     var tmp;
-    if ($dlg.o26_1.isConnected && $ed.s2g()) {
+    if ($dlg.o26_1.isConnected && $ed.u2g()) {
       $applying._v = false;
       var tmp_0;
       if ($refresh._v == null) {
@@ -18369,7 +18537,7 @@ function CadRasterCrop$show$lambda$lambda$lambda_0($dlg, $ed, $applying, $refres
         tmp_0 = $refresh._v;
       }
       tmp_0();
-      $ed.u2e('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043E\u0431\u0440\u0435\u0437\u0430\u0442\u044C \u0440\u0430\u0441\u0442\u0440: ' + error.message);
+      $ed.x2e('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043E\u0431\u0440\u0435\u0437\u0430\u0442\u044C \u0440\u0430\u0441\u0442\u0440: ' + error.message);
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -18412,7 +18580,7 @@ function CadRasterCrop$show$lambda$lambda_9($applying, $full, $raster, $refresh,
         tmp_3 = $refresh._v;
       }
       tmp_3();
-      var tmp_4 = CadRasterStore_instance.j2i($blob, rect.e2i_1, rect.f2i_1, rect.ol(), rect.nl());
+      var tmp_4 = CadRasterStore_instance.m2i($blob, rect.h2i_1, rect.i2i_1, rect.ol(), rect.nl());
       var tmp_5 = tmp_4.then(CadRasterCrop$show$lambda$lambda$lambda($raster, rect, $dlg, $ed, degrees));
       tmp_5.catch(CadRasterCrop$show$lambda$lambda$lambda_0($dlg, $ed, $applying, $refresh));
     }
@@ -18427,13 +18595,13 @@ function CadRasterCrop$show$lambda$lambda_10($preview, $controls, $applying, $ap
       null;
     else {
       // Inline function 'kotlin.let' call
-      $preview.u2i(rect);
+      $preview.x2i(rect);
     }
     if (degrees == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      $preview.v2i(degrees);
+      $preview.y2i(degrees);
     }
     // Inline function 'kotlin.js.asDynamic' call
     $controls.disabled = $applying._v;
@@ -18473,14 +18641,14 @@ function CadRasterCrop$show$lambda$lambda_10($preview, $controls, $applying, $ap
         while (_iterator__ex2g4s_0.k()) {
           var element_0 = _iterator__ex2g4s_0.l();
           var tmp_1;
-          var containsLower = rect.e2i_1;
-          var containsUpper = rect.g2i_1;
+          var containsLower = rect.h2i_1;
+          var containsUpper = rect.j2i_1;
           var containsArg = element_0.mu_1;
           if (!(containsLower <= containsArg ? containsArg <= containsUpper : false)) {
             tmp_1 = true;
           } else {
-            var containsLower_0 = rect.f2i_1;
-            var containsUpper_0 = rect.h2i_1;
+            var containsLower_0 = rect.i2i_1;
+            var containsUpper_0 = rect.k2i_1;
             var containsArg_0 = element_0.nu_1;
             tmp_1 = !(containsLower_0 <= containsArg_0 ? containsArg_0 <= containsUpper_0 : false);
           }
@@ -18553,7 +18721,7 @@ function CadRasterCrop$show$lambda($url, $full, $raster, $width, $height, $blob,
 }
 function CadRasterCrop() {
 }
-protoOf(CadRasterCrop).w2i = function (ed, raster, blob, url) {
+protoOf(CadRasterCrop).z2i = function (ed, raster, blob, url) {
   var width = raster.vt_1;
   var height = raster.wt_1;
   var full = new CropRect(0, 0, width, height);
@@ -18564,28 +18732,28 @@ function CadRasterCrop_getInstance() {
   return CadRasterCrop_instance;
 }
 function CropRect(left, top, right, bottom) {
-  this.e2i_1 = left;
-  this.f2i_1 = top;
-  this.g2i_1 = right;
-  this.h2i_1 = bottom;
+  this.h2i_1 = left;
+  this.i2i_1 = top;
+  this.j2i_1 = right;
+  this.k2i_1 = bottom;
 }
 protoOf(CropRect).ol = function () {
-  return this.g2i_1 - this.e2i_1 | 0;
+  return this.j2i_1 - this.h2i_1 | 0;
 };
 protoOf(CropRect).nl = function () {
-  return this.h2i_1 - this.f2i_1 | 0;
+  return this.k2i_1 - this.i2i_1 | 0;
 };
-protoOf(CropRect).x2i = function () {
-  return 'M' + this.e2i_1 + ' ' + this.f2i_1 + ' H' + this.g2i_1 + ' V' + this.h2i_1 + ' H' + this.e2i_1 + 'Z';
+protoOf(CropRect).a2j = function () {
+  return 'M' + this.h2i_1 + ' ' + this.i2i_1 + ' H' + this.j2i_1 + ' V' + this.k2i_1 + ' H' + this.h2i_1 + 'Z';
 };
 protoOf(CropRect).toString = function () {
-  return 'CropRect(left=' + this.e2i_1 + ', top=' + this.f2i_1 + ', right=' + this.g2i_1 + ', bottom=' + this.h2i_1 + ')';
+  return 'CropRect(left=' + this.h2i_1 + ', top=' + this.i2i_1 + ', right=' + this.j2i_1 + ', bottom=' + this.k2i_1 + ')';
 };
 protoOf(CropRect).hashCode = function () {
-  var result = this.e2i_1;
-  result = imul(result, 31) + this.f2i_1 | 0;
-  result = imul(result, 31) + this.g2i_1 | 0;
-  result = imul(result, 31) + this.h2i_1 | 0;
+  var result = this.h2i_1;
+  result = imul(result, 31) + this.i2i_1 | 0;
+  result = imul(result, 31) + this.j2i_1 | 0;
+  result = imul(result, 31) + this.k2i_1 | 0;
   return result;
 };
 protoOf(CropRect).equals = function (other) {
@@ -18594,28 +18762,28 @@ protoOf(CropRect).equals = function (other) {
   if (!(other instanceof CropRect))
     return false;
   var tmp0_other_with_cast = other instanceof CropRect ? other : THROW_CCE();
-  if (!(this.e2i_1 === tmp0_other_with_cast.e2i_1))
-    return false;
-  if (!(this.f2i_1 === tmp0_other_with_cast.f2i_1))
-    return false;
-  if (!(this.g2i_1 === tmp0_other_with_cast.g2i_1))
-    return false;
   if (!(this.h2i_1 === tmp0_other_with_cast.h2i_1))
+    return false;
+  if (!(this.i2i_1 === tmp0_other_with_cast.i2i_1))
+    return false;
+  if (!(this.j2i_1 === tmp0_other_with_cast.j2i_1))
+    return false;
+  if (!(this.k2i_1 === tmp0_other_with_cast.k2i_1))
     return false;
   return true;
 };
 function Drag_0(id, start, before) {
-  this.y2i_1 = id;
-  this.z2i_1 = start;
-  this.a2j_1 = before;
+  this.b2j_1 = id;
+  this.c2j_1 = start;
+  this.d2j_1 = before;
 }
 protoOf(Drag_0).toString = function () {
-  return 'Drag(id=' + this.y2i_1 + ', start=' + this.z2i_1.toString() + ', before=' + this.a2j_1.toString() + ')';
+  return 'Drag(id=' + this.b2j_1 + ', start=' + this.c2j_1.toString() + ', before=' + this.d2j_1.toString() + ')';
 };
 protoOf(Drag_0).hashCode = function () {
-  var result = this.y2i_1;
-  result = imul(result, 31) + this.z2i_1.hashCode() | 0;
-  result = imul(result, 31) + this.a2j_1.hashCode() | 0;
+  var result = this.b2j_1;
+  result = imul(result, 31) + this.c2j_1.hashCode() | 0;
+  result = imul(result, 31) + this.d2j_1.hashCode() | 0;
   return result;
 };
 protoOf(Drag_0).equals = function (other) {
@@ -18624,23 +18792,23 @@ protoOf(Drag_0).equals = function (other) {
   if (!(other instanceof Drag_0))
     return false;
   var tmp0_other_with_cast = other instanceof Drag_0 ? other : THROW_CCE();
-  if (!(this.y2i_1 === tmp0_other_with_cast.y2i_1))
+  if (!(this.b2j_1 === tmp0_other_with_cast.b2j_1))
     return false;
-  if (!this.z2i_1.equals(tmp0_other_with_cast.z2i_1))
+  if (!this.c2j_1.equals(tmp0_other_with_cast.c2j_1))
     return false;
-  if (!this.a2j_1.equals(tmp0_other_with_cast.a2j_1))
+  if (!this.d2j_1.equals(tmp0_other_with_cast.d2j_1))
     return false;
   return true;
 };
 function local($this, event) {
   // Inline function 'kotlin.js.asDynamic' call
-  var point = $this.n2i_1.createSVGPoint();
+  var point = $this.q2i_1.createSVGPoint();
   // Inline function 'kotlin.js.asDynamic' call
   point.x = event.clientX;
   // Inline function 'kotlin.js.asDynamic' call
   point.y = event.clientY;
   // Inline function 'kotlin.js.asDynamic' call
-  var tmp$ret$3 = $this.o2i_1;
+  var tmp$ret$3 = $this.r2i_1;
   var p = point.matrixTransform(tmp$ret$3.getScreenCTM().inverse());
   var tmp = p.x;
   var tmp_0 = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE();
@@ -18650,16 +18818,16 @@ function local($this, event) {
 function start($this, event) {
   // Inline function 'kotlin.js.asDynamic' call
   var e = event;
-  if (!($this.t2i_1 == null) || e.button != 0 || !$this.l2i_1())
+  if (!($this.w2i_1 == null) || e.button != 0 || !$this.o2i_1())
     return Unit_instance;
   var start = local($this, event);
   var tmp;
-  var containsUpper = $this.k2i_1.ol();
+  var containsUpper = $this.n2i_1.ol();
   var containsArg = start.pf_1;
   if (!(0.0 <= containsArg ? containsArg <= containsUpper : false)) {
     tmp = true;
   } else {
-    var containsUpper_0 = $this.k2i_1.nl();
+    var containsUpper_0 = $this.n2i_1.nl();
     var containsArg_0 = start.qf_1;
     tmp = !(0.0 <= containsArg_0 ? containsArg_0 <= containsUpper_0 : false);
   }
@@ -18667,12 +18835,12 @@ function start($this, event) {
     return Unit_instance;
   var tmp_0 = e.pointerId;
   var id = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
-  $this.t2i_1 = new Drag_0(id, start, $this.r2i_1);
+  $this.w2i_1 = new Drag_0(id, start, $this.u2i_1);
   // Inline function 'kotlin.js.asDynamic' call
-  $this.n2i_1.setPointerCapture(id);
+  $this.q2i_1.setPointerCapture(id);
 }
 function move($this, event) {
-  var tmp0_elvis_lhs = $this.t2i_1;
+  var tmp0_elvis_lhs = $this.w2i_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -18682,18 +18850,18 @@ function move($this, event) {
   var active = tmp;
   var tmp_0;
   // Inline function 'kotlin.js.asDynamic' call
-  if (!equals(active.y2i_1, event.pointerId)) {
+  if (!equals(active.b2j_1, event.pointerId)) {
     tmp_0 = true;
   } else {
-    tmp_0 = !$this.l2i_1();
+    tmp_0 = !$this.o2i_1();
   }
   if (tmp_0)
     return Unit_instance;
   var end = local($this, event);
-  var x = coerceIn_0(roundToInt(end.pf_1), 0, $this.k2i_1.ol());
-  var y = coerceIn_0(roundToInt(end.qf_1), 0, $this.k2i_1.nl());
-  var startX = roundToInt(active.z2i_1.pf_1);
-  var startY = roundToInt(active.z2i_1.qf_1);
+  var x = coerceIn_0(roundToInt(end.pf_1), 0, $this.n2i_1.ol());
+  var y = coerceIn_0(roundToInt(end.qf_1), 0, $this.n2i_1.nl());
+  var startX = roundToInt(active.c2j_1.pf_1);
+  var startY = roundToInt(active.c2j_1.qf_1);
   // Inline function 'kotlin.comparisons.minOf' call
   var tmp_1 = Math.min(startX, x);
   // Inline function 'kotlin.comparisons.minOf' call
@@ -18703,8 +18871,8 @@ function move($this, event) {
   // Inline function 'kotlin.comparisons.maxOf' call
   var tmp$ret$4 = Math.max(startY, y);
   var rect = new CropRect(tmp_1, tmp_2, tmp_3, tmp$ret$4);
-  if (rect.ol() > 0 && rect.nl() > 0 && !rect.equals($this.r2i_1))
-    $this.m2i_1(rect);
+  if (rect.ol() > 0 && rect.nl() > 0 && !rect.equals($this.u2i_1))
+    $this.p2i_1(rect);
 }
 function CropPreview$start$ref(p0) {
   var l = function (_this__u8e3s4) {
@@ -18727,12 +18895,12 @@ function CropPreview$move$ref(p0) {
 function CropPreview$lambda(this$0) {
   return function (e) {
     var tmp;
-    var tmp0_safe_receiver = this$0.t2i_1;
-    var tmp_0 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.y2i_1;
+    var tmp0_safe_receiver = this$0.w2i_1;
+    var tmp_0 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.b2j_1;
     // Inline function 'kotlin.js.asDynamic' call
     if (equals(tmp_0, e.pointerId)) {
       move(this$0, e);
-      this$0.t2i_1 = null;
+      this$0.w2i_1 = null;
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -18740,54 +18908,54 @@ function CropPreview$lambda(this$0) {
 }
 function CropPreview$lambda_0(this$0) {
   return function (e) {
-    var active = this$0.t2i_1;
+    var active = this$0.w2i_1;
     var tmp;
     var tmp_0;
     if (!(active == null)) {
       // Inline function 'kotlin.js.asDynamic' call
-      tmp_0 = equals(active.y2i_1, e.pointerId);
+      tmp_0 = equals(active.b2j_1, e.pointerId);
     } else {
       tmp_0 = false;
     }
     if (tmp_0) {
-      this$0.t2i_1 = null;
-      tmp = this$0.m2i_1(active.a2j_1);
+      this$0.w2i_1 = null;
+      tmp = this$0.p2i_1(active.d2j_1);
     }
     return Unit_instance;
   };
 }
 function CropPreview(parent, url, full, canEdit, onSelect) {
-  this.k2i_1 = full;
-  this.l2i_1 = canEdit;
-  this.m2i_1 = onSelect;
-  this.n2i_1 = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  this.r2i_1 = this.k2i_1;
-  this.s2i_1 = null;
-  this.t2i_1 = null;
-  this.n2i_1.setAttribute('class', 'raster-crop-image');
-  this.n2i_1.setAttribute('role', 'img');
-  this.n2i_1.setAttribute('aria-label', '\u041F\u0440\u0435\u0434\u043F\u0440\u043E\u0441\u043C\u043E\u0442\u0440 \u043E\u0431\u0440\u0435\u0437\u043A\u0438 \u0440\u0430\u0441\u0442\u0440\u0430');
-  this.n2i_1.innerHTML = '<g><image href="' + CadSceneSvg_instance.o2g(url) + '" width="' + this.k2i_1.ol() + '" height="' + this.k2i_1.nl() + '"/>\n            <path class="raster-crop-shade" fill-rule="evenodd"/><path class="raster-crop-outline"/><\/g>';
-  this.o2i_1 = ensureNotNull(this.n2i_1.querySelector('g'));
-  this.p2i_1 = ensureNotNull(this.o2i_1.querySelector('.raster-crop-shade'));
-  this.q2i_1 = ensureNotNull(this.o2i_1.querySelector('.raster-crop-outline'));
-  parent.appendChild(this.n2i_1);
-  this.n2i_1.addEventListener('pointerdown', CropPreview$start$ref(this));
-  this.n2i_1.addEventListener('pointermove', CropPreview$move$ref(this));
-  this.n2i_1.addEventListener('pointerup', CropPreview$lambda(this));
+  this.n2i_1 = full;
+  this.o2i_1 = canEdit;
+  this.p2i_1 = onSelect;
+  this.q2i_1 = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  this.u2i_1 = this.n2i_1;
+  this.v2i_1 = null;
+  this.w2i_1 = null;
+  this.q2i_1.setAttribute('class', 'raster-crop-image');
+  this.q2i_1.setAttribute('role', 'img');
+  this.q2i_1.setAttribute('aria-label', '\u041F\u0440\u0435\u0434\u043F\u0440\u043E\u0441\u043C\u043E\u0442\u0440 \u043E\u0431\u0440\u0435\u0437\u043A\u0438 \u0440\u0430\u0441\u0442\u0440\u0430');
+  this.q2i_1.innerHTML = '<g><image href="' + CadSceneSvg_instance.i2h(url) + '" width="' + this.n2i_1.ol() + '" height="' + this.n2i_1.nl() + '"/>\n            <path class="raster-crop-shade" fill-rule="evenodd"/><path class="raster-crop-outline"/><\/g>';
+  this.r2i_1 = ensureNotNull(this.q2i_1.querySelector('g'));
+  this.s2i_1 = ensureNotNull(this.r2i_1.querySelector('.raster-crop-shade'));
+  this.t2i_1 = ensureNotNull(this.r2i_1.querySelector('.raster-crop-outline'));
+  parent.appendChild(this.q2i_1);
+  this.q2i_1.addEventListener('pointerdown', CropPreview$start$ref(this));
+  this.q2i_1.addEventListener('pointermove', CropPreview$move$ref(this));
+  this.q2i_1.addEventListener('pointerup', CropPreview$lambda(this));
   var cancel = CropPreview$lambda_0(this);
-  this.n2i_1.addEventListener('pointercancel', cancel);
-  this.n2i_1.addEventListener('lostpointercapture', cancel);
+  this.q2i_1.addEventListener('pointercancel', cancel);
+  this.q2i_1.addEventListener('lostpointercapture', cancel);
 }
-protoOf(CropPreview).u2i = function (rect) {
-  this.r2i_1 = rect;
-  this.p2i_1.setAttribute('d', this.k2i_1.x2i() + ' ' + rect.x2i());
-  this.q2i_1.setAttribute('d', rect.x2i());
+protoOf(CropPreview).x2i = function (rect) {
+  this.u2i_1 = rect;
+  this.s2i_1.setAttribute('d', this.n2i_1.a2j() + ' ' + rect.a2j());
+  this.t2i_1.setAttribute('d', rect.a2j());
 };
-protoOf(CropPreview).v2i = function (degrees) {
-  if (degrees === this.s2i_1)
+protoOf(CropPreview).y2i = function (degrees) {
+  if (degrees === this.v2i_1)
     return Unit_instance;
-  this.s2i_1 = degrees;
+  this.v2i_1 = degrees;
   var rad = KMath_instance.mj(degrees);
   // Inline function 'kotlin.math.cos' call
   // Inline function 'kotlin.math.abs' call
@@ -18797,12 +18965,12 @@ protoOf(CropPreview).v2i = function (degrees) {
   // Inline function 'kotlin.math.abs' call
   var x_0 = Math.sin(rad);
   var s = Math.abs(x_0);
-  var w = this.k2i_1.ol() * c + this.k2i_1.nl() * s;
-  var h = this.k2i_1.ol() * s + this.k2i_1.nl() * c;
-  var cx = this.k2i_1.ol() / 2.0;
-  var cy = this.k2i_1.nl() / 2.0;
-  this.n2i_1.setAttribute('viewBox', '' + (cx - w * 0.52) + ' ' + (cy - h * 0.52) + ' ' + w * 1.04 + ' ' + h * 1.04);
-  this.o2i_1.setAttribute('transform', 'rotate(' + degrees + ' ' + cx + ' ' + cy + ')');
+  var w = this.n2i_1.ol() * c + this.n2i_1.nl() * s;
+  var h = this.n2i_1.ol() * s + this.n2i_1.nl() * c;
+  var cx = this.n2i_1.ol() / 2.0;
+  var cy = this.n2i_1.nl() / 2.0;
+  this.q2i_1.setAttribute('viewBox', '' + (cx - w * 0.52) + ' ' + (cy - h * 0.52) + ' ' + w * 1.04 + ' ' + h * 1.04);
+  this.r2i_1.setAttribute('transform', 'rotate(' + degrees + ' ' + cx + ' ' + cy + ')');
 };
 var RasterCorner_TOP_LEFT_instance;
 var RasterCorner_TOP_RIGHT_instance;
@@ -18829,9 +18997,9 @@ function RasterCorner_initEntries() {
 var $ENTRIES_3;
 function RasterCorner(name, ordinal, label, cursor, marker) {
   Enum.call(this, name, ordinal);
-  this.q2f_1 = label;
-  this.r2f_1 = cursor;
-  this.s2f_1 = marker;
+  this.u2f_1 = label;
+  this.v2f_1 = cursor;
+  this.w2f_1 = marker;
 }
 protoOf(RasterCorner).y = function () {
   // Inline function 'kotlin.text.lowercase' call
@@ -18840,21 +19008,21 @@ protoOf(RasterCorner).y = function () {
   return replace(tmp$ret$1, _Char___init__impl__6a9atx(95), _Char___init__impl__6a9atx(45));
 };
 function stretchTo($this, target) {
-  var t = $this.x2e_1.xt_1;
+  var t = $this.a2f_1.xt_1;
   var tmp0_elvis_lhs = t.b10(target);
   var tmp;
   if (tmp0_elvis_lhs == null) {
-    return $this.x2e_1;
+    return $this.a2f_1;
   } else {
     tmp = tmp0_elvis_lhs;
   }
   var _destruct__k2r9zo = tmp;
   var u = _destruct__k2r9zo.xb();
   var v = _destruct__k2r9zo.yb();
-  var height = $this.x2e_1.wt_1;
-  var horizontal = coerceAtLeast_0(u / $this.x2e_1.vt_1, 0.01);
+  var height = $this.a2f_1.wt_1;
+  var horizontal = coerceAtLeast_0(u / $this.a2f_1.vt_1, 0.01);
   var vertical = coerceAtLeast_0(1 - v / height, 0.01);
-  return $this.x2e_1.ky(CadRasterGrip$stretchTo$lambda(t, horizontal, height, vertical)).dw(VOID, VOID, VOID, VOID, VOID, VOID, VOID, RasterFit_AFFINE_getInstance());
+  return $this.a2f_1.ky(CadRasterGrip$stretchTo$lambda(t, horizontal, height, vertical)).dw(VOID, VOID, VOID, VOID, VOID, VOID, VOID, RasterFit_AFFINE_getInstance());
 }
 function CadRasterGrip$stretchTo$lambda($t, $horizontal, $height, $vertical) {
   return function (point) {
@@ -18865,35 +19033,35 @@ function CadRasterGrip$stretchTo$lambda($t, $horizontal, $height, $vertical) {
   };
 }
 function CadRasterGrip(raster, corner, pointerId, start) {
-  this.x2e_1 = raster;
-  this.y2e_1 = corner;
-  this.z2e_1 = pointerId;
-  this.a2f_1 = start;
-  this.b2f_1 = this.x2e_1.zz();
-  this.c2f_1 = this.b2f_1.m(RasterCorner_BOTTOM_LEFT_getInstance().m2_1);
+  this.a2f_1 = raster;
+  this.b2f_1 = corner;
+  this.c2f_1 = pointerId;
+  this.d2f_1 = start;
+  this.e2f_1 = this.a2f_1.zz();
+  this.f2f_1 = this.e2f_1.m(RasterCorner_BOTTOM_LEFT_getInstance().m2_1);
 }
-protoOf(CadRasterGrip).d2f = function (to, stretch) {
-  var delta = to.kh(this.a2f_1);
+protoOf(CadRasterGrip).g2f = function (to, stretch) {
+  var delta = to.kh(this.d2f_1);
   if (delta.equals(Companion_getInstance_0().rh_1))
-    return this.x2e_1;
-  var original = this.b2f_1.m(this.y2e_1.m2_1).kh(this.c2f_1);
+    return this.a2f_1;
+  var original = this.e2f_1.m(this.b2f_1.m2_1).kh(this.f2f_1);
   var target = original.ih(delta);
   var tmp;
-  switch (this.y2e_1.m2_1) {
+  switch (this.b2f_1.m2_1) {
     case 0:
     case 3:
-      tmp = CadOps_instance.jy(this.x2e_1, delta);
+      tmp = CadOps_instance.jy(this.a2f_1, delta);
       break;
     case 2:
-      tmp = target.a() === 0.0 ? this.x2e_1 : CadOps_instance.ly(this.x2e_1, this.c2f_1, KMath_instance.qh(target.oh() - original.oh()));
+      tmp = target.a() === 0.0 ? this.a2f_1 : CadOps_instance.ly(this.a2f_1, this.f2f_1, KMath_instance.qh(target.oh() - original.oh()));
       break;
     case 1:
       var tmp_0;
       if (stretch) {
-        tmp_0 = stretchTo(this, this.c2f_1.ih(target));
+        tmp_0 = stretchTo(this, this.f2f_1.ih(target));
       } else {
         var factor = coerceAtLeast_0(target.ko(original) / original.ko(original), 0.01);
-        tmp_0 = CadOps_instance.my(this.x2e_1, this.c2f_1, factor);
+        tmp_0 = CadOps_instance.my(this.a2f_1, this.f2f_1, factor);
       }
 
       tmp = tmp_0;
@@ -18921,19 +19089,19 @@ function RasterCorner_BOTTOM_LEFT_getInstance() {
   return RasterCorner_BOTTOM_LEFT_instance;
 }
 function renderMarks($this) {
-  var scale = $this.b2j_1 / coerceAtLeast_0($this.h2j_1.getBoundingClientRect().width, 1.0);
-  var tmp = $this.k2j_1;
-  $this.i2j_1.innerHTML = joinToString(tmp, '', VOID, VOID, VOID, VOID, CadRasterPreview$renderMarks$lambda($this, scale));
+  var scale = $this.e2j_1 / coerceAtLeast_0($this.k2j_1.getBoundingClientRect().width, 1.0);
+  var tmp = $this.n2j_1;
+  $this.l2j_1.innerHTML = joinToString(tmp, '', VOID, VOID, VOID, VOID, CadRasterPreview$renderMarks$lambda($this, scale));
 }
 function setZoom($this, value, reset, anchor) {
-  var before = $this.h2j_1.getBoundingClientRect();
+  var before = $this.k2j_1.getBoundingClientRect();
   var tmp;
   if (anchor == null) {
-    var tmp0 = $this.g2j_1.clientWidth;
+    var tmp0 = $this.j2j_1.clientWidth;
     // Inline function 'kotlin.comparisons.minOf' call
     var b = before.width;
     var tmp_0 = Math.min(tmp0, b) / 2;
-    var tmp0_0 = $this.g2j_1.clientHeight;
+    var tmp0_0 = $this.j2j_1.clientHeight;
     // Inline function 'kotlin.comparisons.minOf' call
     var b_0 = before.height;
     var tmp$ret$1 = Math.min(tmp0_0, b_0);
@@ -18944,37 +19112,37 @@ function setZoom($this, value, reset, anchor) {
   var _destruct__k2r9zo = tmp;
   var x = _destruct__k2r9zo.xb();
   var y = _destruct__k2r9zo.yb();
-  var u = ($this.g2j_1.scrollLeft + x) / coerceAtLeast_0(before.width, 1.0);
-  var v = ($this.g2j_1.scrollTop + y) / coerceAtLeast_0(before.height, 1.0);
+  var u = ($this.j2j_1.scrollLeft + x) / coerceAtLeast_0(before.width, 1.0);
+  var v = ($this.j2j_1.scrollTop + y) / coerceAtLeast_0(before.height, 1.0);
   var fittedWidth_0 = fittedWidth($this);
   var tmp_1 = $this;
   // Inline function 'kotlin.comparisons.maxOf' call
-  var b_1 = $this.b2j_1 * 16.0 / fittedWidth_0;
+  var b_1 = $this.e2j_1 * 16.0 / fittedWidth_0;
   var tmp$ret$2 = Math.max(1.0, b_1);
-  tmp_1.j2j_1 = coerceIn(value, 1.0, tmp$ret$2);
-  var displayWidth = fittedWidth_0 * $this.j2j_1;
+  tmp_1.m2j_1 = coerceIn(value, 1.0, tmp$ret$2);
+  var displayWidth = fittedWidth_0 * $this.m2j_1;
   // Inline function 'kotlin.js.asDynamic' call
-  $this.h2j_1.style.width = '' + displayWidth + 'px';
-  $this.h2j_1.classList.toggle('pixelated', displayWidth >= $this.b2j_1);
-  var after = $this.h2j_1.getBoundingClientRect();
+  $this.k2j_1.style.width = '' + displayWidth + 'px';
+  $this.k2j_1.classList.toggle('pixelated', displayWidth >= $this.e2j_1);
+  var after = $this.k2j_1.getBoundingClientRect();
   var tmp_2;
   if (reset) {
     tmp_2 = 0.0;
   } else {
     var tmp_3 = u * after.width;
     var tmp2_elvis_lhs = anchor == null ? null : anchor.vb_1;
-    tmp_2 = tmp_3 - (tmp2_elvis_lhs == null ? $this.g2j_1.clientWidth / 2.0 : tmp2_elvis_lhs);
+    tmp_2 = tmp_3 - (tmp2_elvis_lhs == null ? $this.j2j_1.clientWidth / 2.0 : tmp2_elvis_lhs);
   }
-  $this.g2j_1.scrollLeft = tmp_2;
+  $this.j2j_1.scrollLeft = tmp_2;
   var tmp_4;
   if (reset) {
     tmp_4 = 0.0;
   } else {
     var tmp_5 = v * after.height;
     var tmp4_elvis_lhs = anchor == null ? null : anchor.wb_1;
-    tmp_4 = tmp_5 - (tmp4_elvis_lhs == null ? $this.g2j_1.clientHeight / 2.0 : tmp4_elvis_lhs);
+    tmp_4 = tmp_5 - (tmp4_elvis_lhs == null ? $this.j2j_1.clientHeight / 2.0 : tmp4_elvis_lhs);
   }
-  $this.g2j_1.scrollTop = tmp_4;
+  $this.j2j_1.scrollTop = tmp_4;
   renderMarks($this);
 }
 function setZoom$default($this, value, reset, anchor, $super) {
@@ -18983,9 +19151,9 @@ function setZoom$default($this, value, reset, anchor, $super) {
   return setZoom($this, value, reset, anchor);
 }
 function fittedWidth($this) {
-  var tmp0 = $this.g2j_1.offsetWidth - imul(2, $this.g2j_1.clientLeft) | 0;
+  var tmp0 = $this.j2j_1.offsetWidth - imul(2, $this.j2j_1.clientLeft) | 0;
   // Inline function 'kotlin.comparisons.minOf' call
-  var b = window.innerHeight * 0.36 * $this.b2j_1 / $this.c2j_1;
+  var b = window.innerHeight * 0.36 * $this.e2j_1 / $this.f2j_1;
   var tmp$ret$0 = Math.min(tmp0, b);
   return coerceAtLeast_0(tmp$ret$0, 1.0);
 }
@@ -18993,7 +19161,7 @@ function down($this, event) {
   // Inline function 'kotlin.js.asDynamic' call
   var e = event;
   var tmp;
-  if (!($this.l2j_1 == null) || e.isPrimary == false) {
+  if (!($this.o2j_1 == null) || e.isPrimary == false) {
     tmp = true;
   } else {
     var tmp_0 = e.button;
@@ -19005,22 +19173,22 @@ function down($this, event) {
   event.preventDefault();
   var tmp_1 = $this;
   var tmp_2 = e.pointerId;
-  tmp_1.l2j_1 = (!(tmp_2 == null) ? typeof tmp_2 === 'number' : false) ? tmp_2 : THROW_CCE();
+  tmp_1.o2j_1 = (!(tmp_2 == null) ? typeof tmp_2 === 'number' : false) ? tmp_2 : THROW_CCE();
   var tmp_3 = $this;
   var tmp_4 = e.clientX;
-  tmp_3.n2j_1 = (!(tmp_4 == null) ? typeof tmp_4 === 'number' : false) ? tmp_4 : THROW_CCE();
+  tmp_3.q2j_1 = (!(tmp_4 == null) ? typeof tmp_4 === 'number' : false) ? tmp_4 : THROW_CCE();
   var tmp_5 = $this;
   var tmp_6 = e.clientY;
-  tmp_5.o2j_1 = (!(tmp_6 == null) ? typeof tmp_6 === 'number' : false) ? tmp_6 : THROW_CCE();
-  $this.p2j_1 = $this.g2j_1.scrollLeft;
-  $this.q2j_1 = $this.g2j_1.scrollTop;
-  $this.t2j_1 = false;
+  tmp_5.r2j_1 = (!(tmp_6 == null) ? typeof tmp_6 === 'number' : false) ? tmp_6 : THROW_CCE();
+  $this.s2j_1 = $this.j2j_1.scrollLeft;
+  $this.t2j_1 = $this.j2j_1.scrollTop;
+  $this.w2j_1 = false;
   var tmp_7 = e.target;
   var tmp0_safe_receiver = tmp_7 instanceof Element ? tmp_7 : null;
   var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.closest('.raster-mark');
   var tmp2_safe_receiver = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.getAttribute('data-point');
   var index = tmp2_safe_receiver == null ? null : toIntOrNull(tmp2_safe_receiver);
-  var tmp0 = $this.k2j_1;
+  var tmp0 = $this.n2j_1;
   var tmp$ret$2;
   $l$block: {
     // Inline function 'kotlin.collections.firstOrNull' call
@@ -19042,107 +19210,107 @@ function down($this, event) {
   } else {
     tmp_9 = null;
   }
-  tmp_8.m2j_1 = tmp_9;
+  tmp_8.p2j_1 = tmp_9;
   if (!(point == null)) {
-    $this.r2j_1 = point.if_1;
-    $this.s2j_1 = point.jf_1;
+    $this.u2j_1 = point.if_1;
+    $this.v2j_1 = point.jf_1;
   }
-  $this.u2j_1 = (e.button == 0 && $this.m2j_1 == null);
+  $this.x2j_1 = (e.button == 0 && $this.p2j_1 == null);
   // Inline function 'kotlin.js.asDynamic' call
-  $this.h2j_1.setPointerCapture($this.l2j_1);
-  if (!($this.m2j_1 == null)) {
+  $this.k2j_1.setPointerCapture($this.o2j_1);
+  if (!($this.p2j_1 == null)) {
     renderMarks($this);
   }
 }
 function move_0($this, event) {
   // Inline function 'kotlin.js.asDynamic' call
   var e = event;
-  if (!equals($this.l2j_1, e.pointerId))
+  if (!equals($this.o2j_1, e.pointerId))
     return Unit_instance;
   event.preventDefault();
   var tmp = e.clientX;
-  var dx = ((!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE()) - $this.n2j_1;
+  var dx = ((!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE()) - $this.q2j_1;
   var tmp_0 = e.clientY;
-  var dy = ((!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE()) - $this.o2j_1;
+  var dy = ((!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE()) - $this.r2j_1;
   var tmp_1;
-  if (!$this.t2j_1) {
+  if (!$this.w2j_1) {
     // Inline function 'kotlin.math.hypot' call
-    tmp_1 = hypot(dx, dy) < (!($this.m2j_1 == null) ? 0.5 : 3.0);
+    tmp_1 = hypot(dx, dy) < (!($this.p2j_1 == null) ? 0.5 : 3.0);
   } else {
     tmp_1 = false;
   }
   if (tmp_1)
     return Unit_instance;
-  $this.t2j_1 = true;
-  var index = $this.m2j_1;
+  $this.w2j_1 = true;
+  var index = $this.p2j_1;
   if (!(index == null)) {
-    var box = $this.h2j_1.getBoundingClientRect();
-    $this.e2j_1(index, coerceIn($this.r2j_1 + dx / box.width * $this.b2j_1, 0.0, $this.b2j_1), coerceIn($this.s2j_1 + dy / box.height * $this.c2j_1, 0.0, $this.c2j_1));
+    var box = $this.k2j_1.getBoundingClientRect();
+    $this.h2j_1(index, coerceIn($this.u2j_1 + dx / box.width * $this.e2j_1, 0.0, $this.e2j_1), coerceIn($this.v2j_1 + dy / box.height * $this.f2j_1, 0.0, $this.f2j_1));
   } else {
-    $this.g2j_1.classList.add('panning');
-    $this.g2j_1.scrollLeft = $this.p2j_1 - dx;
-    $this.g2j_1.scrollTop = $this.q2j_1 - dy;
+    $this.j2j_1.classList.add('panning');
+    $this.j2j_1.scrollLeft = $this.s2j_1 - dx;
+    $this.j2j_1.scrollTop = $this.t2j_1 - dy;
   }
 }
 function up($this, event) {
   // Inline function 'kotlin.js.asDynamic' call
   var e = event;
-  if (!equals($this.l2j_1, e.pointerId))
+  if (!equals($this.o2j_1, e.pointerId))
     return Unit_instance;
   move_0($this, event);
-  var add = !$this.t2j_1 && $this.u2j_1;
-  var box = $this.h2j_1.getBoundingClientRect();
+  var add = !$this.w2j_1 && $this.x2j_1;
+  var box = $this.k2j_1.getBoundingClientRect();
   finish($this);
   if (add) {
     var tmp = e.clientX;
-    var tmp_0 = coerceIn((((!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE()) - box.left) / box.width * $this.b2j_1, 0.0, $this.b2j_1);
+    var tmp_0 = coerceIn((((!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE()) - box.left) / box.width * $this.e2j_1, 0.0, $this.e2j_1);
     var tmp_1 = e.clientY;
-    $this.d2j_1(tmp_0, coerceIn((((!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE()) - box.top) / box.height * $this.c2j_1, 0.0, $this.c2j_1));
+    $this.g2j_1(tmp_0, coerceIn((((!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE()) - box.top) / box.height * $this.f2j_1, 0.0, $this.f2j_1));
   }
 }
 function cancel($this, event) {
-  var tmp = $this.l2j_1;
+  var tmp = $this.o2j_1;
   // Inline function 'kotlin.js.asDynamic' call
   if (!equals(tmp, event.pointerId))
     return Unit_instance;
-  if ($this.t2j_1) {
-    var tmp0_safe_receiver = $this.m2j_1;
+  if ($this.w2j_1) {
+    var tmp0_safe_receiver = $this.p2j_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      $this.e2j_1(tmp0_safe_receiver, $this.r2j_1, $this.s2j_1);
+      $this.h2j_1(tmp0_safe_receiver, $this.u2j_1, $this.v2j_1);
     }
   }
   finish($this);
 }
 function finish($this) {
-  var id = $this.l2j_1;
-  $this.l2j_1 = null;
-  $this.m2j_1 = null;
-  $this.g2j_1.classList.remove('panning');
+  var id = $this.o2j_1;
+  $this.o2j_1 = null;
+  $this.p2j_1 = null;
+  $this.j2j_1.classList.remove('panning');
   var tmp;
   if (!(id == null)) {
     // Inline function 'kotlin.js.asDynamic' call
-    tmp = $this.h2j_1.hasPointerCapture(id) == true;
+    tmp = $this.k2j_1.hasPointerCapture(id) == true;
   } else {
     tmp = false;
   }
   if (tmp) {
     // Inline function 'kotlin.js.asDynamic' call
-    $this.h2j_1.releasePointerCapture(id);
+    $this.k2j_1.releasePointerCapture(id);
   }
   renderMarks($this);
 }
 function CadRasterPreview$lambda(this$0) {
   return function (it) {
-    setZoom$default(this$0, this$0.j2j_1 / 2);
+    setZoom$default(this$0, this$0.m2j_1 / 2);
     return Unit_instance;
   };
 }
 function CadRasterPreview$lambda_0(this$0) {
   return function (it) {
-    setZoom$default(this$0, this$0.j2j_1 * 2);
+    setZoom$default(this$0, this$0.m2j_1 * 2);
     return Unit_instance;
   };
 }
@@ -19154,7 +19322,7 @@ function CadRasterPreview$lambda_1(this$0) {
 }
 function CadRasterPreview$lambda_2(this$0) {
   return function (it) {
-    setZoom$default(this$0, this$0.b2j_1 * 8.0 / fittedWidth(this$0));
+    setZoom$default(this$0, this$0.e2j_1 * 8.0 / fittedWidth(this$0));
     return Unit_instance;
   };
 }
@@ -19175,14 +19343,14 @@ function CadRasterPreview$lambda_3(this$0) {
     }
     event.preventDefault();
     var tmp_2;
-    if (!(this$0.l2j_1 == null)) {
+    if (!(this$0.o2j_1 == null)) {
       return Unit_instance;
     }
-    var box = this$0.g2j_1.getBoundingClientRect();
+    var box = this$0.j2j_1.getBoundingClientRect();
     var tmp_3 = e.clientX;
-    var x = ((!(tmp_3 == null) ? typeof tmp_3 === 'number' : false) ? tmp_3 : THROW_CCE()) - box.left - this$0.g2j_1.clientLeft;
+    var x = ((!(tmp_3 == null) ? typeof tmp_3 === 'number' : false) ? tmp_3 : THROW_CCE()) - box.left - this$0.j2j_1.clientLeft;
     var tmp_4 = e.clientY;
-    var y = ((!(tmp_4 == null) ? typeof tmp_4 === 'number' : false) ? tmp_4 : THROW_CCE()) - box.top - this$0.g2j_1.clientTop;
+    var y = ((!(tmp_4 == null) ? typeof tmp_4 === 'number' : false) ? tmp_4 : THROW_CCE()) - box.top - this$0.j2j_1.clientTop;
     var tmp_5 = e.deltaMode;
     var unit;
     switch ((!(tmp_5 == null) ? typeof tmp_5 === 'number' : false) ? tmp_5 : THROW_CCE()) {
@@ -19190,13 +19358,13 @@ function CadRasterPreview$lambda_3(this$0) {
         unit = 16.0;
         break;
       case 2:
-        unit = this$0.g2j_1.clientHeight;
+        unit = this$0.j2j_1.clientHeight;
         break;
       default:
         unit = 1.0;
         break;
     }
-    var tmp_6 = this$0.j2j_1;
+    var tmp_6 = this$0.m2j_1;
     var tmp_7 = e.deltaY;
     // Inline function 'kotlin.math.exp' call
     var x_0 = -((!(tmp_7 == null) ? typeof tmp_7 === 'number' : false) ? tmp_7 : THROW_CCE()) * unit * 0.002;
@@ -19246,7 +19414,7 @@ function CadRasterPreview$lambda_10(this$0) {
 function CadRasterPreview$lambda_11(this$0) {
   return function (it) {
     var tmp;
-    if (this$0.h2j_1.isConnected) {
+    if (this$0.k2j_1.isConnected) {
       setZoom$default(this$0, 1.0, true);
       tmp = Unit_instance;
     }
@@ -19258,67 +19426,67 @@ function CadRasterPreview$renderMarks$lambda(this$0, $scale) {
     var index = _destruct__k2r9zo.xb();
     var u = _destruct__k2r9zo.yb();
     var v = _destruct__k2r9zo.kf();
-    return '<g class="raster-mark' + (this$0.m2j_1 === index ? ' moving' : '') + '" data-point="' + index + '" role="img" aria-label="\u041E\u043F\u043E\u0440\u043D\u0430\u044F \u0442\u043E\u0447\u043A\u0430 ' + (index + 1 | 0) + '" transform="translate(' + u + ' ' + v + ') scale(' + $scale + ')">\n              <title>\u0422\u043E\u0447\u043A\u0430 ' + (index + 1 | 0) + ' \u2014 \u043F\u0435\u0440\u0435\u0442\u0430\u0449\u0438\u0442\u0435 \u0434\u043B\u044F \u043F\u0435\u0440\u0435\u043C\u0435\u0449\u0435\u043D\u0438\u044F<\/title>\n              <rect class="raster-mark-hit" x="-16" y="-16" width="44" height="32"/>\n              <path class="raster-cross-halo" d="M-12 0H12M0-12V12"/>\n              <path class="raster-cross" d="M-12 0H12M0-12V12"/>\n              <text x="16" y="-7">' + (index + 1 | 0) + '<\/text>\n            <\/g>';
+    return '<g class="raster-mark' + (this$0.p2j_1 === index ? ' moving' : '') + '" data-point="' + index + '" role="img" aria-label="\u041E\u043F\u043E\u0440\u043D\u0430\u044F \u0442\u043E\u0447\u043A\u0430 ' + (index + 1 | 0) + '" transform="translate(' + u + ' ' + v + ') scale(' + $scale + ')">\n              <title>\u0422\u043E\u0447\u043A\u0430 ' + (index + 1 | 0) + ' \u2014 \u043F\u0435\u0440\u0435\u0442\u0430\u0449\u0438\u0442\u0435 \u0434\u043B\u044F \u043F\u0435\u0440\u0435\u043C\u0435\u0449\u0435\u043D\u0438\u044F<\/title>\n              <rect class="raster-mark-hit" x="-16" y="-16" width="44" height="32"/>\n              <path class="raster-cross-halo" d="M-12 0H12M0-12V12"/>\n              <path class="raster-cross" d="M-12 0H12M0-12V12"/>\n              <text x="16" y="-7">' + (index + 1 | 0) + '<\/text>\n            <\/g>';
   };
 }
 function CadRasterPreview(parent, width, height, url, onAdd, onMove) {
-  this.b2j_1 = width;
-  this.c2j_1 = height;
-  this.d2j_1 = onAdd;
-  this.e2j_1 = onMove;
-  this.f2j_1 = div(parent, 'row');
-  this.g2j_1 = div(parent, 'raster-preview');
-  this.h2j_1 = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  this.i2j_1 = document.createElementNS('http://www.w3.org/2000/svg', 'g');
-  this.j2j_1 = 1.0;
-  this.k2j_1 = emptyList();
-  this.l2j_1 = null;
-  this.m2j_1 = null;
-  this.n2j_1 = 0.0;
-  this.o2j_1 = 0.0;
-  this.p2j_1 = 0.0;
+  this.e2j_1 = width;
+  this.f2j_1 = height;
+  this.g2j_1 = onAdd;
+  this.h2j_1 = onMove;
+  this.i2j_1 = div(parent, 'row');
+  this.j2j_1 = div(parent, 'raster-preview');
+  this.k2j_1 = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  this.l2j_1 = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  this.m2j_1 = 1.0;
+  this.n2j_1 = emptyList();
+  this.o2j_1 = null;
+  this.p2j_1 = null;
   this.q2j_1 = 0.0;
   this.r2j_1 = 0.0;
   this.s2j_1 = 0.0;
-  this.t2j_1 = false;
-  this.u2j_1 = false;
-  this.h2j_1.setAttribute('viewBox', '0 0 ' + this.b2j_1 + ' ' + this.c2j_1);
-  this.h2j_1.setAttribute('aria-label', '\u041E\u043F\u043E\u0440\u043D\u044B\u0435 \u0442\u043E\u0447\u043A\u0438 \u043D\u0430 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0438');
-  this.h2j_1.setAttribute('class', 'raster-image');
-  this.h2j_1.innerHTML = '<image href="' + CadSceneSvg_instance.o2g(url) + '" width="' + this.b2j_1 + '" height="' + this.c2j_1 + '"/>';
-  this.h2j_1.appendChild(this.i2j_1);
-  this.g2j_1.appendChild(this.h2j_1);
-  attr(button(this.f2j_1, 'btn text', '\u2212', VOID, CadRasterPreview$lambda(this)), 'aria-label', '\u0423\u043C\u0435\u043D\u044C\u0448\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435');
-  attr(button(this.f2j_1, 'btn text', '+', VOID, CadRasterPreview$lambda_0(this)), 'aria-label', '\u0423\u0432\u0435\u043B\u0438\u0447\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435');
-  button(this.f2j_1, 'btn text', '\u0412\u043F\u0438\u0441\u0430\u0442\u044C', VOID, CadRasterPreview$lambda_1(this));
-  button(this.f2j_1, 'btn text', '\u0414\u043E \u043F\u0438\u043A\u0441\u0435\u043B\u0435\u0439', VOID, CadRasterPreview$lambda_2(this));
-  this.g2j_1.addEventListener('wheel', CadRasterPreview$lambda_3(this), {passive: false});
-  this.h2j_1.addEventListener('contextmenu', CadRasterPreview$lambda_4);
-  this.h2j_1.addEventListener('dragstart', CadRasterPreview$lambda_5);
-  this.h2j_1.addEventListener('pointerdown', CadRasterPreview$lambda_6(this));
-  this.h2j_1.addEventListener('pointermove', CadRasterPreview$lambda_7(this));
-  this.h2j_1.addEventListener('pointerup', CadRasterPreview$lambda_8(this));
-  this.h2j_1.addEventListener('pointercancel', CadRasterPreview$lambda_9(this));
-  this.h2j_1.addEventListener('lostpointercapture', CadRasterPreview$lambda_10(this));
+  this.t2j_1 = 0.0;
+  this.u2j_1 = 0.0;
+  this.v2j_1 = 0.0;
+  this.w2j_1 = false;
+  this.x2j_1 = false;
+  this.k2j_1.setAttribute('viewBox', '0 0 ' + this.e2j_1 + ' ' + this.f2j_1);
+  this.k2j_1.setAttribute('aria-label', '\u041E\u043F\u043E\u0440\u043D\u044B\u0435 \u0442\u043E\u0447\u043A\u0438 \u043D\u0430 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0438');
+  this.k2j_1.setAttribute('class', 'raster-image');
+  this.k2j_1.innerHTML = '<image href="' + CadSceneSvg_instance.i2h(url) + '" width="' + this.e2j_1 + '" height="' + this.f2j_1 + '"/>';
+  this.k2j_1.appendChild(this.l2j_1);
+  this.j2j_1.appendChild(this.k2j_1);
+  attr(button(this.i2j_1, 'btn text', '\u2212', VOID, CadRasterPreview$lambda(this)), 'aria-label', '\u0423\u043C\u0435\u043D\u044C\u0448\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435');
+  attr(button(this.i2j_1, 'btn text', '+', VOID, CadRasterPreview$lambda_0(this)), 'aria-label', '\u0423\u0432\u0435\u043B\u0438\u0447\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435');
+  button(this.i2j_1, 'btn text', '\u0412\u043F\u0438\u0441\u0430\u0442\u044C', VOID, CadRasterPreview$lambda_1(this));
+  button(this.i2j_1, 'btn text', '\u0414\u043E \u043F\u0438\u043A\u0441\u0435\u043B\u0435\u0439', VOID, CadRasterPreview$lambda_2(this));
+  this.j2j_1.addEventListener('wheel', CadRasterPreview$lambda_3(this), {passive: false});
+  this.k2j_1.addEventListener('contextmenu', CadRasterPreview$lambda_4);
+  this.k2j_1.addEventListener('dragstart', CadRasterPreview$lambda_5);
+  this.k2j_1.addEventListener('pointerdown', CadRasterPreview$lambda_6(this));
+  this.k2j_1.addEventListener('pointermove', CadRasterPreview$lambda_7(this));
+  this.k2j_1.addEventListener('pointerup', CadRasterPreview$lambda_8(this));
+  this.k2j_1.addEventListener('pointercancel', CadRasterPreview$lambda_9(this));
+  this.k2j_1.addEventListener('lostpointercapture', CadRasterPreview$lambda_10(this));
   var tmp = window;
   tmp.requestAnimationFrame(CadRasterPreview$lambda_11(this));
 }
-protoOf(CadRasterPreview).v2j = function (value) {
-  this.k2j_1 = value;
+protoOf(CadRasterPreview).y2j = function (value) {
+  this.n2j_1 = value;
   renderMarks(this);
 };
 function db($this) {
-  var tmp0_safe_receiver = $this.m2g_1;
+  var tmp0_safe_receiver = $this.q2f_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     return tmp0_safe_receiver;
   }
-  // Inline function 'kotlin.also' call
-  var this_0 = new Promise(CadRasterStore$db$lambda);
-  CadRasterStore_instance.m2g_1 = this_0;
-  return this_0;
+  var opening = new Promise(CadRasterStore$db$lambda);
+  $this.q2f_1 = opening;
+  opening.catch(CadRasterStore$db$lambda_0(opening));
+  return opening;
 }
 function encodePng($this, bmp) {
   try {
@@ -19334,7 +19502,7 @@ function encodePng($this, bmp) {
 function CadRasterStore$db$lambda(resolve, reject) {
   var r = indexedDB.open('nivel-cad-rasters', 1);
   r.onupgradeneeded = CadRasterStore$db$lambda$lambda(r);
-  r.onsuccess = CadRasterStore$db$lambda$lambda_0(resolve, r);
+  r.onsuccess = CadRasterStore$db$lambda$lambda_0(r, resolve);
   r.onerror = CadRasterStore$db$lambda$lambda_1(reject);
   return Unit_instance;
 }
@@ -19343,15 +19511,39 @@ function CadRasterStore$db$lambda$lambda($r) {
     return $r.result.createObjectStore('images');
   };
 }
-function CadRasterStore$db$lambda$lambda_0($resolve, $r) {
+function CadRasterStore$db$lambda$lambda$lambda(_unused_var__etf5q3) {
+  CadRasterStore_instance.q2f_1 = null;
+  return Unit_instance;
+}
+function CadRasterStore$db$lambda$lambda$lambda_0($connection) {
   return function (_unused_var__etf5q3) {
-    $resolve($r.result);
+    $connection.close();
+    CadRasterStore_instance.q2f_1 = null;
+    return Unit_instance;
+  };
+}
+function CadRasterStore$db$lambda$lambda_0($r, $resolve) {
+  return function (_unused_var__etf5q3) {
+    var connection = $r.result;
+    connection.onclose = CadRasterStore$db$lambda$lambda$lambda;
+    connection.onversionchange = CadRasterStore$db$lambda$lambda$lambda_0(connection);
+    $resolve(connection);
     return Unit_instance;
   };
 }
 function CadRasterStore$db$lambda$lambda_1($reject) {
   return function (_unused_var__etf5q3) {
     $reject(newThrowable('\u0425\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0435 \u043F\u043E\u0434\u043B\u043E\u0436\u0435\u043A \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E'));
+    return Unit_instance;
+  };
+}
+function CadRasterStore$db$lambda_0($opening) {
+  return function (it) {
+    var tmp;
+    if (CadRasterStore_instance.q2f_1 === $opening) {
+      CadRasterStore_instance.q2f_1 = null;
+      tmp = Unit_instance;
+    }
     return Unit_instance;
   };
 }
@@ -19456,7 +19648,7 @@ function CadRasterStore$crop$lambda(bmp) {
   return encodePng(CadRasterStore_instance, bmp);
 }
 function CadRasterStore$crop$lambda_0(png) {
-  return CadRasterStore_instance.w2j(png, 'png');
+  return CadRasterStore_instance.z2j(png, 'png');
 }
 function CadRasterStore$encodePng$lambda$lambda($resolve, $reject) {
   return function (b) {
@@ -19474,7 +19666,7 @@ function CadRasterStore$encodePng$lambda($canvas) {
   };
 }
 function CadRasterStore() {
-  this.m2g_1 = null;
+  this.q2f_1 = null;
 }
 protoOf(CadRasterStore).r9 = function (name) {
   var tmp0 = db(this);
@@ -19486,7 +19678,7 @@ protoOf(CadRasterStore).r9 = function (name) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0.then(onFulfilled);
 };
-protoOf(CadRasterStore).w2j = function (blob, extension) {
+protoOf(CadRasterStore).z2j = function (blob, extension) {
   var tmp = blob.arrayBuffer();
   var tmp0 = tmp instanceof Promise ? tmp : THROW_CCE();
   // Inline function 'kotlin.js.then' call
@@ -19504,7 +19696,7 @@ protoOf(CadRasterStore).w2j = function (blob, extension) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0_0.then(onFulfilled_0);
 };
-protoOf(CadRasterStore).n2g = function (blob) {
+protoOf(CadRasterStore).q2g = function (blob) {
   // Inline function 'kotlin.js.unsafeCast' call
   var tmp0 = createImageBitmap(blob, {imageOrientation: 'none'});
   // Inline function 'kotlin.js.then' call
@@ -19515,7 +19707,7 @@ protoOf(CadRasterStore).n2g = function (blob) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0.then(onFulfilled);
 };
-protoOf(CadRasterStore).j2i = function (blob, left, top, width, height) {
+protoOf(CadRasterStore).m2i = function (blob, left, top, width, height) {
   // Inline function 'kotlin.js.unsafeCast' call
   var tmp0 = createImageBitmap(blob, left, top, width, height);
   // Inline function 'kotlin.js.then' call
@@ -19533,7 +19725,7 @@ protoOf(CadRasterStore).j2i = function (blob, left, top, width, height) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0_0.then(onFulfilled_0);
 };
-protoOf(CadRasterStore).x2j = function (name) {
+protoOf(CadRasterStore).a2k = function (name) {
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
   switch (substringAfterLast(name, _Char___init__impl__6a9atx(46)).toLowerCase()) {
@@ -19571,11 +19763,11 @@ function thumbnail($this, _this__u8e3s4, raster) {
   tmp.catch(CadRasters$thumbnail$lambda_2);
 }
 function Row(name, u, v, x, y) {
-  this.y2j_1 = name;
-  this.z2j_1 = u;
-  this.a2k_1 = v;
-  this.b2k_1 = x;
-  this.c2k_1 = y;
+  this.b2k_1 = name;
+  this.c2k_1 = u;
+  this.d2k_1 = v;
+  this.e2k_1 = x;
+  this.f2k_1 = y;
 }
 function withPreview($this, ed, raster, open) {
   var tmp0 = CadRasterStore_instance.r9(raster.ut_1);
@@ -19594,7 +19786,7 @@ function withPreview($this, ed, raster, open) {
   tmp.catch(CadRasters$withPreview$lambda_1(ed));
 }
 function georefDialog($this, ed, raster, url) {
-  var order = ed.x29().al_1.rf_1;
+  var order = ed.a2a().al_1.rf_1;
   var xDirection = order.equals(CadCoordOrder_GEODETIC_getInstance()) ? '\u0421\u0435\u0432\u0435\u0440' : '\u0412\u043E\u0441\u0442\u043E\u043A';
   var yDirection = order.equals(CadCoordOrder_GEODETIC_getInstance()) ? '\u0412\u043E\u0441\u0442\u043E\u043A' : '\u0421\u0435\u0432\u0435\u0440';
   // Inline function 'kotlin.collections.map' call
@@ -19617,11 +19809,11 @@ function georefDialog($this, ed, raster, url) {
 }
 function invoke$draw_1(list, $ed, $dlg) {
   clear(list);
-  if ($ed.x29().cl_1.n()) {
+  if ($ed.a2a().cl_1.n()) {
     p(list, 'muted', CadRasters$manage$lambda$draw$lambda);
   }
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = $ed.x29().cl_1.j();
+  var _iterator__ex2g4s = $ed.a2a().cl_1.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     div(list, 'card raster-item', CadRasters$manage$lambda$draw$lambda_0(element, $dlg, $ed, list));
@@ -19670,34 +19862,34 @@ function CadRasters$manage$lambda$draw$lambda$lambda($raster) {
 function CadRasters$manage$lambda$draw$lambda$lambda$lambda_0($dlg, $ed, $raster) {
   return function (it) {
     $dlg.r26();
-    $ed.p2g($raster);
+    $ed.r2g($raster);
     return Unit_instance;
   };
 }
 function CadRasters$manage$lambda$draw$lambda$lambda$lambda_1($dlg, $ed, $raster) {
   return function (it) {
     $dlg.r26();
-    CadRasters_instance.h2g($ed, $raster);
+    CadRasters_instance.l2g($ed, $raster);
     return Unit_instance;
   };
 }
 function CadRasters$manage$lambda$draw$lambda$lambda$lambda_2($dlg, $ed, $raster) {
   return function (it) {
     $dlg.r26();
-    CadRasters_instance.j2g($ed, $raster);
+    CadRasters_instance.n2g($ed, $raster);
     return Unit_instance;
   };
 }
 function CadRasters$manage$lambda$draw$lambda$lambda$lambda_3($dlg, $ed, $raster) {
   return function (it) {
     $dlg.r26();
-    $ed.z2g($raster);
+    $ed.b2h($raster);
     return Unit_instance;
   };
 }
 function CadRasters$manage$lambda$draw$lambda$lambda$lambda$lambda_1($ed, $raster, $list, $dlg) {
   return function () {
-    $ed.z29($ed.x29().iw($raster.st_1));
+    $ed.c2a($ed.a2a().iw($raster.st_1));
     invoke$draw_1($list, $ed, $dlg);
     return Unit_instance;
   };
@@ -19785,7 +19977,7 @@ function CadRasters$choose$lambda($rasters, $action) {
 }
 function CadRasters$thumbnail$lambda($this$span) {
   attr($this$span, 'aria-hidden', 'true');
-  $this$span.appendChild(CadIcons_getInstance().g2e('raster'));
+  $this$span.appendChild(CadIcons_getInstance().j2e('raster'));
   return Unit_instance;
 }
 function CadRasters$thumbnail$lambda_0($thumb, $raster) {
@@ -19843,17 +20035,17 @@ function CadRasters$thumbnail$lambda_2(it) {
 function CadRasters$insert$lambda$lambda$lambda$lambda($ed, $w, $h, $file) {
   return function (name) {
     var tmp;
-    if (!$ed.s2g()) {
+    if (!$ed.u2g()) {
       return Unit_instance;
     }
-    var center = $ed.c27_1.s2e($ed.c27_1.q2e_1 / 2, $ed.c27_1.r2e_1 / 2);
-    var tmp0 = $ed.c27_1.q2e_1 / $w;
+    var center = $ed.c27_1.v2e($ed.c27_1.t2e_1 / 2, $ed.c27_1.u2e_1 / 2);
+    var tmp0 = $ed.c27_1.t2e_1 / $w;
     // Inline function 'kotlin.comparisons.minOf' call
-    var b = $ed.c27_1.r2e_1 / $h;
-    var pixel = Math.min(tmp0, b) * 0.7 / $ed.c27_1.p2e_1;
+    var b = $ed.c27_1.u2e_1 / $h;
+    var pixel = Math.min(tmp0, b) * 0.7 / $ed.c27_1.s2e_1;
     var r = new CadRaster(new Long(0, 0), $file.name, name, $w, $h, Companion_instance_2.g10(center.ih(new Vec((-$w | 0) * pixel / 2, $h * pixel / 2)), pixel));
-    $ed.z29($ed.x29().cw(r));
-    $ed.a2h(last($ed.x29().cl_1));
+    $ed.c2a($ed.a2a().cw(r));
+    $ed.c2h(last($ed.a2a().cl_1));
     return Unit_instance;
   };
 }
@@ -19864,7 +20056,7 @@ function CadRasters$insert$lambda$lambda$lambda($blob, $ed, $file) {
     var tmp_0 = bmp.height;
     var h = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
     bmp.close();
-    var tmp_1 = CadRasterStore_instance.w2j($blob, 'png');
+    var tmp_1 = CadRasterStore_instance.z2j($blob, 'png');
     return tmp_1.then(CadRasters$insert$lambda$lambda$lambda$lambda($ed, w, h, $file));
   };
 }
@@ -19895,7 +20087,7 @@ function CadRasters$insert$lambda($input, $ed) {
     }
     var file = tmp;
     toast('\u0421\u043E\u0445\u0440\u0430\u043D\u044F\u044E \u043F\u043E\u0434\u043B\u043E\u0436\u043A\u0443 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E\u2026');
-    var tmp0 = CadRasterStore_instance.n2g(file);
+    var tmp0 = CadRasterStore_instance.q2g(file);
     // Inline function 'kotlin.js.then' call
     var onFulfilled = CadRasters$insert$lambda$lambda($ed, file);
     // Inline function 'kotlin.js.unsafeCast' call
@@ -19912,13 +20104,13 @@ function CadRasters$georef$lambda($ed, $raster) {
 }
 function CadRasters$crop$lambda($ed, $raster) {
   return function (blob, url) {
-    return CadRasterCrop_instance.w2i($ed, $raster, blob, url);
+    return CadRasterCrop_instance.z2i($ed, $raster, blob, url);
   };
 }
 function CadRasters$withPreview$lambda(blob) {
   if (blob == null)
     throw IllegalStateException_init_$Create$('\u0418\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442 \u0432 \u043B\u043E\u043A\u0430\u043B\u044C\u043D\u043E\u043C \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0435');
-  return CadRasterStore_instance.n2g(blob);
+  return CadRasterStore_instance.q2g(blob);
 }
 function CadRasters$withPreview$lambda$lambda($dlg, $url) {
   return function (_unused_var__etf5q3, observer) {
@@ -19935,7 +20127,7 @@ function CadRasters$withPreview$lambda$lambda($dlg, $url) {
 function CadRasters$withPreview$lambda_0($ed, $raster, $open) {
   return function (blob) {
     var tmp;
-    if (!CadRasters_instance.i2i($ed, $raster) || !(document.querySelector('.scrim') == null)) {
+    if (!CadRasters_instance.l2i($ed, $raster) || !(document.querySelector('.scrim') == null)) {
       return Unit_instance;
     }
     // Inline function 'kotlin.js.asDynamic' call
@@ -19965,7 +20157,7 @@ function CadRasters$withPreview$lambda_0($ed, $raster, $open) {
 function CadRasters$withPreview$lambda_1($ed) {
   return function (it) {
     var tmp;
-    if ($ed.s2g()) {
+    if ($ed.u2g()) {
       toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0440\u0430\u0441\u0442\u0440: ' + it.message);
       tmp = Unit_instance;
     }
@@ -19976,7 +20168,7 @@ function CadRasters$georefDialog$lambda() {
   return Unit_instance;
 }
 function invoke$point($raster, order, row) {
-  var tmp0_elvis_lhs = parseNum(row.z2j_1);
+  var tmp0_elvis_lhs = parseNum(row.c2k_1);
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return null;
@@ -19984,7 +20176,7 @@ function invoke$point($raster, order, row) {
     tmp = tmp0_elvis_lhs;
   }
   var u = tmp;
-  var tmp1_elvis_lhs = parseNum(row.a2k_1);
+  var tmp1_elvis_lhs = parseNum(row.d2k_1);
   var tmp_0;
   if (tmp1_elvis_lhs == null) {
     return null;
@@ -19992,7 +20184,7 @@ function invoke$point($raster, order, row) {
     tmp_0 = tmp1_elvis_lhs;
   }
   var v = tmp_0;
-  var tmp2_elvis_lhs = parseNum(row.b2k_1);
+  var tmp2_elvis_lhs = parseNum(row.e2k_1);
   var tmp_1;
   if (tmp2_elvis_lhs == null) {
     return null;
@@ -20000,7 +20192,7 @@ function invoke$point($raster, order, row) {
     tmp_1 = tmp2_elvis_lhs;
   }
   var x = tmp_1;
-  var tmp3_elvis_lhs = parseNum(row.c2k_1);
+  var tmp3_elvis_lhs = parseNum(row.f2k_1);
   var tmp_2;
   if (tmp3_elvis_lhs == null) {
     return null;
@@ -20010,7 +20202,7 @@ function invoke$point($raster, order, row) {
   var y = tmp_2;
   if (!(0.0 <= u ? u <= $raster.vt_1 : false) || !(0.0 <= v ? v <= $raster.wt_1 : false))
     return null;
-  return new RasterControlPoint(u, v, CadInput_instance.f15(x, y, order), row.y2j_1);
+  return new RasterControlPoint(u, v, CadInput_instance.f15(x, y, order), row.b2k_1);
 }
 function invoke$points(rows, $raster, order) {
   // Inline function 'kotlin.collections.mapNotNull' call
@@ -20099,7 +20291,7 @@ function invoke$update(mode, rows, apply, report, preview, $raster, order) {
     var tmp0 = checkIndexOverflow(_unary__edvuaz_0);
     var tmp$ret$6;
     $l$block_0: {
-      var tmp0_elvis_lhs = parseNum(item_0.z2j_1);
+      var tmp0_elvis_lhs = parseNum(item_0.c2k_1);
       var tmp_4;
       if (tmp0_elvis_lhs == null) {
         tmp$ret$6 = null;
@@ -20108,7 +20300,7 @@ function invoke$update(mode, rows, apply, report, preview, $raster, order) {
         tmp_4 = tmp0_elvis_lhs;
       }
       var u = tmp_4;
-      var tmp1_elvis_lhs = parseNum(item_0.a2k_1);
+      var tmp1_elvis_lhs = parseNum(item_0.d2k_1);
       var tmp_5;
       if (tmp1_elvis_lhs == null) {
         tmp$ret$6 = null;
@@ -20127,7 +20319,7 @@ function invoke$update(mode, rows, apply, report, preview, $raster, order) {
       destination_0.f(tmp0_safe_receiver_0);
     }
   }
-  tmp_3.v2j(destination_0);
+  tmp_3.y2j(destination_0);
 }
 function invoke$draw_2(table, pixelFields, rows, xDirection, yDirection, mode, apply, report, preview, $raster, order) {
   clear(table);
@@ -20185,10 +20377,10 @@ function CadRasters$georefDialog$lambda$lambda_3($rows, $table, $pixelFields, $x
 function CadRasters$georefDialog$lambda$lambda_4($rows, $pixelFields, $mode, $apply, $report, $preview, $raster, $order) {
   return function (i, u, v) {
     var row = $rows.m(i);
-    row.z2j_1 = fmt(u, 4);
-    row.a2k_1 = fmt(v, 4);
-    $pixelFields.m(i).vb_1.d2i(row.z2j_1);
-    $pixelFields.m(i).wb_1.d2i(row.a2k_1);
+    row.c2k_1 = fmt(u, 4);
+    row.d2k_1 = fmt(v, 4);
+    $pixelFields.m(i).vb_1.g2i(row.c2k_1);
+    $pixelFields.m(i).wb_1.g2i(row.d2k_1);
     invoke$update($mode, $rows, $apply, $report, $preview, $raster, $order);
     return Unit_instance;
   };
@@ -20215,13 +20407,13 @@ function CadRasters$georefDialog$lambda$lambda_7($mode, $rows, $ed, $raster, $dl
     var pts = invoke$points($rows, $raster, $order);
     var fit = RasterGeoref_instance.t10(pts, $mode._v);
     var tmp;
-    if (pts.o() === $rows.o() && !(fit == null) && CadRasters_instance.i2i($ed, $raster)) {
-      var tmp_0 = $ed.x29();
+    if (pts.o() === $rows.o() && !(fit == null) && CadRasters_instance.l2i($ed, $raster)) {
+      var tmp_0 = $ed.a2a();
       var tmp0_fit = $mode._v;
       var tmp1_transform = fit.q10_1;
-      $ed.z29(tmp_0.fw($raster.dw(VOID, VOID, VOID, VOID, VOID, tmp1_transform, pts, tmp0_fit)));
+      $ed.c2a(tmp_0.fw($raster.dw(VOID, VOID, VOID, VOID, VOID, tmp1_transform, pts, tmp0_fit)));
       $dlg.r26();
-      $ed.y2g();
+      $ed.a2h();
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -20247,28 +20439,28 @@ function CadRasters$georefDialog$lambda$draw$lambda$lambda($i) {
 }
 function CadRasters$georefDialog$lambda$draw$lambda$lambda_0($row, $mode, $rows, $apply, $report, $preview, $raster, $order) {
   return function (it) {
-    $row.z2j_1 = it;
+    $row.c2k_1 = it;
     invoke$update($mode, $rows, $apply, $report, $preview, $raster, $order);
     return Unit_instance;
   };
 }
 function CadRasters$georefDialog$lambda$draw$lambda$lambda_1($row, $mode, $rows, $apply, $report, $preview, $raster, $order) {
   return function (it) {
-    $row.a2k_1 = it;
+    $row.d2k_1 = it;
     invoke$update($mode, $rows, $apply, $report, $preview, $raster, $order);
     return Unit_instance;
   };
 }
 function CadRasters$georefDialog$lambda$draw$lambda$lambda_2($row, $mode, $rows, $apply, $report, $preview, $raster, $order) {
   return function (it) {
-    $row.b2k_1 = it;
+    $row.e2k_1 = it;
     invoke$update($mode, $rows, $apply, $report, $preview, $raster, $order);
     return Unit_instance;
   };
 }
 function CadRasters$georefDialog$lambda$draw$lambda$lambda_3($row, $mode, $rows, $apply, $report, $preview, $raster, $order) {
   return function (it) {
-    $row.c2k_1 = it;
+    $row.f2k_1 = it;
     invoke$update($mode, $rows, $apply, $report, $preview, $raster, $order);
     return Unit_instance;
   };
@@ -20284,10 +20476,10 @@ function CadRasters$georefDialog$lambda$draw$lambda$lambda_4($rows, $i, $table, 
 function CadRasters$georefDialog$lambda$draw$lambda($row, $i, $pixelFields, $xDirection, $yDirection, $mode, $rows, $apply, $report, $preview, $raster, $order, $table) {
   return function ($this$div) {
     span($this$div, VOID, CadRasters$georefDialog$lambda$draw$lambda$lambda($i));
-    var tmp = $row.z2j_1;
+    var tmp = $row.c2k_1;
     var u = field($this$div, 'u', 'px', VOID, VOID, VOID, tmp, CadRasters$georefDialog$lambda$draw$lambda$lambda_0($row, $mode, $rows, $apply, $report, $preview, $raster, $order));
     attr(u.x21_1, 'aria-label', 'u \u0442\u043E\u0447\u043A\u0438 ' + ($i + 1 | 0));
-    var tmp_0 = $row.a2k_1;
+    var tmp_0 = $row.d2k_1;
     var v = field($this$div, 'v', 'px', VOID, VOID, VOID, tmp_0, CadRasters$georefDialog$lambda$draw$lambda$lambda_1($row, $mode, $rows, $apply, $report, $preview, $raster, $order));
     attr(v.x21_1, 'aria-label', 'v \u0442\u043E\u0447\u043A\u0438 ' + ($i + 1 | 0));
     var tmp0 = $pixelFields;
@@ -20295,13 +20487,13 @@ function CadRasters$georefDialog$lambda$draw$lambda($row, $i, $pixelFields, $xDi
     var element = to(u, v);
     tmp0.f(element);
     var tmp_1 = 'X \u2014 ' + $xDirection;
-    var tmp_2 = $row.b2k_1;
+    var tmp_2 = $row.e2k_1;
     // Inline function 'kotlin.apply' call
     var this_0 = field($this$div, tmp_1, '\u043C', VOID, VOID, VOID, tmp_2, CadRasters$georefDialog$lambda$draw$lambda$lambda_2($row, $mode, $rows, $apply, $report, $preview, $raster, $order)).x21_1;
     attr(this_0, 'aria-label', 'X \u0442\u043E\u0447\u043A\u0438 ' + ($i + 1 | 0));
     attr(this_0, 'aria-description', $xDirection);
     var tmp_3 = 'Y \u2014 ' + $yDirection;
-    var tmp_4 = $row.c2k_1;
+    var tmp_4 = $row.f2k_1;
     // Inline function 'kotlin.apply' call
     var this_1 = field($this$div, tmp_3, '\u043C', VOID, VOID, VOID, tmp_4, CadRasters$georefDialog$lambda$draw$lambda$lambda_3($row, $mode, $rows, $apply, $report, $preview, $raster, $order)).x21_1;
     attr(this_1, 'aria-label', 'Y \u0442\u043E\u0447\u043A\u0438 ' + ($i + 1 | 0));
@@ -20347,11 +20539,11 @@ function CadRasters$georefDialog$lambda_0($mode, $raster, $url, $refresh, $rows,
 }
 function CadRasters() {
 }
-protoOf(CadRasters).k2g = function (ed) {
+protoOf(CadRasters).o2g = function (ed) {
   dialog('\u0421\u043F\u0438\u0441\u043E\u043A \u0440\u0430\u0441\u0442\u0440\u043E\u0432', true, CadRasters$manage$lambda(ed));
 };
-protoOf(CadRasters).i2g = function (ed, title, action) {
-  var rasters = ed.x29().cl_1;
+protoOf(CadRasters).m2g = function (ed, title, action) {
+  var rasters = ed.a2a().cl_1;
   // Inline function 'kotlin.collections.mapNotNull' call
   var tmp0 = ed.b27_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
@@ -20360,7 +20552,7 @@ protoOf(CadRasters).i2g = function (ed, title, action) {
   var _iterator__ex2g4s = tmp0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var tmp0_safe_receiver = ed.x29().ew(element);
+    var tmp0_safe_receiver = ed.a2a().ew(element);
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -20378,7 +20570,7 @@ protoOf(CadRasters).i2g = function (ed, title, action) {
     return Unit_instance;
   dialog(title, VOID, CadRasters$choose$lambda(rasters, action));
 };
-protoOf(CadRasters).g2g = function (ed) {
+protoOf(CadRasters).k2g = function (ed) {
   var tmp = document.createElement('input');
   var input = tmp instanceof HTMLInputElement ? tmp : THROW_CCE();
   input.type = 'file';
@@ -20386,14 +20578,14 @@ protoOf(CadRasters).g2g = function (ed) {
   on(input, 'change', CadRasters$insert$lambda(input, ed));
   input.click();
 };
-protoOf(CadRasters).j2g = function (ed, raster) {
+protoOf(CadRasters).n2g = function (ed, raster) {
   return withPreview(this, ed, raster, CadRasters$georef$lambda(ed, raster));
 };
-protoOf(CadRasters).h2g = function (ed, raster) {
+protoOf(CadRasters).l2g = function (ed, raster) {
   return withPreview(this, ed, raster, CadRasters$crop$lambda(ed, raster));
 };
-protoOf(CadRasters).i2i = function (ed, raster) {
-  return ed.s2g() && equals(ed.x29().ew(raster.st_1), raster);
+protoOf(CadRasters).l2i = function (ed, raster) {
+  return ed.u2g() && equals(ed.a2a().ew(raster.st_1), raster);
 };
 var CadRasters_instance;
 function CadRasters_getInstance() {
@@ -20407,31 +20599,31 @@ function CadView(ox, oy, tx, ty, k, w, h) {
   k = k === VOID ? 1.0 : k;
   w = w === VOID ? 800.0 : w;
   h = h === VOID ? 600.0 : h;
-  this.l2e_1 = ox;
-  this.m2e_1 = oy;
-  this.n2e_1 = tx;
-  this.o2e_1 = ty;
-  this.p2e_1 = k;
-  this.q2e_1 = w;
-  this.r2e_1 = h;
+  this.o2e_1 = ox;
+  this.p2e_1 = oy;
+  this.q2e_1 = tx;
+  this.r2e_1 = ty;
+  this.s2e_1 = k;
+  this.t2e_1 = w;
+  this.u2e_1 = h;
 }
-protoOf(CadView).v2e = function (x) {
-  return (x - this.l2e_1) * this.p2e_1 + this.n2e_1;
+protoOf(CadView).y2e = function (x) {
+  return (x - this.o2e_1) * this.s2e_1 + this.q2e_1;
 };
-protoOf(CadView).w2e = function (y) {
-  return this.o2e_1 - (y - this.m2e_1) * this.p2e_1;
+protoOf(CadView).z2e = function (y) {
+  return this.r2e_1 - (y - this.p2e_1) * this.s2e_1;
 };
-protoOf(CadView).s2e = function (sx, sy) {
-  return new Vec((sx - this.n2e_1) / this.p2e_1 + this.l2e_1, (this.o2e_1 - sy) / this.p2e_1 + this.m2e_1);
+protoOf(CadView).v2e = function (sx, sy) {
+  return new Vec((sx - this.q2e_1) / this.s2e_1 + this.o2e_1, (this.r2e_1 - sy) / this.s2e_1 + this.p2e_1);
 };
-protoOf(CadView).j2f = function () {
+protoOf(CadView).m2f = function () {
   // Inline function 'kotlin.let' call
-  var a = this.s2e(0.0, this.r2e_1);
+  var a = this.v2e(0.0, this.u2e_1);
   // Inline function 'kotlin.let' call
-  var b = this.s2e(this.q2e_1, 0.0);
+  var b = this.v2e(this.t2e_1, 0.0);
   return new Box(a.pf_1, a.qf_1, b.pf_1, b.qf_1);
 };
-protoOf(CadView).d2k = function (b, margin) {
+protoOf(CadView).g2k = function (b, margin) {
   // Inline function 'kotlin.comparisons.maxOf' call
   var a = b.ol();
   var bw = Math.max(a, 1.0E-6);
@@ -20439,34 +20631,34 @@ protoOf(CadView).d2k = function (b, margin) {
   var a_0 = b.nl();
   var bh = Math.max(a_0, 1.0E-6);
   var tmp = this;
-  var tmp0 = this.q2e_1 * (1 - 2 * margin) / bw;
+  var tmp0 = this.t2e_1 * (1 - 2 * margin) / bw;
   // Inline function 'kotlin.comparisons.minOf' call
-  var b_0 = this.r2e_1 * (1 - 2 * margin) / bh;
-  tmp.p2e_1 = Math.min(tmp0, b_0);
+  var b_0 = this.u2e_1 * (1 - 2 * margin) / bh;
+  tmp.s2e_1 = Math.min(tmp0, b_0);
   var c = b.ml();
-  this.n2e_1 = this.q2e_1 / 2 - (c.pf_1 - this.l2e_1) * this.p2e_1;
-  this.o2e_1 = this.r2e_1 / 2 + (c.qf_1 - this.m2e_1) * this.p2e_1;
+  this.q2e_1 = this.t2e_1 / 2 - (c.pf_1 - this.o2e_1) * this.s2e_1;
+  this.r2e_1 = this.u2e_1 / 2 + (c.qf_1 - this.p2e_1) * this.s2e_1;
 };
-protoOf(CadView).k2f = function (b, margin, $super) {
+protoOf(CadView).n2f = function (b, margin, $super) {
   margin = margin === VOID ? 0.06 : margin;
   var tmp;
   if ($super === VOID) {
-    this.d2k(b, margin);
+    this.g2k(b, margin);
     tmp = Unit_instance;
   } else {
-    tmp = $super.d2k.call(this, b, margin);
+    tmp = $super.g2k.call(this, b, margin);
   }
   return tmp;
 };
-protoOf(CadView).l2f = function (px, py, factor) {
-  var before = this.s2e(px, py);
-  this.p2e_1 = coerceIn(this.p2e_1 * factor, 1.0E-4, 1000000.0);
-  this.n2e_1 = px - (before.pf_1 - this.l2e_1) * this.p2e_1;
-  this.o2e_1 = py + (before.qf_1 - this.m2e_1) * this.p2e_1;
+protoOf(CadView).o2f = function (px, py, factor) {
+  var before = this.v2e(px, py);
+  this.s2e_1 = coerceIn(this.s2e_1 * factor, 1.0E-4, 1000000.0);
+  this.q2e_1 = px - (before.pf_1 - this.o2e_1) * this.s2e_1;
+  this.r2e_1 = py + (before.qf_1 - this.p2e_1) * this.s2e_1;
 };
-protoOf(CadView).l2g = function (dx, dy) {
-  this.n2e_1 = this.n2e_1 + dx;
-  this.o2e_1 = this.o2e_1 + dy;
+protoOf(CadView).p2g = function (dx, dy) {
+  this.q2e_1 = this.q2e_1 + dx;
+  this.r2e_1 = this.r2e_1 + dy;
 };
 function n($this, v) {
   // Inline function 'kotlin.js.asDynamic' call
@@ -20533,7 +20725,7 @@ function prim($this, sb, p, view, precise) {
             if (!(t.hj_1 === 0.0)) {
               sb.t7(' transform="rotate(').t7(n($this, -t.hj_1)).u7(_Char___init__impl__6a9atx(32)).t7(prim$x(view, precise, t.ej_1)).u7(_Char___init__impl__6a9atx(32)).t7(prim$y(view, precise, t.ej_1)).t7(')"');
             }
-            sb.u7(_Char___init__impl__6a9atx(62)).t7($this.o2g(t.fj_1)).t7('<\/text>');
+            sb.u7(_Char___init__impl__6a9atx(62)).t7($this.i2h(t.fj_1)).t7('<\/text>');
           } else {
             if (!(p instanceof Dot)) {
               if (p instanceof Fill) {
@@ -20565,10 +20757,10 @@ function prim$coord($precise, v) {
   return $precise ? v.toString() : n(CadSceneSvg_instance, v);
 }
 function prim$x($view, $precise, v) {
-  return prim$coord($precise, v.pf_1 - $view.l2e_1);
+  return prim$coord($precise, v.pf_1 - $view.o2e_1);
 }
 function prim$y($view, $precise, v) {
-  return prim$coord($precise, -(v.qf_1 - $view.m2e_1));
+  return prim$coord($precise, -(v.qf_1 - $view.p2e_1));
 }
 function CadSceneSvg$entities$lambda($s) {
   return function (it) {
@@ -20585,7 +20777,7 @@ function CadSceneSvg$entities$lambda($s) {
 }
 function CadSceneSvg() {
 }
-protoOf(CadSceneSvg).b2i = function (aci) {
+protoOf(CadSceneSvg).e2i = function (aci) {
   switch (aci) {
     case 7:
       return 'var(--cad-ink)';
@@ -20595,10 +20787,10 @@ protoOf(CadSceneSvg).b2i = function (aci) {
       return '#' + padStart(toString_1(CadColors_getInstance().cy(aci), 16), 6, _Char___init__impl__6a9atx(48));
   }
 };
-protoOf(CadSceneSvg).e2k = function (d, view, list, color, widthVar, visibleBox) {
+protoOf(CadSceneSvg).h2k = function (d, view, list, color, widthVar, visibleBox) {
   var sb = StringBuilder_init_$Create$();
   var s = d.al_1;
-  var clip = visibleBox == null ? view.j2f() : visibleBox;
+  var clip = visibleBox == null ? view.m2f() : visibleBox;
   var _iterator__ex2g4s = list.j();
   $l$loop_1: while (_iterator__ex2g4s.k()) {
     var e = _iterator__ex2g4s.l();
@@ -20624,7 +20816,7 @@ protoOf(CadSceneSvg).e2k = function (d, view, list, color, widthVar, visibleBox)
     }
     if (tmp_0)
       continue $l$loop_1;
-    var c = color == null ? this.b2i(d.yv(e)) : color;
+    var c = color == null ? this.e2i(d.yv(e)) : color;
     var lt = d.zv(e);
     // Inline function 'kotlin.takeIf' call
     var this_0 = lt.wj_1;
@@ -20657,23 +20849,23 @@ protoOf(CadSceneSvg).e2k = function (d, view, list, color, widthVar, visibleBox)
   }
   return sb.toString();
 };
-protoOf(CadSceneSvg).m2f = function (d, view, list, color, widthVar, visibleBox, $super) {
+protoOf(CadSceneSvg).p2f = function (d, view, list, color, widthVar, visibleBox, $super) {
   list = list === VOID ? d.yk_1 : list;
   color = color === VOID ? null : color;
   widthVar = widthVar === VOID ? null : widthVar;
   visibleBox = visibleBox === VOID ? null : visibleBox;
-  return $super === VOID ? this.e2k(d, view, list, color, widthVar, visibleBox) : $super.e2k.call(this, d, view, list, color, widthVar, visibleBox);
+  return $super === VOID ? this.h2k(d, view, list, color, widthVar, visibleBox) : $super.h2k.call(this, d, view, list, color, widthVar, visibleBox);
 };
-protoOf(CadSceneSvg).o2g = function (s) {
+protoOf(CadSceneSvg).i2h = function (s) {
   return replace_0(replace_0(replace_0(replace_0(s, '&', '&amp;'), '<', '&lt;'), '>', '&gt;'), '"', '&quot;');
 };
-protoOf(CadSceneSvg).n2f = function (view, step, settings) {
+protoOf(CadSceneSvg).r2f = function (view, step, settings) {
   var st = step;
   if (st <= 0)
     return '';
-  while (st * view.p2e_1 < 9)
+  while (st * view.s2e_1 < 9)
     st = st * 5;
-  var b = view.j2f();
+  var b = view.m2f();
   var sb = StringBuilder_init_$Create$();
   // Inline function 'kotlin.math.floor' call
   var x = b.hl_1 / st;
@@ -20693,10 +20885,10 @@ protoOf(CadSceneSvg).n2f = function (view, step, settings) {
   var y1 = numberToLong(tmp$ret$3);
   if (x1.d1(x0).c1(new Long(400, 0)) > 0 || y1.d1(y0).c1(new Long(400, 0)) > 0)
     return '';
-  var ymin = n(this, -(b.kl_1 - view.m2e_1));
-  var ymax = n(this, -(b.il_1 - view.m2e_1));
-  var xmin = n(this, b.hl_1 - view.l2e_1);
-  var xmax = n(this, b.jl_1 - view.l2e_1);
+  var ymin = n(this, -(b.kl_1 - view.p2e_1));
+  var ymax = n(this, -(b.il_1 - view.p2e_1));
+  var xmin = n(this, b.hl_1 - view.o2e_1);
+  var xmax = n(this, b.jl_1 - view.o2e_1);
   var inductionVariable = x0;
   if (inductionVariable.c1(x1) <= 0)
     do {
@@ -20708,12 +20900,12 @@ protoOf(CadSceneSvg).n2f = function (view, step, settings) {
       // Inline function 'kotlin.Long.times' call
       var other = st;
       var tmp$ret$4 = tmp0.b3() * other;
-      var tmp_0 = tmp.t7(n(this, tmp$ret$4 - view.l2e_1)).t7('" y1="').t7(ymin).t7('" x2="');
+      var tmp_0 = tmp.t7(n(this, tmp$ret$4 - view.o2e_1)).t7('" y1="').t7(ymin).t7('" x2="');
       var tmp0_0 = i;
       // Inline function 'kotlin.Long.times' call
       var other_0 = st;
       var tmp$ret$5 = tmp0_0.b3() * other_0;
-      tmp_0.t7(n(this, tmp$ret$5 - view.l2e_1)).t7('" y2="').t7(ymax).t7('"/>');
+      tmp_0.t7(n(this, tmp$ret$5 - view.o2e_1)).t7('" y2="').t7(ymax).t7('"/>');
     }
      while (!i.equals(x1));
   var inductionVariable_0 = y0;
@@ -20727,12 +20919,12 @@ protoOf(CadSceneSvg).n2f = function (view, step, settings) {
       // Inline function 'kotlin.Long.times' call
       var other_1 = st;
       var tmp$ret$6 = tmp0_1.b3() * other_1;
-      var tmp_2 = tmp_1.t7(n(this, -(tmp$ret$6 - view.m2e_1))).t7('" x2="').t7(xmax).t7('" y2="');
+      var tmp_2 = tmp_1.t7(n(this, -(tmp$ret$6 - view.p2e_1))).t7('" x2="').t7(xmax).t7('" y2="');
       var tmp0_2 = j;
       // Inline function 'kotlin.Long.times' call
       var other_2 = st;
       var tmp$ret$7 = tmp0_2.b3() * other_2;
-      tmp_2.t7(n(this, -(tmp$ret$7 - view.m2e_1))).t7('"/>');
+      tmp_2.t7(n(this, -(tmp$ret$7 - view.p2e_1))).t7('"/>');
     }
      while (!j.equals(y1));
   return sb.toString();
@@ -20945,7 +21137,7 @@ function CadStore$create$lambda($drawing, $r) {
 }
 function CadStore$create$lambda_0($r) {
   return function (it) {
-    CadStore_instance.f2k($r);
+    CadStore_instance.i2k($r);
     return $r;
   };
 }
@@ -20958,7 +21150,7 @@ function CadStore$save$lambda_0($r, $drawing) {
   return function (it) {
     $r.d25_1 = Date.now();
     $r.e25_1 = $drawing.yk_1.o();
-    CadStore_instance.f2k($r);
+    CadStore_instance.i2k($r);
     return Unit_instance;
   };
 }
@@ -20969,7 +21161,7 @@ function CadStore$addRaw$lambda($json, $r) {
 }
 function CadStore$addRaw$lambda_0($r) {
   return function (it) {
-    CadStore_instance.f2k($r);
+    CadStore_instance.i2k($r);
     return $r;
   };
 }
@@ -20989,14 +21181,14 @@ function CadStore$duplicate$lambda$lambda($json, $copy) {
 }
 function CadStore$duplicate$lambda$lambda_0($copy) {
   return function (it) {
-    CadStore_instance.f2k($copy);
+    CadStore_instance.i2k($copy);
     return $copy;
   };
 }
 function CadStore$duplicate$lambda($r) {
   return function (json) {
     var now = Date.now();
-    var copy = new CadRecord(JournalStore_getInstance().g2k(), $r.z24_1 + ' (\u043A\u043E\u043F\u0438\u044F)', $r.a25_1, false, now, now, $r.e25_1);
+    var copy = new CadRecord(JournalStore_getInstance().j2k(), $r.z24_1 + ' (\u043A\u043E\u043F\u0438\u044F)', $r.a25_1, false, now, now, $r.e25_1);
     var tmp = CadStore_instance;
     var tmp_0 = request(tmp, 'readwrite', CadStore$duplicate$lambda$lambda(json, copy));
     return tmp_0.then(CadStore$duplicate$lambda$lambda_0(copy));
@@ -21015,7 +21207,7 @@ function CadStore$delete$lambda$lambda$lambda$lambda($json, $r) {
 }
 function CadStore$delete$lambda$lambda$lambda$lambda_0($r) {
   return function (it) {
-    CadStore_instance.f2k($r);
+    CadStore_instance.i2k($r);
     return Unit_instance;
   };
 }
@@ -21136,7 +21328,7 @@ protoOf(CadStore).q23 = function () {
      while (inductionVariable < last);
   return out;
 };
-protoOf(CadStore).k2h = function (id) {
+protoOf(CadStore).n2h = function (id) {
   var tmp0 = this.q23();
   var tmp$ret$1;
   $l$block: {
@@ -21153,7 +21345,7 @@ protoOf(CadStore).k2h = function (id) {
   }
   return tmp$ret$1;
 };
-protoOf(CadStore).f2k = function (r) {
+protoOf(CadStore).i2k = function (r) {
   var list = this.q23();
   var tmp$ret$1;
   $l$block: {
@@ -21179,7 +21371,7 @@ protoOf(CadStore).f2k = function (r) {
   }
   writeIndex(this, list);
 };
-protoOf(CadStore).j2h = function (id) {
+protoOf(CadStore).m2h = function (id) {
   var tmp0 = request(this, 'readonly', CadStore$load$lambda(id));
   // Inline function 'kotlin.js.then' call
   var onFulfilled = CadStore$load$lambda_0;
@@ -21189,7 +21381,7 @@ protoOf(CadStore).j2h = function (id) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0.then(onFulfilled);
 };
-protoOf(CadStore).h2k = function (id) {
+protoOf(CadStore).k2k = function (id) {
   var tmp0 = request(this, 'readonly', CadStore$loadJson$lambda(id));
   // Inline function 'kotlin.js.then' call
   var onFulfilled = CadStore$loadJson$lambda_0;
@@ -21199,16 +21391,16 @@ protoOf(CadStore).h2k = function (id) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0.then(onFulfilled);
 };
-protoOf(CadStore).i2f = function () {
+protoOf(CadStore).l2f = function () {
   var tmp = request(this, 'readonly', CadStore$readClipboard$lambda);
   return tmp.then(CadStore$readClipboard$lambda_0);
 };
-protoOf(CadStore).h2f = function (drawing) {
+protoOf(CadStore).k2f = function (drawing) {
   return request(this, 'readwrite', CadStore$writeClipboard$lambda(drawing));
 };
 protoOf(CadStore).j26 = function (name, drawing, source) {
   var now = Date.now();
-  var tmp = JournalStore_getInstance().g2k();
+  var tmp = JournalStore_getInstance().j2k();
   // Inline function 'kotlin.text.ifBlank' call
   var tmp_0;
   if (isBlank(name)) {
@@ -21221,16 +21413,16 @@ protoOf(CadStore).j26 = function (name, drawing, source) {
   var tmp_1 = request(this, 'readwrite', CadStore$create$lambda(drawing, r));
   return tmp_1.then(CadStore$create$lambda_0(r));
 };
-protoOf(CadStore).q2h = function (name, drawing, source, $super) {
+protoOf(CadStore).t2h = function (name, drawing, source, $super) {
   source = source === VOID ? '' : source;
   return $super === VOID ? this.j26(name, drawing, source) : $super.j26.call(this, name, drawing, source);
 };
-protoOf(CadStore).x2g = function (r, drawing) {
+protoOf(CadStore).z2g = function (r, drawing) {
   var text = CadJson_instance.nt(drawing);
   var tmp = request(this, 'readwrite', CadStore$save$lambda(text, r));
   return tmp.then(CadStore$save$lambda_0(r, drawing));
 };
-protoOf(CadStore).i2k = function (name, json, source, count, favorite, created, updated) {
+protoOf(CadStore).l2k = function (name, json, source, count, favorite, created, updated) {
   // Inline function 'kotlin.collections.map' call
   var this_0 = this.q23();
   // Inline function 'kotlin.collections.mapTo' call
@@ -21264,11 +21456,11 @@ protoOf(CadStore).i2k = function (name, json, source, count, favorite, created, 
     n = _unary__edvuaz + 1 | 0;
     unique = tmp_1 + ' (' + _unary__edvuaz + ')';
   }
-  var r = new CadRecord(JournalStore_getInstance().g2k(), unique, source, favorite, created, updated, count);
+  var r = new CadRecord(JournalStore_getInstance().j2k(), unique, source, favorite, created, updated, count);
   var tmp_2 = request(this, 'readwrite', CadStore$addRaw$lambda(json, r));
   return tmp_2.then(CadStore$addRaw$lambda_0(r));
 };
-protoOf(CadStore).j2k = function (records) {
+protoOf(CadStore).m2k = function (records) {
   var tmp = Promise;
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
@@ -21276,7 +21468,7 @@ protoOf(CadStore).j2k = function (records) {
   var _iterator__ex2g4s = records.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
-    var tmp_0 = CadStore_instance.h2k(item.y24_1);
+    var tmp_0 = CadStore_instance.k2k(item.y24_1);
     var tmp$ret$0 = tmp_0.then(CadStore$withJson$lambda(item));
     destination.f(tmp$ret$0);
   }
@@ -21285,22 +21477,22 @@ protoOf(CadStore).j2k = function (records) {
   var tmp_1 = tmp.all(tmp$ret$3);
   return tmp_1.then(CadStore$withJson$lambda_0);
 };
-protoOf(CadStore).p2h = function (r, name) {
+protoOf(CadStore).s2h = function (r, name) {
   r.z24_1 = name;
-  this.f2k(r);
+  this.i2k(r);
 };
-protoOf(CadStore).l2h = function (r) {
+protoOf(CadStore).o2h = function (r) {
   r.b25_1 = !r.b25_1;
-  this.f2k(r);
+  this.i2k(r);
 };
-protoOf(CadStore).m2h = function (r) {
-  var tmp = this.h2k(r.y24_1);
+protoOf(CadStore).p2h = function (r) {
+  var tmp = this.k2k(r.y24_1);
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   return tmp.then(CadStore$duplicate$lambda(r));
 };
-protoOf(CadStore).o2h = function (r) {
-  var tmp = this.h2k(r.y24_1);
+protoOf(CadStore).r2h = function (r) {
+  var tmp = this.k2k(r.y24_1);
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   return tmp.then(CadStore$delete$lambda(r));
@@ -22011,7 +22203,7 @@ function copyPicker(map) {
   var traverse = map == null ? JournalStore_getInstance().o23() : emptyList();
   var maps = map == null ? MapStore_instance.q23() : listOf_0(map);
   var drawings = map == null ? CadStore_instance.q23() : emptyList();
-  var tmp = MapRasterStore_instance.l2k();
+  var tmp = MapRasterStore_instance.o2k();
   var tmp_0 = tmp.then(copyPicker$lambda(leveling, traverse, maps, drawings, map));
   tmp_0.catch(copyPicker$lambda_0);
 }
@@ -22161,7 +22353,7 @@ function copyPicker$lambda$lambda$lambda$lambda_1($l, $t, $name, $m, $full, $cho
     } else {
       tmp_1 = null;
     }
-    tmp.m2k($l, $t, $name, $m, tmp_0, tmp_1, $chosenRasters, $includeLibrary);
+    tmp.p2k($l, $t, $name, $m, tmp_0, tmp_1, $chosenRasters, $includeLibrary);
     return Unit_instance;
   };
 }
@@ -22219,7 +22411,7 @@ function copyPicker$lambda$lambda$lambda_7($rasterBox, $map, $projects, $rasters
     var _iterator__ex2g4s_0 = this_0.j();
     while (_iterator__ex2g4s_0.k()) {
       var item = _iterator__ex2g4s_0.l();
-      var tmp0_elvis_lhs = MapStore_instance.n2k(item.id);
+      var tmp0_elvis_lhs = MapStore_instance.q2k(item.id);
       var tmp$ret$2 = tmp0_elvis_lhs == null ? item : tmp0_elvis_lhs;
       destination.f(tmp$ret$2);
     }
@@ -22272,7 +22464,7 @@ function copyPicker$lambda$lambda$lambda_7($rasterBox, $map, $projects, $rasters
     var tmp2_elvis_lhs = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.name;
     var name = tmp2_elvis_lhs == null ? 'Nivel \u2014 \u043A\u043E\u043F\u0438\u044F ' + take_0(dateText(Date.now()), 10) : tmp2_elvis_lhs;
     $d.r26();
-    var tmp_3 = CadStore_instance.j2k(dr);
+    var tmp_3 = CadStore_instance.m2k(dr);
     var tmp_4 = tmp_3.then(copyPicker$lambda$lambda$lambda$lambda_1(l, t, name, m, full, chosenRasters, includeLibrary));
     tmp_4.catch(copyPicker$lambda$lambda$lambda$lambda_2);
     return Unit_instance;
@@ -22474,7 +22666,7 @@ function DataFiles$exportDrawing$lambda($r) {
       var tmp$ret$0 = new DrawingOut(item.vb_1, item.wb_1);
       destination.f(tmp$ret$0);
     }
-    tmp.x2h(tmp_0, tmp_1, tmp_2, VOID, destination);
+    tmp.a2i(tmp_0, tmp_1, tmp_2, VOID, destination);
     return Unit_instance;
   };
 }
@@ -22484,7 +22676,7 @@ function DataFiles$pick$lambda($input) {
     var file = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.item(0);
     var tmp;
     if (!(file == null)) {
-      DataFiles_instance.t2k(file);
+      DataFiles_instance.w2k(file);
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -22492,17 +22684,17 @@ function DataFiles$pick$lambda($input) {
 }
 function DataFiles() {
 }
-protoOf(DataFiles).u2k = function (p) {
-  return NivelFile_instance.x2h(listOf_0(p), emptyList(), p.l24_1);
+protoOf(DataFiles).x2k = function (p) {
+  return NivelFile_instance.a2i(listOf_0(p), emptyList(), p.l24_1);
 };
-protoOf(DataFiles).v2k = function (p) {
-  return NivelFile_instance.x2h(emptyList(), listOf_0(p), p.s24_1);
+protoOf(DataFiles).y2k = function (p) {
+  return NivelFile_instance.a2i(emptyList(), listOf_0(p), p.s24_1);
 };
-protoOf(DataFiles).n2h = function (r) {
-  var tmp = CadStore_instance.j2k(listOf_0(r));
+protoOf(DataFiles).q2h = function (r) {
+  var tmp = CadStore_instance.m2k(listOf_0(r));
   tmp.then(DataFiles$exportDrawing$lambda(r));
 };
-protoOf(DataFiles).w2k = function () {
+protoOf(DataFiles).z2k = function () {
   var tmp = document.createElement('input');
   var input = tmp instanceof HTMLInputElement ? tmp : THROW_CCE();
   input.type = 'file';
@@ -22510,7 +22702,7 @@ protoOf(DataFiles).w2k = function () {
   input.addEventListener('change', DataFiles$pick$lambda(input));
   input.click();
 };
-protoOf(DataFiles).t2k = function (file) {
+protoOf(DataFiles).w2k = function (file) {
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
   var tmp$ret$1 = file.name.toLowerCase();
@@ -22518,16 +22710,16 @@ protoOf(DataFiles).t2k = function (file) {
     toast('\u041D\u0443\u0436\u0435\u043D \u0444\u0430\u0439\u043B .nivel \u2014 \u0436\u0443\u0440\u043D\u0430\u043B \u0438\u043B\u0438 \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u0430\u044F \u043A\u043E\u043F\u0438\u044F \u0438\u0437 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F \u043B\u0438\u0431\u043E \u0444\u0430\u0439\u043B \u0441 \u044D\u0442\u043E\u0433\u043E \u0441\u0430\u0439\u0442\u0430');
     return Unit_instance;
   }
-  NivelFile_instance.t2k(file);
+  NivelFile_instance.w2k(file);
 };
-protoOf(DataFiles).x2k = function (lev, tr) {
+protoOf(DataFiles).a2l = function (lev, tr) {
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!lev.n()) {
-    JournalStore_getInstance().y2k(plus_0(lev, JournalStore_getInstance().n23()));
+    JournalStore_getInstance().b2l(plus_0(lev, JournalStore_getInstance().n23()));
   }
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!tr.n()) {
-    JournalStore_getInstance().z2k(plus_0(tr, JournalStore_getInstance().o23()));
+    JournalStore_getInstance().c2l(plus_0(tr, JournalStore_getInstance().o23()));
   }
 };
 var DataFiles_instance;
@@ -22572,7 +22764,7 @@ function dataScreen$lambda$lambda$lambda($this$div) {
   return Unit_instance;
 }
 function dataScreen$lambda$lambda_2(it) {
-  DataFiles_instance.w2k();
+  DataFiles_instance.z2k();
   return Unit_instance;
 }
 function dataScreen$lambda$lambda_3($drop) {
@@ -22599,7 +22791,7 @@ function dataScreen$lambda$lambda_5($drop) {
     var file = tmp instanceof File ? tmp : null;
     var tmp_0;
     if (!(file == null)) {
-      DataFiles_instance.t2k(file);
+      DataFiles_instance.w2k(file);
       tmp_0 = Unit_instance;
     }
     return Unit_instance;
@@ -22998,7 +23190,7 @@ function taskToCad(scheme, title, source, p1, p2, kind2, draft) {
   var tmp_0 = new CadLayer('\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438', 1);
   var tmp_1 = CadBuildKit_getInstance().nf(extent);
   var tmp_2 = taskToCad$lambda(withHelpers, draft);
-  tmp.a2l(title, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430', source, tmp_0, tmp_1, tmp_2, taskToCad$lambda_0(withHelpers, scheme, p1, p2, kind2));
+  tmp.d2l(title, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430', source, tmp_0, tmp_1, tmp_2, taskToCad$lambda_0(withHelpers, scheme, p1, p2, kind2));
 }
 function directScreen(args) {
   var main = Page_instance.z21('\u041F\u0440\u044F\u043C\u0430\u044F \u0433\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0437\u0430\u0434\u0430\u0447\u0430', 'X\u2082, Y\u2082 \u043F\u043E X\u2081, Y\u2081, \u043F\u0440\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u044E S \u0438 \u0434\u0438\u0440\u0435\u043A\u0446\u0438\u043E\u043D\u043D\u043E\u043C\u0443 \u0443\u0433\u043B\u0443 \u03B1', 'tasks', true);
@@ -23194,7 +23386,7 @@ function taskSchemeCard$lambda$lambda_1($this$div) {
 }
 function taskSchemeCard$lambda$lambda_2($helpers, $scheme) {
   return function ($this$div) {
-    svgMarkup($this$div, SchemeSvg_instance.h2l($helpers ? $scheme : $scheme.f2l()));
+    svgMarkup($this$div, SchemeSvg_instance.k2l($helpers ? $scheme : $scheme.i2l()));
     return Unit_instance;
   };
 }
@@ -23237,9 +23429,9 @@ function taskToCad$lambda_0($withHelpers, $scheme, $p1, $p2, $kind2) {
       tmp = null;
     }
     var helpersLayer = tmp;
-    var items = SurveyCad_instance.i2l($scheme, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438', drawing.al_1, helpersLayer);
+    var items = SurveyCad_instance.l2l($scheme, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438', drawing.al_1, helpersLayer);
     var target = !(helpersLayer == null) ? drawing.xv(new CadLayer(helpersLayer, 8)) : drawing;
-    return target.sv(plus_0(plus_0(items, SurveyCad_instance.j2l(drawing, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438', listOf_0(new NamedPoint('1', $p1)), PointSymbol_TRIANGLE_getInstance())), SurveyCad_instance.j2l(drawing, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438', listOf_0(new NamedPoint('2', $p2)), $kind2)));
+    return target.sv(plus_0(plus_0(items, SurveyCad_instance.m2l(drawing, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438', listOf_0(new NamedPoint('1', $p1)), PointSymbol_TRIANGLE_getInstance())), SurveyCad_instance.m2l(drawing, '\u0413\u0435\u043E\u0434\u0435\u0437\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u0437\u0430\u0434\u0430\u0447\u0438', listOf_0(new NamedPoint('2', $p2)), $kind2)));
   };
 }
 function directScreen$lambda$lambda($this$h2) {
@@ -23663,13 +23855,13 @@ function searchHits(query, perSection) {
     out.f(element_13);
   }
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_4 = Verifications_getInstance().k2l_1;
+  var tmp0_4 = Verifications_getInstance().n2l_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_4 = ArrayList_init_$Create$();
   var _iterator__ex2g4s_9 = tmp0_4.j();
   while (_iterator__ex2g4s_9.k()) {
     var element_14 = _iterator__ex2g4s_9.l();
-    if (AppSearch_instance.u1l(terms, [element_14.m2l_1, element_14.n2l_1])) {
+    if (AppSearch_instance.u1l(terms, [element_14.p2l_1, element_14.q2l_1])) {
       destination_4.f(element_14);
     }
   }
@@ -23678,7 +23870,7 @@ function searchHits(query, perSection) {
   while (_iterator__ex2g4s_10.k()) {
     var element_15 = _iterator__ex2g4s_10.l();
     // Inline function 'kotlin.collections.plusAssign' call
-    var element_16 = new SearchHit('\u041F\u043E\u0432\u0435\u0440\u043A\u0438', '#/verification/' + element_15.l2l_1, 'acc-blue', 'verified', element_15.m2l_1, element_15.n2l_1);
+    var element_16 = new SearchHit('\u041F\u043E\u0432\u0435\u0440\u043A\u0438', '#/verification/' + element_15.o2l_1, 'acc-blue', 'verified', element_15.p2l_1, element_15.q2l_1);
     out.f(element_16);
   }
   // Inline function 'kotlin.collections.filter' call
@@ -23733,13 +23925,13 @@ function renderSearch(box, query) {
   }
   var articles = destination_0;
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_1 = Verifications_getInstance().k2l_1;
+  var tmp0_1 = Verifications_getInstance().n2l_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_1 = ArrayList_init_$Create$();
   var _iterator__ex2g4s_1 = tmp0_1.j();
   while (_iterator__ex2g4s_1.k()) {
     var element_1 = _iterator__ex2g4s_1.l();
-    if (AppSearch_instance.u1l(terms, [element_1.m2l_1, element_1.n2l_1])) {
+    if (AppSearch_instance.u1l(terms, [element_1.p2l_1, element_1.q2l_1])) {
       destination_1.f(element_1);
     }
   }
@@ -23789,7 +23981,7 @@ function homeScreen$lambda($this$open) {
 }
 function homeScreen$lambda$lambda(it) {
   _init_properties_Home_kt__tmls73();
-  DataFiles_instance.w2k();
+  DataFiles_instance.z2k();
   return Unit_instance;
 }
 function homeScreen$lambda_0($this$div) {
@@ -23896,16 +24088,16 @@ function homeScreen$lambda_5($this$div) {
   return Unit_instance;
 }
 function sam$kotlin_Comparator$0_3(function_0) {
-  this.o2l_1 = function_0;
+  this.r2l_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_3).ia = function (a, b) {
-  return this.o2l_1(a, b);
+  return this.r2l_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_3).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_3).c3 = function () {
-  return this.o2l_1;
+  return this.r2l_1;
 };
 protoOf(sam$kotlin_Comparator$0_3).equals = function (other) {
   var tmp;
@@ -24259,7 +24451,7 @@ function renderSearch$lambda_5($checks) {
     var _iterator__ex2g4s = $checks.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      listRow($this$div, '#/verification/' + element.l2l_1, 'acc-blue', 'verified', element.m2l_1, element.n2l_1);
+      listRow($this$div, '#/verification/' + element.o2l_1, 'acc-blue', 'verified', element.p2l_1, element.q2l_1);
     }
     return Unit_instance;
   };
@@ -24346,16 +24538,16 @@ function undoToast(message, undo) {
   tmp.setTimeout(undoToast$lambda_0(t), 6000);
 }
 function sam$kotlin_Comparator$0_4(function_0) {
-  this.p2l_1 = function_0;
+  this.s2l_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_4).ia = function (a, b) {
-  return this.p2l_1(a, b);
+  return this.s2l_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_4).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_4).c3 = function () {
-  return this.p2l_1;
+  return this.s2l_1;
 };
 protoOf(sam$kotlin_Comparator$0_4).equals = function (other) {
   var tmp;
@@ -24376,7 +24568,7 @@ protoOf(sam$kotlin_Comparator$0_4).hashCode = function () {
   return hashCode(this.c3());
 };
 function journalScreen$lambda$lambda(it) {
-  DataFiles_instance.w2k();
+  DataFiles_instance.z2k();
   return Unit_instance;
 }
 function journalScreen$lambda$lambda_0($kind) {
@@ -24402,35 +24594,35 @@ function journalScreen$lambda_0(a, b) {
 function journalScreen$lambda$lambda_1($p) {
   return function (n) {
     $p.l24_1 = n;
-    JournalStore_getInstance().q2l($p);
+    JournalStore_getInstance().t2l($p);
     App_getInstance().i22();
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda_2($p) {
   return function () {
-    var copy = new LevelingProject(JournalStore_getInstance().g2k(), $p.l24_1 + ' (\u043A\u043E\u043F\u0438\u044F)', Date.now(), $p.n24_1, toMutableList($p.o24_1), toMutableList($p.p24_1));
-    JournalStore_getInstance().q2l(copy);
+    var copy = new LevelingProject(JournalStore_getInstance().j2k(), $p.l24_1 + ' (\u043A\u043E\u043F\u0438\u044F)', Date.now(), $p.n24_1, toMutableList($p.o24_1), toMutableList($p.p24_1));
+    JournalStore_getInstance().t2l(copy);
     App_getInstance().i22();
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda_3($p) {
   return function () {
-    DataFiles_instance.u2k($p);
+    DataFiles_instance.x2k($p);
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda$lambda($p) {
   return function () {
-    JournalStore_getInstance().q2l($p);
+    JournalStore_getInstance().t2l($p);
     App_getInstance().i22();
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda_4($p) {
   return function () {
-    JournalStore_getInstance().r2l($p.k24_1);
+    JournalStore_getInstance().u2l($p.k24_1);
     App_getInstance().i22();
     var tmp = '\u0416\u0443\u0440\u043D\u0430\u043B \xAB' + $p.l24_1 + '\xBB \u0443\u0434\u0430\u043B\u0451\u043D';
     undoToast(tmp, journalScreen$lambda$lambda$lambda($p));
@@ -24490,35 +24682,35 @@ function journalScreen$lambda_2(a, b) {
 function journalScreen$lambda$lambda_5($p) {
   return function (n) {
     $p.s24_1 = n;
-    JournalStore_getInstance().s2l($p);
+    JournalStore_getInstance().v2l($p);
     App_getInstance().i22();
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda_6($p) {
   return function () {
-    var copy = new TraverseProject(JournalStore_getInstance().g2k(), $p.s24_1 + ' (\u043A\u043E\u043F\u0438\u044F)', Date.now(), $p.u24_1, toMutableList($p.v24_1), toMutableList($p.w24_1));
-    JournalStore_getInstance().s2l(copy);
+    var copy = new TraverseProject(JournalStore_getInstance().j2k(), $p.s24_1 + ' (\u043A\u043E\u043F\u0438\u044F)', Date.now(), $p.u24_1, toMutableList($p.v24_1), toMutableList($p.w24_1));
+    JournalStore_getInstance().v2l(copy);
     App_getInstance().i22();
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda_7($p) {
   return function () {
-    DataFiles_instance.v2k($p);
+    DataFiles_instance.y2k($p);
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda$lambda_0($p) {
   return function () {
-    JournalStore_getInstance().s2l($p);
+    JournalStore_getInstance().v2l($p);
     App_getInstance().i22();
     return Unit_instance;
   };
 }
 function journalScreen$lambda$lambda_8($p) {
   return function () {
-    JournalStore_getInstance().t2l($p.r24_1);
+    JournalStore_getInstance().w2l($p.r24_1);
     App_getInstance().i22();
     var tmp = '\u0425\u043E\u0434 \xAB' + $p.s24_1 + '\xBB \u0443\u0434\u0430\u043B\u0451\u043D';
     undoToast(tmp, journalScreen$lambda$lambda$lambda_0($p));
@@ -24704,7 +24896,7 @@ function newJournalDialog$lambda$lambda_2($d) {
 }
 function newJournalDialog$lambda$lambda_3($name, $preset, $d) {
   return function (it) {
-    var tmp = JournalStore_getInstance().g2k();
+    var tmp = JournalStore_getInstance().j2k();
     // Inline function 'kotlin.text.trim' call
     var this_0 = $name.z();
     // Inline function 'kotlin.text.ifEmpty' call
@@ -24718,7 +24910,7 @@ function newJournalDialog$lambda$lambda_3($name, $preset, $d) {
     }
     var tmp$ret$3 = tmp_0;
     var p = new LevelingProject(tmp, tmp$ret$3, Date.now(), Companion_getInstance_2().g1h($preset._v));
-    JournalStore_getInstance().q2l(p);
+    JournalStore_getInstance().t2l(p);
     $d.r26();
     App_getInstance().m22('leveling/' + p.k24_1.toString());
     return Unit_instance;
@@ -24738,7 +24930,7 @@ function newJournalDialog$lambda$lambda_5($d) {
 }
 function newJournalDialog$lambda$lambda_6($name, $preset, $d) {
   return function (it) {
-    var tmp = JournalStore_getInstance().g2k();
+    var tmp = JournalStore_getInstance().j2k();
     // Inline function 'kotlin.text.trim' call
     var this_0 = $name.z();
     // Inline function 'kotlin.text.ifEmpty' call
@@ -24752,7 +24944,7 @@ function newJournalDialog$lambda$lambda_6($name, $preset, $d) {
     }
     var tmp$ret$3 = tmp_0;
     var p = new TraverseProject(tmp, tmp$ret$3, Date.now(), Companion_getInstance().w1h($preset._v));
-    JournalStore_getInstance().s2l(p);
+    JournalStore_getInstance().v2l(p);
     $d.r26();
     App_getInstance().m22('traverse/' + p.r24_1.toString());
     return Unit_instance;
@@ -25009,7 +25201,7 @@ function JournalStore$levelingTo$lambda($p) {
     it.name = $p.l24_1;
     it.createdAt = $p.m24_1;
     it.updatedAt = $p.q24_1;
-    it.settings = JournalStore_getInstance().u2l($p.n24_1);
+    it.settings = JournalStore_getInstance().x2l($p.n24_1);
     // Inline function 'kotlin.collections.map' call
     var this_0 = $p.o24_1;
     // Inline function 'kotlin.collections.mapTo' call
@@ -25017,7 +25209,7 @@ function JournalStore$levelingTo$lambda($p) {
     var _iterator__ex2g4s = this_0.j();
     while (_iterator__ex2g4s.k()) {
       var item = _iterator__ex2g4s.l();
-      var tmp$ret$0 = JournalStore_getInstance().v2l(item);
+      var tmp$ret$0 = JournalStore_getInstance().y2l(item);
       destination.f(tmp$ret$0);
     }
     // Inline function 'kotlin.collections.toTypedArray' call
@@ -25096,7 +25288,7 @@ function JournalStore$traverseTo$lambda$lambda($s) {
     o.station = $s.p1e_1;
     o.back = $s.q1e_1;
     o.fore = $s.r1e_1;
-    o.rounds = JournalStore_getInstance().w2l($s.s1e_1);
+    o.rounds = JournalStore_getInstance().z2l($s.s1e_1);
     o.bd = $s.t1e_1;
     o.fd = $s.u1e_1;
     return Unit_instance;
@@ -25117,7 +25309,7 @@ function JournalStore$traverseTo$lambda($p) {
     it.name = $p.s24_1;
     it.createdAt = $p.t24_1;
     it.updatedAt = $p.x24_1;
-    it.settings = JournalStore_getInstance().x2l($p.u24_1);
+    it.settings = JournalStore_getInstance().a2m($p.u24_1);
     // Inline function 'kotlin.collections.map' call
     var this_0 = $p.v24_1;
     // Inline function 'kotlin.collections.mapTo' call
@@ -25149,7 +25341,7 @@ function JournalStore() {
   JournalStore_instance = this;
   this.m23_1 = numberToLong(Date.now());
 }
-protoOf(JournalStore).g2k = function () {
+protoOf(JournalStore).j2k = function () {
   this.m23_1 = this.m23_1.v2();
   return this.m23_1;
 };
@@ -25167,7 +25359,7 @@ protoOf(JournalStore).n23 = function () {
     var tmp;
     try {
       // Inline function 'kotlin.Companion.success' call
-      var value = this_0.y2l(element);
+      var value = this_0.b2m(element);
       tmp = _Result___init__impl__xyqfz8(value);
     } catch ($p) {
       var tmp_0;
@@ -25199,19 +25391,19 @@ protoOf(JournalStore).n23 = function () {
   }
   return toMutableList(destination);
 };
-protoOf(JournalStore).y2k = function (list) {
+protoOf(JournalStore).b2l = function (list) {
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(list, 10));
   var _iterator__ex2g4s = list.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
-    var tmp$ret$0 = JournalStore_getInstance().z2l(item);
+    var tmp$ret$0 = JournalStore_getInstance().c2m(item);
     destination.f(tmp$ret$0);
   }
   return writeArray(this, 'leveling', destination);
 };
-protoOf(JournalStore).a2m = function (id) {
+protoOf(JournalStore).d2m = function (id) {
   var tmp0 = this.n23();
   var tmp$ret$1;
   $l$block: {
@@ -25228,7 +25420,7 @@ protoOf(JournalStore).a2m = function (id) {
   }
   return tmp$ret$1;
 };
-protoOf(JournalStore).q2l = function (p) {
+protoOf(JournalStore).t2l = function (p) {
   p.q24_1 = Date.now();
   var all = this.n23();
   var tmp$ret$1;
@@ -25252,9 +25444,9 @@ protoOf(JournalStore).q2l = function (p) {
   } else {
     all.h4(0, p);
   }
-  this.y2k(all);
+  this.b2l(all);
 };
-protoOf(JournalStore).r2l = function (id) {
+protoOf(JournalStore).u2l = function (id) {
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = this.n23();
   // Inline function 'kotlin.collections.filterTo' call
@@ -25266,12 +25458,12 @@ protoOf(JournalStore).r2l = function (id) {
       destination.f(element);
     }
   }
-  return this.y2k(destination);
+  return this.b2l(destination);
 };
-protoOf(JournalStore).u2l = function (s) {
+protoOf(JournalStore).x2l = function (s) {
   return obj(JournalStore$levelingSettingsTo$lambda(s));
 };
-protoOf(JournalStore).b2m = function (o) {
+protoOf(JournalStore).e2m = function (o) {
   var d = Companion_getInstance_2().z1g_1;
   if (o == null)
     return d;
@@ -25330,10 +25522,10 @@ protoOf(JournalStore).b2m = function (o) {
   var tmp12_elvis_lhs = bool(o.backwardRunRequired);
   return new LevelingSettings(tmp, tmp_0, tmp_1, tmp_2, tmp_3, tmp_4, tmp_5, tmp_6, tmp_7, tmp_8, tmp_9, tmp_10, tmp12_elvis_lhs == null ? d.u19_1 : tmp12_elvis_lhs);
 };
-protoOf(JournalStore).v2l = function (s) {
+protoOf(JournalStore).y2l = function (s) {
   return obj(JournalStore$stationTo$lambda(s));
 };
-protoOf(JournalStore).c2m = function (o) {
+protoOf(JournalStore).f2m = function (o) {
   var tmp0_elvis_lhs = num_0(o.id);
   var tmp = numberToLong(tmp0_elvis_lhs == null ? 0.0 : tmp0_elvis_lhs);
   var tmp_0 = o.back;
@@ -25379,10 +25571,10 @@ protoOf(JournalStore).c2m = function (o) {
   var tmp19_elvis_lhs = num_0(o.order);
   return new PlainLevelingStation(tmp, VOID, tmp_1, tmp_3, tmp_4, tmp_5, tmp_6, tmp_7, tmp_8, tmp_9, tmp_10, tmp_11, tmp_12, tmp_13, tmp_14, tmp_15, tmp_16, tmp_17, tmp_18, tmp_19, tmp_20, tmp_21, numberToInt(tmp19_elvis_lhs == null ? 0.0 : tmp19_elvis_lhs), o.dir == 'BACKWARD' ? RunDirection_BACKWARD_getInstance() : RunDirection_FORWARD_getInstance());
 };
-protoOf(JournalStore).z2l = function (p) {
+protoOf(JournalStore).c2m = function (p) {
   return obj(JournalStore$levelingTo$lambda(p));
 };
-protoOf(JournalStore).y2l = function (o) {
+protoOf(JournalStore).b2m = function (o) {
   var tmp0_elvis_lhs = num_0(o.id);
   var tmp = numberToLong(tmp0_elvis_lhs == null ? 0.0 : tmp0_elvis_lhs);
   var tmp_0 = o.name;
@@ -25390,7 +25582,7 @@ protoOf(JournalStore).y2l = function (o) {
   var tmp_1 = tmp1_elvis_lhs == null ? '\u0416\u0443\u0440\u043D\u0430\u043B' : tmp1_elvis_lhs;
   var tmp2_elvis_lhs = num_0(o.createdAt);
   var tmp_2 = tmp2_elvis_lhs == null ? Date.now() : tmp2_elvis_lhs;
-  var tmp_3 = this.b2m(o.settings);
+  var tmp_3 = this.e2m(o.settings);
   var tmp_4 = o.stations;
   var tmp3_elvis_lhs = (!(tmp_4 == null) ? isArray(tmp_4) : false) ? tmp_4 : null;
   var tmp_5;
@@ -25409,7 +25601,7 @@ protoOf(JournalStore).y2l = function (o) {
   while (inductionVariable < last) {
     var item = this_0[inductionVariable];
     inductionVariable = inductionVariable + 1 | 0;
-    var tmp$ret$1 = JournalStore_getInstance().c2m(item);
+    var tmp$ret$1 = JournalStore_getInstance().f2m(item);
     destination.f(tmp$ret$1);
   }
   var tmp_6 = toMutableList(destination);
@@ -25456,7 +25648,7 @@ protoOf(JournalStore).o23 = function () {
     var tmp;
     try {
       // Inline function 'kotlin.Companion.success' call
-      var value = this_0.d2m(element);
+      var value = this_0.g2m(element);
       tmp = _Result___init__impl__xyqfz8(value);
     } catch ($p) {
       var tmp_0;
@@ -25488,19 +25680,19 @@ protoOf(JournalStore).o23 = function () {
   }
   return toMutableList(destination);
 };
-protoOf(JournalStore).z2k = function (list) {
+protoOf(JournalStore).c2l = function (list) {
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(list, 10));
   var _iterator__ex2g4s = list.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
-    var tmp$ret$0 = JournalStore_getInstance().e2m(item);
+    var tmp$ret$0 = JournalStore_getInstance().h2m(item);
     destination.f(tmp$ret$0);
   }
   return writeArray(this, 'traverse', destination);
 };
-protoOf(JournalStore).f2m = function (id) {
+protoOf(JournalStore).i2m = function (id) {
   var tmp0 = this.o23();
   var tmp$ret$1;
   $l$block: {
@@ -25517,7 +25709,7 @@ protoOf(JournalStore).f2m = function (id) {
   }
   return tmp$ret$1;
 };
-protoOf(JournalStore).s2l = function (p) {
+protoOf(JournalStore).v2l = function (p) {
   p.x24_1 = Date.now();
   var all = this.o23();
   var tmp$ret$1;
@@ -25541,9 +25733,9 @@ protoOf(JournalStore).s2l = function (p) {
   } else {
     all.h4(0, p);
   }
-  this.z2k(all);
+  this.c2l(all);
 };
-protoOf(JournalStore).t2l = function (id) {
+protoOf(JournalStore).w2l = function (id) {
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = this.o23();
   // Inline function 'kotlin.collections.filterTo' call
@@ -25555,12 +25747,12 @@ protoOf(JournalStore).t2l = function (id) {
       destination.f(element);
     }
   }
-  return this.z2k(destination);
+  return this.c2l(destination);
 };
-protoOf(JournalStore).x2l = function (s) {
+protoOf(JournalStore).a2m = function (s) {
   return obj(JournalStore$traverseSettingsTo$lambda(s));
 };
-protoOf(JournalStore).g2m = function (o) {
+protoOf(JournalStore).j2m = function (o) {
   var d = Companion_getInstance().p1h_1;
   if (o == null)
     return d;
@@ -25594,7 +25786,7 @@ protoOf(JournalStore).g2m = function (o) {
   var tmp14_elvis_lhs = num_0(o.distStdBppm);
   return new TraverseSettings(tmp, tmp_0, tmp_1, tmp_2, tmp_3, tmp_4, tmp_5, tmp_6, tmp_7, tmp_8, tmp_9, tmp_10, tmp_11, tmp14_elvis_lhs == null ? d.k1i_1 : tmp14_elvis_lhs);
 };
-protoOf(JournalStore).w2l = function (rounds) {
+protoOf(JournalStore).z2l = function (rounds) {
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(rounds, 10));
@@ -25607,7 +25799,7 @@ protoOf(JournalStore).w2l = function (rounds) {
   // Inline function 'kotlin.collections.toTypedArray' call
   return copyToArray(destination);
 };
-protoOf(JournalStore).h2m = function (a) {
+protoOf(JournalStore).k2m = function (a) {
   var tmp0_elvis_lhs = (!(a == null) ? isArray(a) : false) ? a : null;
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -25630,10 +25822,10 @@ protoOf(JournalStore).h2m = function (a) {
   }
   return destination;
 };
-protoOf(JournalStore).e2m = function (p) {
+protoOf(JournalStore).h2m = function (p) {
   return obj(JournalStore$traverseTo$lambda(p));
 };
-protoOf(JournalStore).d2m = function (o) {
+protoOf(JournalStore).g2m = function (o) {
   var tmp0_elvis_lhs = num_0(o.id);
   var tmp = numberToLong(tmp0_elvis_lhs == null ? 0.0 : tmp0_elvis_lhs);
   var tmp_0 = o.name;
@@ -25641,7 +25833,7 @@ protoOf(JournalStore).d2m = function (o) {
   var tmp_1 = tmp1_elvis_lhs == null ? '\u0425\u043E\u0434' : tmp1_elvis_lhs;
   var tmp2_elvis_lhs = num_0(o.createdAt);
   var tmp_2 = tmp2_elvis_lhs == null ? Date.now() : tmp2_elvis_lhs;
-  var tmp_3 = this.g2m(o.settings);
+  var tmp_3 = this.j2m(o.settings);
   var tmp_4 = o.stations;
   var tmp3_elvis_lhs = (!(tmp_4 == null) ? isArray(tmp_4) : false) ? tmp_4 : null;
   var tmp_5;
@@ -25669,7 +25861,7 @@ protoOf(JournalStore).d2m = function (o) {
     var tmp_10 = item.back;
     var tmp_11 = (!(tmp_10 == null) ? typeof tmp_10 === 'string' : false) ? tmp_10 : THROW_CCE();
     var tmp_12 = item.fore;
-    var tmp$ret$1 = new PlainTraverseStation(tmp_6, VOID, tmp_7, tmp_9, tmp_11, (!(tmp_12 == null) ? typeof tmp_12 === 'string' : false) ? tmp_12 : THROW_CCE(), JournalStore_getInstance().h2m(item.rounds), num_0(item.bd), num_0(item.fd));
+    var tmp$ret$1 = new PlainTraverseStation(tmp_6, VOID, tmp_7, tmp_9, tmp_11, (!(tmp_12 == null) ? typeof tmp_12 === 'string' : false) ? tmp_12 : THROW_CCE(), JournalStore_getInstance().k2m(item.rounds), num_0(item.bd), num_0(item.fd));
     destination.f(tmp$ret$1);
   }
   var tmp_13 = toMutableList(destination);
@@ -25897,31 +26089,31 @@ function schemeSvg(s) {
   var tmp;
   switch (s.m2_1) {
     case 0:
-      tmp = VerificationSchemes_instance.j2m(Stage_OVERVIEW_getInstance());
+      tmp = VerificationSchemes_instance.m2m(Stage_OVERVIEW_getInstance());
       break;
     case 1:
-      tmp = VerificationSchemes_instance.j2m(Stage_MIDDLE_getInstance());
+      tmp = VerificationSchemes_instance.m2m(Stage_MIDDLE_getInstance());
       break;
     case 2:
-      tmp = VerificationSchemes_instance.j2m(Stage_NEAR_ROD_getInstance());
+      tmp = VerificationSchemes_instance.m2m(Stage_NEAR_ROD_getInstance());
       break;
     case 3:
-      tmp = VerificationSchemes_instance.k2m(15.0, 10.0);
+      tmp = VerificationSchemes_instance.n2m(15.0, 10.0);
       break;
     case 4:
-      tmp = VerificationSchemes_instance.l2m();
-      break;
-    case 5:
-      tmp = VerificationSchemes_instance.m2m();
-      break;
-    case 6:
-      tmp = VerificationSchemes_instance.n2m('4687');
-      break;
-    case 7:
       tmp = VerificationSchemes_instance.o2m();
       break;
-    case 8:
+    case 5:
       tmp = VerificationSchemes_instance.p2m();
+      break;
+    case 6:
+      tmp = VerificationSchemes_instance.q2m('4687');
+      break;
+    case 7:
+      tmp = VerificationSchemes_instance.r2m();
+      break;
+    case 8:
+      tmp = VerificationSchemes_instance.s2m();
       break;
     default:
       noWhenBranchMatchedException();
@@ -26220,7 +26412,7 @@ function levelingScreen(args) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = JournalStore_getInstance().a2m(id);
+    tmp = JournalStore_getInstance().d2m(id);
   }
   var project = tmp;
   if (project == null) {
@@ -26230,10 +26422,10 @@ function levelingScreen(args) {
   }
   var tmp2_elvis_lhs = getOrNull(args, 1);
   var tmp3_elvis_lhs = tmp2_elvis_lhs == null ? Store_instance.r9('lev.tab') : tmp2_elvis_lhs;
-  (new LevelingView(project, tmp3_elvis_lhs == null ? 'input' : tmp3_elvis_lhs)).v2m();
+  (new LevelingView(project, tmp3_elvis_lhs == null ? 'input' : tmp3_elvis_lhs)).y2m();
 }
 function _get_body__d4fd9l($this) {
-  var tmp = $this.t2m_1;
+  var tmp = $this.w2m_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -26241,18 +26433,18 @@ function _get_body__d4fd9l($this) {
   }
 }
 function subtitle($this) {
-  var s = $this.q2m_1.n24_1;
+  var s = $this.t2m_1.n24_1;
   var tmp = Companion_getInstance_2().a1h(s).d1h_1;
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
   return tmp + ' \xB7 ' + s.i19_1.j1h_1.toLowerCase() + ' \u0440\u0435\u0439\u043A\u0438 \xB7 ' + s.j19_1.m1h_1;
 }
 function save_1($this) {
-  JournalStore_getInstance().q2l($this.q2m_1);
+  JournalStore_getInstance().t2l($this.t2m_1);
 }
 function render($this) {
   clear(_get_body__d4fd9l($this));
-  switch ($this.r2m_1) {
+  switch ($this.u2m_1) {
     case 'stations':
       stationsTab($this);
       break;
@@ -26301,7 +26493,7 @@ function assemble($this, value, robot, twoSided, pass3, id, orderIndex, directio
 }
 function accumBefore($this, st) {
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = $this.q2m_1.o24_1;
+  var tmp0 = $this.t2m_1.o24_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.j();
@@ -26339,11 +26531,11 @@ function accumBefore($this, st) {
   return sum;
 }
 function stationCheck($this, _this__u8e3s4, title, st, twoSided, robot) {
-  var s = $this.q2m_1.n24_1;
+  var s = $this.t2m_1.n24_1;
   resultCard(_this__u8e3s4, title, VOID, LevelingView$stationCheck$lambda(st, s, $this, twoSided, robot));
 }
 function confirmTolerances($this, st, commit) {
-  var check = StationChecks_instance.t1x(st, $this.q2m_1.n24_1, accumBefore($this, st) + st.y1f_1);
+  var check = StationChecks_instance.t1x(st, $this.t2m_1.n24_1, accumBefore($this, st) + st.y1f_1);
   if (check.i1y_1.n())
     commit();
   else {
@@ -26351,19 +26543,19 @@ function confirmTolerances($this, st, commit) {
   }
 }
 function inputTab($this) {
-  var s = $this.q2m_1.n24_1;
-  var direction = {_v: $this.s2m_1.r9('dir') === 'BACKWARD' ? RunDirection_BACKWARD_getInstance() : RunDirection_FORWARD_getInstance()};
-  var robot = {_v: $this.s2m_1.r9('robot') === '1'};
-  var pass3 = {_v: $this.s2m_1.r9('pass3') === '1'};
+  var s = $this.t2m_1.n24_1;
+  var direction = {_v: $this.v2m_1.r9('dir') === 'BACKWARD' ? RunDirection_BACKWARD_getInstance() : RunDirection_FORWARD_getInstance()};
+  var robot = {_v: $this.v2m_1.r9('robot') === '1'};
+  var pass3 = {_v: $this.v2m_1.r9('pass3') === '1'};
   var cols = div(_get_body__d4fd9l($this), 'cols');
   var formCard = div(cols, 'card stack');
   var live = div(cols, 'stack');
   // Inline function 'kotlin.collections.mutableMapOf' call
   var f = LinkedHashMap_init_$Create$();
   // Inline function 'kotlin.text.isEmpty' call
-  var this_0 = $this.s2m_1.r9('back');
+  var this_0 = $this.v2m_1.r9('back');
   if (charSequenceLength(this_0) === 0) {
-    $this.s2m_1.u21('back', inputTab$suggestedBack($this, direction._v));
+    $this.v2m_1.u21('back', inputTab$suggestedBack($this, direction._v));
   }
   // Inline function 'kotlin.apply' call
   div(formCard, 'row', LevelingView$inputTab$lambda(direction, robot, $this, f, live, pass3, s));
@@ -26371,7 +26563,7 @@ function inputTab($this) {
   var tmp = robot._v;
   var tmp_0 = inputTab$twoSided(s, robot);
   var tmp_1 = pass3._v && !inputTab$twoSided(s, robot);
-  readingGrid($this, formCard, $this.s2m_1, s.j19_1, tmp, tmp_0, tmp_1, f, LevelingView$inputTab$lambda_1(live, $this, direction, robot, pass3, f, s));
+  readingGrid($this, formCard, $this.v2m_1, s.j19_1, tmp, tmp_0, tmp_1, f, LevelingView$inputTab$lambda_1(live, $this, direction, robot, pass3, f, s));
   if (!inputTab$twoSided(s, robot)) {
     var tmp_2 = pass3._v ? '\u0423\u0431\u0440\u0430\u0442\u044C \u043F\u0440\u0438\u0451\u043C 3' : '\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043F\u0440\u0438\u0451\u043C 3';
     var tmp_3 = pass3._v ? 'close' : 'add';
@@ -26398,10 +26590,10 @@ function inputTab($this) {
   }
 }
 function editStationDialog($this, original) {
-  var s = $this.q2m_1.n24_1;
-  var d0 = new Draft('lev.' + $this.q2m_1.k24_1.toString() + '.edit');
+  var s = $this.t2m_1.n24_1;
+  var d0 = new Draft('lev.' + $this.t2m_1.k24_1.toString() + '.edit');
   d0.q3();
-  var ed = new Draft('lev.' + $this.q2m_1.k24_1.toString() + '.edit');
+  var ed = new Draft('lev.' + $this.t2m_1.k24_1.toString() + '.edit');
   var robot = {_v: StationChecks_instance.q1x(original)};
   var pass3 = {_v: !(original.p1f_1 === 0.0) || !(original.q1f_1 === 0.0)};
   var direction = {_v: original.a1g_1};
@@ -26426,7 +26618,7 @@ function editStationDialog($this, original) {
     editStationDialog$put(ed, 'f3d', original.u1f_1);
   }
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = $this.q2m_1.o24_1;
+  var tmp0 = $this.t2m_1.o24_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.j();
@@ -26520,7 +26712,7 @@ function runSummary($this, parent) {
   var _iterator__ex2g4s = this_0.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
-    var tmp$ret$0 = StationChecks_instance.v1x($this.q2m_1.o24_1, item);
+    var tmp$ret$0 = StationChecks_instance.v1x($this.t2m_1.o24_1, item);
     destination.f(tmp$ret$0);
   }
   // Inline function 'kotlin.collections.filter' call
@@ -26539,13 +26731,13 @@ function runSummary($this, parent) {
   div(parent, 'card', LevelingView$runSummary$lambda(runs, $this));
 }
 function stationsTab($this) {
-  if ($this.q2m_1.o24_1.n()) {
+  if ($this.t2m_1.o24_1.n()) {
     emptyState(_get_body__d4fd9l($this), 'assignment', '\u041D\u0435\u0442 \u0441\u0442\u0430\u043D\u0446\u0438\u0439');
     var tmp = _get_body__d4fd9l($this);
     div(tmp, 'center', LevelingView$stationsTab$lambda($this));
     return Unit_instance;
   }
-  var checks = StationChecks_instance.u1x($this.q2m_1.o24_1, $this.q2m_1.n24_1);
+  var checks = StationChecks_instance.u1x($this.t2m_1.o24_1, $this.t2m_1.n24_1);
   var tmp0 = checks.k2();
   var tmp$ret$0;
   $l$block: {
@@ -26584,19 +26776,19 @@ function stationsTab($this) {
   stationsTab$draw(list, $this, checks, filter);
 }
 function runTab($this) {
-  var s = $this.q2m_1.n24_1;
+  var s = $this.t2m_1.n24_1;
   var cols = div(_get_body__d4fd9l($this), 'cols');
   var left = div(cols, 'stack');
   var right = div(cols, 'stack');
-  var closure = RunAnalysis_instance.o1a($this.q2m_1.o24_1, $this.q2m_1.p24_1, s);
+  var closure = RunAnalysis_instance.o1a($this.t2m_1.o24_1, $this.t2m_1.p24_1, s);
   div(left, 'card', LevelingView$runTab$lambda(closure, $this));
-  var sections = RunAnalysis_instance.y17($this.q2m_1.o24_1, $this.q2m_1.p24_1, s);
+  var sections = RunAnalysis_instance.y17($this.t2m_1.o24_1, $this.t2m_1.p24_1, s);
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!sections.n()) {
     div(left, 'card', LevelingView$runTab$lambda_0(sections));
   }
   div(left, 'card', LevelingView$runTab$lambda_1($this));
-  var adj = LevelingAdjustment_instance.l1r($this.q2m_1.o24_1, $this.q2m_1.p24_1, s);
+  var adj = LevelingAdjustment_instance.l1r($this.t2m_1.o24_1, $this.t2m_1.p24_1, s);
   div(right, 'card', LevelingView$runTab$lambda_2(adj, $this));
 }
 function adjustmentCsv($this, adj) {
@@ -26640,7 +26832,7 @@ function benchmarkDialog($this, initial) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    var tmp0 = $this.q2m_1.p24_1;
+    var tmp0 = $this.t2m_1.p24_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.firstOrNull' call
@@ -26661,7 +26853,7 @@ function benchmarkDialog($this, initial) {
   dialog(tmp_0, VOID, LevelingView$benchmarkDialog$lambda(initial, existing, $this));
 }
 function schemeTab($this) {
-  var tmp0 = $this.q2m_1.o24_1;
+  var tmp0 = $this.t2m_1.o24_1;
   var tmp$ret$0;
   $l$block_0: {
     // Inline function 'kotlin.collections.none' call
@@ -26713,7 +26905,7 @@ function schemeTab($this) {
   schemeTab$draw(box, $this, labels);
 }
 function settingsDialog($this) {
-  var s = {_v: $this.q2m_1.n24_1};
+  var s = {_v: $this.t2m_1.n24_1};
   dialog('\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0436\u0443\u0440\u043D\u0430\u043B\u0430', VOID, LevelingView$settingsDialog$lambda(s, $this));
 }
 function exportDialog_0($this) {
@@ -26724,7 +26916,7 @@ function assemble$numOr0($value, k) {
   return tmp0_elvis_lhs == null ? 0.0 : tmp0_elvis_lhs;
 }
 function inputTab$suggestedBack(this$0, dir) {
-  var tmp0 = this$0.q2m_1.o24_1;
+  var tmp0 = this$0.t2m_1.o24_1;
   var tmp$ret$1;
   $l$block: {
     // Inline function 'kotlin.collections.lastOrNull' call
@@ -26746,11 +26938,11 @@ function inputTab$twoSided(s, robot) {
   return s.i19_1.equals(RodType_DOUBLE_SIDED_getInstance()) && !robot._v;
 }
 function inputTab$build(this$0, robot, pass3, direction, f, s) {
-  return assemble(this$0, LevelingView$inputTab$build$lambda(f), robot._v, inputTab$twoSided(s, robot), pass3._v, JournalStore_getInstance().g2k(), 0, direction._v);
+  return assemble(this$0, LevelingView$inputTab$build$lambda(f), robot._v, inputTab$twoSided(s, robot), pass3._v, JournalStore_getInstance().j2k(), 0, direction._v);
 }
 function inputTab$updateLive(live, this$0, direction, robot, pass3, f, s) {
   clear(live);
-  var tmp0 = this$0.q2m_1.o24_1;
+  var tmp0 = this$0.t2m_1.o24_1;
   var tmp$ret$0;
   $l$block: {
     // Inline function 'kotlin.collections.count' call
@@ -26824,7 +27016,7 @@ function stationsTab$draw(list, this$0, checks, filter) {
     var element = _iterator__ex2g4s.l();
     $l$block: {
       // Inline function 'kotlin.collections.filter' call
-      var tmp0 = this$0.q2m_1.o24_1;
+      var tmp0 = this$0.t2m_1.o24_1;
       // Inline function 'kotlin.collections.filterTo' call
       var destination = ArrayList_init_$Create$();
       var _iterator__ex2g4s_0 = tmp0.j();
@@ -26866,10 +27058,10 @@ function stationsTab$draw(list, this$0, checks, filter) {
 }
 function schemeTab$draw(box, this$0, labels) {
   clear(box);
-  var scheme = LevelingCadBuilder_getInstance().j1a(this$0.q2m_1.l24_1, this$0.q2m_1.o24_1, this$0.q2m_1.p24_1, this$0.q2m_1.n24_1, new SchemeOptions(VOID, VOID, labels._v));
+  var scheme = LevelingCadBuilder_getInstance().j1a(this$0.t2m_1.l24_1, this$0.t2m_1.o24_1, this$0.t2m_1.p24_1, this$0.t2m_1.n24_1, new SchemeOptions(VOID, VOID, labels._v));
   var schemeSvg = SvgWriter_instance.f14(scheme.j1b_1);
   div(box, 'card', LevelingView$schemeTab$draw$lambda(scheme, this$0, schemeSvg));
-  var profile = LevelingCadBuilder_getInstance().d1a(this$0.q2m_1.l24_1, this$0.q2m_1.o24_1, this$0.q2m_1.p24_1, this$0.q2m_1.n24_1);
+  var profile = LevelingCadBuilder_getInstance().d1a(this$0.t2m_1.l24_1, this$0.t2m_1.o24_1, this$0.t2m_1.p24_1, this$0.t2m_1.n24_1);
   // Inline function 'kotlin.collections.isNotEmpty' call
   if (!profile.j1b_1.yk_1.n()) {
     var profileSvg = SvgWriter_instance.f14(profile.j1b_1);
@@ -26878,7 +27070,7 @@ function schemeTab$draw(box, this$0, labels) {
 }
 function LevelingView$show$lambda$lambda(this$0) {
   return function (it) {
-    CadBuild_instance.n26(this$0.q2m_1);
+    CadBuild_instance.n26(this$0.t2m_1);
     return Unit_instance;
   };
 }
@@ -26904,7 +27096,7 @@ function LevelingView$show$lambda(this$0) {
 }
 function LevelingView$show$lambda_0(this$0) {
   return function (t) {
-    this$0.r2m_1 = t;
+    this$0.u2m_1 = t;
     Store_instance.u23('lev.tab', t);
     render(this$0);
     return Unit_instance;
@@ -27016,13 +27208,13 @@ function LevelingView$confirmTolerances$lambda($check, $commit) {
 function LevelingView$inputTab$lambda$lambda($direction, this$0, $f, $live, $robot, $pass3, $s) {
   return function (d) {
     $direction._v = d;
-    this$0.s2m_1.u21('dir', d.l2_1);
-    this$0.s2m_1.u21('back', inputTab$suggestedBack(this$0, d));
+    this$0.v2m_1.u21('dir', d.l2_1);
+    this$0.v2m_1.u21('back', inputTab$suggestedBack(this$0, d));
     var tmp0_safe_receiver = $f.i2('back');
     if (tmp0_safe_receiver == null)
       null;
     else {
-      tmp0_safe_receiver.d2i(this$0.s2m_1.r9('back'));
+      tmp0_safe_receiver.g2i(this$0.v2m_1.r9('back'));
     }
     inputTab$updateLive($live, this$0, $direction, $robot, $pass3, $f, $s);
     return Unit_instance;
@@ -27031,7 +27223,7 @@ function LevelingView$inputTab$lambda$lambda($direction, this$0, $f, $live, $rob
 function LevelingView$inputTab$lambda$lambda_0($robot, this$0) {
   return function (it) {
     $robot._v = it;
-    this$0.s2m_1.u21('robot', it ? '1' : '');
+    this$0.v2m_1.u21('robot', it ? '1' : '');
     render(this$0);
     return Unit_instance;
   };
@@ -27079,11 +27271,11 @@ function LevelingView$inputTab$lambda_0($f, this$0, $live, $direction, $robot, $
   return function ($this$div) {
     var tmp0 = $f;
     // Inline function 'kotlin.collections.set' call
-    var value = field($this$div, '\u0417\u0430\u0434\u043D\u044F\u044F \u0442\u043E\u0447\u043A\u0430', null, this$0.s2m_1, 'back', false, VOID, LevelingView$inputTab$lambda$lambda_1($live, this$0, $direction, $robot, $pass3, $f, $s));
+    var value = field($this$div, '\u0417\u0430\u0434\u043D\u044F\u044F \u0442\u043E\u0447\u043A\u0430', null, this$0.v2m_1, 'back', false, VOID, LevelingView$inputTab$lambda$lambda_1($live, this$0, $direction, $robot, $pass3, $f, $s));
     tmp0.l3('back', value);
     var tmp0_0 = $f;
     // Inline function 'kotlin.collections.set' call
-    var value_0 = field($this$div, '\u041F\u0435\u0440\u0435\u0434\u043D\u044F\u044F \u0442\u043E\u0447\u043A\u0430', null, this$0.s2m_1, 'fore', false, VOID, LevelingView$inputTab$lambda$lambda_2($live, this$0, $direction, $robot, $pass3, $f, $s));
+    var value_0 = field($this$div, '\u041F\u0435\u0440\u0435\u0434\u043D\u044F\u044F \u0442\u043E\u0447\u043A\u0430', null, this$0.v2m_1, 'fore', false, VOID, LevelingView$inputTab$lambda$lambda_2($live, this$0, $direction, $robot, $pass3, $f, $s));
     tmp0_0.l3('fore', value_0);
     return Unit_instance;
   };
@@ -27097,7 +27289,7 @@ function LevelingView$inputTab$lambda_1($live, this$0, $direction, $robot, $pass
 function LevelingView$inputTab$lambda_2($pass3, this$0) {
   return function (it) {
     $pass3._v = !$pass3._v;
-    this$0.s2m_1.u21('pass3', $pass3._v ? '1' : '');
+    this$0.v2m_1.u21('pass3', $pass3._v ? '1' : '');
     render(this$0);
     return Unit_instance;
   };
@@ -27111,12 +27303,12 @@ function LevelingView$inputTab$lambda$lambda_3(this$0, $robot, $pass3, $directio
 function LevelingView$inputTab$lambda$lambda$lambda(this$0, $direction) {
   return function () {
     // Inline function 'kotlin.collections.forEach' call
-    var _iterator__ex2g4s = plus(this$0.u2m_1, 'fore').j();
+    var _iterator__ex2g4s = plus(this$0.x2m_1, 'fore').j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      this$0.s2m_1.u21(element, '');
+      this$0.v2m_1.u21(element, '');
     }
-    this$0.s2m_1.u21('back', inputTab$suggestedBack(this$0, $direction._v));
+    this$0.v2m_1.u21('back', inputTab$suggestedBack(this$0, $direction._v));
     render(this$0);
     return Unit_instance;
   };
@@ -27222,7 +27414,7 @@ function LevelingView$editStationDialog$lambda$lambda(this$0, $robot, $pass3, $o
 }
 function LevelingView$editStationDialog$lambda$lambda$lambda$lambda(this$0, $idx, $original) {
   return function () {
-    this$0.q2m_1.o24_1.h4(coerceIn_0($idx, 0, this$0.q2m_1.o24_1.o()), $original);
+    this$0.t2m_1.o24_1.h4(coerceIn_0($idx, 0, this$0.t2m_1.o24_1.o()), $original);
     save_1(this$0);
     App_getInstance().i22();
     return Unit_instance;
@@ -27230,7 +27422,7 @@ function LevelingView$editStationDialog$lambda$lambda$lambda$lambda(this$0, $idx
 }
 function LevelingView$editStationDialog$lambda$lambda$lambda(this$0, $original, $ed, $d) {
   return function () {
-    var tmp0 = this$0.q2m_1.o24_1;
+    var tmp0 = this$0.t2m_1.o24_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.indexOfFirst' call
@@ -27249,7 +27441,7 @@ function LevelingView$editStationDialog$lambda$lambda$lambda(this$0, $original, 
     var idx = tmp$ret$1;
     var tmp;
     if (idx >= 0) {
-      this$0.q2m_1.o24_1.v3(idx);
+      this$0.t2m_1.o24_1.v3(idx);
       tmp = Unit_instance;
     }
     save_1(this$0);
@@ -27377,7 +27569,7 @@ function LevelingView$editStationDialog$lambda$form$lambda_3($this$div) {
 }
 function LevelingView$editStationDialog$lambda$commit$lambda(this$0, $original, $st, $ed, $d) {
   return function () {
-    var tmp0 = this$0.q2m_1.o24_1;
+    var tmp0 = this$0.t2m_1.o24_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.indexOfFirst' call
@@ -27398,11 +27590,11 @@ function LevelingView$editStationDialog$lambda$commit$lambda(this$0, $original, 
     if (i >= 0) {
       var tmp_0;
       if ($st.a1g_1.equals($original.a1g_1)) {
-        this$0.q2m_1.o24_1.h3(i, $st);
+        this$0.t2m_1.o24_1.h3(i, $st);
         tmp_0 = Unit_instance;
       } else {
-        this$0.q2m_1.o24_1.v3(i);
-        var tmp0_0 = this$0.q2m_1.o24_1;
+        this$0.t2m_1.o24_1.v3(i);
+        var tmp0_0 = this$0.t2m_1.o24_1;
         // Inline function 'kotlin.collections.plusAssign' call
         var element = $st;
         tmp0_0.f(element);
@@ -27487,7 +27679,7 @@ function LevelingView$runSummary$lambda($runs, this$0) {
       destination.f(tmp$ret$0);
     }
     table($this$div, tmp, VOID, destination);
-    var tmp0_safe_receiver = RunAnalysis_instance.o1a(this$0.q2m_1.o24_1, this$0.q2m_1.p24_1, this$0.q2m_1.n24_1);
+    var tmp0_safe_receiver = RunAnalysis_instance.o1a(this$0.t2m_1.o24_1, this$0.t2m_1.p24_1, this$0.t2m_1.n24_1);
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -27505,8 +27697,8 @@ function LevelingView$runSummary$lambda($runs, this$0) {
 }
 function LevelingView$stationsTab$lambda$lambda(this$0) {
   return function (it) {
-    this$0.r2m_1 = 'input';
-    Store_instance.u23('lev.tab', this$0.r2m_1);
+    this$0.u2m_1 = 'input';
+    Store_instance.u23('lev.tab', this$0.u2m_1);
     App_getInstance().i22();
     return Unit_instance;
   };
@@ -27564,7 +27756,7 @@ function LevelingView$runTab$lambda$lambda_2($closure, this$0) {
     var _iterator__ex2g4s_0 = list.j();
     while (_iterator__ex2g4s_0.k()) {
       var element = _iterator__ex2g4s_0.l();
-      var tmp0_safe_receiver = RunAnalysis_instance.d19(this$0.q2m_1.p24_1, element);
+      var tmp0_safe_receiver = RunAnalysis_instance.d19(this$0.t2m_1.p24_1, element);
       if ((tmp0_safe_receiver == null ? null : tmp0_safe_receiver.t1g_1) == null) {
         var tmp = '\u041E\u0442\u043C\u0435\u0442\u043A\u0430 ' + element;
         button($this$div, 'btn tonal small', tmp, 'add', LevelingView$runTab$lambda$lambda$lambda(this$0, element));
@@ -27719,19 +27911,19 @@ function LevelingView$runTab$lambda$lambda_7(it) {
 }
 function LevelingView$runTab$lambda$lambda_8(this$0, $i) {
   return function (it) {
-    benchmarkDialog(this$0, this$0.q2m_1.p24_1.m($i));
+    benchmarkDialog(this$0, this$0.t2m_1.p24_1.m($i));
     return Unit_instance;
   };
 }
 function LevelingView$runTab$lambda_1(this$0) {
   return function ($this$div) {
     h2($this$div, VOID, LevelingView$runTab$lambda$lambda_5(this$0));
-    if (this$0.q2m_1.p24_1.n()) {
+    if (this$0.t2m_1.p24_1.n()) {
       div($this$div, 'muted', LevelingView$runTab$lambda$lambda_6);
     } else {
       var tmp = listOf(['\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', '\u041E\u0442\u043C\u0435\u0442\u043A\u0430 H, \u043C']);
       // Inline function 'kotlin.collections.map' call
-      var this_0 = this$0.q2m_1.p24_1;
+      var this_0 = this$0.t2m_1.p24_1;
       // Inline function 'kotlin.collections.mapTo' call
       var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
       var _iterator__ex2g4s = this_0.j();
@@ -27779,7 +27971,7 @@ function LevelingView$runTab$lambda$lambda$lambda_2($this$span) {
 }
 function LevelingView$runTab$lambda$lambda$lambda_3(this$0, $adj) {
   return function (it) {
-    download(this$0.q2m_1.l24_1 + ' \u2014 \u0432\u0435\u0434\u043E\u043C\u043E\u0441\u0442\u044C.csv', adjustmentCsv(this$0, $adj), 'text/csv;charset=utf-8');
+    download(this$0.t2m_1.l24_1 + ' \u2014 \u0432\u0435\u0434\u043E\u043C\u043E\u0441\u0442\u044C.csv', adjustmentCsv(this$0, $adj), 'text/csv;charset=utf-8');
     return Unit_instance;
   };
 }
@@ -27920,7 +28112,7 @@ function LevelingView$benchmarkDialog$lambda$lambda($this$div) {
 }
 function LevelingView$benchmarkDialog$lambda$lambda_0(this$0, $existing, $d) {
   return function (it) {
-    this$0.q2m_1.p24_1.m3($existing);
+    this$0.t2m_1.p24_1.m3($existing);
     save_1(this$0);
     $d.r26();
     App_getInstance().i22();
@@ -27944,7 +28136,7 @@ function LevelingView$benchmarkDialog$lambda$lambda_2($name, this$0, $existing, 
       toast('\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435');
       return Unit_instance;
     }
-    var tmp0 = this$0.q2m_1.p24_1;
+    var tmp0 = this$0.t2m_1.p24_1;
     var tmp$ret$2;
     $l$block_0: {
       // Inline function 'kotlin.collections.any' call
@@ -27983,14 +28175,14 @@ function LevelingView$benchmarkDialog$lambda$lambda_2($name, this$0, $existing, 
     }
     var tmp0_safe_receiver_0 = $existing;
     var tmp1_elvis_lhs = tmp0_safe_receiver_0 == null ? null : tmp0_safe_receiver_0.q1g_1;
-    var b = new PlainBenchmark(tmp1_elvis_lhs == null ? JournalStore_getInstance().g2k() : tmp1_elvis_lhs, VOID, n, parseNum($h.z()));
+    var b = new PlainBenchmark(tmp1_elvis_lhs == null ? JournalStore_getInstance().j2k() : tmp1_elvis_lhs, VOID, n, parseNum($h.z()));
     var tmp_3;
     if (!($existing == null)) {
-      this$0.q2m_1.p24_1.h3(this$0.q2m_1.p24_1.s($existing), b);
+      this$0.t2m_1.p24_1.h3(this$0.t2m_1.p24_1.s($existing), b);
       tmp_3 = Unit_instance;
     } else {
       // Inline function 'kotlin.collections.plusAssign' call
-      this$0.q2m_1.p24_1.f(b);
+      this$0.t2m_1.p24_1.f(b);
       tmp_3 = Unit_instance;
     }
     save_1(this$0);
@@ -28142,7 +28334,7 @@ function LevelingView$settingsDialog$lambda$lambda($d) {
 }
 function LevelingView$settingsDialog$lambda$lambda_0(this$0, $s, $d) {
   return function (it) {
-    this$0.q2m_1.n24_1 = $s._v;
+    this$0.t2m_1.n24_1 = $s._v;
     save_1(this$0);
     $d.r26();
     App_getInstance().i22();
@@ -28280,21 +28472,21 @@ function LevelingView$settingsDialog$lambda($s, this$0) {
 }
 function LevelingView$exportDialog$lambda$lambda$lambda(this$0, $d) {
   return function (it) {
-    DataFiles_instance.u2k(this$0.q2m_1);
+    DataFiles_instance.x2k(this$0.t2m_1);
     $d.r26();
     return Unit_instance;
   };
 }
 function LevelingView$exportDialog$lambda$lambda$lambda_0(this$0, $d) {
   return function (it) {
-    download(this$0.q2m_1.l24_1 + '.txt', LevelingText_instance.w2m(this$0.q2m_1), 'text/plain;charset=utf-8');
+    download(this$0.t2m_1.l24_1 + '.txt', LevelingText_instance.z2m(this$0.t2m_1), 'text/plain;charset=utf-8');
     $d.r26();
     return Unit_instance;
   };
 }
 function LevelingView$exportDialog$lambda$lambda$lambda_1(this$0, $d) {
   return function (it) {
-    download(this$0.q2m_1.l24_1 + '.csv', LevelingText_instance.x2m(this$0.q2m_1), 'text/csv;charset=utf-8');
+    download(this$0.t2m_1.l24_1 + '.csv', LevelingText_instance.a2n(this$0.t2m_1), 'text/csv;charset=utf-8');
     $d.r26();
     return Unit_instance;
   };
@@ -28337,11 +28529,11 @@ function LevelingView$inputTab$build$lambda($f) {
 }
 function LevelingView$inputTab$saveStation$lambda(this$0, $st) {
   return function () {
-    var tmp0 = this$0.q2m_1.o24_1;
+    var tmp0 = this$0.t2m_1.o24_1;
     // Inline function 'kotlin.collections.plusAssign' call
     var element = $st;
     tmp0.f(element);
-    var tmp0_0 = this$0.q2m_1.o24_1;
+    var tmp0_0 = this$0.t2m_1.o24_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.count' call
@@ -28370,13 +28562,13 @@ function LevelingView$inputTab$saveStation$lambda(this$0, $st) {
     toast('\u0421\u0442\u0430\u043D\u0446\u0438\u044F \u2116' + n + ($st.a1g_1.equals(RunDirection_BACKWARD_getInstance()) ? ' (\u043E\u0431\u0440.)' : '') + ' \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0430');
     save_1(this$0);
     // Inline function 'kotlin.collections.forEach' call
-    var _iterator__ex2g4s_0 = plus(this$0.u2m_1, 'fore').j();
+    var _iterator__ex2g4s_0 = plus(this$0.x2m_1, 'fore').j();
     while (_iterator__ex2g4s_0.k()) {
       var element_1 = _iterator__ex2g4s_0.l();
-      this$0.s2m_1.u21(element_1, '');
+      this$0.v2m_1.u21(element_1, '');
     }
-    this$0.s2m_1.u21('back', $st.g1f_1);
-    App_getInstance().m22('leveling/' + this$0.q2m_1.k24_1.toString() + '/input');
+    this$0.v2m_1.u21('back', $st.g1f_1);
+    App_getInstance().m22('leveling/' + this$0.t2m_1.k24_1.toString() + '/input');
     App_getInstance().i22();
     return Unit_instance;
   };
@@ -28468,7 +28660,7 @@ function LevelingView$stationsTab$draw$lambda$lambda$lambda_2(this$0, $st) {
 }
 function LevelingView$stationsTab$draw$lambda$lambda$lambda$lambda_1(this$0, $idx, $st) {
   return function () {
-    this$0.q2m_1.o24_1.h4(coerceAtMost($idx, this$0.q2m_1.o24_1.o()), $st);
+    this$0.t2m_1.o24_1.h4(coerceAtMost($idx, this$0.t2m_1.o24_1.o()), $st);
     save_1(this$0);
     App_getInstance().i22();
     return Unit_instance;
@@ -28476,8 +28668,8 @@ function LevelingView$stationsTab$draw$lambda$lambda$lambda$lambda_1(this$0, $id
 }
 function LevelingView$stationsTab$draw$lambda$lambda$lambda_3(this$0, $st) {
   return function (it) {
-    var idx = this$0.q2m_1.o24_1.s($st);
-    this$0.q2m_1.o24_1.m3($st);
+    var idx = this$0.t2m_1.o24_1.s($st);
+    this$0.t2m_1.o24_1.m3($st);
     save_1(this$0);
     App_getInstance().i22();
     var tmp = '\u0421\u0442\u0430\u043D\u0446\u0438\u044F ' + $st.f1f_1 + ' \u2192 ' + $st.g1f_1 + ' \u0443\u0434\u0430\u043B\u0435\u043D\u0430';
@@ -28537,7 +28729,7 @@ function LevelingView$schemeTab$draw$lambda$lambda$lambda($this$span) {
 }
 function LevelingView$schemeTab$draw$lambda$lambda$lambda_0(this$0, $schemeSvg) {
   return function (it) {
-    download(this$0.q2m_1.l24_1 + ' \u2014 \u0441\u0445\u0435\u043C\u0430.svg', $schemeSvg, 'image/svg+xml');
+    download(this$0.t2m_1.l24_1 + ' \u2014 \u0441\u0445\u0435\u043C\u0430.svg', $schemeSvg, 'image/svg+xml');
     return Unit_instance;
   };
 }
@@ -28579,7 +28771,7 @@ function LevelingView$schemeTab$draw$lambda$lambda$lambda_1($this$span) {
 }
 function LevelingView$schemeTab$draw$lambda$lambda$lambda_2(this$0, $profileSvg) {
   return function (it) {
-    download(this$0.q2m_1.l24_1 + ' \u2014 \u043F\u0440\u043E\u0444\u0438\u043B\u044C.svg', $profileSvg, 'image/svg+xml');
+    download(this$0.t2m_1.l24_1 + ' \u2014 \u043F\u0440\u043E\u0444\u0438\u043B\u044C.svg', $profileSvg, 'image/svg+xml');
     return Unit_instance;
   };
 }
@@ -28616,20 +28808,20 @@ function LevelingView$schemeTab$draw$lambda_0($profile, this$0, $profileSvg) {
   };
 }
 function LevelingView(p, tab) {
-  this.q2m_1 = p;
-  this.r2m_1 = tab;
-  this.s2m_1 = new Draft('lev.' + this.q2m_1.k24_1.toString());
-  this.u2m_1 = listOf(['b1u', 'b1m', 'b1l', 'f1u', 'f1m', 'f1l', 'b2m', 'f2m', 'b3m', 'f3m', 'b1d', 'f1d', 'b2d', 'f2d', 'b3d', 'f3d']);
+  this.t2m_1 = p;
+  this.u2m_1 = tab;
+  this.v2m_1 = new Draft('lev.' + this.t2m_1.k24_1.toString());
+  this.x2m_1 = listOf(['b1u', 'b1m', 'b1l', 'f1u', 'f1m', 'f1l', 'b2m', 'f2m', 'b3m', 'f3m', 'b1d', 'f1d', 'b2d', 'f2d', 'b3d', 'f3d']);
 }
-protoOf(LevelingView).v2m = function () {
+protoOf(LevelingView).y2m = function () {
   var tmp = Page_instance;
-  var tmp_0 = this.q2m_1.l24_1;
+  var tmp_0 = this.t2m_1.l24_1;
   var tmp_1 = subtitle(this);
   var main = tmp.z21(tmp_0, tmp_1, 'journal/leveling', VOID, VOID, VOID, LevelingView$show$lambda(this));
-  var tmp_2 = listOf([to('input', '\u0412\u0432\u043E\u0434'), to('stations', '\u0421\u0442\u0430\u043D\u0446\u0438\u0438 \xB7 ' + this.q2m_1.o24_1.o()), to('run', '\u0425\u043E\u0434'), to('scheme', '\u0421\u0445\u0435\u043C\u0430 \u0438 \u043F\u0440\u043E\u0444\u0438\u043B\u044C')]);
-  var tmp_3 = this.r2m_1;
+  var tmp_2 = listOf([to('input', '\u0412\u0432\u043E\u0434'), to('stations', '\u0421\u0442\u0430\u043D\u0446\u0438\u0438 \xB7 ' + this.t2m_1.o24_1.o()), to('run', '\u0425\u043E\u0434'), to('scheme', '\u0421\u0445\u0435\u043C\u0430 \u0438 \u043F\u0440\u043E\u0444\u0438\u043B\u044C')]);
+  var tmp_3 = this.u2m_1;
   tabs(main, tmp_2, tmp_3, LevelingView$show$lambda_0(this));
-  this.t2m_1 = div(main);
+  this.w2m_1 = div(main);
   render(this);
 };
 function csv$_anonymous_$_anonymous_$_anonymous_$v_3qouz1(x) {
@@ -28640,7 +28832,7 @@ function txt$_anonymous_$_anonymous_$_anonymous_$line_d5s8h9($this_buildString, 
 }
 function LevelingText() {
 }
-protoOf(LevelingText).x2m = function (p) {
+protoOf(LevelingText).a2n = function (p) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
@@ -28673,7 +28865,7 @@ protoOf(LevelingText).x2m = function (p) {
   }
   return this_0.toString();
 };
-protoOf(LevelingText).w2m = function (p) {
+protoOf(LevelingText).z2m = function (p) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
@@ -28864,8 +29056,8 @@ function main() {
   tmp.l22('', homeScreen$ref());
   var tmp_0 = App_getInstance();
   tmp_0.l22('tasks', tasksScreen$ref());
-  Screens_instance.y2m();
-  PhotoStore_instance.a2n();
+  Screens_instance.b2n();
+  PhotoStore_instance.d2n();
   if (Backup_instance.j24() > 0.0) {
     Backup_instance.i24();
   }
@@ -28908,7 +29100,7 @@ function rasterLink(id, visible, opacity) {
 }
 function Companion_0() {
 }
-protoOf(Companion_0).b2n = function (value) {
+protoOf(Companion_0).e2n = function (value) {
   var tmp1_elvis_lhs = value == null ? null : split_0(value, charArrayOf([_Char___init__impl__6a9atx(44)]));
   var tmp;
   if (tmp1_elvis_lhs == null) {
@@ -28919,9 +29111,9 @@ protoOf(Companion_0).b2n = function (value) {
   var fields = tmp;
   if (!(fields.o() === 3))
     return null;
-  return this.c2n(toDoubleOrNull(fields.m(0)), toDoubleOrNull(fields.m(1)), toDoubleOrNull(fields.m(2)));
+  return this.f2n(toDoubleOrNull(fields.m(0)), toDoubleOrNull(fields.m(1)), toDoubleOrNull(fields.m(2)));
 };
-protoOf(Companion_0).c2n = function (lat, lon, zoom) {
+protoOf(Companion_0).f2n = function (lat, lon, zoom) {
   return !(lat == null) && rangeTo(-90.0, 90.0).k1(lat) && !(lon == null) && rangeTo(-180.0, 180.0).k1(lon) && !(zoom == null) && isFinite(zoom) && zoom >= 0.0 ? new MapViewport(lat, lon, zoom) : null;
 };
 var Companion_instance_6;
@@ -28929,20 +29121,20 @@ function Companion_getInstance_4() {
   return Companion_instance_6;
 }
 function MapViewport(lat, lon, zoom) {
-  this.d2n_1 = lat;
-  this.e2n_1 = lon;
-  this.f2n_1 = zoom;
+  this.g2n_1 = lat;
+  this.h2n_1 = lon;
+  this.i2n_1 = zoom;
 }
-protoOf(MapViewport).g2n = function () {
-  return '' + this.d2n_1 + ',' + this.e2n_1 + ',' + this.f2n_1;
+protoOf(MapViewport).j2n = function () {
+  return '' + this.g2n_1 + ',' + this.h2n_1 + ',' + this.i2n_1;
 };
 protoOf(MapViewport).toString = function () {
-  return 'MapViewport(lat=' + this.d2n_1 + ', lon=' + this.e2n_1 + ', zoom=' + this.f2n_1 + ')';
+  return 'MapViewport(lat=' + this.g2n_1 + ', lon=' + this.h2n_1 + ', zoom=' + this.i2n_1 + ')';
 };
 protoOf(MapViewport).hashCode = function () {
-  var result = getNumberHashCode(this.d2n_1);
-  result = imul(result, 31) + getNumberHashCode(this.e2n_1) | 0;
-  result = imul(result, 31) + getNumberHashCode(this.f2n_1) | 0;
+  var result = getNumberHashCode(this.g2n_1);
+  result = imul(result, 31) + getNumberHashCode(this.h2n_1) | 0;
+  result = imul(result, 31) + getNumberHashCode(this.i2n_1) | 0;
   return result;
 };
 protoOf(MapViewport).equals = function (other) {
@@ -28951,11 +29143,11 @@ protoOf(MapViewport).equals = function (other) {
   if (!(other instanceof MapViewport))
     return false;
   var tmp0_other_with_cast = other instanceof MapViewport ? other : THROW_CCE();
-  if (!equals(this.d2n_1, tmp0_other_with_cast.d2n_1))
+  if (!equals(this.g2n_1, tmp0_other_with_cast.g2n_1))
     return false;
-  if (!equals(this.e2n_1, tmp0_other_with_cast.e2n_1))
+  if (!equals(this.h2n_1, tmp0_other_with_cast.h2n_1))
     return false;
-  if (!equals(this.f2n_1, tmp0_other_with_cast.f2n_1))
+  if (!equals(this.i2n_1, tmp0_other_with_cast.i2n_1))
     return false;
   return true;
 };
@@ -28976,7 +29168,7 @@ function newMap(name) {
   _init_properties_MapData_kt__ky2kng();
   // Inline function 'kotlin.also' call
   var this_0 = newObj();
-  this_0.id = JournalStore_getInstance().g2k().b3();
+  this_0.id = JournalStore_getInstance().j2k().b3();
   this_0.name = name;
   this_0.desc = '';
   this_0.created = Date.now();
@@ -29024,15 +29216,15 @@ function normalize(_this__u8e3s4) {
   if (d.desc == null)
     d.desc = '';
   if (d.coordinateSettings == null) {
-    _this__u8e3s4.coordinateSettings = MapCoords_instance.h2n();
+    _this__u8e3s4.coordinateSettings = MapCoords_instance.k2n();
   }
   return _this__u8e3s4;
 }
 function MapStore$saveViewport$lambda($value) {
   return function (o) {
-    o.lat = $value.d2n_1;
-    o.lon = $value.e2n_1;
-    o.z = $value.f2n_1;
+    o.lat = $value.g2n_1;
+    o.lon = $value.h2n_1;
+    o.z = $value.i2n_1;
     return Unit_instance;
   };
 }
@@ -29076,7 +29268,7 @@ protoOf(MapStore).q23 = function () {
   }
   return tmp;
 };
-protoOf(MapStore).n2k = function (id) {
+protoOf(MapStore).q2k = function (id) {
   var tmp0 = this.q23();
   var tmp$ret$1;
   $l$block: {
@@ -29093,7 +29285,7 @@ protoOf(MapStore).n2k = function (id) {
   }
   return tmp$ret$1;
 };
-protoOf(MapStore).i2n = function (list) {
+protoOf(MapStore).l2n = function (list) {
   var tmp;
   try {
     Backup_instance.i24();
@@ -29116,7 +29308,7 @@ protoOf(MapStore).i2n = function (list) {
   }
   return tmp;
 };
-protoOf(MapStore).j2n = function (m) {
+protoOf(MapStore).m2n = function (m) {
   m.updated = Date.now();
   var list = this.q23();
   var tmp$ret$1;
@@ -29142,9 +29334,9 @@ protoOf(MapStore).j2n = function (m) {
   } else {
     list.h4(0, m);
   }
-  return this.i2n(list);
+  return this.l2n(list);
 };
-protoOf(MapStore).k2n = function (rasters) {
+protoOf(MapStore).n2n = function (rasters) {
   var maps = this.q23();
   // Inline function 'kotlin.collections.filter' call
   // Inline function 'kotlin.collections.filterTo' call
@@ -29168,15 +29360,15 @@ protoOf(MapStore).k2n = function (rasters) {
     var _iterator__ex2g4s_1 = rasters.j();
     while (_iterator__ex2g4s_1.k()) {
       var item = _iterator__ex2g4s_1.l();
-      var tmp$ret$3 = rasterLink(item.et(), item.o2k_1.bu_1, item.o2k_1.au_1);
+      var tmp$ret$3 = rasterLink(item.et(), item.r2k_1.bu_1, item.r2k_1.au_1);
       destination_0.f(tmp$ret$3);
     }
     // Inline function 'kotlin.collections.toTypedArray' call
     map.rasterLinks = copyToArray(destination_0);
   }
-  return this.i2n(maps);
+  return this.l2n(maps);
 };
-protoOf(MapStore).l2n = function (id, change) {
+protoOf(MapStore).o2n = function (id, change) {
   var maps = this.q23();
   var tmp$ret$1;
   $l$block: {
@@ -29201,9 +29393,9 @@ protoOf(MapStore).l2n = function (id, change) {
   var map = tmp;
   change(map);
   map.updated = Date.now();
-  return this.i2n(maps);
+  return this.l2n(maps);
 };
-protoOf(MapStore).m2n = function (ids) {
+protoOf(MapStore).p2n = function (ids) {
   var maps = this.q23();
   // Inline function 'kotlin.collections.filter' call
   // Inline function 'kotlin.collections.filterTo' call
@@ -29272,9 +29464,9 @@ protoOf(MapStore).m2n = function (ids) {
     map.rasterLinks = copyToArray(destination_0);
     map.updated = Date.now();
   }
-  return this.i2n(maps);
+  return this.l2n(maps);
 };
-protoOf(MapStore).n2n = function (id) {
+protoOf(MapStore).q2n = function (id) {
   var tmp0_elvis_lhs = Store_instance.r9('map.view.' + numberToLong(id).toString());
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -29288,7 +29480,7 @@ protoOf(MapStore).n2n = function (id) {
   try {
     var value = JSON.parse(raw);
     // Inline function 'kotlin.Companion.success' call
-    var value_0 = Companion_instance_6.c2n(num_0(value.lat), num_0(value.lon), num_0(value.z));
+    var value_0 = Companion_instance_6.f2n(num_0(value.lat), num_0(value.lon), num_0(value.z));
     tmp_0 = _Result___init__impl__xyqfz8(value_0);
   } catch ($p) {
     var tmp_1;
@@ -29312,13 +29504,13 @@ protoOf(MapStore).n2n = function (id) {
   }
   return tmp_2;
 };
-protoOf(MapStore).o2n = function (id, value) {
+protoOf(MapStore).r2n = function (id, value) {
   var tmp = Store_instance;
   var tmp_0 = 'map.view.' + numberToLong(id).toString();
   var tmp_1 = JSON;
   return tmp.u23(tmp_0, tmp_1.stringify(obj(MapStore$saveViewport$lambda(value))));
 };
-protoOf(MapStore).p2n = function (id) {
+protoOf(MapStore).s2n = function (id) {
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = this.q23();
   // Inline function 'kotlin.collections.filterTo' call
@@ -29330,7 +29522,7 @@ protoOf(MapStore).p2n = function (id) {
       destination.f(element);
     }
   }
-  return this.i2n(destination);
+  return this.l2n(destination);
 };
 var MapStore_instance;
 function MapStore_getInstance() {
@@ -29340,12 +29532,12 @@ function rad($this, d) {
   return d * 3.141592653589793 / 180;
 }
 function Geo() {
-  this.q2n_1 = 6371000.0;
+  this.t2n_1 = 6371000.0;
 }
-protoOf(Geo).r2n = function (a, b) {
-  return this.s2n(a.lat, a.lon, b.lat, b.lon);
+protoOf(Geo).u2n = function (a, b) {
+  return this.v2n(a.lat, a.lon, b.lat, b.lon);
 };
-protoOf(Geo).s2n = function (lat1, lon1, lat2, lon2) {
+protoOf(Geo).v2n = function (lat1, lon1, lat2, lon2) {
   var dLat = rad(this, lat2 - lat1);
   var dLon = rad(this, lon2 - lon1);
   // Inline function 'kotlin.math.sin' call
@@ -29375,7 +29567,7 @@ protoOf(Geo).s2n = function (lat1, lon1, lat2, lon2) {
   var x_6 = Math.sqrt(x_5);
   return tmp_4 * Math.atan2(tmp0, x_6);
 };
-protoOf(Geo).t2n = function (a, b) {
+protoOf(Geo).w2n = function (a, b) {
   var f1 = rad(this, a.lat);
   var f2 = rad(this, b.lat);
   var dl = rad(this, b.lon - a.lon);
@@ -29396,7 +29588,7 @@ protoOf(Geo).t2n = function (a, b) {
   // Inline function 'kotlin.math.atan2' call
   return (Math.atan2(y, x) * 180 / 3.141592653589793 + 360) % 360;
 };
-protoOf(Geo).u2n = function (pts) {
+protoOf(Geo).x2n = function (pts) {
   // Inline function 'kotlin.collections.sumOf' call
   var sum = 0;
   var _iterator__ex2g4s = zipWithNext(pts).j();
@@ -29405,11 +29597,11 @@ protoOf(Geo).u2n = function (pts) {
     var tmp = sum;
     var a = element.xb();
     var b = element.yb();
-    sum = tmp + Geo_instance.r2n(a, b);
+    sum = tmp + Geo_instance.u2n(a, b);
   }
   return sum;
 };
-protoOf(Geo).v2n = function (pts) {
+protoOf(Geo).y2n = function (pts) {
   if (pts.o() < 3)
     return 0.0;
   // Inline function 'kotlin.collections.map' call
@@ -29455,10 +29647,10 @@ protoOf(Geo).v2n = function (pts) {
   var x = s;
   return Math.abs(x) / 2;
 };
-protoOf(Geo).w2n = function (m) {
+protoOf(Geo).z2n = function (m) {
   return m < 1000 ? fmt(m, 1) + ' \u043C' : fmt(m / 1000, 3) + ' \u043A\u043C';
 };
-protoOf(Geo).x2n = function (m2) {
+protoOf(Geo).a2o = function (m2) {
   return m2 < 10000 ? fmt(m2, 1) + ' \u043C\xB2' : fmt(m2 / 10000, 4) + ' \u0433\u0430';
 };
 var Geo_instance;
@@ -29466,13 +29658,13 @@ function Geo_getInstance() {
   return Geo_instance;
 }
 function TrackSummary(distance, durationMs, points, minAlt, maxAlt, climb, segments) {
-  this.y2n_1 = distance;
-  this.z2n_1 = durationMs;
-  this.a2o_1 = points;
-  this.b2o_1 = minAlt;
-  this.c2o_1 = maxAlt;
-  this.d2o_1 = climb;
-  this.e2o_1 = segments;
+  this.b2o_1 = distance;
+  this.c2o_1 = durationMs;
+  this.d2o_1 = points;
+  this.e2o_1 = minAlt;
+  this.f2o_1 = maxAlt;
+  this.g2o_1 = climb;
+  this.h2o_1 = segments;
 }
 function summary_0(_this__u8e3s4) {
   _init_properties_MapData_kt__ky2kng();
@@ -29522,7 +29714,7 @@ function summary_0(_this__u8e3s4) {
       var tmp_6 = p[0];
       var tmp_7 = (!(tmp_6 == null) ? typeof tmp_6 === 'number' : false) ? tmp_6 : THROW_CCE();
       var tmp_8 = p[1];
-      dist = tmp_0 + tmp_1.s2n(tmp_3, tmp_5, tmp_7, (!(tmp_8 == null) ? typeof tmp_8 === 'number' : false) ? tmp_8 : THROW_CCE());
+      dist = tmp_0 + tmp_1.v2n(tmp_3, tmp_5, tmp_7, (!(tmp_8 == null) ? typeof tmp_8 === 'number' : false) ? tmp_8 : THROW_CCE());
       var tmp_9 = dur;
       var tmp_10 = p[3];
       var tmp1_elvis_lhs_0 = (!(tmp_10 == null) ? typeof tmp_10 === 'number' : false) ? tmp_10 : null;
@@ -29569,11 +29761,11 @@ function hexArgb(hex, alpha) {
 }
 function PointIcon(key, label, color, glyph, pin) {
   pin = pin === VOID ? false : pin;
-  this.f2o_1 = key;
-  this.g2o_1 = label;
-  this.h2o_1 = color;
-  this.i2o_1 = glyph;
-  this.j2o_1 = pin;
+  this.i2o_1 = key;
+  this.j2o_1 = label;
+  this.k2o_1 = color;
+  this.l2o_1 = glyph;
+  this.m2o_1 = pin;
 }
 function mat(d) {
   _init_properties_MapData_kt__ky2kng();
@@ -29601,7 +29793,7 @@ function pointIcon(key, hasPhoto) {
       var _iterator__ex2g4s = tmp0.j();
       while (_iterator__ex2g4s.k()) {
         var element = _iterator__ex2g4s.l();
-        if (element.f2o_1 === key) {
+        if (element.i2o_1 === key) {
           tmp$ret$1 = element;
           break $l$block;
         }
@@ -29619,23 +29811,23 @@ function pointIcon_0(pt) {
 }
 function badgeSvg(ic, size) {
   _init_properties_MapData_kt__ky2kng();
-  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="' + ic.h2o_1 + '" stroke="#fff" stroke-width="2"/>' + ('<g transform="translate(5.4 5.4) scale(.55)">' + ic.i2o_1 + '<\/g><\/svg>');
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="' + ic.k2o_1 + '" stroke="#fff" stroke-width="2"/>' + ('<g transform="translate(5.4 5.4) scale(.55)">' + ic.l2o_1 + '<\/g><\/svg>');
 }
 function markerSvg(ic) {
   _init_properties_MapData_kt__ky2kng();
-  var c = ic.h2o_1;
+  var c = ic.k2o_1;
   var tmp;
-  if (ic.j2o_1) {
+  if (ic.m2o_1) {
     var tail = 'M6.92 25.8A14 14 0 1 1 27.08 25.8L17 42z';
     tmp = '<svg width="34" height="44" viewBox="0 0 34 44"><path d="' + tail + '" transform="translate(0 1.5)" fill="rgba(0,0,0,.28)"/>' + ('<path d="' + tail + '" fill="' + c + '" stroke="#fff" stroke-width="2"/><circle cx="17" cy="16" r="5" fill="#fff"/><\/svg>');
   } else {
-    tmp = '<svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17.5" r="14" fill="rgba(0,0,0,.28)"/>' + ('<circle cx="17" cy="16" r="14" fill="' + c + '" stroke="#fff" stroke-width="2"/>') + ('<g transform="translate(8.5 7.5) scale(.7083)">' + ic.i2o_1 + '<\/g><\/svg>');
+    tmp = '<svg width="34" height="34" viewBox="0 0 34 34"><circle cx="17" cy="17.5" r="14" fill="rgba(0,0,0,.28)"/>' + ('<circle cx="17" cy="16" r="14" fill="' + c + '" stroke="#fff" stroke-width="2"/>') + ('<g transform="translate(8.5 7.5) scale(.7083)">' + ic.l2o_1 + '<\/g><\/svg>');
   }
   return tmp;
 }
 function markerAnchor(ic) {
   _init_properties_MapData_kt__ky2kng();
-  return ic.j2o_1 ? listOf([34, 44, 42, -26]) : listOf([34, 34, 16, 0]);
+  return ic.m2o_1 ? listOf([34, 44, 42, -26]) : listOf([34, 34, 16, 0]);
 }
 var properties_initialized_MapData_kt_9xnmp6;
 function _init_properties_MapData_kt__ky2kng() {
@@ -29649,17 +29841,17 @@ function Imported_0(points, shapes, tracks, routes) {
   shapes = shapes === VOID ? 0 : shapes;
   tracks = tracks === VOID ? 0 : tracks;
   routes = routes === VOID ? 0 : routes;
-  this.k2o_1 = points;
-  this.l2o_1 = shapes;
-  this.m2o_1 = tracks;
-  this.n2o_1 = routes;
+  this.n2o_1 = points;
+  this.o2o_1 = shapes;
+  this.p2o_1 = tracks;
+  this.q2o_1 = routes;
 }
-protoOf(Imported_0).o2o = function () {
-  return ((this.k2o_1 + this.l2o_1 | 0) + this.m2o_1 | 0) + this.n2o_1 | 0;
+protoOf(Imported_0).r2o = function () {
+  return ((this.n2o_1 + this.o2o_1 | 0) + this.p2o_1 | 0) + this.q2o_1 | 0;
 };
 protoOf(Imported_0).toString = function () {
   // Inline function 'kotlin.takeIf' call
-  var this_0 = this.k2o_1;
+  var this_0 = this.n2o_1;
   var tmp;
   if (this_0 > 0) {
     tmp = this_0;
@@ -29676,7 +29868,7 @@ protoOf(Imported_0).toString = function () {
   }
   var tmp_1 = tmp_0;
   // Inline function 'kotlin.takeIf' call
-  var this_1 = this.l2o_1;
+  var this_1 = this.o2o_1;
   var tmp_2;
   if (this_1 > 0) {
     tmp_2 = this_1;
@@ -29693,7 +29885,7 @@ protoOf(Imported_0).toString = function () {
   }
   var tmp_4 = tmp_3;
   // Inline function 'kotlin.takeIf' call
-  var this_2 = this.m2o_1;
+  var this_2 = this.p2o_1;
   var tmp_5;
   if (this_2 > 0) {
     tmp_5 = this_2;
@@ -29710,7 +29902,7 @@ protoOf(Imported_0).toString = function () {
   }
   var tmp_7 = tmp_6;
   // Inline function 'kotlin.takeIf' call
-  var this_3 = this.n2o_1;
+  var this_3 = this.q2o_1;
   var tmp_8;
   if (this_3 > 0) {
     tmp_8 = this_3;
@@ -29737,7 +29929,7 @@ protoOf(Imported_0).toString = function () {
   return tmp_10;
 };
 function id($this) {
-  return JournalStore_getInstance().g2k().b3();
+  return JournalStore_getInstance().j2k().b3();
 }
 function child($this, _this__u8e3s4, tag) {
   var list = _this__u8e3s4.getElementsByTagName(tag);
@@ -30153,23 +30345,23 @@ function MapFormats$toGeoJson$lambda_2($features, $m) {
 }
 function MapFormats() {
 }
-protoOf(MapFormats).p2o = function (m, name, text) {
+protoOf(MapFormats).s2o = function (m, name, text) {
   // Inline function 'kotlin.text.lowercase' call
   // Inline function 'kotlin.js.asDynamic' call
   var lower = name.toLowerCase();
   var tmp;
   if (endsWith(lower, '.gpx')) {
-    tmp = this.s2o(m, text, substringBeforeLast(name, _Char___init__impl__6a9atx(46)));
+    tmp = this.v2o(m, text, substringBeforeLast(name, _Char___init__impl__6a9atx(46)));
   } else if (endsWith(lower, '.kml')) {
-    tmp = this.r2o(m, text);
+    tmp = this.u2o(m, text);
   } else if (endsWith(lower, '.geojson') || endsWith(lower, '.json')) {
-    tmp = this.q2o(m, text);
+    tmp = this.t2o(m, text);
   } else {
     throw IllegalArgumentException_init_$Create$('\u043D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0439 \u0444\u043E\u0440\u043C\u0430\u0442 \u2014 \u043D\u0443\u0436\u0435\u043D GPX, KML, GeoJSON \u0438\u043B\u0438 .nivel');
   }
   return tmp;
 };
-protoOf(MapFormats).s2o = function (m, text, fallbackName) {
+protoOf(MapFormats).v2o = function (m, text, fallbackName) {
   var root = xml(this, text);
   // Inline function 'kotlin.collections.filter' call
   var tmp0 = all(this, root, 'wpt');
@@ -30406,7 +30598,7 @@ protoOf(MapFormats).s2o = function (m, text, fallbackName) {
       }
       var tmp_10 = MapFormats_instance;
       var tmp0_elvis_lhs_5 = childText(MapFormats_instance, item_1, 'name');
-      tmp$ret$44 = tmp_10.t2o(tmp0_elvis_lhs_5 == null ? '\u041C\u0430\u0440\u0448\u0440\u0443\u0442 ' + (tmp0_3 + 1 | 0) : tmp0_elvis_lhs_5, wps);
+      tmp$ret$44 = tmp_10.w2o(tmp0_elvis_lhs_5 == null ? '\u041C\u0430\u0440\u0448\u0440\u0443\u0442 ' + (tmp0_3 + 1 | 0) : tmp0_elvis_lhs_5, wps);
     }
     var tmp0_safe_receiver_2 = tmp$ret$44;
     if (tmp0_safe_receiver_2 == null)
@@ -30422,7 +30614,7 @@ protoOf(MapFormats).s2o = function (m, text, fallbackName) {
   m.routes = plus_3(m.routes, routes);
   return new Imported_0(points.o(), VOID, tracks.o(), routes.o());
 };
-protoOf(MapFormats).t2o = function (name, wps) {
+protoOf(MapFormats).w2o = function (name, wps) {
   // Inline function 'kotlin.also' call
   var this_0 = newObj();
   this_0.id = id(MapFormats_instance);
@@ -30435,7 +30627,7 @@ protoOf(MapFormats).t2o = function (name, wps) {
   this_0.updated = Date.now();
   return this_0;
 };
-protoOf(MapFormats).u2o = function (name, points, routes, tracks) {
+protoOf(MapFormats).x2o = function (name, points, routes, tracks) {
   // Inline function 'kotlin.text.buildString' call
   // Inline function 'kotlin.apply' call
   var this_0 = StringBuilder_init_$Create$();
@@ -30567,7 +30759,7 @@ protoOf(MapFormats).u2o = function (name, points, routes, tracks) {
   this_0.t7('<\/gpx>\n');
   return this_0.toString();
 };
-protoOf(MapFormats).q2o = function (m, text) {
+protoOf(MapFormats).t2o = function (m, text) {
   var root = JSON.parse(text);
   var tmp0_subject = root.type;
   var tmp;
@@ -30684,7 +30876,7 @@ protoOf(MapFormats).q2o = function (m, text) {
   }
   return new Imported_0(pts, shapes._v);
 };
-protoOf(MapFormats).v2o = function (m) {
+protoOf(MapFormats).y2o = function (m) {
   // Inline function 'kotlin.collections.mutableListOf' call
   var features = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
@@ -30717,7 +30909,7 @@ protoOf(MapFormats).v2o = function (m) {
   var tmp = JSON;
   return tmp.stringify(obj(MapFormats$toGeoJson$lambda_2(features, m)), null, 1);
 };
-protoOf(MapFormats).r2o = function (m, text) {
+protoOf(MapFormats).u2o = function (m, text) {
   var root = xml(this, text);
   var pts = 0;
   var shapes = {_v: 0};
@@ -30792,9 +30984,9 @@ function mapRasterCrs(system, settings, lat, lon) {
   return new RasterCrs(system, system.c1m_1.equals(MapProjection_UTM_getInstance()) ? MapCoordinateConverter_instance.t1s(lon) : null, system.c1m_1.equals(MapProjection_UTM_getInstance()) && lat < 0, settings.t1m_1);
 }
 function georefMapRaster(entry, project, save) {
-  var settings = MapCoords_instance.w2o(project);
+  var settings = MapCoords_instance.z2o(project);
   // Inline function 'kotlin.js.asDynamic' call
-  var tmp = window.URL.createObjectURL(entry.q2k_1);
+  var tmp = window.URL.createObjectURL(entry.t2k_1);
   var url = (!(tmp == null) ? typeof tmp === 'string' : false) ? tmp : THROW_CCE();
   var tmp_0;
   try {
@@ -30819,21 +31011,21 @@ function RasterRow(u, v, north, east, name) {
   north = north === VOID ? '' : north;
   east = east === VOID ? '' : east;
   name = name === VOID ? '' : name;
-  this.x2o_1 = u;
-  this.y2o_1 = v;
-  this.z2o_1 = north;
-  this.a2p_1 = east;
-  this.b2p_1 = name;
+  this.a2p_1 = u;
+  this.b2p_1 = v;
+  this.c2p_1 = north;
+  this.d2p_1 = east;
+  this.e2p_1 = name;
 }
 protoOf(RasterRow).toString = function () {
-  return 'RasterRow(u=' + this.x2o_1 + ', v=' + this.y2o_1 + ', north=' + this.z2o_1 + ', east=' + this.a2p_1 + ', name=' + this.b2p_1 + ')';
+  return 'RasterRow(u=' + this.a2p_1 + ', v=' + this.b2p_1 + ', north=' + this.c2p_1 + ', east=' + this.d2p_1 + ', name=' + this.e2p_1 + ')';
 };
 protoOf(RasterRow).hashCode = function () {
-  var result = getStringHashCode(this.x2o_1);
-  result = imul(result, 31) + getStringHashCode(this.y2o_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.z2o_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.a2p_1) | 0;
+  var result = getStringHashCode(this.a2p_1);
   result = imul(result, 31) + getStringHashCode(this.b2p_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.c2p_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.d2p_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.e2p_1) | 0;
   return result;
 };
 protoOf(RasterRow).equals = function (other) {
@@ -30842,15 +31034,15 @@ protoOf(RasterRow).equals = function (other) {
   if (!(other instanceof RasterRow))
     return false;
   var tmp0_other_with_cast = other instanceof RasterRow ? other : THROW_CCE();
-  if (!(this.x2o_1 === tmp0_other_with_cast.x2o_1))
-    return false;
-  if (!(this.y2o_1 === tmp0_other_with_cast.y2o_1))
-    return false;
-  if (!(this.z2o_1 === tmp0_other_with_cast.z2o_1))
-    return false;
   if (!(this.a2p_1 === tmp0_other_with_cast.a2p_1))
     return false;
   if (!(this.b2p_1 === tmp0_other_with_cast.b2p_1))
+    return false;
+  if (!(this.c2p_1 === tmp0_other_with_cast.c2p_1))
+    return false;
+  if (!(this.d2p_1 === tmp0_other_with_cast.d2p_1))
+    return false;
+  if (!(this.e2p_1 === tmp0_other_with_cast.e2p_1))
     return false;
   return true;
 };
@@ -30871,13 +31063,13 @@ function georefMapRaster$lambda($dlg, $url) {
 }
 function invoke$drawZone(zone, crs, zoneValid, drawFields, refresh) {
   clear(zone);
-  if (crs._v.c2p_1.c1m_1.equals(MapProjection_UTM_getInstance())) {
-    var tmp0_initial = '' + crs._v.d2p_1 + (crs._v.e2p_1 ? 'S' : 'N');
+  if (crs._v.f2p_1.c1m_1.equals(MapProjection_UTM_getInstance())) {
+    var tmp0_initial = '' + crs._v.g2p_1 + (crs._v.h2p_1 ? 'S' : 'N');
     attr(field(zone, '\u0417\u043E\u043D\u0430 UTM', null, VOID, VOID, false, tmp0_initial, georefMapRasterDialog$lambda$drawZone$lambda(zoneValid, crs, drawFields, refresh)).x21_1, 'aria-label', '\u0417\u043E\u043D\u0430 UTM');
   }
 }
 function invoke$point_0(raster, crs, row) {
-  var tmp0_safe_receiver = parseNum(row.x2o_1);
+  var tmp0_safe_receiver = parseNum(row.a2p_1);
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -30899,7 +31091,7 @@ function invoke$point_0(raster, crs, row) {
     tmp_1 = tmp1_elvis_lhs;
   }
   var u = tmp_1;
-  var tmp2_safe_receiver = parseNum(row.y2o_1);
+  var tmp2_safe_receiver = parseNum(row.b2p_1);
   var tmp_2;
   if (tmp2_safe_receiver == null) {
     tmp_2 = null;
@@ -30921,8 +31113,8 @@ function invoke$point_0(raster, crs, row) {
     tmp_4 = tmp3_elvis_lhs;
   }
   var v = tmp_4;
-  var north = crs._v.g2p() ? CoordinateFormat_instance.e1m(row.z2o_1) : CoordinateFormat_instance.z14(row.z2o_1);
-  var east = crs._v.g2p() ? CoordinateFormat_instance.e1m(row.a2p_1) : CoordinateFormat_instance.z14(row.a2p_1);
+  var north = crs._v.j2p() ? CoordinateFormat_instance.e1m(row.c2p_1) : CoordinateFormat_instance.z14(row.c2p_1);
+  var east = crs._v.j2p() ? CoordinateFormat_instance.e1m(row.d2p_1) : CoordinateFormat_instance.z14(row.d2p_1);
   var tmp_5;
   if (east == null) {
     return null;
@@ -30938,7 +31130,7 @@ function invoke$point_0(raster, crs, row) {
   }
   var world = new Vec(tmp_6, tmp_7);
   var tmp_8;
-  if (crs._v.g2p()) {
+  if (crs._v.j2p()) {
     var containsLower = -180.0;
     var containsArg = world.pf_1;
     tmp_8 = !(containsLower <= containsArg ? containsArg <= 180.0 : false);
@@ -30947,9 +31139,9 @@ function invoke$point_0(raster, crs, row) {
   }
   if (tmp_8)
     return null;
-  if (crs._v.h2p(world) == null)
+  if (crs._v.k2p(world) == null)
     return null;
-  return new RasterControlPoint(u, v, world, row.b2p_1);
+  return new RasterControlPoint(u, v, world, row.e2p_1);
 }
 function georefMapRasterDialog$lambda$lambda() {
   return Unit_instance;
@@ -30966,8 +31158,8 @@ function georefMapRasterDialog$lambda$lambda_1($raster) {
 function georefMapRasterDialog$lambda$lambda_2($crs, $entry, $settings, $center, $zoneValid, $drawFields, $refresh, $zone) {
   return function (system) {
     var tmp;
-    if (system.equals($entry.p2k_1.c2p_1)) {
-      tmp = $entry.p2k_1;
+    if (system.equals($entry.s2k_1.f2p_1)) {
+      tmp = $entry.s2k_1;
     } else {
       var tmp0_safe_receiver = $center;
       var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.lat;
@@ -31021,10 +31213,10 @@ function georefMapRasterDialog$lambda$lambda_6($rows, $drawFields, $refresh, $ta
 }
 function georefMapRasterDialog$lambda$lambda_7($rows, $pixelFields, $refresh) {
   return function (i, u, v) {
-    $rows.m(i).x2o_1 = fmt(u, 4);
-    $rows.m(i).y2o_1 = fmt(v, 4);
-    $pixelFields.m(i).vb_1.d2i($rows.m(i).x2o_1);
-    $pixelFields.m(i).wb_1.d2i($rows.m(i).y2o_1);
+    $rows.m(i).a2p_1 = fmt(u, 4);
+    $rows.m(i).b2p_1 = fmt(v, 4);
+    $pixelFields.m(i).vb_1.g2i($rows.m(i).a2p_1);
+    $pixelFields.m(i).wb_1.g2i($rows.m(i).b2p_1);
     $refresh._v();
     return Unit_instance;
   };
@@ -31057,7 +31249,7 @@ function georefMapRasterDialog$lambda$lambda_10($ready, $save, $dlg) {
     }
     var next = tmp;
     var tmp_0;
-    if (next.i2p(16) == null) {
+    if (next.l2p(16) == null) {
       toast('\u0420\u0430\u0441\u0442\u0440 \u0432\u044B\u0445\u043E\u0434\u0438\u0442 \u0437\u0430 \u043E\u0431\u043B\u0430\u0441\u0442\u044C \u0441\u0438\u0441\u0442\u0435\u043C\u044B \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442 \u0438\u043B\u0438 \u043A\u0430\u0440\u0442\u044B');
       tmp_0 = Unit_instance;
     } else {
@@ -31068,13 +31260,13 @@ function georefMapRasterDialog$lambda$lambda_10($ready, $save, $dlg) {
 }
 function georefMapRasterDialog$lambda$lambda$lambda($entry, $crs) {
   return function (world) {
-    var tmp0_safe_receiver = $entry.p2k_1.h2p(world);
+    var tmp0_safe_receiver = $entry.s2k_1.k2p(world);
     var tmp;
     if (tmp0_safe_receiver == null) {
       tmp = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp = $crs._v.j2p(tmp0_safe_receiver.lat, tmp0_safe_receiver.lon);
+      tmp = $crs._v.m2p(tmp0_safe_receiver.lat, tmp0_safe_receiver.lon);
     }
     var tmp1_elvis_lhs = tmp;
     return tmp1_elvis_lhs == null ? world : tmp1_elvis_lhs;
@@ -31108,7 +31300,7 @@ function georefMapRasterDialog$lambda$lambda_11($rows, $mode, $crs, $ready, $rep
     var effectiveMode = pts.o() === 2 && $mode._v.equals(RasterFit_AFFINE_getInstance()) ? RasterFit_SIMILARITY_getInstance() : $mode._v;
     var tmp;
     var tmp_0;
-    if ($crs._v.g2p()) {
+    if ($crs._v.j2p()) {
       // Inline function 'kotlin.collections.isNotEmpty' call
       tmp_0 = !pts.n();
     } else {
@@ -31145,7 +31337,7 @@ function georefMapRasterDialog$lambda$lambda_11($rows, $mode, $crs, $ready, $rep
       tmp_1 = Unit_instance;
     } else {
       var tmp_2;
-      if ($crs._v.equals($entry.p2k_1)) {
+      if ($crs._v.equals($entry.s2k_1)) {
         tmp_2 = $raster;
       } else {
         var tmp_3 = $raster.dw(VOID, VOID, VOID, VOID, VOID, VOID, emptyList());
@@ -31156,8 +31348,8 @@ function georefMapRasterDialog$lambda$lambda_11($rows, $mode, $crs, $ready, $rep
       var transform = tmp1_elvis_lhs == null ? RasterGeoref_instance.u10(pts, effectiveMode, base.xt_1) : tmp1_elvis_lhs;
       var tmp2_crs = $crs._v;
       var tmp3_raster = $raster.dw(VOID, VOID, VOID, VOID, VOID, transform, pts, $mode._v);
-      var tmp4_embeddedGeoref = $entry.s2k_1 && $crs._v.equals($entry.p2k_1) && transform.equals($raster.xt_1);
-      $ready._v = $entry.k2p(tmp3_raster, tmp2_crs, VOID, VOID, tmp4_embeddedGeoref);
+      var tmp4_embeddedGeoref = $entry.v2k_1 && $crs._v.equals($entry.s2k_1) && transform.equals($raster.xt_1);
+      $ready._v = $entry.n2p(tmp3_raster, tmp2_crs, VOID, VOID, tmp4_embeddedGeoref);
       var tmp_4;
       if (pts.n()) {
         text($report, '\u041E\u043F\u043E\u0440\u043D\u044B\u0445 \u0442\u043E\u0447\u0435\u043A \u043D\u0435\u0442. \u0414\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u0442\u043E\u0447\u043A\u0443 \u043D\u0430 \u0441\u043D\u0438\u043C\u043A\u0435.');
@@ -31172,7 +31364,7 @@ function georefMapRasterDialog$lambda$lambda_11($rows, $mode, $crs, $ready, $rep
         var _iterator__ex2g4s_1 = unwrapped.j();
         while (_iterator__ex2g4s_1.k()) {
           var item_0 = _iterator__ex2g4s_1.l();
-          var tmp$ret$11 = $crs._v.l2p(item_0.ou_1, transform.a10(item_0.mu_1, item_0.nu_1));
+          var tmp$ret$11 = $crs._v.o2p(item_0.ou_1, transform.a10(item_0.mu_1, item_0.nu_1));
           destination_1.f(tmp$ret$11);
         }
         var residuals = destination_1;
@@ -31226,7 +31418,7 @@ function georefMapRasterDialog$lambda$lambda_11($rows, $mode, $crs, $ready, $rep
       var tmp0_1 = checkIndexOverflow(_unary__edvuaz_0);
       var tmp$ret$21;
       $l$block_0: {
-        var tmp0_elvis_lhs = parseNum(item_2.x2o_1);
+        var tmp0_elvis_lhs = parseNum(item_2.a2p_1);
         var tmp_8;
         if (tmp0_elvis_lhs == null) {
           tmp$ret$21 = null;
@@ -31235,7 +31427,7 @@ function georefMapRasterDialog$lambda$lambda_11($rows, $mode, $crs, $ready, $rep
           tmp_8 = tmp0_elvis_lhs;
         }
         var u = tmp_8;
-        var tmp1_elvis_lhs_0 = parseNum(item_2.y2o_1);
+        var tmp1_elvis_lhs_0 = parseNum(item_2.b2p_1);
         var tmp_9;
         if (tmp1_elvis_lhs_0 == null) {
           tmp$ret$21 = null;
@@ -31254,7 +31446,7 @@ function georefMapRasterDialog$lambda$lambda_11($rows, $mode, $crs, $ready, $rep
         destination_3.f(tmp0_safe_receiver_0);
       }
     }
-    $preview.v2j(destination_3);
+    $preview.y2j(destination_3);
     return Unit_instance;
   };
 }
@@ -31266,30 +31458,30 @@ function georefMapRasterDialog$lambda$lambda$lambda$lambda($i) {
 }
 function georefMapRasterDialog$lambda$lambda$lambda$lambda_0($row, $refresh) {
   return function (it) {
-    $row.x2o_1 = it;
+    $row.a2p_1 = it;
     $refresh._v();
     return Unit_instance;
   };
 }
 function georefMapRasterDialog$lambda$lambda$lambda$lambda_1($row, $refresh) {
   return function (it) {
-    $row.y2o_1 = it;
+    $row.b2p_1 = it;
     $refresh._v();
     return Unit_instance;
   };
 }
 function georefMapRasterDialog$lambda$lambda$lambda$lambda_2($row, $refresh) {
   return function (it) {
-    $row.z2o_1 = it;
-    $row.b2p_1 = '';
+    $row.c2p_1 = it;
+    $row.e2p_1 = '';
     $refresh._v();
     return Unit_instance;
   };
 }
 function georefMapRasterDialog$lambda$lambda$lambda$lambda_3($row, $refresh) {
   return function (it) {
-    $row.a2p_1 = it;
-    $row.b2p_1 = '';
+    $row.d2p_1 = it;
+    $row.e2p_1 = '';
     $refresh._v();
     return Unit_instance;
   };
@@ -31305,9 +31497,9 @@ function georefMapRasterDialog$lambda$lambda$lambda$lambda_4($rows, $i, $drawFie
 function georefMapRasterDialog$lambda$lambda$lambda_1($row, $i, $pixelFields, $north, $crs, $northLabel, $unit, $east, $eastLabel, $refresh, $rows, $drawFields) {
   return function ($this$div) {
     span($this$div, VOID, georefMapRasterDialog$lambda$lambda$lambda$lambda($i));
-    var tmp = $row.x2o_1;
+    var tmp = $row.a2p_1;
     var u = field($this$div, 'u', 'px', VOID, VOID, VOID, tmp, georefMapRasterDialog$lambda$lambda$lambda$lambda_0($row, $refresh));
-    var tmp_0 = $row.y2o_1;
+    var tmp_0 = $row.b2p_1;
     var v = field($this$div, 'v', 'px', VOID, VOID, VOID, tmp_0, georefMapRasterDialog$lambda$lambda$lambda$lambda_1($row, $refresh));
     attr(u.x21_1, 'aria-label', 'u \u0442\u043E\u0447\u043A\u0438 ' + ($i + 1 | 0));
     attr(v.x21_1, 'aria-label', 'v \u0442\u043E\u0447\u043A\u0438 ' + ($i + 1 | 0));
@@ -31315,11 +31507,11 @@ function georefMapRasterDialog$lambda$lambda$lambda_1($row, $i, $pixelFields, $n
     // Inline function 'kotlin.collections.plusAssign' call
     var element = to(u, v);
     tmp0.f(element);
-    var tmp0_initial = $row.z2o_1;
-    var tmp1_numeric = !$crs._v.g2p();
+    var tmp0_initial = $row.c2p_1;
+    var tmp1_numeric = !$crs._v.j2p();
     $north._v = field($this$div, $northLabel, $unit, VOID, VOID, tmp1_numeric, tmp0_initial, georefMapRasterDialog$lambda$lambda$lambda$lambda_2($row, $refresh));
-    var tmp2_initial = $row.a2p_1;
-    var tmp3_numeric = !$crs._v.g2p();
+    var tmp2_initial = $row.d2p_1;
+    var tmp3_numeric = !$crs._v.j2p();
     $east._v = field($this$div, $eastLabel, $unit, VOID, VOID, tmp3_numeric, tmp2_initial, georefMapRasterDialog$lambda$lambda$lambda$lambda_3($row, $refresh));
     var tmp_1;
     if ($north._v == null) {
@@ -31344,30 +31536,30 @@ function georefMapRasterDialog$lambda$lambda$lambda_2($markers, $crs, $row, $nor
     var tmp;
     if (index >= 0) {
       var m = $markers[index];
-      var world = $crs._v.j2p(m.lat, m.lon);
+      var world = $crs._v.m2p(m.lat, m.lon);
       var tmp_0;
       if (world == null) {
         toast('\u0422\u043E\u0447\u043A\u0430 \u0432\u043D\u0435 \u043E\u0431\u043B\u0430\u0441\u0442\u0438 \u0441\u0438\u0441\u0442\u0435\u043C\u044B \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442');
         tmp_0 = Unit_instance;
       } else {
-        var precision = $crs._v.g2p() ? 8 : 3;
-        $row.z2o_1 = fmt(world.qf_1, precision);
+        var precision = $crs._v.j2p() ? 8 : 3;
+        $row.c2p_1 = fmt(world.qf_1, precision);
         var tmp_1;
         if ($north._v == null) {
           throwUninitializedPropertyAccessException('north');
         } else {
           tmp_1 = $north._v;
         }
-        tmp_1.d2i($row.z2o_1);
-        $row.a2p_1 = fmt(world.pf_1, precision);
+        tmp_1.g2i($row.c2p_1);
+        $row.d2p_1 = fmt(world.pf_1, precision);
         var tmp_2;
         if ($east._v == null) {
           throwUninitializedPropertyAccessException('east');
         } else {
           tmp_2 = $east._v;
         }
-        tmp_2.d2i($row.a2p_1);
-        $row.b2p_1 = m.name;
+        tmp_2.g2i($row.d2p_1);
+        $row.e2p_1 = m.name;
         tmp_0 = $refresh._v();
       }
       tmp = tmp_0;
@@ -31379,10 +31571,10 @@ function georefMapRasterDialog$lambda$lambda_12($table, $pixelFields, $crs, $row
   return function () {
     clear($table);
     $pixelFields.q3();
-    var utm = $crs._v.c2p_1.c1m_1.equals(MapProjection_UTM_getInstance());
-    var northLabel = $crs._v.g2p() ? '\u0428\u0438\u0440\u043E\u0442\u0430 B' : utm ? 'N \u2014 \u0441\u0435\u0432\u0435\u0440' : 'X \u2014 \u0441\u0435\u0432\u0435\u0440';
-    var eastLabel = $crs._v.g2p() ? '\u0414\u043E\u043B\u0433\u043E\u0442\u0430 L' : utm ? 'E \u2014 \u0432\u043E\u0441\u0442\u043E\u043A' : 'Y \u2014 \u0432\u043E\u0441\u0442\u043E\u043A';
-    var unit = $crs._v.g2p() ? null : '\u043C';
+    var utm = $crs._v.f2p_1.c1m_1.equals(MapProjection_UTM_getInstance());
+    var northLabel = $crs._v.j2p() ? '\u0428\u0438\u0440\u043E\u0442\u0430 B' : utm ? 'N \u2014 \u0441\u0435\u0432\u0435\u0440' : 'X \u2014 \u0441\u0435\u0432\u0435\u0440';
+    var eastLabel = $crs._v.j2p() ? '\u0414\u043E\u043B\u0433\u043E\u0442\u0430 L' : utm ? 'E \u2014 \u0432\u043E\u0441\u0442\u043E\u043A' : 'Y \u2014 \u0432\u043E\u0441\u0442\u043E\u043A';
+    var unit = $crs._v.j2p() ? null : '\u043C';
     // Inline function 'kotlin.collections.forEachIndexed' call
     var index = 0;
     var _iterator__ex2g4s = $rows.j();
@@ -31436,7 +31628,7 @@ function georefMapRasterDialog$lambda$drawZone$lambda($zoneValid, $crs, $drawFie
     $zoneValid._v = !(parsed == null);
     var tmp;
     if (!(parsed == null)) {
-      $crs._v = $crs._v.m2p(VOID, parsed.vb_1, parsed.wb_1);
+      $crs._v = $crs._v.p2p(VOID, parsed.vb_1, parsed.wb_1);
       tmp = $drawFields._v();
     }
     $refresh._v();
@@ -31445,9 +31637,9 @@ function georefMapRasterDialog$lambda$drawZone$lambda($zoneValid, $crs, $drawFie
 }
 function georefMapRasterDialog$lambda($entry, $settings, $url, $save, $markers) {
   return function ($this$dialog, dlg) {
-    var raster = $entry.o2k_1;
-    var crs = {_v: $entry.p2k_1};
-    var digits = crs._v.g2p() ? 8 : 3;
+    var raster = $entry.r2k_1;
+    var crs = {_v: $entry.s2k_1};
+    var digits = crs._v.j2p() ? 8 : 3;
     var mode = {_v: raster.zt_1};
     // Inline function 'kotlin.collections.map' call
     var this_0 = raster.yt_1;
@@ -31460,7 +31652,7 @@ function georefMapRasterDialog$lambda($entry, $settings, $url, $save, $markers) 
       destination.f(tmp$ret$0);
     }
     var rows = toMutableList(destination);
-    var center = $entry.p2k_1.h2p(raster.xt_1.a10(raster.vt_1 / 2.0, raster.wt_1 / 2.0));
+    var center = $entry.s2k_1.k2p(raster.xt_1.a10(raster.vt_1 / 2.0, raster.wt_1 / 2.0));
     // Inline function 'kotlin.collections.filter' call
     var tmp0 = get_entries_20();
     // Inline function 'kotlin.collections.filterTo' call
@@ -31468,7 +31660,7 @@ function georefMapRasterDialog$lambda($entry, $settings, $url, $save, $markers) 
     var _iterator__ex2g4s_0 = tmp0.j();
     while (_iterator__ex2g4s_0.k()) {
       var element = _iterator__ex2g4s_0.l();
-      if ($settings.u1m(element) || element.equals(crs._v.c2p_1)) {
+      if ($settings.u1m(element) || element.equals(crs._v.f2p_1)) {
         destination_0.f(element);
       }
     }
@@ -31489,7 +31681,7 @@ function georefMapRasterDialog$lambda($entry, $settings, $url, $save, $markers) 
       destination_1.f(tmp$ret$6);
     }
     var tmp = destination_1;
-    var tmp_0 = crs._v.c2p_1;
+    var tmp_0 = crs._v.f2p_1;
     attr(select_0(selectors, '\u0421\u0438\u0441\u0442\u0435\u043C\u0430 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442 \u0440\u0430\u0441\u0442\u0440\u0430', tmp, tmp_0, georefMapRasterDialog$lambda$lambda_2(crs, $entry, $settings, center, zoneValid, drawFields, refresh, zone)), 'aria-label', '\u0421\u0438\u0441\u0442\u0435\u043C\u0430 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442 \u0440\u0430\u0441\u0442\u0440\u0430');
     selectors.appendChild(zone);
     invoke$drawZone(zone, crs, zoneValid, drawFields, refresh);
@@ -31529,19 +31721,19 @@ function longitudeNear(lon, reference) {
   return lon + 360 * round((reference - lon) / 360);
 }
 function Layer(entry) {
-  this.n2p_1 = entry;
-  this.o2p_1 = this.n2p_1.i2p(16);
-  this.p2p_1 = null;
+  this.q2p_1 = entry;
+  this.r2p_1 = this.q2p_1.l2p(16);
+  this.s2p_1 = null;
 }
 function scheduleDraw($this) {
   var tmp;
-  if (!$this.c2q_1 && !$this.b2q_1 && $this.w2p_1 == null) {
+  if (!$this.f2q_1 && !$this.e2q_1 && $this.z2p_1 == null) {
     var tmp_0;
     // Inline function 'kotlin.collections.isNotEmpty' call
-    if (!$this.v2p_1.n()) {
+    if (!$this.y2p_1.n()) {
       tmp_0 = true;
     } else {
-      tmp_0 = !($this.t2p_1.width === 0);
+      tmp_0 = !($this.w2p_1.width === 0);
     }
     tmp = tmp_0;
   } else {
@@ -31550,19 +31742,19 @@ function scheduleDraw($this) {
   if (tmp) {
     var tmp_1 = $this;
     var tmp_2 = window;
-    tmp_1.w2p_1 = tmp_2.requestAnimationFrame(MapRasterOverlay$scheduleDraw$lambda($this));
+    tmp_1.z2p_1 = tmp_2.requestAnimationFrame(MapRasterOverlay$scheduleDraw$lambda($this));
   }
 }
 function draw_0($this) {
-  var size = $this.q2p_1.getSize();
+  var size = $this.t2p_1.getSize();
   // Inline function 'kotlin.arrayOf' call
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   var tmp$ret$2 = [0, 0];
-  var topLeft = $this.q2p_1.containerPointToLayerPoint(tmp$ret$2);
-  $this.r2p_1.DomUtil.setPosition($this.t2p_1, topLeft);
-  var tmp = $this.q2p_1.getPixelOrigin().add(topLeft);
-  var tmp_0 = $this.q2p_1.getZoom();
+  var topLeft = $this.t2p_1.containerPointToLayerPoint(tmp$ret$2);
+  $this.u2p_1.DomUtil.setPosition($this.w2p_1, topLeft);
+  var tmp = $this.t2p_1.getPixelOrigin().add(topLeft);
+  var tmp_0 = $this.t2p_1.getZoom();
   var tmp_1 = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
   var tmp_2 = size.x;
   var tmp_3 = (!(tmp_2 == null) ? typeof tmp_2 === 'number' : false) ? tmp_2 : THROW_CCE();
@@ -31570,24 +31762,24 @@ function draw_0($this) {
   paint($this, tmp, tmp_1, tmp_3, (!(tmp_4 == null) ? typeof tmp_4 === 'number' : false) ? tmp_4 : THROW_CCE());
 }
 function animateZoom($this, center, targetZoom) {
-  if ($this.v2p_1.n())
+  if ($this.y2p_1.n())
     return Unit_instance;
-  $this.b2q_1 = true;
-  var size = $this.q2p_1.getSize();
-  var tmp = $this.q2p_1.getZoom();
+  $this.e2q_1 = true;
+  var size = $this.t2p_1.getSize();
+  var tmp = $this.t2p_1.getZoom();
   var oldZoom = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE();
-  var oldOrigin = $this.q2p_1.getPixelOrigin();
+  var oldOrigin = $this.t2p_1.getPixelOrigin();
   // Inline function 'kotlin.arrayOf' call
   // Inline function 'kotlin.js.unsafeCast' call
   // Inline function 'kotlin.js.asDynamic' call
   var tmp$ret$2 = [0, 0];
-  var topLeft = $this.q2p_1.containerPointToLayerPoint(tmp$ret$2);
-  var targetOrigin = $this.q2p_1.project(center, targetZoom).subtract(size.divideBy(2)).subtract(topLeft).round();
+  var topLeft = $this.t2p_1.containerPointToLayerPoint(tmp$ret$2);
+  var targetOrigin = $this.t2p_1.project(center, targetZoom).subtract(size.divideBy(2)).subtract(topLeft).round();
   // Inline function 'kotlin.comparisons.minOf' call
   var zoom = Math.min(oldZoom, targetZoom);
-  var tmp_0 = $this.q2p_1.getZoomScale(oldZoom, zoom);
+  var tmp_0 = $this.t2p_1.getZoomScale(oldZoom, zoom);
   var oldScale = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
-  var tmp_1 = $this.q2p_1.getZoomScale(targetZoom, zoom);
+  var tmp_1 = $this.t2p_1.getZoomScale(targetZoom, zoom);
   var targetScale = (!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE();
   var from = oldOrigin.add(topLeft).divideBy(oldScale);
   var to = targetOrigin.add(topLeft).divideBy(targetScale);
@@ -31633,22 +31825,22 @@ function animateZoom($this, center, targetZoom) {
   var x_3 = Math.max(tmp0_2, b_2) - y;
   var tmp$ret$11 = Math.ceil(x_3);
   var height = numberToInt(tmp$ret$11);
-  var origin = $this.r2p_1.point(x_0, y);
-  $this.t2p_1.classList.remove('leaflet-zoom-animated');
+  var origin = $this.u2p_1.point(x_0, y);
+  $this.w2p_1.classList.remove('leaflet-zoom-animated');
   paint($this, origin, zoom, width, height);
-  $this.r2p_1.DomUtil.setTransform($this.t2p_1, origin.multiplyBy(oldScale).subtract(oldOrigin), oldScale);
-  $this.t2p_1.getBoundingClientRect();
-  $this.t2p_1.classList.add('leaflet-zoom-animated');
-  $this.r2p_1.DomUtil.setTransform($this.t2p_1, origin.multiplyBy(targetScale).subtract(targetOrigin), targetScale);
+  $this.u2p_1.DomUtil.setTransform($this.w2p_1, origin.multiplyBy(oldScale).subtract(oldOrigin), oldScale);
+  $this.w2p_1.getBoundingClientRect();
+  $this.w2p_1.classList.add('leaflet-zoom-animated');
+  $this.u2p_1.DomUtil.setTransform($this.w2p_1, origin.multiplyBy(targetScale).subtract(targetOrigin), targetScale);
 }
 function paint($this, origin, zoom, width, height) {
   // Inline function 'kotlin.js.asDynamic' call
-  var ctx = $this.t2p_1.getContext('2d');
-  if ($this.v2p_1.n()) {
-    $this.t2p_1.width = 0;
-    $this.t2p_1.height = 0;
-    $this.u2p_1.width = 0;
-    $this.u2p_1.height = 0;
+  var ctx = $this.w2p_1.getContext('2d');
+  if ($this.y2p_1.n()) {
+    $this.w2p_1.width = 0;
+    $this.w2p_1.height = 0;
+    $this.x2p_1.width = 0;
+    $this.x2p_1.height = 0;
     return Unit_instance;
   }
   if (width <= 0 || height <= 0)
@@ -31656,23 +31848,23 @@ function paint($this, origin, zoom, width, height) {
   var dpr = coerceIn(window.devicePixelRatio, 1.0, 2.0);
   var pw = numberToInt(width * dpr);
   var ph = numberToInt(height * dpr);
-  if (!($this.t2p_1.width === pw) || !($this.t2p_1.height === ph)) {
-    $this.t2p_1.width = pw;
-    $this.t2p_1.height = ph;
-    $this.u2p_1.width = pw;
-    $this.u2p_1.height = ph;
-    $this.t2p_1.style.width = '' + width + 'px';
-    $this.t2p_1.style.height = '' + height + 'px';
+  if (!($this.w2p_1.width === pw) || !($this.w2p_1.height === ph)) {
+    $this.w2p_1.width = pw;
+    $this.w2p_1.height = ph;
+    $this.x2p_1.width = pw;
+    $this.x2p_1.height = ph;
+    $this.w2p_1.style.width = '' + width + 'px';
+    $this.w2p_1.style.height = '' + height + 'px';
   }
-  var tmp = $this.q2p_1.getCenter().lng;
+  var tmp = $this.t2p_1.getCenter().lng;
   var lng = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE();
   // Inline function 'kotlin.js.asDynamic' call
-  var scratch = $this.u2p_1.getContext('2d');
+  var scratch = $this.x2p_1.getContext('2d');
   ctx.clearRect(0, 0, pw, ph);
-  var _iterator__ex2g4s = $this.v2p_1.k2().j();
+  var _iterator__ex2g4s = $this.y2p_1.k2().j();
   $l$loop_1: while (_iterator__ex2g4s.k()) {
     var layer = _iterator__ex2g4s.l();
-    var tmp0_elvis_lhs = layer.p2p_1;
+    var tmp0_elvis_lhs = layer.s2p_1;
     var tmp_0;
     if (tmp0_elvis_lhs == null) {
       continue $l$loop_1;
@@ -31680,7 +31872,7 @@ function paint($this, origin, zoom, width, height) {
       tmp_0 = tmp0_elvis_lhs;
     }
     var bitmap = tmp_0;
-    var tmp1_elvis_lhs = layer.o2p_1;
+    var tmp1_elvis_lhs = layer.r2p_1;
     var tmp_1;
     if (tmp1_elvis_lhs == null) {
       continue $l$loop_1;
@@ -31688,7 +31880,7 @@ function paint($this, origin, zoom, width, height) {
       tmp_1 = tmp1_elvis_lhs;
     }
     var mesh = tmp_1;
-    var raster = layer.n2p_1.o2k_1;
+    var raster = layer.q2p_1.r2k_1;
     var reference = longitudeNear(mesh.m(mesh.o() / 2 | 0).lon, lng);
     // Inline function 'kotlin.collections.map' call
     // Inline function 'kotlin.collections.mapTo' call
@@ -31700,7 +31892,7 @@ function paint($this, origin, zoom, width, height) {
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.js.asDynamic' call
       var tmp$ret$4 = [item.lat, longitudeNear(item.lon, reference)];
-      var p = $this.q2p_1.project(tmp$ret$4, zoom).subtract(origin);
+      var p = $this.t2p_1.project(tmp$ret$4, zoom).subtract(origin);
       var tmp_2 = p.x;
       var tmp_3 = (!(tmp_2 == null) ? typeof tmp_2 === 'number' : false) ? tmp_2 : THROW_CCE();
       var tmp_4 = p.y;
@@ -31848,9 +32040,9 @@ function paint($this, origin, zoom, width, height) {
       }
        while (inductionVariable < 16);
     ctx.globalAlpha = raster.au_1;
-    ctx.drawImage($this.u2p_1, 0, 0);
+    ctx.drawImage($this.x2p_1, 0, 0);
     ctx.globalAlpha = 1;
-    if (layer.n2p_1.et().equals($this.x2p_1)) {
+    if (layer.q2p_1.et().equals($this.a2q_1)) {
       outline($this, ctx, pts, dpr);
     }
   }
@@ -31932,7 +32124,7 @@ function traceOutline($this, ctx, pts) {
   ctx.closePath();
 }
 function Companion_1() {
-  this.d2q_1 = 16;
+  this.g2q_1 = 16;
 }
 var Companion_instance_7;
 function Companion_getInstance_5() {
@@ -31954,7 +32146,7 @@ function MapRasterOverlay$zoomAnimation$lambda(this$0) {
 }
 function MapRasterOverlay$zoomEnd$lambda(this$0) {
   return function (it) {
-    this$0.b2q_1 = false;
+    this$0.e2q_1 = false;
     scheduleDraw(this$0);
     return Unit_instance;
   };
@@ -31962,10 +32154,10 @@ function MapRasterOverlay$zoomEnd$lambda(this$0) {
 function MapRasterOverlay$update$lambda(this$0, $id, $layer) {
   return function (bitmap) {
     var tmp;
-    if (this$0.c2q_1 || !(this$0.v2p_1.i2($id) === $layer)) {
+    if (this$0.f2q_1 || !(this$0.y2p_1.i2($id) === $layer)) {
       tmp = bitmap.close();
     } else {
-      $layer.p2p_1 = bitmap;
+      $layer.s2p_1 = bitmap;
       scheduleDraw(this$0);
       tmp = Unit_instance;
     }
@@ -31975,8 +32167,8 @@ function MapRasterOverlay$update$lambda(this$0, $id, $layer) {
 function MapRasterOverlay$update$lambda_0(this$0, $id, $layer, $entry) {
   return function (it) {
     var tmp;
-    if (!this$0.c2q_1 && this$0.v2p_1.i2($id) === $layer) {
-      toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0440\u0430\u0441\u0442\u0440 \xAB' + $entry.o2k_1.tt_1 + '\xBB');
+    if (!this$0.f2q_1 && this$0.y2p_1.i2($id) === $layer) {
+      toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0440\u0430\u0441\u0442\u0440 \xAB' + $entry.r2k_1.tt_1 + '\xBB');
       tmp = Unit_instance;
     }
     return Unit_instance;
@@ -31992,9 +32184,9 @@ function MapRasterOverlay$show$lambda(o) {
 }
 function MapRasterOverlay$scheduleDraw$lambda(this$0) {
   return function (it) {
-    this$0.w2p_1 = null;
+    this$0.z2p_1 = null;
     var tmp;
-    if (!this$0.b2q_1) {
+    if (!this$0.e2q_1) {
       draw_0(this$0);
       tmp = Unit_instance;
     }
@@ -32002,46 +32194,46 @@ function MapRasterOverlay$scheduleDraw$lambda(this$0) {
   };
 }
 function MapRasterOverlay(map, leaflet) {
-  this.q2p_1 = map;
-  this.r2p_1 = leaflet;
-  this.s2p_1 = this.q2p_1.createPane('mapRasters');
+  this.t2p_1 = map;
+  this.u2p_1 = leaflet;
+  this.v2p_1 = this.t2p_1.createPane('mapRasters');
   var tmp = this;
   var tmp_0 = document.createElement('canvas');
-  tmp.t2p_1 = tmp_0 instanceof HTMLCanvasElement ? tmp_0 : THROW_CCE();
+  tmp.w2p_1 = tmp_0 instanceof HTMLCanvasElement ? tmp_0 : THROW_CCE();
   var tmp_1 = this;
   var tmp_2 = document.createElement('canvas');
-  tmp_1.u2p_1 = tmp_2 instanceof HTMLCanvasElement ? tmp_2 : THROW_CCE();
+  tmp_1.x2p_1 = tmp_2 instanceof HTMLCanvasElement ? tmp_2 : THROW_CCE();
   var tmp_3 = this;
   // Inline function 'kotlin.collections.linkedMapOf' call
-  tmp_3.v2p_1 = LinkedHashMap_init_$Create$();
-  this.w2p_1 = null;
-  this.x2p_1 = null;
+  tmp_3.y2p_1 = LinkedHashMap_init_$Create$();
+  this.z2p_1 = null;
+  this.a2q_1 = null;
   var tmp_4 = this;
-  tmp_4.y2p_1 = MapRasterOverlay$schedule$lambda(this);
+  tmp_4.b2q_1 = MapRasterOverlay$schedule$lambda(this);
   var tmp_5 = this;
-  tmp_5.z2p_1 = MapRasterOverlay$zoomAnimation$lambda(this);
+  tmp_5.c2q_1 = MapRasterOverlay$zoomAnimation$lambda(this);
   var tmp_6 = this;
-  tmp_6.a2q_1 = MapRasterOverlay$zoomEnd$lambda(this);
-  this.b2q_1 = false;
-  this.c2q_1 = false;
-  this.s2p_1.style.zIndex = '250';
-  this.s2p_1.style.pointerEvents = 'none';
-  this.t2p_1.className = 'map-raster-canvas leaflet-zoom-animated';
-  this.t2p_1.style.position = 'absolute';
-  this.t2p_1.setAttribute('aria-hidden', 'true');
-  this.s2p_1.appendChild(this.t2p_1);
-  this.q2p_1.on('move zoom resize', this.y2p_1);
-  this.q2p_1.on('zoomanim', this.z2p_1);
-  this.q2p_1.on('zoomend', this.a2q_1);
+  tmp_6.d2q_1 = MapRasterOverlay$zoomEnd$lambda(this);
+  this.e2q_1 = false;
+  this.f2q_1 = false;
+  this.v2p_1.style.zIndex = '250';
+  this.v2p_1.style.pointerEvents = 'none';
+  this.w2p_1.className = 'map-raster-canvas leaflet-zoom-animated';
+  this.w2p_1.style.position = 'absolute';
+  this.w2p_1.setAttribute('aria-hidden', 'true');
+  this.v2p_1.appendChild(this.w2p_1);
+  this.t2p_1.on('move zoom resize', this.b2q_1);
+  this.t2p_1.on('zoomanim', this.c2q_1);
+  this.t2p_1.on('zoomend', this.d2q_1);
 }
-protoOf(MapRasterOverlay).e2q = function (entries) {
+protoOf(MapRasterOverlay).h2q = function (entries) {
   // Inline function 'kotlin.collections.filter' call
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = entries.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    if (element.o2k_1.bu_1) {
+    if (element.r2k_1.bu_1) {
       destination.f(element);
     }
   }
@@ -32057,11 +32249,11 @@ protoOf(MapRasterOverlay).e2q = function (entries) {
   }
   var visible = destination_0;
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s_1 = minus_0(this.v2p_1.j2(), visible.j2()).j();
+  var _iterator__ex2g4s_1 = minus_0(this.y2p_1.j2(), visible.j2()).j();
   while (_iterator__ex2g4s_1.k()) {
     var element_1 = _iterator__ex2g4s_1.l();
-    var tmp0_safe_receiver = this.v2p_1.t4(element_1);
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.p2p_1;
+    var tmp0_safe_receiver = this.y2p_1.t4(element_1);
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.s2p_1;
     if (tmp1_safe_receiver == null)
       null;
     else
@@ -32075,18 +32267,18 @@ protoOf(MapRasterOverlay).e2q = function (entries) {
     var id = _destruct__k2r9zo.y();
     // Inline function 'kotlin.collections.component2' call
     var entry = _destruct__k2r9zo.z();
-    var old = this.v2p_1.i2(id);
-    if (!(old == null) && old.n2p_1.p2k_1.equals(entry.p2k_1) && old.n2p_1.o2k_1.xt_1.equals(entry.o2k_1.xt_1)) {
-      old.n2p_1 = entry;
+    var old = this.y2p_1.i2(id);
+    if (!(old == null) && old.q2p_1.s2k_1.equals(entry.s2k_1) && old.q2p_1.r2k_1.xt_1.equals(entry.r2k_1.xt_1)) {
+      old.q2p_1 = entry;
       continue $l$loop;
     }
     var layer = new Layer(entry);
     // Inline function 'kotlin.collections.set' call
-    this.v2p_1.l3(id, layer);
+    this.y2p_1.l3(id, layer);
     var tmp = layer;
-    tmp.p2p_1 = old == null ? null : old.p2p_1;
-    if (layer.p2p_1 == null && !(layer.o2p_1 == null)) {
-      var blob = entry.q2k_1;
+    tmp.s2p_1 = old == null ? null : old.s2p_1;
+    if (layer.s2p_1 == null && !(layer.r2p_1 == null)) {
+      var blob = entry.t2k_1;
       // Inline function 'kotlin.js.unsafeCast' call
       var tmp0 = createImageBitmap(blob);
       // Inline function 'kotlin.js.then' call
@@ -32099,10 +32291,10 @@ protoOf(MapRasterOverlay).e2q = function (entries) {
   }
   scheduleDraw(this);
 };
-protoOf(MapRasterOverlay).f2q = function (entry) {
-  var tmp0_safe_receiver = this.v2p_1.i2(entry.et());
-  var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.o2p_1;
-  var tmp2_elvis_lhs = tmp1_elvis_lhs == null ? entry.i2p(16) : tmp1_elvis_lhs;
+protoOf(MapRasterOverlay).i2q = function (entry) {
+  var tmp0_safe_receiver = this.y2p_1.i2(entry.et());
+  var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.r2p_1;
+  var tmp2_elvis_lhs = tmp1_elvis_lhs == null ? entry.l2p(16) : tmp1_elvis_lhs;
   var tmp;
   if (tmp2_elvis_lhs == null) {
     return false;
@@ -32110,9 +32302,9 @@ protoOf(MapRasterOverlay).f2q = function (entry) {
     tmp = tmp2_elvis_lhs;
   }
   var mesh = tmp;
-  this.x2p_1 = entry.et();
+  this.a2q_1 = entry.et();
   var tmp_0 = mesh.m(mesh.o() / 2 | 0).lon;
-  var tmp_1 = this.q2p_1.getCenter().lng;
+  var tmp_1 = this.t2p_1.getCenter().lng;
   var reference = longitudeNear(tmp_0, (!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE());
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
@@ -32128,17 +32320,17 @@ protoOf(MapRasterOverlay).f2q = function (entry) {
   }
   // Inline function 'kotlin.collections.toTypedArray' call
   var tmp$ret$6 = copyToArray(destination);
-  var bounds = this.r2p_1.latLngBounds(tmp$ret$6);
-  this.q2p_1.fitBounds(bounds, obj(MapRasterOverlay$show$lambda));
+  var bounds = this.u2p_1.latLngBounds(tmp$ret$6);
+  this.t2p_1.fitBounds(bounds, obj(MapRasterOverlay$show$lambda));
   scheduleDraw(this);
   return true;
 };
 protoOf(MapRasterOverlay).r26 = function () {
-  this.c2q_1 = true;
-  this.q2p_1.off('move zoom resize', this.y2p_1);
-  this.q2p_1.off('zoomanim', this.z2p_1);
-  this.q2p_1.off('zoomend', this.a2q_1);
-  var tmp0_safe_receiver = this.w2p_1;
+  this.f2q_1 = true;
+  this.t2p_1.off('move zoom resize', this.b2q_1);
+  this.t2p_1.off('zoomanim', this.c2q_1);
+  this.t2p_1.off('zoomend', this.d2q_1);
+  var tmp0_safe_receiver = this.z2p_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -32146,21 +32338,21 @@ protoOf(MapRasterOverlay).r26 = function () {
     window.cancelAnimationFrame(tmp0_safe_receiver);
   }
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = this.v2p_1.k2().j();
+  var _iterator__ex2g4s = this.y2p_1.k2().j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var tmp0_safe_receiver_0 = element.p2p_1;
+    var tmp0_safe_receiver_0 = element.s2p_1;
     if (tmp0_safe_receiver_0 == null)
       null;
     else
       tmp0_safe_receiver_0.close();
   }
-  this.v2p_1.q3();
-  this.s2p_1.remove();
+  this.y2p_1.q3();
+  this.v2p_1.remove();
 };
 function Companion_2() {
 }
-protoOf(Companion_2).g2q = function (record) {
+protoOf(Companion_2).j2q = function (record) {
   var defaults = new LocalSystemParams();
   var tmp0 = get_entries_19();
   var tmp$ret$1;
@@ -32202,59 +32394,59 @@ function Companion_getInstance_6() {
   return Companion_instance_8;
 }
 function RasterCrs(system, zone, southern, local) {
-  this.c2p_1 = system;
-  this.d2p_1 = zone;
-  this.e2p_1 = southern;
-  this.f2p_1 = local;
+  this.f2p_1 = system;
+  this.g2p_1 = zone;
+  this.h2p_1 = southern;
+  this.i2p_1 = local;
 }
-protoOf(RasterCrs).h2q = function (record) {
-  record.system = this.c2p_1.y1l_1;
-  var tmp0_safe_receiver = this.d2p_1;
+protoOf(RasterCrs).k2q = function (record) {
+  record.system = this.f2p_1.y1l_1;
+  var tmp0_safe_receiver = this.g2p_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     record.zone = tmp0_safe_receiver;
   }
-  if (this.e2p_1)
+  if (this.h2p_1)
     record.south = true;
-  record.localName = this.f2p_1.g1m_1;
-  record.localDatum = this.f2p_1.h1m_1.l2_1;
-  var tmp1_safe_receiver = this.f2p_1.i1m_1;
+  record.localName = this.i2p_1.g1m_1;
+  record.localDatum = this.i2p_1.h1m_1.l2_1;
+  var tmp1_safe_receiver = this.i2p_1.i1m_1;
   if (tmp1_safe_receiver == null)
     null;
   else {
     // Inline function 'kotlin.let' call
     record.localCm = tmp1_safe_receiver;
   }
-  record.localFe = this.f2p_1.j1m_1;
-  record.localFn = this.f2p_1.k1m_1;
-  record.localK = this.f2p_1.l1m_1;
+  record.localFe = this.i2p_1.j1m_1;
+  record.localFn = this.i2p_1.k1m_1;
+  record.localK = this.i2p_1.l1m_1;
 };
-protoOf(RasterCrs).g2p = function () {
-  return !this.c2p_1.u1r();
+protoOf(RasterCrs).j2p = function () {
+  return !this.f2p_1.u1r();
 };
 protoOf(RasterCrs).ax = function () {
   var tmp;
-  switch (this.c2p_1.c1m_1.m2_1) {
+  switch (this.f2p_1.c1m_1.m2_1) {
     case 2:
-      var tmp1_elvis_lhs = this.d2p_1;
-      tmp = 'UTM ' + toString(tmp1_elvis_lhs == null ? '?' : tmp1_elvis_lhs) + (this.e2p_1 ? 'S' : 'N');
+      var tmp1_elvis_lhs = this.g2p_1;
+      tmp = 'UTM ' + toString(tmp1_elvis_lhs == null ? '?' : tmp1_elvis_lhs) + (this.h2p_1 ? 'S' : 'N');
       break;
     case 4:
-      tmp = this.f2p_1.g1m_1;
+      tmp = this.i2p_1.g1m_1;
       break;
     default:
-      tmp = this.c2p_1.a1m_1;
+      tmp = this.f2p_1.a1m_1;
       break;
   }
   return tmp;
 };
-protoOf(RasterCrs).h2p = function (point) {
+protoOf(RasterCrs).k2p = function (point) {
   if (!isFinite(point.pf_1) || !isFinite(point.qf_1))
     return null;
-  var coordinate = this.g2p() ? new Geodetic(point.qf_1, MapCoordinateConverter_instance.n1s(point.pf_1 % 360)) : new Projected(point.qf_1, point.pf_1, this.d2p_1, this.e2p_1);
-  var tmp0_safe_receiver = MapCoordinateConverter_instance.n1m(coordinate, this.c2p_1, this.f2p_1);
+  var coordinate = this.j2p() ? new Geodetic(point.qf_1, MapCoordinateConverter_instance.n1s(point.pf_1 % 360)) : new Projected(point.qf_1, point.pf_1, this.g2p_1, this.h2p_1);
+  var tmp0_safe_receiver = MapCoordinateConverter_instance.n1m(coordinate, this.f2p_1, this.i2p_1);
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -32264,17 +32456,17 @@ protoOf(RasterCrs).h2p = function (point) {
   }
   return tmp;
 };
-protoOf(RasterCrs).j2p = function (lat, lon) {
+protoOf(RasterCrs).m2p = function (lat, lon) {
   if (!(-90.0 <= lat ? lat <= 90.0 : false) || !isFinite(lon))
     return null;
   var wrapped = MapCoordinateConverter_instance.n1s(lon % 360);
-  var c = MapCoordinateConverter_instance.x1m(lat, wrapped, this.c2p_1, this.f2p_1, this.d2p_1);
+  var c = MapCoordinateConverter_instance.x1m(lat, wrapped, this.f2p_1, this.i2p_1, this.g2p_1);
   var tmp;
   if (c instanceof Geodetic) {
     tmp = new Vec(c.h1s_1, c.g1s_1);
   } else {
     if (c instanceof Projected) {
-      var offset = !this.c2p_1.c1m_1.equals(MapProjection_UTM_getInstance()) || c.l1s_1 === this.e2p_1 ? 0.0 : this.e2p_1 ? 1.0E7 : -1.0E7;
+      var offset = !this.f2p_1.c1m_1.equals(MapProjection_UTM_getInstance()) || c.l1s_1 === this.h2p_1 ? 0.0 : this.h2p_1 ? 1.0E7 : -1.0E7;
       tmp = new Vec(c.j1s_1, c.i1s_1 + offset);
     } else {
       if (c == null) {
@@ -32286,8 +32478,8 @@ protoOf(RasterCrs).j2p = function (lat, lon) {
   }
   return tmp;
 };
-protoOf(RasterCrs).l2p = function (a, b) {
-  if (!this.g2p())
+protoOf(RasterCrs).o2p = function (a, b) {
+  if (!this.j2p())
     return a.hh(b);
   var midLat = (a.qf_1 + b.qf_1) * 3.141592653589793 / 360;
   var tmp = a.pf_1 - b.pf_1;
@@ -32297,24 +32489,24 @@ protoOf(RasterCrs).l2p = function (a, b) {
   var y = a.qf_1 - b.qf_1;
   return hypot(tmp0, y) * (6371008.8 * 3.141592653589793 / 180);
 };
-protoOf(RasterCrs).i2q = function (system, zone, southern, local) {
+protoOf(RasterCrs).l2q = function (system, zone, southern, local) {
   return new RasterCrs(system, zone, southern, local);
 };
-protoOf(RasterCrs).m2p = function (system, zone, southern, local, $super) {
-  system = system === VOID ? this.c2p_1 : system;
-  zone = zone === VOID ? this.d2p_1 : zone;
-  southern = southern === VOID ? this.e2p_1 : southern;
-  local = local === VOID ? this.f2p_1 : local;
-  return $super === VOID ? this.i2q(system, zone, southern, local) : $super.i2q.call(this, system, zone, southern, local);
+protoOf(RasterCrs).p2p = function (system, zone, southern, local, $super) {
+  system = system === VOID ? this.f2p_1 : system;
+  zone = zone === VOID ? this.g2p_1 : zone;
+  southern = southern === VOID ? this.h2p_1 : southern;
+  local = local === VOID ? this.i2p_1 : local;
+  return $super === VOID ? this.l2q(system, zone, southern, local) : $super.l2q.call(this, system, zone, southern, local);
 };
 protoOf(RasterCrs).toString = function () {
-  return 'RasterCrs(system=' + this.c2p_1.toString() + ', zone=' + this.d2p_1 + ', southern=' + this.e2p_1 + ', local=' + this.f2p_1.toString() + ')';
+  return 'RasterCrs(system=' + this.f2p_1.toString() + ', zone=' + this.g2p_1 + ', southern=' + this.h2p_1 + ', local=' + this.i2p_1.toString() + ')';
 };
 protoOf(RasterCrs).hashCode = function () {
-  var result = this.c2p_1.hashCode();
-  result = imul(result, 31) + (this.d2p_1 == null ? 0 : this.d2p_1) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.e2p_1) | 0;
-  result = imul(result, 31) + this.f2p_1.hashCode() | 0;
+  var result = this.f2p_1.hashCode();
+  result = imul(result, 31) + (this.g2p_1 == null ? 0 : this.g2p_1) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.h2p_1) | 0;
+  result = imul(result, 31) + this.i2p_1.hashCode() | 0;
   return result;
 };
 protoOf(RasterCrs).equals = function (other) {
@@ -32323,27 +32515,27 @@ protoOf(RasterCrs).equals = function (other) {
   if (!(other instanceof RasterCrs))
     return false;
   var tmp0_other_with_cast = other instanceof RasterCrs ? other : THROW_CCE();
-  if (!this.c2p_1.equals(tmp0_other_with_cast.c2p_1))
-    return false;
-  if (!(this.d2p_1 == tmp0_other_with_cast.d2p_1))
-    return false;
-  if (!(this.e2p_1 === tmp0_other_with_cast.e2p_1))
-    return false;
   if (!this.f2p_1.equals(tmp0_other_with_cast.f2p_1))
+    return false;
+  if (!(this.g2p_1 == tmp0_other_with_cast.g2p_1))
+    return false;
+  if (!(this.h2p_1 === tmp0_other_with_cast.h2p_1))
+    return false;
+  if (!this.i2p_1.equals(tmp0_other_with_cast.i2p_1))
     return false;
   return true;
 };
 function MapRaster$definition$lambda$lambda(this$0) {
   return function (it) {
-    this$0.p2k_1.h2q(it);
+    this$0.s2k_1.k2q(it);
     return Unit_instance;
   };
 }
 function MapRaster$definition$lambda(this$0) {
   return function (o) {
-    o.raster = JSON.parse(CadJson_instance.eu(this$0.o2k_1));
+    o.raster = JSON.parse(CadJson_instance.eu(this$0.r2k_1));
     o.crs = obj(MapRaster$definition$lambda$lambda(this$0));
-    if (this$0.s2k_1)
+    if (this$0.v2k_1)
       o.embeddedGeoref = true;
     return Unit_instance;
   };
@@ -32351,28 +32543,28 @@ function MapRaster$definition$lambda(this$0) {
 function MapRaster(raster, crs, blob, revision, embeddedGeoref) {
   revision = revision === VOID ? 0 : revision;
   embeddedGeoref = embeddedGeoref === VOID ? false : embeddedGeoref;
-  this.o2k_1 = raster;
-  this.p2k_1 = crs;
-  this.q2k_1 = blob;
-  this.r2k_1 = revision;
-  this.s2k_1 = embeddedGeoref;
+  this.r2k_1 = raster;
+  this.s2k_1 = crs;
+  this.t2k_1 = blob;
+  this.u2k_1 = revision;
+  this.v2k_1 = embeddedGeoref;
 }
 protoOf(MapRaster).et = function () {
-  return this.o2k_1.st_1;
+  return this.r2k_1.st_1;
 };
-protoOf(MapRaster).j2q = function (link) {
-  var tmp0_$this = this.o2k_1;
+protoOf(MapRaster).m2q = function (link) {
+  var tmp0_$this = this.r2k_1;
   var tmp1_visible = link.visible;
   var tmp2_opacity = link.opacity;
-  return this.k2p(tmp0_$this.dw(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, tmp2_opacity, tmp1_visible));
+  return this.n2p(tmp0_$this.dw(VOID, VOID, VOID, VOID, VOID, VOID, VOID, VOID, tmp2_opacity, tmp1_visible));
 };
-protoOf(MapRaster).k2q = function () {
+protoOf(MapRaster).n2q = function () {
   return obj(MapRaster$definition$lambda(this));
 };
-protoOf(MapRaster).l2q = function () {
-  return new Triple(this.o2k_1.dw(new Long(0, 0), VOID, VOID, VOID, VOID, VOID, VOID, VOID, 0.7, true), this.p2k_1, this.s2k_1);
+protoOf(MapRaster).o2q = function () {
+  return new Triple(this.r2k_1.dw(new Long(0, 0), VOID, VOID, VOID, VOID, VOID, VOID, VOID, 0.7, true), this.s2k_1, this.v2k_1);
 };
-protoOf(MapRaster).i2p = function (size) {
+protoOf(MapRaster).l2p = function (size) {
   // Inline function 'kotlin.collections.mutableListOf' call
   var points = ArrayList_init_$Create$();
   var inductionVariable = 0;
@@ -32385,8 +32577,8 @@ protoOf(MapRaster).i2p = function (size) {
         do {
           var col = inductionVariable_0;
           inductionVariable_0 = inductionVariable_0 + 1 | 0;
-          var world = this.o2k_1.xt_1.a10(this.o2k_1.vt_1 * (col / size), this.o2k_1.wt_1 * (row / size));
-          var tmp0_elvis_lhs = this.p2k_1.h2p(world);
+          var world = this.r2k_1.xt_1.a10(this.r2k_1.vt_1 * (col / size), this.r2k_1.wt_1 * (row / size));
+          var tmp0_elvis_lhs = this.s2k_1.k2p(world);
           var tmp;
           if (tmp0_elvis_lhs == null) {
             return null;
@@ -32412,26 +32604,26 @@ protoOf(MapRaster).i2p = function (size) {
      while (!(row === size));
   return points;
 };
-protoOf(MapRaster).m2q = function (raster, crs, blob, revision, embeddedGeoref) {
+protoOf(MapRaster).p2q = function (raster, crs, blob, revision, embeddedGeoref) {
   return new MapRaster(raster, crs, blob, revision, embeddedGeoref);
 };
-protoOf(MapRaster).k2p = function (raster, crs, blob, revision, embeddedGeoref, $super) {
-  raster = raster === VOID ? this.o2k_1 : raster;
-  crs = crs === VOID ? this.p2k_1 : crs;
-  blob = blob === VOID ? this.q2k_1 : blob;
-  revision = revision === VOID ? this.r2k_1 : revision;
-  embeddedGeoref = embeddedGeoref === VOID ? this.s2k_1 : embeddedGeoref;
-  return $super === VOID ? this.m2q(raster, crs, blob, revision, embeddedGeoref) : $super.m2q.call(this, raster, crs, blob, revision, embeddedGeoref);
+protoOf(MapRaster).n2p = function (raster, crs, blob, revision, embeddedGeoref, $super) {
+  raster = raster === VOID ? this.r2k_1 : raster;
+  crs = crs === VOID ? this.s2k_1 : crs;
+  blob = blob === VOID ? this.t2k_1 : blob;
+  revision = revision === VOID ? this.u2k_1 : revision;
+  embeddedGeoref = embeddedGeoref === VOID ? this.v2k_1 : embeddedGeoref;
+  return $super === VOID ? this.p2q(raster, crs, blob, revision, embeddedGeoref) : $super.p2q.call(this, raster, crs, blob, revision, embeddedGeoref);
 };
 protoOf(MapRaster).toString = function () {
-  return 'MapRaster(raster=' + this.o2k_1.toString() + ', crs=' + this.p2k_1.toString() + ', blob=' + this.q2k_1 + ', revision=' + this.r2k_1 + ', embeddedGeoref=' + this.s2k_1 + ')';
+  return 'MapRaster(raster=' + this.r2k_1.toString() + ', crs=' + this.s2k_1.toString() + ', blob=' + this.t2k_1 + ', revision=' + this.u2k_1 + ', embeddedGeoref=' + this.v2k_1 + ')';
 };
 protoOf(MapRaster).hashCode = function () {
-  var result = this.o2k_1.hashCode();
-  result = imul(result, 31) + this.p2k_1.hashCode() | 0;
-  result = imul(result, 31) + (this.q2k_1 == null ? 0 : hashCode(this.q2k_1)) | 0;
-  result = imul(result, 31) + this.r2k_1 | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.s2k_1) | 0;
+  var result = this.r2k_1.hashCode();
+  result = imul(result, 31) + this.s2k_1.hashCode() | 0;
+  result = imul(result, 31) + (this.t2k_1 == null ? 0 : hashCode(this.t2k_1)) | 0;
+  result = imul(result, 31) + this.u2k_1 | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.v2k_1) | 0;
   return result;
 };
 protoOf(MapRaster).equals = function (other) {
@@ -32440,20 +32632,20 @@ protoOf(MapRaster).equals = function (other) {
   if (!(other instanceof MapRaster))
     return false;
   var tmp0_other_with_cast = other instanceof MapRaster ? other : THROW_CCE();
-  if (!this.o2k_1.equals(tmp0_other_with_cast.o2k_1))
+  if (!this.r2k_1.equals(tmp0_other_with_cast.r2k_1))
     return false;
-  if (!this.p2k_1.equals(tmp0_other_with_cast.p2k_1))
+  if (!this.s2k_1.equals(tmp0_other_with_cast.s2k_1))
     return false;
-  if (!(this.q2k_1 == tmp0_other_with_cast.q2k_1))
+  if (!(this.t2k_1 == tmp0_other_with_cast.t2k_1))
     return false;
-  if (!(this.r2k_1 === tmp0_other_with_cast.r2k_1))
+  if (!(this.u2k_1 === tmp0_other_with_cast.u2k_1))
     return false;
-  if (!(this.s2k_1 === tmp0_other_with_cast.s2k_1))
+  if (!(this.v2k_1 === tmp0_other_with_cast.v2k_1))
     return false;
   return true;
 };
 function db_1($this) {
-  var tmp0_safe_receiver = $this.k2k_1;
+  var tmp0_safe_receiver = $this.n2k_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -32462,7 +32654,7 @@ function db_1($this) {
   }
   // Inline function 'kotlin.also' call
   var this_0 = new Promise(MapRasterStore$db$lambda);
-  MapRasterStore_instance.k2k_1 = this_0;
+  MapRasterStore_instance.n2k_1 = this_0;
   return this_0;
 }
 function request_0($this, mode, action) {
@@ -32479,7 +32671,7 @@ function read_0($this, o) {
   var tmp = CadJson_instance;
   var tmp_0 = o.raster;
   var tmp_1 = tmp.fu((!(tmp_0 == null) ? typeof tmp_0 === 'string' : false) ? tmp_0 : THROW_CCE());
-  var tmp_2 = Companion_instance_8.g2q(o);
+  var tmp_2 = Companion_instance_8.j2q(o);
   var tmp_3 = o.blob;
   var tmp0_safe_receiver = num_0(o.revision);
   var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : numberToInt(tmp0_safe_receiver);
@@ -32489,10 +32681,10 @@ function record($this, entry) {
   return obj(MapRasterStore$record$lambda(entry));
 }
 function ImportResult(ids, added) {
-  this.n2q_1 = ids;
-  this.o2q_1 = added;
+  this.q2q_1 = ids;
+  this.r2q_1 = added;
 }
-protoOf(ImportResult).p2q = function (map) {
+protoOf(ImportResult).s2q = function (map) {
   // Inline function 'kotlin.collections.orEmpty' call
   var tmp0_elvis_lhs = map.rasterLinks;
   var tmp;
@@ -32512,7 +32704,7 @@ protoOf(ImportResult).p2q = function (map) {
   while (inductionVariable < last) {
     var element = tmp0[inductionVariable];
     inductionVariable = inductionVariable + 1 | 0;
-    var tmp0_safe_receiver = this.n2q_1.i2(element.rasterId);
+    var tmp0_safe_receiver = this.q2q_1.i2(element.rasterId);
     var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : toLongOrNull(tmp0_safe_receiver);
     var tmp_0;
     if (tmp1_safe_receiver == null) {
@@ -32544,11 +32736,11 @@ protoOf(ImportResult).p2q = function (map) {
   return copyToArray(list);
 };
 protoOf(ImportResult).toString = function () {
-  return 'ImportResult(ids=' + toString(this.n2q_1) + ', added=' + this.o2q_1 + ')';
+  return 'ImportResult(ids=' + toString(this.q2q_1) + ', added=' + this.r2q_1 + ')';
 };
 protoOf(ImportResult).hashCode = function () {
-  var result = hashCode(this.n2q_1);
-  result = imul(result, 31) + this.o2q_1 | 0;
+  var result = hashCode(this.q2q_1);
+  result = imul(result, 31) + this.r2q_1 | 0;
   return result;
 };
 protoOf(ImportResult).equals = function (other) {
@@ -32557,9 +32749,9 @@ protoOf(ImportResult).equals = function (other) {
   if (!(other instanceof ImportResult))
     return false;
   var tmp0_other_with_cast = other instanceof ImportResult ? other : THROW_CCE();
-  if (!equals(this.n2q_1, tmp0_other_with_cast.n2q_1))
+  if (!equals(this.q2q_1, tmp0_other_with_cast.q2q_1))
     return false;
-  if (!(this.o2q_1 === tmp0_other_with_cast.o2q_1))
+  if (!(this.r2q_1 === tmp0_other_with_cast.r2q_1))
     return false;
   return true;
 };
@@ -32634,7 +32826,7 @@ function MapRasterStore$load$lambda_0(rows) {
   }
   var rasters = destination;
   // Inline function 'kotlin.check' call
-  if (!MapStore_instance.k2n(rasters)) {
+  if (!MapStore_instance.n2n(rasters)) {
     var message = '\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u044F \u0440\u0430\u0441\u0442\u0440\u043E\u0432';
     throw IllegalStateException_init_$Create$(toString(message));
   }
@@ -32642,12 +32834,12 @@ function MapRasterStore$load$lambda_0(rows) {
 }
 function MapRasterStore$record$lambda($entry) {
   return function (o) {
-    o.raster = CadJson_instance.eu($entry.o2k_1);
-    o.blob = $entry.q2k_1;
-    o.revision = $entry.r2k_1 + 1 | 0;
-    if ($entry.s2k_1)
+    o.raster = CadJson_instance.eu($entry.r2k_1);
+    o.blob = $entry.t2k_1;
+    o.revision = $entry.u2k_1 + 1 | 0;
+    if ($entry.v2k_1)
       o.embeddedGeoref = true;
-    $entry.p2k_1.h2q(o);
+    $entry.s2k_1.k2q(o);
     return Unit_instance;
   };
 }
@@ -32685,7 +32877,7 @@ function MapRasterStore$deleteFile$lambda$lambda($lookup, $entry, $store) {
       // Inline function 'kotlin.takeIf' call
       var this_0 = raster.st_1.toString();
       var tmp_2;
-      if (raster.ut_1 === $entry.o2k_1.ut_1) {
+      if (raster.ut_1 === $entry.r2k_1.ut_1) {
         tmp_2 = this_0;
       } else {
         tmp_2 = null;
@@ -32700,7 +32892,7 @@ function MapRasterStore$deleteFile$lambda$lambda($lookup, $entry, $store) {
     }
     var ids = toSet(destination);
     var tmp_3;
-    if (MapStore_instance.m2n(ids)) {
+    if (MapStore_instance.p2n(ids)) {
       // Inline function 'kotlin.collections.forEach' call
       var _iterator__ex2g4s = ids.j();
       while (_iterator__ex2g4s.k()) {
@@ -32742,7 +32934,7 @@ function MapRasterStore$addFromArchive$lambda$lambda($lookup, $store, $entries, 
     }
     var rows = destination;
     var tmp_0;
-    if (!MapStore_instance.k2n(rows)) {
+    if (!MapStore_instance.n2n(rows)) {
       tmp_0 = $store.transaction.abort();
     } else {
       // Inline function 'kotlin.collections.associate' call
@@ -32753,7 +32945,7 @@ function MapRasterStore$addFromArchive$lambda$lambda($lookup, $store, $entries, 
       while (_iterator__ex2g4s.k()) {
         var element = _iterator__ex2g4s.l();
         // Inline function 'kotlin.collections.plusAssign' call
-        var pair = to(element.l2q(), element.et());
+        var pair = to(element.o2q(), element.et());
         destination_0.l3(pair.vb_1, pair.wb_1);
       }
       var matching = toMutableMap(destination_0);
@@ -32771,14 +32963,14 @@ function MapRasterStore$addFromArchive$lambda$lambda($lookup, $store, $entries, 
       while (_iterator__ex2g4s_1.k()) {
         var entry = _iterator__ex2g4s_1.l();
         // Inline function 'kotlin.collections.getOrPut' call
-        var key = entry.l2q();
+        var key = entry.o2q();
         var value = matching.i2(key);
         var tmp_1;
         if (value == null) {
-          var newId = JournalStore_getInstance().g2k();
+          var newId = JournalStore_getInstance().j2k();
           while (!usedIds.f(newId))
-            newId = JournalStore_getInstance().g2k();
-          var imported = entry.k2p(entry.o2k_1.dw(newId), VOID, VOID, 0);
+            newId = JournalStore_getInstance().j2k();
+          var imported = entry.n2p(entry.r2k_1.dw(newId), VOID, VOID, 0);
           $store.add(record(MapRasterStore_instance, imported), newId.toString());
           var _unary__edvuaz = $added._v;
           $added._v = _unary__edvuaz + 1 | 0;
@@ -32827,7 +33019,7 @@ function MapRasterStore$edit$lambda$lambda($lookup, $entry, $store, $action, $ke
     } else {
       var tmp0_safe_receiver = num_0(old.revision);
       var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : numberToInt(tmp0_safe_receiver);
-      tmp_0 = !((tmp1_elvis_lhs == null ? 1 : tmp1_elvis_lhs) === $entry.r2k_1);
+      tmp_0 = !((tmp1_elvis_lhs == null ? 1 : tmp1_elvis_lhs) === $entry.u2k_1);
     }
     if (tmp_0) {
       tmp = $store.transaction.abort();
@@ -32846,9 +33038,9 @@ function MapRasterStore$edit$lambda($entry, $action) {
   };
 }
 function MapRasterStore() {
-  this.k2k_1 = null;
+  this.n2k_1 = null;
 }
-protoOf(MapRasterStore).l2k = function () {
+protoOf(MapRasterStore).o2k = function () {
   var tmp0 = request_0(this, 'readonly', MapRasterStore$load$lambda);
   // Inline function 'kotlin.js.then' call
   var onFulfilled = MapRasterStore$load$lambda_0;
@@ -32856,10 +33048,10 @@ protoOf(MapRasterStore).l2k = function () {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0.then(onFulfilled);
 };
-protoOf(MapRasterStore).q2q = function (entry) {
+protoOf(MapRasterStore).t2q = function (entry) {
   var value = record(this, entry);
   var tmp;
-  if (entry.r2k_1 === 0) {
+  if (entry.u2k_1 === 0) {
     tmp = request_0(this, 'readwrite', MapRasterStore$put$lambda(value, entry));
   } else {
     tmp = edit(this, entry, MapRasterStore$put$lambda_0(value));
@@ -32871,7 +33063,7 @@ protoOf(MapRasterStore).q2q = function (entry) {
   // Inline function 'kotlin.js.asDynamic' call
   return saved.then(onFulfilled);
 };
-protoOf(MapRasterStore).r2q = function (entry) {
+protoOf(MapRasterStore).u2q = function (entry) {
   var tmp0 = edit(this, entry, MapRasterStore$deleteFile$lambda(entry));
   // Inline function 'kotlin.js.then' call
   var onFulfilled = MapRasterStore$deleteFile$lambda_0;
@@ -32879,7 +33071,7 @@ protoOf(MapRasterStore).r2q = function (entry) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0.then(onFulfilled);
 };
-protoOf(MapRasterStore).s2q = function (entries) {
+protoOf(MapRasterStore).v2q = function (entries) {
   if (entries.n())
     return Promise.resolve(new ImportResult(emptyMap(), 0));
   // Inline function 'kotlin.collections.mutableMapOf' call
@@ -32897,7 +33089,7 @@ function MapRasterStore_getInstance() {
   return MapRasterStore_instance;
 }
 function attached($this) {
-  var tmp0_safe_receiver = MapStore_instance.n2k($this.u2q_1.id);
+  var tmp0_safe_receiver = MapStore_instance.q2k($this.x2q_1.id);
   // Inline function 'kotlin.collections.orEmpty' call
   var tmp0_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.rasterLinks;
   var tmp;
@@ -32922,7 +33114,7 @@ function attached($this) {
   }
   var links = destination;
   // Inline function 'kotlin.collections.mapNotNull' call
-  var tmp0 = $this.w2q_1;
+  var tmp0 = $this.z2q_1;
   // Inline function 'kotlin.collections.mapNotNullTo' call
   var destination_0 = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
@@ -32935,7 +33127,7 @@ function attached($this) {
       tmp_0 = null;
     } else {
       // Inline function 'kotlin.let' call
-      tmp_0 = element_0.j2q(tmp0_safe_receiver_0);
+      tmp_0 = element_0.m2q(tmp0_safe_receiver_0);
     }
     var tmp0_safe_receiver_1 = tmp_0;
     if (tmp0_safe_receiver_1 == null)
@@ -32950,10 +33142,10 @@ function attached($this) {
 function updateLink($this, id, change) {
   var key = id.toString();
   var tmp = MapStore_instance;
-  var tmp_0 = $this.u2q_1.id;
-  var saved = tmp.l2n(tmp_0, MapRasters$updateLink$lambda(key, change));
+  var tmp_0 = $this.x2q_1.id;
+  var saved = tmp.o2n(tmp_0, MapRasters$updateLink$lambda(key, change));
   if (saved) {
-    $this.v2q_1.e2q(attached($this));
+    $this.y2q_1.h2q(attached($this));
   }
   return saved;
 }
@@ -32964,7 +33156,7 @@ function openLibrary($this) {
   dialog('\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u043E\u0432', true, MapRasters$openLibrary$lambda($this));
 }
 function rename($this, id, after) {
-  var tmp0 = $this.w2q_1;
+  var tmp0 = $this.z2q_1;
   var tmp$ret$1;
   $l$block: {
     // Inline function 'kotlin.collections.firstOrNull' call
@@ -32997,12 +33189,12 @@ function pickImage($this, dlg, redraw) {
   input.click();
 }
 function place($this, name, width, height, blob) {
-  var center = $this.t2q_1.getCenter().wrap();
+  var center = $this.w2q_1.getCenter().wrap();
   var tmp = center.lat;
   var lat = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : THROW_CCE();
   var tmp_0 = center.lng;
   var lon = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
-  var bounds = $this.t2q_1.getBounds();
+  var bounds = $this.w2q_1.getBounds();
   var tmp_1 = bounds.getNorth();
   var tmp_2 = (!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : THROW_CCE();
   var tmp_3 = bounds.getSouth();
@@ -33015,8 +33207,8 @@ function place($this, name, width, height, blob) {
   // Inline function 'kotlin.comparisons.minOf' call
   var a_0 = tmp_5 - ((!(tmp_6 == null) ? typeof tmp_6 === 'number' : false) ? tmp_6 : THROW_CCE());
   var lonSpan = Math.min(a_0, 2.0);
-  var settings = MapCoords_instance.w2o($this.u2q_1);
-  var id = JournalStore_getInstance().g2k();
+  var settings = MapCoords_instance.z2o($this.x2q_1);
+  var id = JournalStore_getInstance().j2k();
   var tmp0_elvis_lhs = place$inCrs(settings, lat, lon, latSpan, lonSpan, width, height, id, name, blob, settings.v1m());
   var tmp1_elvis_lhs = tmp0_elvis_lhs == null ? place$inCrs(settings, lat, lon, latSpan, lonSpan, width, height, id, name, blob, MapCoordinateSystem_WGS84_getInstance()) : tmp0_elvis_lhs;
   var tmp_7;
@@ -33028,7 +33220,7 @@ function place($this, name, width, height, blob) {
   return tmp_7;
 }
 function georef($this, id) {
-  var tmp0 = $this.w2q_1;
+  var tmp0 = $this.z2q_1;
   var tmp$ret$1;
   $l$block: {
     // Inline function 'kotlin.collections.firstOrNull' call
@@ -33050,21 +33242,21 @@ function georef($this, id) {
     tmp = tmp0_elvis_lhs;
   }
   var entry = tmp;
-  georefMapRaster(entry, $this.u2q_1, MapRasters$georef$lambda($this));
+  georefMapRaster(entry, $this.x2q_1, MapRasters$georef$lambda($this));
 }
 function focus($this, entry) {
-  if (!$this.v2q_1.f2q(entry)) {
+  if (!$this.y2q_1.i2q(entry)) {
     toast('\u0420\u0430\u0441\u0442\u0440 \u0432\u044B\u0445\u043E\u0434\u0438\u0442 \u0437\u0430 \u043E\u0431\u043B\u0430\u0441\u0442\u044C \u0441\u0438\u0441\u0442\u0435\u043C\u044B \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442 \u0438\u043B\u0438 \u043A\u0430\u0440\u0442\u044B');
   }
 }
 function save_2($this, entry, after) {
-  if ($this.x2q_1 || $this.y2q_1)
+  if ($this.a2r_1 || $this.b2r_1)
     return Unit_instance;
-  var tmp = MapRasterStore_instance.q2q(entry);
+  var tmp = MapRasterStore_instance.t2q(entry);
   change($this, tmp, MapRasters$save$lambda(entry, $this, after));
 }
 function change($this, pending, after) {
-  $this.y2q_1 = true;
+  $this.b2r_1 = true;
   // Inline function 'kotlin.js.then' call
   var onFulfilled = MapRasters$change$lambda($this, after);
   // Inline function 'kotlin.js.unsafeCast' call
@@ -33073,16 +33265,16 @@ function change($this, pending, after) {
   tmp.catch(MapRasters$change$lambda_0($this));
 }
 function sam$kotlin_Comparator$0_5(function_0) {
-  this.a2r_1 = function_0;
+  this.d2r_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_5).ia = function (a, b) {
-  return this.a2r_1(a, b);
+  return this.d2r_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_5).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_5).c3 = function () {
-  return this.a2r_1;
+  return this.d2r_1;
 };
 protoOf(sam$kotlin_Comparator$0_5).equals = function (other) {
   var tmp;
@@ -33103,16 +33295,16 @@ protoOf(sam$kotlin_Comparator$0_5).hashCode = function () {
   return hashCode(this.c3());
 };
 function sam$kotlin_Comparator$0_6(function_0) {
-  this.b2r_1 = function_0;
+  this.e2r_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_6).ia = function (a, b) {
-  return this.b2r_1(a, b);
+  return this.e2r_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_6).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_6).c3 = function () {
-  return this.b2r_1;
+  return this.e2r_1;
 };
 protoOf(sam$kotlin_Comparator$0_6).equals = function (other) {
   var tmp;
@@ -33134,7 +33326,7 @@ protoOf(sam$kotlin_Comparator$0_6).hashCode = function () {
 };
 function place$inCrs(settings, lat, lon, latSpan, lonSpan, $width, $height, id, $name, $blob, system) {
   var crs = mapRasterCrs(system, settings, lat, lon);
-  var tmp0_elvis_lhs = crs.j2p(lat, lon);
+  var tmp0_elvis_lhs = crs.m2p(lat, lon);
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return null;
@@ -33142,7 +33334,7 @@ function place$inCrs(settings, lat, lon, latSpan, lonSpan, $width, $height, id, 
     tmp = tmp0_elvis_lhs;
   }
   var origin = tmp;
-  var tmp1_elvis_lhs = crs.j2p(coerceAtLeast_0(lat - latSpan / 2, -85.0), lon + lonSpan / 2);
+  var tmp1_elvis_lhs = crs.m2p(coerceAtLeast_0(lat - latSpan / 2, -85.0), lon + lonSpan / 2);
   var tmp_0;
   if (tmp1_elvis_lhs == null) {
     return null;
@@ -33150,7 +33342,7 @@ function place$inCrs(settings, lat, lon, latSpan, lonSpan, $width, $height, id, 
     tmp_0 = tmp1_elvis_lhs;
   }
   var corner = tmp_0;
-  var east = crs.g2p() ? longitudeNear(corner.pf_1, origin.pf_1) : corner.pf_1;
+  var east = crs.j2p() ? longitudeNear(corner.pf_1, origin.pf_1) : corner.pf_1;
   // Inline function 'kotlin.math.abs' call
   var x = east - origin.pf_1;
   var tmp0 = Math.abs(x) / $width;
@@ -33167,7 +33359,7 @@ function place$inCrs(settings, lat, lon, latSpan, lonSpan, $width, $height, id, 
   // Inline function 'kotlin.takeIf' call
   var this_0 = new MapRaster(new CadRaster(id, $name, file, $width, $height, transform), crs, $blob);
   var tmp_2;
-  if (!(this_0.i2p(16) == null)) {
+  if (!(this_0.l2p(16) == null)) {
     tmp_2 = this_0;
   } else {
     tmp_2 = null;
@@ -33183,14 +33375,14 @@ function MapRasters$loaded$lambda$lambda(a, b) {
 function MapRasters$loaded$lambda(this$0) {
   return function (list) {
     var tmp;
-    if (!this$0.x2q_1) {
+    if (!this$0.a2r_1) {
       var tmp_0 = this$0;
       // Inline function 'kotlin.collections.sortedBy' call
       // Inline function 'kotlin.comparisons.compareBy' call
       var tmp_1 = MapRasters$loaded$lambda$lambda;
       var tmp$ret$0 = new sam$kotlin_Comparator$0_5(tmp_1);
-      tmp_0.w2q_1 = sortedWith(list, tmp$ret$0);
-      this$0.v2q_1.e2q(attached(this$0));
+      tmp_0.z2q_1 = sortedWith(list, tmp$ret$0);
+      this$0.y2q_1.h2q(attached(this$0));
       tmp = Unit_instance;
     }
     return true;
@@ -33202,7 +33394,7 @@ function MapRasters$loaded$lambda_0(it) {
 function MapRasters$manage$lambda(this$0) {
   return function (ok) {
     var tmp;
-    if (this$0.x2q_1 || !(document.querySelector('.scrim') == null)) {
+    if (this$0.a2r_1 || !(document.querySelector('.scrim') == null)) {
       return Unit_instance;
     }
     var tmp_0;
@@ -33273,7 +33465,7 @@ function invoke$draw_4(list, this$0, $dlg) {
   var _iterator__ex2g4s = linked.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var raster = element.o2k_1;
+    var raster = element.r2k_1;
     div(list, 'card raster-item', MapRasters$openList$lambda$draw$lambda_0(raster, element, this$0, $dlg, list));
   }
 }
@@ -33286,7 +33478,7 @@ function MapRasters$openList$lambda$lambda$lambda($list, this$0, $dlg) {
 function MapRasters$openList$lambda$lambda(this$0, $dlg, $list) {
   return function (it) {
     var tmp;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       pickImage(this$0, $dlg, MapRasters$openList$lambda$lambda$lambda($list, this$0, $dlg));
       tmp = Unit_instance;
     }
@@ -33296,7 +33488,7 @@ function MapRasters$openList$lambda$lambda(this$0, $dlg, $list) {
 function MapRasters$openList$lambda$lambda_0(this$0, $dlg) {
   return function (it) {
     var tmp;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       $dlg.r26();
       openLibrary(this$0);
       tmp = Unit_instance;
@@ -33323,8 +33515,8 @@ function MapRasters$openList$lambda$draw$lambda$lambda($raster) {
 function MapRasters$openList$lambda$draw$lambda$lambda_0($raster, $entry) {
   return function ($this$p) {
     var fit = RasterGeoref_instance.t10($raster.yt_1, $raster.zt_1);
-    var status = !(fit == null) ? $raster.zt_1.n10_1 : $entry.s2k_1 ? '\u041F\u0440\u0438\u0432\u044F\u0437\u043A\u0430 GeoTIFF' : $raster.yt_1.o() === 2 ? '\u041F\u043E\u0434\u043E\u0431\u0438\u0435' : $raster.yt_1.o() === 1 ? '\u0421\u0434\u0432\u0438\u0433' : '\u0411\u0435\u0437 \u043F\u0440\u0438\u0432\u044F\u0437\u043A\u0438';
-    text($this$p, $entry.p2k_1.ax() + ' \xB7 ' + $raster.vt_1 + ' \xD7 ' + $raster.wt_1 + ' px \xB7 ' + status + ' \xB7 \u0442\u043E\u0447\u0435\u043A: ' + $raster.yt_1.o());
+    var status = !(fit == null) ? $raster.zt_1.n10_1 : $entry.v2k_1 ? '\u041F\u0440\u0438\u0432\u044F\u0437\u043A\u0430 GeoTIFF' : $raster.yt_1.o() === 2 ? '\u041F\u043E\u0434\u043E\u0431\u0438\u0435' : $raster.yt_1.o() === 1 ? '\u0421\u0434\u0432\u0438\u0433' : '\u0411\u0435\u0437 \u043F\u0440\u0438\u0432\u044F\u0437\u043A\u0438';
+    text($this$p, $entry.s2k_1.ax() + ' \xB7 ' + $raster.vt_1 + ' \xD7 ' + $raster.wt_1 + ' px \xB7 ' + status + ' \xB7 \u0442\u043E\u0447\u0435\u043A: ' + $raster.yt_1.o());
     return Unit_instance;
   };
 }
@@ -33343,7 +33535,7 @@ function MapRasters$openList$lambda$draw$lambda$lambda$lambda($entry, $percent) 
 function MapRasters$openList$lambda$draw$lambda$lambda_1(this$0, $entry) {
   return function (percent) {
     var tmp;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       var tmp_0 = $entry.et();
       updateLink(this$0, tmp_0, MapRasters$openList$lambda$draw$lambda$lambda$lambda($entry, percent));
       tmp = Unit_instance;
@@ -33354,7 +33546,7 @@ function MapRasters$openList$lambda$draw$lambda$lambda_1(this$0, $entry) {
 function MapRasters$openList$lambda$draw$lambda$lambda$lambda_0(this$0, $dlg, $entry) {
   return function (it) {
     var tmp;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       $dlg.r26();
       georef(this$0, $entry.et());
       tmp = Unit_instance;
@@ -33385,7 +33577,7 @@ function MapRasters$openList$lambda$draw$lambda$lambda$lambda_2(this$0, $entry, 
   return function (it) {
     var tmp;
     var tmp_0;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       var tmp_1 = $entry.et();
       tmp_0 = updateLink(this$0, tmp_1, MapRasters$openList$lambda$draw$lambda$lambda$lambda$lambda($entry));
     } else {
@@ -33407,7 +33599,7 @@ function MapRasters$openList$lambda$draw$lambda$lambda$lambda$lambda_0($list, th
 function MapRasters$openList$lambda$draw$lambda$lambda$lambda_3(this$0, $entry, $list, $dlg) {
   return function (it) {
     var tmp;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       var tmp_0 = $entry.et();
       rename(this$0, tmp_0, MapRasters$openList$lambda$draw$lambda$lambda$lambda$lambda_0($list, this$0, $dlg));
       tmp = Unit_instance;
@@ -33422,7 +33614,7 @@ function MapRasters$openList$lambda$draw$lambda$lambda$lambda_4(this$0, $entry, 
   return function (it) {
     var tmp;
     var tmp_0;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       var tmp_1 = $entry.et();
       tmp_0 = updateLink(this$0, tmp_1, MapRasters$openList$lambda$draw$lambda$lambda$lambda$lambda_1);
     } else {
@@ -33479,10 +33671,10 @@ function invoke$draw_5(list, this$0, $dlg) {
     destination.f(tmp$ret$1);
   }
   var linked = destination;
-  if (this$0.w2q_1.n()) {
+  if (this$0.z2q_1.n()) {
     p(list, 'muted', MapRasters$openLibrary$lambda$draw$lambda);
   }
-  var _iterator__ex2g4s_0 = this$0.w2q_1.j();
+  var _iterator__ex2g4s_0 = this$0.z2q_1.j();
   while (_iterator__ex2g4s_0.k()) {
     var entry = _iterator__ex2g4s_0.l();
     div(list, 'card raster-item', MapRasters$openLibrary$lambda$draw$lambda_0(entry, linked, this$0, $dlg, list));
@@ -33507,13 +33699,13 @@ function MapRasters$openLibrary$lambda$draw$lambda($this$p) {
 }
 function MapRasters$openLibrary$lambda$draw$lambda$lambda($entry) {
   return function ($this$h3) {
-    text($this$h3, $entry.o2k_1.tt_1);
+    text($this$h3, $entry.r2k_1.tt_1);
     return Unit_instance;
   };
 }
 function MapRasters$openLibrary$lambda$draw$lambda$lambda_0($entry) {
   return function ($this$p) {
-    text($this$p, $entry.p2k_1.ax());
+    text($this$p, $entry.s2k_1.ax());
     return Unit_instance;
   };
 }
@@ -33526,7 +33718,7 @@ function MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda(this$0, $entry,
   return function (it) {
     var tmp;
     var tmp_0;
-    if (!this$0.y2q_1) {
+    if (!this$0.b2r_1) {
       var tmp_1 = $entry.et();
       tmp_0 = updateLink(this$0, tmp_1, MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda($entry));
     } else {
@@ -33547,25 +33739,25 @@ function MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda$lambda(t
   return function () {
     var tmp = this$0;
     // Inline function 'kotlin.collections.filterNot' call
-    var tmp0 = this$0.w2q_1;
+    var tmp0 = this$0.z2q_1;
     // Inline function 'kotlin.collections.filterNotTo' call
     var destination = ArrayList_init_$Create$();
     var _iterator__ex2g4s = tmp0.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      if (!(element.o2k_1.ut_1 === $name)) {
+      if (!(element.r2k_1.ut_1 === $name)) {
         destination.f(element);
       }
     }
-    tmp.w2q_1 = destination;
-    this$0.v2q_1.e2q(attached(this$0));
+    tmp.z2q_1 = destination;
+    this$0.y2q_1.h2q(attached(this$0));
     invoke$draw_5($list, this$0, $dlg);
     return Unit_instance;
   };
 }
 function MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda_1(this$0, $entry, $name, $list, $dlg) {
   return function () {
-    var tmp = MapRasterStore_instance.r2q($entry);
+    var tmp = MapRasterStore_instance.u2q($entry);
     change(this$0, tmp, MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda$lambda(this$0, $name, $list, $dlg));
     return Unit_instance;
   };
@@ -33573,16 +33765,16 @@ function MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda_1(this$0
 function MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda_0(this$0, $entry, $list, $dlg) {
   return function (it) {
     var tmp;
-    if (!this$0.y2q_1) {
-      var name = $entry.o2k_1.ut_1;
+    if (!this$0.b2r_1) {
+      var name = $entry.r2k_1.ut_1;
       // Inline function 'kotlin.collections.filter' call
-      var tmp0 = this$0.w2q_1;
+      var tmp0 = this$0.z2q_1;
       // Inline function 'kotlin.collections.filterTo' call
       var destination = ArrayList_init_$Create$();
       var _iterator__ex2g4s = tmp0.j();
       while (_iterator__ex2g4s.k()) {
         var element = _iterator__ex2g4s.l();
-        if (element.o2k_1.ut_1 === name) {
+        if (element.r2k_1.ut_1 === name) {
           destination.f(element);
         }
       }
@@ -33635,9 +33827,9 @@ function MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda_0(this$0, $entr
       var maps = destination_1;
       var tmp_1;
       if (maps.n()) {
-        tmp_1 = $entry.o2k_1.tt_1;
+        tmp_1 = $entry.r2k_1.tt_1;
       } else {
-        tmp_1 = $entry.o2k_1.tt_1 + '. \u0420\u0430\u0441\u0442\u0440 \u0431\u0443\u0434\u0435\u0442 \u0443\u0431\u0440\u0430\u043D \u0441 \u043A\u0430\u0440\u0442: ' + joinToString(maps, VOID, VOID, VOID, VOID, VOID, MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda_0) + '.';
+        tmp_1 = $entry.r2k_1.tt_1 + '. \u0420\u0430\u0441\u0442\u0440 \u0431\u0443\u0434\u0435\u0442 \u0443\u0431\u0440\u0430\u043D \u0441 \u043A\u0430\u0440\u0442: ' + joinToString(maps, VOID, VOID, VOID, VOID, VOID, MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda_0) + '.';
       }
       var message = tmp_1;
       confirmDialog('\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0444\u0430\u0439\u043B \u0440\u0430\u0441\u0442\u0440\u0430?', message, VOID, VOID, MapRasters$openLibrary$lambda$draw$lambda$lambda$lambda$lambda_1(this$0, $entry, name, $list, $dlg));
@@ -33698,19 +33890,19 @@ function MapRasters$rename$lambda$lambda_0($name, $entry, this$0, $dlg, $after) 
     var tmp;
     // Inline function 'kotlin.text.isEmpty' call
     if (charSequenceLength(this_1) === 0) {
-      tmp = $entry.o2k_1.tt_1;
+      tmp = $entry.r2k_1.tt_1;
     } else {
       tmp = this_1;
     }
     var value = tmp;
-    var tmp_0 = $entry.k2p($entry.o2k_1.dw(VOID, value));
+    var tmp_0 = $entry.n2p($entry.r2k_1.dw(VOID, value));
     save_2(this$0, tmp_0, MapRasters$rename$lambda$lambda$lambda($dlg, $after));
     return Unit_instance;
   };
 }
 function MapRasters$rename$lambda($entry, this$0, $after) {
   return function ($this$dialog, dlg) {
-    var tmp0_initial = $entry.o2k_1.tt_1;
+    var tmp0_initial = $entry.r2k_1.tt_1;
     var name = field($this$dialog, '\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', null, VOID, VOID, false, tmp0_initial);
     button(dlg.q26_1, 'btn text', '\u041E\u0442\u043C\u0435\u043D\u0430', VOID, MapRasters$rename$lambda$lambda(dlg));
     button(dlg.q26_1, 'btn', '\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C', VOID, MapRasters$rename$lambda$lambda_0(name, $entry, this$0, dlg, $after));
@@ -33737,9 +33929,9 @@ function MapRasters$pickImage$lambda$lambda$lambda(this$0, $file, $blob, $dlg, $
     var tmp_0 = bitmap.height;
     var height = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
     bitmap.close();
-    this$0.y2q_1 = false;
+    this$0.b2r_1 = false;
     var tmp_1;
-    if (this$0.x2q_1) {
+    if (this$0.a2r_1) {
       return Unit_instance;
     }
     // Inline function 'kotlin.text.ifBlank' call
@@ -33769,9 +33961,9 @@ function MapRasters$pickImage$lambda$lambda(this$0, $file, $dlg, $redraw) {
 }
 function MapRasters$pickImage$lambda$lambda_0(this$0) {
   return function (it) {
-    this$0.y2q_1 = false;
+    this$0.b2r_1 = false;
     var tmp;
-    if (!this$0.x2q_1) {
+    if (!this$0.a2r_1) {
       toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u044C \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435: ' + it.message);
       tmp = Unit_instance;
     }
@@ -33790,12 +33982,12 @@ function MapRasters$pickImage$lambda($input, this$0, $dlg, $redraw) {
     }
     var file = tmp;
     var tmp_0;
-    if (this$0.y2q_1 || this$0.x2q_1) {
+    if (this$0.b2r_1 || this$0.a2r_1) {
       return Unit_instance;
     }
-    this$0.y2q_1 = true;
+    this$0.b2r_1 = true;
     toast('\u0417\u0430\u0433\u0440\u0443\u0436\u0430\u044E \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u0435\u2026');
-    var tmp0 = CadRasterStore_instance.n2g(file);
+    var tmp0 = CadRasterStore_instance.q2g(file);
     // Inline function 'kotlin.js.then' call
     var onFulfilled = MapRasters$pickImage$lambda$lambda(this$0, file, $dlg, $redraw);
     // Inline function 'kotlin.js.unsafeCast' call
@@ -33826,15 +34018,15 @@ function MapRasters$save$lambda$lambda(a, b) {
 }
 function MapRasters$save$lambda$lambda_0($saved) {
   return function (it) {
-    return rasterLink($saved.et(), $saved.o2k_1.bu_1, $saved.o2k_1.au_1);
+    return rasterLink($saved.et(), $saved.r2k_1.bu_1, $saved.r2k_1.au_1);
   };
 }
 function MapRasters$save$lambda($entry, this$0, $after) {
   return function () {
-    var saved = $entry.k2p(VOID, VOID, VOID, $entry.r2k_1 + 1 | 0);
+    var saved = $entry.n2p(VOID, VOID, VOID, $entry.u2k_1 + 1 | 0);
     var tmp = this$0;
     // Inline function 'kotlin.collections.filterNot' call
-    var tmp0 = this$0.w2q_1;
+    var tmp0 = this$0.z2q_1;
     // Inline function 'kotlin.collections.filterNotTo' call
     var destination = ArrayList_init_$Create$();
     var _iterator__ex2g4s = tmp0.j();
@@ -33849,10 +34041,10 @@ function MapRasters$save$lambda($entry, this$0, $after) {
     // Inline function 'kotlin.comparisons.compareBy' call
     var tmp_0 = MapRasters$save$lambda$lambda;
     var tmp$ret$3 = new sam$kotlin_Comparator$0_6(tmp_0);
-    tmp.w2q_1 = sortedWith(this_0, tmp$ret$3);
+    tmp.z2q_1 = sortedWith(this_0, tmp$ret$3);
     var tmp_1;
     var tmp_2;
-    if ($entry.r2k_1 === 0) {
+    if ($entry.u2k_1 === 0) {
       var tmp_3 = saved.et();
       tmp_2 = !updateLink(this$0, tmp_3, MapRasters$save$lambda$lambda_0(saved));
     } else {
@@ -33862,7 +34054,7 @@ function MapRasters$save$lambda($entry, this$0, $after) {
       toast('\u0420\u0430\u0441\u0442\u0440 \u0441\u043E\u0445\u0440\u0430\u043D\u0451\u043D \u0432 \u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0435. \u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0435\u0433\u043E \u043A \u043A\u0430\u0440\u0442\u0435.');
       tmp_1 = Unit_instance;
     } else {
-      this$0.v2q_1.e2q(attached(this$0));
+      this$0.y2q_1.h2q(attached(this$0));
       tmp_1 = $after(saved);
     }
     return Unit_instance;
@@ -33870,17 +34062,17 @@ function MapRasters$save$lambda($entry, this$0, $after) {
 }
 function MapRasters$change$lambda(this$0, $after) {
   return function (_unused_var__etf5q3) {
-    this$0.y2q_1 = false;
-    if (!this$0.x2q_1)
+    this$0.b2r_1 = false;
+    if (!this$0.a2r_1)
       $after();
     return Unit_instance;
   };
 }
 function MapRasters$change$lambda_0(this$0) {
   return function (it) {
-    this$0.y2q_1 = false;
+    this$0.b2r_1 = false;
     var tmp;
-    if (!this$0.x2q_1) {
+    if (!this$0.a2r_1) {
       toast('\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u0440\u0430\u0441\u0442\u0440: ' + it.message);
       tmp = Unit_instance;
     }
@@ -33888,23 +34080,23 @@ function MapRasters$change$lambda_0(this$0) {
   };
 }
 function MapRasters(map, leaflet, project) {
-  this.t2q_1 = map;
-  this.u2q_1 = project;
-  this.v2q_1 = new MapRasterOverlay(this.t2q_1, leaflet);
-  this.w2q_1 = emptyList();
-  this.x2q_1 = false;
-  this.y2q_1 = false;
+  this.w2q_1 = map;
+  this.x2q_1 = project;
+  this.y2q_1 = new MapRasterOverlay(this.w2q_1, leaflet);
+  this.z2q_1 = emptyList();
+  this.a2r_1 = false;
+  this.b2r_1 = false;
   var tmp = this;
-  var tmp_0 = MapRasterStore_instance.l2k();
+  var tmp_0 = MapRasterStore_instance.o2k();
   var tmp_1 = tmp_0.then(MapRasters$loaded$lambda(this));
-  tmp.z2q_1 = tmp_1.catch(MapRasters$loaded$lambda_0);
+  tmp.c2r_1 = tmp_1.catch(MapRasters$loaded$lambda_0);
 }
 protoOf(MapRasters).r26 = function () {
-  this.x2q_1 = true;
-  this.v2q_1.r26();
+  this.a2r_1 = true;
+  this.y2q_1.r26();
 };
-protoOf(MapRasters).c2r = function () {
-  this.z2q_1.then(MapRasters$manage$lambda(this));
+protoOf(MapRasters).f2r = function () {
+  this.c2r_1.then(MapRasters$manage$lambda(this));
 };
 var leafletPromise;
 function loadLeaflet() {
@@ -34185,7 +34377,7 @@ function MapCoords$settingsDialog$lambda$lambda_8($s, $additional, $name, $datum
     var tmp_4;
     var tmp_5 = MapStore_instance;
     var tmp_6 = $map.id;
-    if (tmp_5.l2n(tmp_6, MapCoords$settingsDialog$lambda$lambda$lambda_0(settings))) {
+    if (tmp_5.o2n(tmp_6, MapCoords$settingsDialog$lambda$lambda$lambda_0(settings))) {
       $map.coordinateSettings = settings;
       $d.r26();
       tmp_4 = $onSaved();
@@ -34250,7 +34442,7 @@ function MapCoords$settingsDialog$lambda($s, $additional, $map, $onSaved) {
 }
 function MapCoords() {
 }
-protoOf(MapCoords).w2o = function (map) {
+protoOf(MapCoords).z2o = function (map) {
   var defaults = new CoordinateSettings();
   var tmp0_elvis_lhs = parse(this, map.coordinateSettings);
   var tmp;
@@ -34317,7 +34509,7 @@ protoOf(MapCoords).w2o = function (map) {
   var tmp_10 = num_0(local == null ? null : local.falseNorthing);
   return new CoordinateSettings(tmp_4, additional, tmp_5, readLocal(this, tmp_6, tmp_7, tmp_8, tmp_9, tmp_10, num_0(local == null ? null : local.scaleFactor)));
 };
-protoOf(MapCoords).h2n = function () {
+protoOf(MapCoords).k2n = function () {
   var tmp0_elvis_lhs = parse(this, Store_instance.r9('map.coords'));
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -34339,7 +34531,7 @@ protoOf(MapCoords).h2n = function () {
   var tmp_8 = num_0(local == null ? null : local.fn);
   return encode(this, new CoordinateSettings(tmp_2, VOID, tmp_3, readLocal(this, tmp_4, tmp_5, tmp_6, tmp_7, tmp_8, num_0(local == null ? null : local.k))));
 };
-protoOf(MapCoords).d2r = function (prefs) {
+protoOf(MapCoords).g2r = function (prefs) {
   if (prefs == null)
     return '{}';
   var tmp0_elvis_lhs = Companion_instance_3.t1r(legacyArchive$value(prefs, 'primary'));
@@ -34391,16 +34583,16 @@ protoOf(MapCoords).d2r = function (prefs) {
   var tmp5_safe_receiver = legacyArchive$value(prefs, 'local_scale');
   return encode(this, new CoordinateSettings(tmp, tmp_0, tmp_1, readLocal(this, tmp_2, tmp_3, tmp_4, tmp_5, tmp_6, tmp5_safe_receiver == null ? null : toDoubleOrNull(tmp5_safe_receiver))));
 };
-protoOf(MapCoords).e2r = function (s, lat, lon, system) {
+protoOf(MapCoords).h2r = function (s, lat, lon, system) {
   var value = s.a1n(lat, lon, system);
   return system.equals(MapCoordinateSystem_WGS84_getInstance()) ? value : s.y1m(system, s.w1m(lat, lon, system)) + ': ' + value;
 };
-protoOf(MapCoords).f2r = function (s, lat, lon, system, $super) {
+protoOf(MapCoords).i2r = function (s, lat, lon, system, $super) {
   system = system === VOID ? s.v1m() : system;
-  return $super === VOID ? this.e2r(s, lat, lon, system) : $super.e2r.call(this, s, lat, lon, system);
+  return $super === VOID ? this.h2r(s, lat, lon, system) : $super.h2r.call(this, s, lat, lon, system);
 };
-protoOf(MapCoords).g2r = function (map, onSaved) {
-  var s = {_v: this.w2o(map)};
+protoOf(MapCoords).j2r = function (map, onSaved) {
+  var s = {_v: this.z2o(map)};
   var additional = toMutableSet(s._v.r1m_1);
   dialog('\u0421\u0438\u0441\u0442\u0435\u043C\u0430 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442 \u043A\u0430\u0440\u0442\u044B', VOID, MapCoords$settingsDialog$lambda(s, additional, map, onSaved));
 };
@@ -34412,13 +34604,13 @@ function mapScreen(args) {
   var tmp0_safe_receiver = firstOrNull(args);
   var id = tmp0_safe_receiver == null ? null : toDoubleOrNull(tmp0_safe_receiver);
   if (!(id == null)) {
-    var m = MapStore_instance.n2k(id);
+    var m = MapStore_instance.q2k(id);
     if (m == null) {
       var main = Page_instance.z21('\u041A\u0430\u0440\u0442\u0430 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u0430', VOID, 'map');
       emptyState(main, 'map', '\u041A\u0430\u0440\u0442\u0430 \u0443\u0434\u0430\u043B\u0435\u043D\u0430 \u0438\u043B\u0438 \u043E\u0442\u043A\u0440\u044B\u0442\u0430 \u0432 \u0434\u0440\u0443\u0433\u043E\u043C \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 \u2014 \u0434\u0430\u043D\u043D\u044B\u0435 \u0445\u0440\u0430\u043D\u044F\u0442\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E \u0442\u0430\u043C, \u0433\u0434\u0435 \u0438\u0445 \u0441\u043E\u0437\u0434\u0430\u043B\u0438.');
       return Unit_instance;
     }
-    (new MapView(m)).v2m();
+    (new MapView(m)).y2m();
     return Unit_instance;
   }
   var tmp = Page_instance;
@@ -34455,7 +34647,7 @@ function openMapFile(file, target, onDone) {
   // Inline function 'kotlin.js.asDynamic' call
   var tmp$ret$1 = file.name.toLowerCase();
   if (endsWith(tmp$ret$1, '.nivel')) {
-    NivelFile_instance.t2k(file);
+    NivelFile_instance.w2k(file);
     return Unit_instance;
   }
   var reader = new FileReader();
@@ -34463,7 +34655,7 @@ function openMapFile(file, target, onDone) {
   reader.readAsText(file);
 }
 function _get_rasters__t4erwl($this) {
-  var tmp = $this.k2r_1;
+  var tmp = $this.n2r_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -34471,7 +34663,7 @@ function _get_rasters__t4erwl($this) {
   }
 }
 function _get_panel__cycb77($this) {
-  var tmp = $this.l2r_1;
+  var tmp = $this.o2r_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -34479,7 +34671,7 @@ function _get_panel__cycb77($this) {
   }
 }
 function _get_props__coyxsv($this) {
-  var tmp = $this.m2r_1;
+  var tmp = $this.p2r_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -34487,7 +34679,7 @@ function _get_props__coyxsv($this) {
   }
 }
 function _get_listBox__dmhp5o($this) {
-  var tmp = $this.n2r_1;
+  var tmp = $this.q2r_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -34495,7 +34687,7 @@ function _get_listBox__dmhp5o($this) {
   }
 }
 function _get_status__6f4rx5($this) {
-  var tmp = $this.o2r_1;
+  var tmp = $this.r2r_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -34503,7 +34695,7 @@ function _get_status__6f4rx5($this) {
   }
 }
 function _get_coordBar__vgtvvx($this) {
-  var tmp = $this.p2r_1;
+  var tmp = $this.s2r_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -34511,7 +34703,7 @@ function _get_coordBar__vgtvvx($this) {
   }
 }
 function _get_toolbar__iwevhy($this) {
-  var tmp = $this.q2r_1;
+  var tmp = $this.t2r_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -34532,13 +34724,13 @@ function resizeMap($this, shell) {
     // Inline function 'kotlin.let' call
     fitHeight($this, shell);
   }
-  if ($this.j2r_1 == null || $this.j2r_1.getContainer().isConnected != true)
+  if ($this.m2r_1 == null || $this.m2r_1.getContainer().isConnected != true)
     return Unit_instance;
-  $this.f2s_1 = true;
+  $this.i2s_1 = true;
   try {
-    $this.j2r_1.invalidateSize();
+    $this.m2r_1.invalidateSize();
   }finally {
-    $this.f2s_1 = false;
+    $this.i2s_1 = false;
   }
 }
 function resizeMap$default($this, shell, $super) {
@@ -34546,42 +34738,42 @@ function resizeMap$default($this, shell, $super) {
   return resizeMap($this, shell);
 }
 function save_3($this) {
-  MapStore_instance.j2n($this.h2r_1);
+  MapStore_instance.m2n($this.k2r_1);
 }
 function init($this, el) {
   var tmp = $this;
-  tmp.j2r_1 = $this.i2r_1.map(el, obj(MapView$init$lambda));
-  $this.i2r_1.control.scale(obj(MapView$init$lambda_0)).addTo($this.j2r_1);
+  tmp.m2r_1 = $this.l2r_1.map(el, obj(MapView$init$lambda));
+  $this.l2r_1.control.scale(obj(MapView$init$lambda_0)).addTo($this.m2r_1);
   setBasemap($this, Basemaps_getInstance().j22());
-  $this.s2r_1 = $this.i2r_1.layerGroup().addTo($this.j2r_1);
-  $this.t2r_1 = $this.i2r_1.layerGroup().addTo($this.j2r_1);
+  $this.v2r_1 = $this.l2r_1.layerGroup().addTo($this.m2r_1);
+  $this.w2r_1 = $this.l2r_1.layerGroup().addTo($this.m2r_1);
   buildToolbar($this);
   render_0($this);
-  var view = MapStore_instance.n2n($this.h2r_1.id);
+  var view = MapStore_instance.q2n($this.k2r_1.id);
   var locateByIp = view == null && !fitAll($this);
   if (!(view == null)) {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
-    var tmp$ret$2 = [view.d2n_1, view.e2n_1];
-    $this.j2r_1.setView(tmp$ret$2, view.f2n_1);
+    var tmp$ret$2 = [view.g2n_1, view.h2n_1];
+    $this.m2r_1.setView(tmp$ret$2, view.i2n_1);
   } else if (locateByIp) {
     // Inline function 'kotlin.arrayOf' call
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp$ret$5 = [55.751, 37.618];
-    $this.j2r_1.setView(tmp$ret$5, 10);
+    $this.m2r_1.setView(tmp$ret$5, 10);
   }
-  $this.k2r_1 = new MapRasters($this.j2r_1, $this.i2r_1, $this.h2r_1);
+  $this.n2r_1 = new MapRasters($this.m2r_1, $this.l2r_1, $this.k2r_1);
   var tmp_0 = App_getInstance();
   tmp_0.k22(MapView$init$lambda_1($this));
-  $this.j2r_1.on('moveend', MapView$init$lambda_2($this));
+  $this.m2r_1.on('moveend', MapView$init$lambda_2($this));
   if (locateByIp) {
     centerByIp($this);
   }
-  $this.j2r_1.on('mousemove', MapView$init$lambda_3($this));
-  $this.j2r_1.on('click', MapView$init$lambda_4($this));
-  document.addEventListener('keydown', $this.g2s_1);
+  $this.m2r_1.on('mousemove', MapView$init$lambda_3($this));
+  $this.m2r_1.on('click', MapView$init$lambda_4($this));
+  document.addEventListener('keydown', $this.j2s_1);
   var tmp_1 = window;
   tmp_1.setTimeout(MapView$init$lambda_5($this), 50);
   updateCoords($this);
@@ -34589,7 +34781,7 @@ function init($this, el) {
 function centerByIp($this) {
   var controller = new AbortController();
   var cancel = MapView$centerByIp$lambda(controller);
-  $this.j2r_1.on('movestart', cancel);
+  $this.m2r_1.on('movestart', cancel);
   var tmp = App_getInstance();
   tmp.k22(MapView$centerByIp$lambda_0(controller));
   var tmp_0 = window;
@@ -34605,30 +34797,30 @@ function centerByIp($this) {
   tmp_3.catch(MapView$centerByIp$lambda_5(timeout, $this, cancel));
 }
 function setBasemap($this, b) {
-  if ($this.r2r_1 != null) {
-    $this.j2r_1.removeLayer($this.r2r_1);
+  if ($this.u2r_1 != null) {
+    $this.m2r_1.removeLayer($this.u2r_1);
   }
   var tmp = $this;
   var tmp_0 = Basemaps_getInstance().f26(b);
-  tmp.r2r_1 = $this.i2r_1.tileLayer(tmp_0, obj(MapView$setBasemap$lambda(b)));
-  $this.r2r_1.addTo($this.j2r_1);
-  $this.r2r_1.bringToBack();
+  tmp.u2r_1 = $this.l2r_1.tileLayer(tmp_0, obj(MapView$setBasemap$lambda(b)));
+  $this.u2r_1.addTo($this.m2r_1);
+  $this.u2r_1.bringToBack();
   Store_instance.u23('map.basemap', b.n25_1);
 }
 function Tool(id, icon, title) {
-  this.i2s_1 = id;
-  this.j2s_1 = icon;
-  this.k2s_1 = title;
+  this.l2s_1 = id;
+  this.m2s_1 = icon;
+  this.n2s_1 = title;
 }
 function buildToolbar($this) {
   clear(_get_toolbar__iwevhy($this));
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = $this.h2s_1.j();
+  var _iterator__ex2g4s = $this.k2s_1.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     var tmp = _get_toolbar__iwevhy($this);
-    var tmp_0 = $this.v2r_1 === element.i2s_1 ? 'map-tool on' : 'map-tool';
-    attr(button(tmp, tmp_0, null, element.j2s_1, MapView$buildToolbar$lambda($this, element)), 'title', element.k2s_1);
+    var tmp_0 = $this.y2r_1 === element.l2s_1 ? 'map-tool on' : 'map-tool';
+    attr(button(tmp, tmp_0, null, element.m2s_1, MapView$buildToolbar$lambda($this, element)), 'title', element.n2s_1);
   }
   span(_get_toolbar__iwevhy($this), 'map-tools-sep');
   var tmp_1 = _get_toolbar__iwevhy($this);
@@ -34643,23 +34835,23 @@ function buildToolbar($this) {
 function setTool($this, t) {
   var tmp;
   // Inline function 'kotlin.collections.isNotEmpty' call
-  if (!$this.y2r_1.n()) {
+  if (!$this.b2s_1.n()) {
     tmp = true;
   } else {
-    tmp = !($this.a2s_1 == null);
+    tmp = !($this.d2s_1 == null);
   }
   if (tmp) {
     cancelDraw($this);
   }
-  $this.v2r_1 = t;
+  $this.y2r_1 = t;
   if (!(t === 'select')) {
     select($this, null, null);
   }
-  $this.j2r_1.getContainer().classList.toggle('drawing', !(t === 'select'));
+  $this.m2r_1.getContainer().classList.toggle('drawing', !(t === 'select'));
   if (listOf(['line', 'polygon', 'route', 'ruler']).r(t))
-    $this.j2r_1.doubleClickZoom.disable();
+    $this.m2r_1.doubleClickZoom.disable();
   else
-    $this.j2r_1.doubleClickZoom.enable();
+    $this.m2r_1.doubleClickZoom.enable();
   buildToolbar($this);
   showStatus$default($this, t === 'point' ? '\u0429\u0451\u043B\u043A\u043D\u0438\u0442\u0435 \u043F\u043E \u043A\u0430\u0440\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0442\u043E\u0447\u043A\u0443. Esc \u2014 \u0432\u044B\u0445\u043E\u0434' : t === 'line' || t === 'polygon' ? '\u0429\u0435\u043B\u0447\u043A\u0438 \u2014 \u0432\u0435\u0440\u0448\u0438\u043D\u044B. \u0414\u0432\u043E\u0439\u043D\u043E\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u0438\u043B\u0438 Enter \u2014 \u0433\u043E\u0442\u043E\u0432\u043E, Backspace \u2014 \u0443\u0431\u0440\u0430\u0442\u044C \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044E\u044E, Esc \u2014 \u043E\u0442\u043C\u0435\u043D\u0430' : t === 'route' ? '\u0429\u0435\u043B\u0447\u043A\u0438 \u043F\u043E \u043A\u0430\u0440\u0442\u0435 \u0438\u043B\u0438 \u043F\u043E \u0442\u043E\u0447\u043A\u0430\u043C \u043A\u0430\u0440\u0442\u044B \u2014 \u0442\u043E\u0447\u043A\u0438 \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u0430 \u043F\u043E \u043F\u043E\u0440\u044F\u0434\u043A\u0443. Enter \u0438\u043B\u0438 \u0434\u0432\u043E\u0439\u043D\u043E\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u2014 \u0433\u043E\u0442\u043E\u0432\u043E' : t === 'ruler' ? '\u0429\u0435\u043B\u0447\u043A\u0438 \u2014 \u0442\u043E\u0447\u043A\u0438 \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u044F. Esc \u2014 \u0441\u0431\u0440\u043E\u0441\u0438\u0442\u044C' : null);
 }
@@ -34681,7 +34873,7 @@ function showStatus$default($this, text, extra, $super) {
 }
 function updateCoords($this) {
   clear(_get_coordBar__vgtvvx($this));
-  var tmp0_elvis_lhs = $this.e2s_1;
+  var tmp0_elvis_lhs = $this.h2s_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     // Inline function 'kotlin.run' call
@@ -34692,7 +34884,7 @@ function updateCoords($this) {
     tmp = tmp0_elvis_lhs;
   }
   var p = tmp;
-  var s = MapCoords_instance.w2o($this.h2r_1);
+  var s = MapCoords_instance.z2o($this.k2r_1);
   var tmp_1 = _get_coordBar__vgtvvx($this);
   span(tmp_1, 'mono', MapView$updateCoords$lambda_0(s, p));
   // Inline function 'kotlin.collections.filter' call
@@ -34715,7 +34907,7 @@ function updateCoords($this) {
   }
 }
 function onMapClick($this, p) {
-  switch ($this.v2r_1) {
+  switch ($this.y2r_1) {
     case 'point':
       newPointDialog($this, p);
       break;
@@ -34725,14 +34917,14 @@ function onMapClick($this, p) {
     case 'ruler':
       // Inline function 'kotlin.collections.plusAssign' call
 
-      $this.y2r_1.f(p);
+      $this.b2s_1.f(p);
       // Inline function 'kotlin.collections.plusAssign' call
 
-      $this.z2r_1.f(null);
+      $this.c2s_1.f(null);
       drawDraft($this);
       break;
     default:
-      if ($this.a2s_1 == null) {
+      if ($this.d2s_1 == null) {
         select($this, null, null);
       }
 
@@ -34740,14 +34932,14 @@ function onMapClick($this, p) {
   }
 }
 function onPointClick($this, pt) {
-  switch ($this.v2r_1) {
+  switch ($this.y2r_1) {
     case 'route':
-      var tmp0 = $this.y2r_1;
+      var tmp0 = $this.b2s_1;
       // Inline function 'kotlin.collections.plusAssign' call
 
       var element = geoPt(pt.lat, pt.lon);
       tmp0.f(element);
-      var tmp0_0 = $this.z2r_1;
+      var tmp0_0 = $this.c2s_1;
       // Inline function 'kotlin.collections.plusAssign' call
 
       var element_0 = pt.id;
@@ -34757,14 +34949,14 @@ function onPointClick($this, pt) {
     case 'line':
     case 'polygon':
     case 'ruler':
-      var tmp0_1 = $this.y2r_1;
+      var tmp0_1 = $this.b2s_1;
       // Inline function 'kotlin.collections.plusAssign' call
 
       var element_1 = geoPt(pt.lat, pt.lon);
       tmp0_1.f(element_1);
       // Inline function 'kotlin.collections.plusAssign' call
 
-      $this.z2r_1.f(null);
+      $this.c2s_1.f(null);
       drawDraft($this);
       break;
     default:
@@ -34789,13 +34981,13 @@ function latlngs($this, pts) {
   return copyToArray(destination);
 }
 function drawDraft($this) {
-  $this.t2r_1.clearLayers();
-  if ($this.y2r_1.n()) {
-    setTool($this, $this.v2r_1);
+  $this.w2r_1.clearLayers();
+  if ($this.b2s_1.n()) {
+    setTool($this, $this.y2r_1);
     return Unit_instance;
   }
   var color;
-  switch ($this.v2r_1) {
+  switch ($this.y2r_1) {
     case 'route':
       color = '#0891B2';
       break;
@@ -34806,15 +34998,15 @@ function drawDraft($this) {
       color = '#F97316';
       break;
   }
-  var ll = latlngs($this, $this.y2r_1);
-  if ($this.v2r_1 === 'polygon' && $this.y2r_1.o() > 2) {
-    $this.i2r_1.polygon(ll, obj(MapView$drawDraft$lambda(color))).addTo($this.t2r_1);
+  var ll = latlngs($this, $this.b2s_1);
+  if ($this.y2r_1 === 'polygon' && $this.b2s_1.o() > 2) {
+    $this.l2r_1.polygon(ll, obj(MapView$drawDraft$lambda(color))).addTo($this.w2r_1);
   } else {
-    $this.i2r_1.polyline(ll, obj(MapView$drawDraft$lambda_0(color, $this))).addTo($this.t2r_1);
+    $this.l2r_1.polyline(ll, obj(MapView$drawDraft$lambda_0(color, $this))).addTo($this.w2r_1);
   }
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
-  var _iterator__ex2g4s = $this.y2r_1.j();
+  var _iterator__ex2g4s = $this.b2s_1.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
     var _unary__edvuaz = index;
@@ -34824,42 +35016,42 @@ function drawDraft($this) {
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp = [item.lat, item.lon];
-    $this.i2r_1.circleMarker(tmp, obj(MapView$drawDraft$lambda_1($this, color))).addTo($this.t2r_1);
-    if ($this.v2r_1 === 'route') {
+    $this.l2r_1.circleMarker(tmp, obj(MapView$drawDraft$lambda_1($this, color))).addTo($this.w2r_1);
+    if ($this.y2r_1 === 'route') {
       // Inline function 'kotlin.arrayOf' call
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.js.asDynamic' call
       var tmp_0 = [item.lat, item.lon];
-      $this.i2r_1.marker(tmp_0, obj(MapView$drawDraft$lambda_2($this, i))).addTo($this.t2r_1);
+      $this.l2r_1.marker(tmp_0, obj(MapView$drawDraft$lambda_2($this, i))).addTo($this.w2r_1);
     }
   }
-  var len = Geo_instance.u2n($this.y2r_1);
+  var len = Geo_instance.x2n($this.b2s_1);
   var tmp_1;
-  switch ($this.v2r_1) {
+  switch ($this.y2r_1) {
     case 'polygon':
-      tmp_1 = '\u0412\u0435\u0440\u0448\u0438\u043D ' + $this.y2r_1.o() + ' \xB7 \u043F\u0435\u0440\u0438\u043C\u0435\u0442\u0440 ' + Geo_instance.w2n(len + ($this.y2r_1.o() > 2 ? Geo_instance.r2n(last($this.y2r_1), first($this.y2r_1)) : 0.0)) + ($this.y2r_1.o() > 2 ? ' \xB7 \u043F\u043B\u043E\u0449\u0430\u0434\u044C ' + Geo_instance.x2n(Geo_instance.v2n($this.y2r_1)) : '');
+      tmp_1 = '\u0412\u0435\u0440\u0448\u0438\u043D ' + $this.b2s_1.o() + ' \xB7 \u043F\u0435\u0440\u0438\u043C\u0435\u0442\u0440 ' + Geo_instance.z2n(len + ($this.b2s_1.o() > 2 ? Geo_instance.u2n(last($this.b2s_1), first($this.b2s_1)) : 0.0)) + ($this.b2s_1.o() > 2 ? ' \xB7 \u043F\u043B\u043E\u0449\u0430\u0434\u044C ' + Geo_instance.a2o(Geo_instance.y2n($this.b2s_1)) : '');
       break;
     case 'ruler':
-      var last_0 = $this.y2r_1.o() > 1 ? ' \xB7 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043E\u0442\u0440\u0435\u0437\u043E\u043A ' + Geo_instance.w2n(Geo_instance.r2n($this.y2r_1.m($this.y2r_1.o() - 2 | 0), last($this.y2r_1))) + ', \u0430\u0437. ' + fmt(Geo_instance.t2n($this.y2r_1.m($this.y2r_1.o() - 2 | 0), last($this.y2r_1)), 1) + '\xB0' : '';
-      tmp_1 = '\u0414\u043B\u0438\u043D\u0430 ' + Geo_instance.w2n(len) + last_0 + ($this.y2r_1.o() > 2 ? ' \xB7 \u043F\u043B\u043E\u0449\u0430\u0434\u044C (\u0437\u0430\u043C\u043A\u043D\u0443\u0442\u0430\u044F) ' + Geo_instance.x2n(Geo_instance.v2n($this.y2r_1)) : '');
+      var last_0 = $this.b2s_1.o() > 1 ? ' \xB7 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043E\u0442\u0440\u0435\u0437\u043E\u043A ' + Geo_instance.z2n(Geo_instance.u2n($this.b2s_1.m($this.b2s_1.o() - 2 | 0), last($this.b2s_1))) + ', \u0430\u0437. ' + fmt(Geo_instance.w2n($this.b2s_1.m($this.b2s_1.o() - 2 | 0), last($this.b2s_1)), 1) + '\xB0' : '';
+      tmp_1 = '\u0414\u043B\u0438\u043D\u0430 ' + Geo_instance.z2n(len) + last_0 + ($this.b2s_1.o() > 2 ? ' \xB7 \u043F\u043B\u043E\u0449\u0430\u0434\u044C (\u0437\u0430\u043C\u043A\u043D\u0443\u0442\u0430\u044F) ' + Geo_instance.a2o(Geo_instance.y2n($this.b2s_1)) : '');
       break;
     case 'route':
-      tmp_1 = '\u0422\u043E\u0447\u0435\u043A \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u0430 ' + $this.y2r_1.o() + ' \xB7 \u0434\u043B\u0438\u043D\u0430 ' + Geo_instance.w2n(len);
+      tmp_1 = '\u0422\u043E\u0447\u0435\u043A \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u0430 ' + $this.b2s_1.o() + ' \xB7 \u0434\u043B\u0438\u043D\u0430 ' + Geo_instance.z2n(len);
       break;
     default:
-      tmp_1 = '\u0412\u0435\u0440\u0448\u0438\u043D ' + $this.y2r_1.o() + ' \xB7 \u0434\u043B\u0438\u043D\u0430 ' + Geo_instance.w2n(len);
+      tmp_1 = '\u0412\u0435\u0440\u0448\u0438\u043D ' + $this.b2s_1.o() + ' \xB7 \u0434\u043B\u0438\u043D\u0430 ' + Geo_instance.z2n(len);
       break;
   }
   var text = tmp_1;
   showStatus($this, text, MapView$drawDraft$lambda_3($this));
 }
 function cancelDraw($this) {
-  $this.y2r_1.q3();
-  $this.z2r_1.q3();
-  $this.a2s_1 = null;
-  $this.t2r_1.clearLayers();
+  $this.b2s_1.q3();
+  $this.c2s_1.q3();
+  $this.d2s_1 = null;
+  $this.w2r_1.clearLayers();
   render_0($this);
-  setTool($this, $this.v2r_1);
+  setTool($this, $this.y2r_1);
 }
 function finishDraw($this) {
   // Inline function 'kotlin.collections.mutableListOf' call
@@ -34868,7 +35060,7 @@ function finishDraw($this) {
   var markers = ArrayList_init_$Create$();
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
-  var _iterator__ex2g4s = $this.y2r_1.j();
+  var _iterator__ex2g4s = $this.b2s_1.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
     var _unary__edvuaz = index;
@@ -34876,31 +35068,31 @@ function finishDraw($this) {
     var i = checkIndexOverflow(_unary__edvuaz);
     var prev = lastOrNull(pts);
     if (!(prev == null) && prev.lat === item.lat && prev.lon === item.lon) {
-      if (!($this.z2r_1.m(i) == null)) {
-        markers.h3(markers.o() - 1 | 0, $this.z2r_1.m(i));
+      if (!($this.c2s_1.m(i) == null)) {
+        markers.h3(markers.o() - 1 | 0, $this.c2s_1.m(i));
       }
     } else {
       // Inline function 'kotlin.collections.plusAssign' call
       pts.f(item);
       // Inline function 'kotlin.collections.plusAssign' call
-      var element = $this.z2r_1.m(i);
+      var element = $this.c2s_1.m(i);
       markers.f(element);
     }
   }
-  switch ($this.v2r_1) {
+  switch ($this.y2r_1) {
     case 'line':
     case 'polygon':
-      if (pts.o() < ($this.v2r_1 === 'polygon' ? 3 : 2)) {
-        toast($this.v2r_1 === 'polygon' ? '\u0423 \u043F\u043E\u043B\u0438\u0433\u043E\u043D\u0430 \u043D\u0443\u0436\u043D\u043E \u0445\u043E\u0442\u044F \u0431\u044B 3 \u0432\u0435\u0440\u0448\u0438\u043D\u044B' : '\u0423 \u043B\u0438\u043D\u0438\u0438 \u043D\u0443\u0436\u043D\u043E \u0445\u043E\u0442\u044F \u0431\u044B 2 \u0432\u0435\u0440\u0448\u0438\u043D\u044B');
+      if (pts.o() < ($this.y2r_1 === 'polygon' ? 3 : 2)) {
+        toast($this.y2r_1 === 'polygon' ? '\u0423 \u043F\u043E\u043B\u0438\u0433\u043E\u043D\u0430 \u043D\u0443\u0436\u043D\u043E \u0445\u043E\u0442\u044F \u0431\u044B 3 \u0432\u0435\u0440\u0448\u0438\u043D\u044B' : '\u0423 \u043B\u0438\u043D\u0438\u0438 \u043D\u0443\u0436\u043D\u043E \u0445\u043E\u0442\u044F \u0431\u044B 2 \u0432\u0435\u0440\u0448\u0438\u043D\u044B');
         return Unit_instance;
       }
 
       // Inline function 'kotlin.also' call
 
       var this_0 = newObj();
-      this_0.id = JournalStore_getInstance().g2k().b3();
+      this_0.id = JournalStore_getInstance().j2k().b3();
       this_0.name = '';
-      this_0.type = $this.v2r_1 === 'polygon' ? 'POLYGON' : 'LINE';
+      this_0.type = $this.y2r_1 === 'polygon' ? 'POLYGON' : 'LINE';
       // Inline function 'kotlin.collections.toTypedArray' call
 
       this_0.pts = copyToArray(pts);
@@ -34914,7 +35106,7 @@ function finishDraw($this) {
       this_0.label = true;
       this_0.created = Date.now();
       var sh = this_0;
-      var _receiver__tnumb7 = $this.h2r_1;
+      var _receiver__tnumb7 = $this.k2r_1;
       // Inline function 'kotlin.collections.plus' call
 
       // Inline function 'kotlin.js.asDynamic' call
@@ -34929,9 +35121,9 @@ function finishDraw($this) {
       var tmp$ret$12 = [sh];
       _receiver__tnumb7.shapes = tmp$ret$9.concat(tmp$ret$12);
       save_3($this);
-      $this.y2r_1.q3();
-      $this.z2r_1.q3();
-      $this.t2r_1.clearLayers();
+      $this.b2s_1.q3();
+      $this.c2s_1.q3();
+      $this.w2r_1.clearLayers();
       setTool($this, 'select');
       select($this, 'shape', sh.id);
       break;
@@ -34959,7 +35151,7 @@ function finishDraw($this) {
           tmp = null;
         } else {
           // Inline function 'kotlin.let' call
-          var tmp0 = $this.h2r_1.points;
+          var tmp0 = $this.k2r_1.points;
           var tmp$ret$15;
           $l$block: {
             // Inline function 'kotlin.collections.firstOrNull' call
@@ -34990,8 +35182,8 @@ function finishDraw($this) {
       }
 
       var wps = destination;
-      var r = MapFormats_instance.t2o('\u041C\u0430\u0440\u0448\u0440\u0443\u0442 ' + ($this.h2r_1.routes.length + 1 | 0), wps);
-      var _receiver__tnumb7_0 = $this.h2r_1;
+      var r = MapFormats_instance.w2o('\u041C\u0430\u0440\u0448\u0440\u0443\u0442 ' + ($this.k2r_1.routes.length + 1 | 0), wps);
+      var _receiver__tnumb7_0 = $this.k2r_1;
       // Inline function 'kotlin.collections.plus' call
 
       // Inline function 'kotlin.js.asDynamic' call
@@ -35006,9 +35198,9 @@ function finishDraw($this) {
       var tmp$ret$26 = [r];
       _receiver__tnumb7_0.routes = tmp$ret$23.concat(tmp$ret$26);
       save_3($this);
-      $this.y2r_1.q3();
-      $this.z2r_1.q3();
-      $this.t2r_1.clearLayers();
+      $this.b2s_1.q3();
+      $this.c2s_1.q3();
+      $this.w2r_1.clearLayers();
       setTool($this, 'select');
       select($this, 'route', r.id);
       break;
@@ -35018,14 +35210,14 @@ function finishDraw($this) {
       // Inline function 'kotlin.also' call
 
       var this_2 = newObj();
-      this_2.id = JournalStore_getInstance().g2k().b3();
-      this_2.name = '\u0418\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435 ' + ($this.h2r_1.measures.length + 1 | 0);
+      this_2.id = JournalStore_getInstance().j2k().b3();
+      this_2.name = '\u0418\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435 ' + ($this.k2r_1.measures.length + 1 | 0);
       // Inline function 'kotlin.collections.toTypedArray' call
 
       this_2.pts = copyToArray(pts);
       this_2.created = Date.now();
       var me = this_2;
-      var _receiver__tnumb7_1 = $this.h2r_1;
+      var _receiver__tnumb7_1 = $this.k2r_1;
       // Inline function 'kotlin.collections.plus' call
 
       // Inline function 'kotlin.js.asDynamic' call
@@ -35040,9 +35232,9 @@ function finishDraw($this) {
       var tmp$ret$34 = [me];
       _receiver__tnumb7_1.measures = tmp$ret$31.concat(tmp$ret$34);
       save_3($this);
-      $this.y2r_1.q3();
-      $this.z2r_1.q3();
-      $this.t2r_1.clearLayers();
+      $this.b2s_1.q3();
+      $this.c2s_1.q3();
+      $this.w2r_1.clearLayers();
       setTool($this, 'select');
       select($this, 'measure', me.id);
       break;
@@ -35059,15 +35251,15 @@ function dash($this, style) {
   }
 }
 function render_0($this) {
-  if ($this.j2r_1 == null)
+  if ($this.m2r_1 == null)
     return Unit_instance;
   var tmp;
-  if ($this.u2r_1 != null) {
+  if ($this.x2r_1 != null) {
     var tmp_0;
-    if ($this.b2s_1.r('tracks')) {
+    if ($this.e2s_1.r('tracks')) {
       tmp_0 = true;
     } else {
-      var tmp0 = $this.h2r_1.tracks;
+      var tmp0 = $this.k2r_1.tracks;
       var tmp$ret$1;
       $l$block: {
         // Inline function 'kotlin.collections.none' call
@@ -35076,7 +35268,7 @@ function render_0($this) {
         while (inductionVariable < last) {
           var element = tmp0[inductionVariable];
           inductionVariable = inductionVariable + 1 | 0;
-          if (element.id === $this.x2r_1 && element.visible) {
+          if (element.id === $this.a2s_1 && element.visible) {
             tmp$ret$1 = false;
             break $l$block;
           }
@@ -35092,11 +35284,11 @@ function render_0($this) {
   if (tmp) {
     clearProfileMarker($this);
   }
-  $this.s2r_1.clearLayers();
-  var sel = to($this.w2r_1, $this.x2r_1);
-  if (!$this.b2s_1.r('tracks')) {
+  $this.v2r_1.clearLayers();
+  var sel = to($this.z2r_1, $this.a2s_1);
+  if (!$this.e2s_1.r('tracks')) {
     // Inline function 'kotlin.collections.filter' call
-    var tmp0_0 = $this.h2r_1.tracks;
+    var tmp0_0 = $this.k2r_1.tracks;
     // Inline function 'kotlin.collections.filterTo' call
     var destination = ArrayList_init_$Create$();
     var inductionVariable_0 = 0;
@@ -35153,17 +35345,17 @@ function render_0($this) {
         }
         // Inline function 'kotlin.collections.toTypedArray' call
         var tmp_2 = copyToArray(destination_1);
-        var line = $this.i2r_1.polyline(tmp_2, obj(MapView$render$lambda(element_1, sel)));
+        var line = $this.l2r_1.polyline(tmp_2, obj(MapView$render$lambda(element_1, sel)));
         line.on('click', MapView$render$lambda_0($this, element_1));
         var tmp_3 = element_1.name;
         line.bindTooltip(tmp_3, obj(MapView$render$lambda_1));
-        line.addTo($this.s2r_1);
+        line.addTo($this.v2r_1);
       }
     }
   }
-  if (!$this.b2s_1.r('shapes')) {
+  if (!$this.e2s_1.r('shapes')) {
     // Inline function 'kotlin.collections.forEach' call
-    var indexedObject = $this.h2r_1.shapes;
+    var indexedObject = $this.k2r_1.shapes;
     var inductionVariable_2 = 0;
     var last_2 = indexedObject.length;
     while (inductionVariable_2 < last_2) {
@@ -35171,14 +35363,14 @@ function render_0($this) {
       inductionVariable_2 = inductionVariable_2 + 1 | 0;
       $l$block_0: {
         var selected = sel.equals(to('shape', element_4.id));
-        if ($this.a2s_1 === 'shape' && selected) {
+        if ($this.d2s_1 === 'shape' && selected) {
           break $l$block_0;
         }
         var o = obj(MapView$render$lambda_2(element_4, selected, $this));
         var tmp_4;
         switch (element_4.type) {
           case 'POLYGON':
-            tmp_4 = $this.i2r_1.polygon(latlngs($this, toList_0(element_4.pts)), o);
+            tmp_4 = $this.l2r_1.polygon(latlngs($this, toList_0(element_4.pts)), o);
             break;
           case 'MARKER':
             // Inline function 'kotlin.arrayOf' call
@@ -35188,16 +35380,16 @@ function render_0($this) {
             // Inline function 'kotlin.js.asDynamic' call
 
             var tmp$ret$24 = [first_0(element_4.pts).lat, first_0(element_4.pts).lon];
-            tmp_4 = $this.i2r_1.circleMarker(tmp$ret$24, o);
+            tmp_4 = $this.l2r_1.circleMarker(tmp$ret$24, o);
             break;
           default:
-            tmp_4 = $this.i2r_1.polyline(latlngs($this, toList_0(element_4.pts)), o);
+            tmp_4 = $this.l2r_1.polyline(latlngs($this, toList_0(element_4.pts)), o);
             break;
         }
         var layer = tmp_4;
         layer.on('click', MapView$render$lambda_3($this, element_4));
         var tmp_5;
-        if ($this.c2s_1 && element_4.label) {
+        if ($this.f2s_1 && element_4.label) {
           // Inline function 'kotlin.text.isNotBlank' call
           var this_0 = element_4.name;
           tmp_5 = !isBlank(this_0);
@@ -35208,13 +35400,13 @@ function render_0($this) {
           var tmp_6 = element_4.name;
           layer.bindTooltip(tmp_6, obj(MapView$render$lambda_4(element_4)));
         }
-        layer.addTo($this.s2r_1);
+        layer.addTo($this.v2r_1);
       }
     }
   }
-  if (!$this.b2s_1.r('measures')) {
+  if (!$this.e2s_1.r('measures')) {
     // Inline function 'kotlin.collections.forEach' call
-    var indexedObject_0 = $this.h2r_1.measures;
+    var indexedObject_0 = $this.k2r_1.measures;
     var inductionVariable_3 = 0;
     var last_3 = indexedObject_0.length;
     while (inductionVariable_3 < last_3) {
@@ -35222,16 +35414,16 @@ function render_0($this) {
       inductionVariable_3 = inductionVariable_3 + 1 | 0;
       var selected_0 = sel.equals(to('measure', element_5.id));
       var tmp_7 = latlngs($this, toList_0(element_5.pts));
-      var line_0 = $this.i2r_1.polyline(tmp_7, obj(MapView$render$lambda_5(selected_0)));
+      var line_0 = $this.l2r_1.polyline(tmp_7, obj(MapView$render$lambda_5(selected_0)));
       line_0.on('click', MapView$render$lambda_6($this, element_5));
-      var tmp_8 = element_5.name + ': ' + Geo_instance.w2n(Geo_instance.u2n(toList_0(element_5.pts)));
+      var tmp_8 = element_5.name + ': ' + Geo_instance.z2n(Geo_instance.x2n(toList_0(element_5.pts)));
       line_0.bindTooltip(tmp_8, obj(MapView$render$lambda_7));
-      line_0.addTo($this.s2r_1);
+      line_0.addTo($this.v2r_1);
     }
   }
-  if (!$this.b2s_1.r('routes')) {
+  if (!$this.e2s_1.r('routes')) {
     // Inline function 'kotlin.collections.filter' call
-    var tmp0_2 = $this.h2r_1.routes;
+    var tmp0_2 = $this.k2r_1.routes;
     // Inline function 'kotlin.collections.filterTo' call
     var destination_2 = ArrayList_init_$Create$();
     var inductionVariable_4 = 0;
@@ -35249,16 +35441,16 @@ function render_0($this) {
       var element_7 = _iterator__ex2g4s_2.l();
       $l$block_1: {
         var selected_1 = sel.equals(to('route', element_7.id));
-        if ($this.a2s_1 === 'route' && selected_1) {
+        if ($this.d2s_1 === 'route' && selected_1) {
           break $l$block_1;
         }
         var pts = routePoints($this, element_7);
         var tmp_9 = latlngs($this, pts);
-        var line_1 = $this.i2r_1.polyline(tmp_9, obj(MapView$render$lambda_8(element_7, selected_1)));
+        var line_1 = $this.l2r_1.polyline(tmp_9, obj(MapView$render$lambda_8(element_7, selected_1)));
         line_1.on('click', MapView$render$lambda_9($this, element_7));
         var tmp_10 = element_7.name;
         line_1.bindTooltip(tmp_10, obj(MapView$render$lambda_10));
-        line_1.addTo($this.s2r_1);
+        line_1.addTo($this.v2r_1);
         // Inline function 'kotlin.collections.forEachIndexed' call
         var index = 0;
         var _iterator__ex2g4s_3 = pts.j();
@@ -35271,14 +35463,14 @@ function render_0($this) {
           // Inline function 'kotlin.js.unsafeCast' call
           // Inline function 'kotlin.js.asDynamic' call
           var tmp_11 = [item_0.lat, item_0.lon];
-          $this.i2r_1.marker(tmp_11, obj(MapView$render$lambda_11($this, i))).addTo($this.s2r_1);
+          $this.l2r_1.marker(tmp_11, obj(MapView$render$lambda_11($this, i))).addTo($this.v2r_1);
         }
       }
     }
   }
-  if (!$this.b2s_1.r('points')) {
+  if (!$this.e2s_1.r('points')) {
     // Inline function 'kotlin.collections.forEach' call
-    var indexedObject_1 = $this.h2r_1.points;
+    var indexedObject_1 = $this.k2r_1.points;
     var inductionVariable_5 = 0;
     var last_5 = indexedObject_1.length;
     while (inductionVariable_5 < last_5) {
@@ -35299,11 +35491,11 @@ function render_0($this) {
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.js.asDynamic' call
       var tmp_12 = [element_8.lat, element_8.lon];
-      var marker = $this.i2r_1.marker(tmp_12, obj(MapView$render$lambda_12($this, selected_2, ic, mw, mh, my, ty)));
+      var marker = $this.l2r_1.marker(tmp_12, obj(MapView$render$lambda_12($this, selected_2, ic, mw, mh, my, ty)));
       marker.on('click', MapView$render$lambda_13($this, element_8));
       marker.on('dragend', MapView$render$lambda_14(element_8, $this));
       var tmp_13;
-      if ($this.c2s_1 && element_8.label) {
+      if ($this.f2s_1 && element_8.label) {
         // Inline function 'kotlin.text.isNotBlank' call
         var this_1 = element_8.name;
         tmp_13 = !isBlank(this_1);
@@ -35314,10 +35506,10 @@ function render_0($this) {
         var tmp_14 = element_8.name;
         marker.bindTooltip(tmp_14, obj(MapView$render$lambda_15));
       }
-      marker.addTo($this.s2r_1);
+      marker.addTo($this.v2r_1);
     }
   }
-  if (!($this.a2s_1 == null)) {
+  if (!($this.d2s_1 == null)) {
     drawEditHandles($this);
   }
 }
@@ -35337,7 +35529,7 @@ function routePoints($this, r) {
       tmp = null;
     } else {
       // Inline function 'kotlin.let' call
-      var tmp0 = $this.h2r_1.points;
+      var tmp0 = $this.k2r_1.points;
       var tmp$ret$1;
       $l$block: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -35362,11 +35554,11 @@ function routePoints($this, r) {
   return destination;
 }
 function bounds($this, pts) {
-  return pts.n() ? null : $this.i2r_1.latLngBounds(latlngs($this, pts));
+  return pts.n() ? null : $this.l2r_1.latLngBounds(latlngs($this, pts));
 }
 function allPoints($this) {
   // Inline function 'kotlin.collections.map' call
-  var this_0 = $this.h2r_1.points;
+  var this_0 = $this.k2r_1.points;
   // Inline function 'kotlin.collections.mapTo' call
   var destination = ArrayList_init_$Create$_0(this_0.length);
   var inductionVariable = 0;
@@ -35379,7 +35571,7 @@ function allPoints($this) {
   }
   var tmp = destination;
   // Inline function 'kotlin.collections.flatMap' call
-  var tmp0 = $this.h2r_1.shapes;
+  var tmp0 = $this.k2r_1.shapes;
   // Inline function 'kotlin.collections.flatMapTo' call
   var destination_0 = ArrayList_init_$Create$();
   var inductionVariable_0 = 0;
@@ -35392,7 +35584,7 @@ function allPoints($this) {
   }
   var tmp_0 = plus_0(tmp, destination_0);
   // Inline function 'kotlin.collections.flatMap' call
-  var tmp0_0 = $this.h2r_1.measures;
+  var tmp0_0 = $this.k2r_1.measures;
   // Inline function 'kotlin.collections.flatMapTo' call
   var destination_1 = ArrayList_init_$Create$();
   var inductionVariable_1 = 0;
@@ -35405,7 +35597,7 @@ function allPoints($this) {
   }
   var tmp_1 = plus_0(tmp_0, destination_1);
   // Inline function 'kotlin.collections.flatMap' call
-  var tmp0_1 = $this.h2r_1.routes;
+  var tmp0_1 = $this.k2r_1.routes;
   // Inline function 'kotlin.collections.flatMapTo' call
   var destination_2 = ArrayList_init_$Create$();
   var inductionVariable_2 = 0;
@@ -35418,7 +35610,7 @@ function allPoints($this) {
   }
   var tmp_2 = plus_0(tmp_1, destination_2);
   // Inline function 'kotlin.collections.flatMap' call
-  var tmp0_2 = $this.h2r_1.tracks;
+  var tmp0_2 = $this.k2r_1.tracks;
   // Inline function 'kotlin.collections.flatMapTo' call
   var destination_3 = ArrayList_init_$Create$();
   var inductionVariable_3 = 0;
@@ -35455,10 +35647,10 @@ function fitAll($this) {
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp$ret$2 = [pts.m(0).lat, pts.m(0).lon];
-    $this.j2r_1.setView(tmp$ret$2, 16);
+    $this.m2r_1.setView(tmp$ret$2, 16);
   } else {
     var tmp = bounds($this, pts);
-    $this.j2r_1.fitBounds(tmp, obj(MapView$fitAll$lambda));
+    $this.m2r_1.fitBounds(tmp, obj(MapView$fitAll$lambda));
   }
   return true;
 }
@@ -35470,21 +35662,21 @@ function zoomTo($this, pts) {
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp = [pts.m(0).lat, pts.m(0).lon];
-    var tmp_0 = $this.j2r_1.getZoom();
+    var tmp_0 = $this.m2r_1.getZoom();
     // Inline function 'kotlin.comparisons.maxOf' call
     var a = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
     var tmp$ret$3 = Math.max(a, 16.0);
-    $this.j2r_1.setView(tmp, tmp$ret$3);
+    $this.m2r_1.setView(tmp, tmp$ret$3);
   } else {
     var tmp_1 = bounds($this, pts);
-    $this.j2r_1.fitBounds(tmp_1, obj(MapView$zoomTo$lambda));
+    $this.m2r_1.fitBounds(tmp_1, obj(MapView$zoomTo$lambda));
   }
 }
 function editablePoints($this) {
   var tmp;
-  switch ($this.a2s_1) {
+  switch ($this.d2s_1) {
     case 'shape':
-      var tmp0 = $this.h2r_1.shapes;
+      var tmp0 = $this.k2r_1.shapes;
       var tmp$ret$1;
       $l$block: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -35493,7 +35685,7 @@ function editablePoints($this) {
         while (inductionVariable < last) {
           var element = tmp0[inductionVariable];
           inductionVariable = inductionVariable + 1 | 0;
-          if (element.id === $this.x2r_1) {
+          if (element.id === $this.a2s_1) {
             tmp$ret$1 = element;
             break $l$block;
           }
@@ -35506,7 +35698,7 @@ function editablePoints($this) {
       tmp = tmp2_safe_receiver == null ? null : toMutableList_0(tmp2_safe_receiver);
       break;
     case 'route':
-      var tmp0_0 = $this.h2r_1.routes;
+      var tmp0_0 = $this.k2r_1.routes;
       var tmp$ret$3;
       $l$block_0: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -35515,7 +35707,7 @@ function editablePoints($this) {
         while (inductionVariable_0 < last_0) {
           var element_0 = tmp0_0[inductionVariable_0];
           inductionVariable_0 = inductionVariable_0 + 1 | 0;
-          if (element_0.id === $this.x2r_1) {
+          if (element_0.id === $this.a2s_1) {
             tmp$ret$3 = element_0;
             break $l$block_0;
           }
@@ -35541,9 +35733,9 @@ function editablePoints($this) {
   return tmp;
 }
 function commitEdit($this, pts, movedIndex, removedIndex, insertedIndex) {
-  var tmp0_subject = $this.a2s_1;
+  var tmp0_subject = $this.d2s_1;
   if (tmp0_subject === 'shape') {
-    var tmp0 = $this.h2r_1.shapes;
+    var tmp0 = $this.k2r_1.shapes;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.firstOrNull' call
@@ -35552,7 +35744,7 @@ function commitEdit($this, pts, movedIndex, removedIndex, insertedIndex) {
       while (inductionVariable < last) {
         var element = tmp0[inductionVariable];
         inductionVariable = inductionVariable + 1 | 0;
-        if (element.id === $this.x2r_1) {
+        if (element.id === $this.a2s_1) {
           tmp$ret$1 = element;
           break $l$block;
         }
@@ -35568,7 +35760,7 @@ function commitEdit($this, pts, movedIndex, removedIndex, insertedIndex) {
       tmp1_safe_receiver.pts = copyToArray(pts);
     }
   } else if (tmp0_subject === 'route') {
-    var tmp0_0 = $this.h2r_1.routes;
+    var tmp0_0 = $this.k2r_1.routes;
     var tmp$ret$6;
     $l$block_0: {
       // Inline function 'kotlin.collections.firstOrNull' call
@@ -35577,7 +35769,7 @@ function commitEdit($this, pts, movedIndex, removedIndex, insertedIndex) {
       while (inductionVariable_0 < last_0) {
         var element_0 = tmp0_0[inductionVariable_0];
         inductionVariable_0 = inductionVariable_0 + 1 | 0;
-        if (element_0.id === $this.x2r_1) {
+        if (element_0.id === $this.a2s_1) {
           tmp$ret$6 = element_0;
           break $l$block_0;
         }
@@ -35624,7 +35816,7 @@ function commitEdit$default($this, pts, movedIndex, removedIndex, insertedIndex,
   return commitEdit($this, pts, movedIndex, removedIndex, insertedIndex);
 }
 function drawEditHandles($this) {
-  $this.t2r_1.clearLayers();
+  $this.w2r_1.clearLayers();
   var tmp0_elvis_lhs = editablePoints($this);
   var tmp;
   if (tmp0_elvis_lhs == null) {
@@ -35634,8 +35826,8 @@ function drawEditHandles($this) {
   }
   var pts = tmp;
   var tmp_0;
-  if ($this.a2s_1 === 'shape') {
-    var tmp0 = $this.h2r_1.shapes;
+  if ($this.d2s_1 === 'shape') {
+    var tmp0 = $this.k2r_1.shapes;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.firstOrNull' call
@@ -35644,7 +35836,7 @@ function drawEditHandles($this) {
       while (inductionVariable < last) {
         var element = tmp0[inductionVariable];
         inductionVariable = inductionVariable + 1 | 0;
-        if (element.id === $this.x2r_1) {
+        if (element.id === $this.a2s_1) {
           tmp$ret$1 = element;
           break $l$block;
         }
@@ -35657,17 +35849,17 @@ function drawEditHandles($this) {
     tmp_0 = false;
   }
   var closed = tmp_0;
-  var color = $this.a2s_1 === 'route' ? '#0891B2' : '#F97316';
+  var color = $this.d2s_1 === 'route' ? '#0891B2' : '#F97316';
   var tmp_1;
   if (closed) {
     var tmp_2 = latlngs($this, pts);
-    tmp_1 = $this.i2r_1.polygon(tmp_2, obj(MapView$drawEditHandles$lambda(color)));
+    tmp_1 = $this.l2r_1.polygon(tmp_2, obj(MapView$drawEditHandles$lambda(color)));
   } else {
     var tmp_3 = latlngs($this, pts);
-    tmp_1 = $this.i2r_1.polyline(tmp_3, obj(MapView$drawEditHandles$lambda_0(color)));
+    tmp_1 = $this.l2r_1.polyline(tmp_3, obj(MapView$drawEditHandles$lambda_0(color)));
   }
   var line = tmp_1;
-  line.addTo($this.t2r_1);
+  line.addTo($this.w2r_1);
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
   var _iterator__ex2g4s = pts.j();
@@ -35680,12 +35872,12 @@ function drawEditHandles($this) {
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp_4 = [item.lat, item.lon];
-    var h = $this.i2r_1.marker(tmp_4, obj(MapView$drawEditHandles$lambda_1($this)));
+    var h = $this.l2r_1.marker(tmp_4, obj(MapView$drawEditHandles$lambda_1($this)));
     h.bindTooltip('\u0422\u044F\u043D\u0438\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u043F\u0435\u0440\u0435\u043C\u0435\u0441\u0442\u0438\u0442\u044C; \u043F\u0440\u0430\u0432\u044B\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u2014 \u0443\u0434\u0430\u043B\u0438\u0442\u044C', obj(MapView$drawEditHandles$lambda_2));
     h.on('drag', MapView$drawEditHandles$lambda_3(pts, i, line, $this));
     h.on('dragend', MapView$drawEditHandles$lambda_4(pts, i, $this));
     h.on('contextmenu', MapView$drawEditHandles$lambda_5($this, closed, pts, i));
-    h.addTo($this.t2r_1);
+    h.addTo($this.w2r_1);
   }
   var tmp_5;
   if (closed) {
@@ -35735,27 +35927,27 @@ function drawEditHandles($this) {
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp_6 = [mid.lat, mid.lon];
-    var h_0 = $this.i2r_1.marker(tmp_6, obj(MapView$drawEditHandles$lambda_6($this)));
+    var h_0 = $this.l2r_1.marker(tmp_6, obj(MapView$drawEditHandles$lambda_6($this)));
     h_0.on('click', MapView$drawEditHandles$lambda_7(pts, a, mid, $this));
     h_0.on('dragend', MapView$drawEditHandles$lambda_8(pts, a, $this));
-    h_0.addTo($this.t2r_1);
+    h_0.addTo($this.w2r_1);
   }
   showStatus($this, '\u041F\u0440\u0430\u0432\u043A\u0430 \u0432\u0435\u0440\u0448\u0438\u043D: \u0442\u044F\u043D\u0438\u0442\u0435 \u0432\u0435\u0440\u0448\u0438\u043D\u044B, \xAB+\xBB \u2014 \u0434\u043E\u0431\u0430\u0432\u0438\u0442\u044C, \u043F\u0440\u0430\u0432\u044B\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u043F\u043E \u0432\u0435\u0440\u0448\u0438\u043D\u0435 \u2014 \u0443\u0434\u0430\u043B\u0438\u0442\u044C.', MapView$drawEditHandles$lambda_9($this));
 }
 function select($this, kind, id) {
-  if (!($this.a2s_1 == null) && (!(kind == $this.w2r_1) || !(id == $this.x2r_1))) {
-    $this.a2s_1 = null;
-    $this.t2r_1.clearLayers();
+  if (!($this.d2s_1 == null) && (!(kind == $this.z2r_1) || !(id == $this.a2s_1))) {
+    $this.d2s_1 = null;
+    $this.w2r_1.clearLayers();
     showStatus$default($this, null);
   }
-  $this.w2r_1 = kind;
-  $this.x2r_1 = id;
+  $this.z2r_1 = kind;
+  $this.a2s_1 = id;
   render_0($this);
   showProps($this);
   drawList($this);
 }
 function deleteSelected($this) {
-  var tmp0_elvis_lhs = $this.w2r_1;
+  var tmp0_elvis_lhs = $this.z2r_1;
   var tmp;
   if (tmp0_elvis_lhs == null) {
     return Unit_instance;
@@ -35763,7 +35955,7 @@ function deleteSelected($this) {
     tmp = tmp0_elvis_lhs;
   }
   var kind = tmp;
-  var tmp1_elvis_lhs = $this.x2r_1;
+  var tmp1_elvis_lhs = $this.a2s_1;
   var tmp_0;
   if (tmp1_elvis_lhs == null) {
     return Unit_instance;
@@ -35771,12 +35963,12 @@ function deleteSelected($this) {
     tmp_0 = tmp1_elvis_lhs;
   }
   var id = tmp_0;
-  var before = JSON.stringify($this.h2r_1);
+  var before = JSON.stringify($this.k2r_1);
   switch (kind) {
     case 'point':
       // Inline function 'kotlin.collections.filter' call
 
-      var tmp0 = $this.h2r_1.points;
+      var tmp0 = $this.k2r_1.points;
       // Inline function 'kotlin.collections.filterTo' call
 
       var destination = ArrayList_init_$Create$();
@@ -35793,10 +35985,10 @@ function deleteSelected($this) {
       // Inline function 'kotlin.collections.toTypedArray' call
 
       var tmp$ret$3 = copyToArray(destination);
-      $this.h2r_1.points = tmp$ret$3;
+      $this.k2r_1.points = tmp$ret$3;
       // Inline function 'kotlin.collections.forEach' call
 
-      var indexedObject = $this.h2r_1.routes;
+      var indexedObject = $this.k2r_1.routes;
       var inductionVariable_0 = 0;
       var last_0 = indexedObject.length;
       while (inductionVariable_0 < last_0) {
@@ -35827,7 +36019,7 @@ function deleteSelected($this) {
     case 'shape':
       // Inline function 'kotlin.collections.filter' call
 
-      var tmp0_1 = $this.h2r_1.shapes;
+      var tmp0_1 = $this.k2r_1.shapes;
       // Inline function 'kotlin.collections.filterTo' call
 
       var destination_1 = ArrayList_init_$Create$();
@@ -35844,12 +36036,12 @@ function deleteSelected($this) {
       // Inline function 'kotlin.collections.toTypedArray' call
 
       var tmp$ret$14 = copyToArray(destination_1);
-      $this.h2r_1.shapes = tmp$ret$14;
+      $this.k2r_1.shapes = tmp$ret$14;
       break;
     case 'route':
       // Inline function 'kotlin.collections.filter' call
 
-      var tmp0_2 = $this.h2r_1.routes;
+      var tmp0_2 = $this.k2r_1.routes;
       // Inline function 'kotlin.collections.filterTo' call
 
       var destination_2 = ArrayList_init_$Create$();
@@ -35866,12 +36058,12 @@ function deleteSelected($this) {
       // Inline function 'kotlin.collections.toTypedArray' call
 
       var tmp$ret$18 = copyToArray(destination_2);
-      $this.h2r_1.routes = tmp$ret$18;
+      $this.k2r_1.routes = tmp$ret$18;
       break;
     case 'track':
       // Inline function 'kotlin.collections.filter' call
 
-      var tmp0_3 = $this.h2r_1.tracks;
+      var tmp0_3 = $this.k2r_1.tracks;
       // Inline function 'kotlin.collections.filterTo' call
 
       var destination_3 = ArrayList_init_$Create$();
@@ -35888,12 +36080,12 @@ function deleteSelected($this) {
       // Inline function 'kotlin.collections.toTypedArray' call
 
       var tmp$ret$22 = copyToArray(destination_3);
-      $this.h2r_1.tracks = tmp$ret$22;
+      $this.k2r_1.tracks = tmp$ret$22;
       break;
     case 'measure':
       // Inline function 'kotlin.collections.filter' call
 
-      var tmp0_4 = $this.h2r_1.measures;
+      var tmp0_4 = $this.k2r_1.measures;
       // Inline function 'kotlin.collections.filterTo' call
 
       var destination_4 = ArrayList_init_$Create$();
@@ -35910,7 +36102,7 @@ function deleteSelected($this) {
       // Inline function 'kotlin.collections.toTypedArray' call
 
       var tmp$ret$26 = copyToArray(destination_4);
-      $this.h2r_1.measures = tmp$ret$26;
+      $this.k2r_1.measures = tmp$ret$26;
       break;
   }
   save_3($this);
@@ -35925,15 +36117,15 @@ function buildPanel($this) {
   var tmp = add(search, 'input', VOID, MapView$buildPanel$lambda);
   var input = tmp instanceof HTMLInputElement ? tmp : THROW_CCE();
   on(input, 'input', MapView$buildPanel$lambda_0($this, input));
-  var tmp_0 = $this.c2s_1;
+  var tmp_0 = $this.f2s_1;
   checkbox(head, '\u041F\u043E\u0434\u043F\u0438\u0441\u0438', tmp_0, MapView$buildPanel$lambda_1($this));
-  $this.n2r_1 = div(_get_panel__cycb77($this), 'map-list');
+  $this.q2r_1 = div(_get_panel__cycb77($this), 'map-list');
   drawList($this);
 }
 function drawList($this) {
   clear(_get_listBox__dmhp5o($this));
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = $this.h2r_1.points;
+  var tmp0 = $this.k2r_1.points;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var inductionVariable = 0;
@@ -35949,7 +36141,7 @@ function drawList($this) {
   var tmp = pts.o();
   drawList$section($this, 'points', '\u0422\u043E\u0447\u043A\u0438', tmp, MapView$drawList$lambda(pts, $this));
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_0 = $this.h2r_1.shapes;
+  var tmp0_0 = $this.k2r_1.shapes;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_0 = ArrayList_init_$Create$();
   var inductionVariable_0 = 0;
@@ -35965,7 +36157,7 @@ function drawList($this) {
   var tmp_0 = shs.o();
   drawList$section($this, 'shapes', '\u041B\u0438\u043D\u0438\u0438 \u0438 \u043F\u043E\u043B\u0438\u0433\u043E\u043D\u044B', tmp_0, MapView$drawList$lambda_0(shs, $this));
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_1 = $this.h2r_1.routes;
+  var tmp0_1 = $this.k2r_1.routes;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_1 = ArrayList_init_$Create$();
   var inductionVariable_1 = 0;
@@ -35981,7 +36173,7 @@ function drawList($this) {
   var tmp_1 = rts.o();
   drawList$section($this, 'routes', '\u041C\u0430\u0440\u0448\u0440\u0443\u0442\u044B', tmp_1, MapView$drawList$lambda_1(rts, $this));
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_2 = $this.h2r_1.tracks;
+  var tmp0_2 = $this.k2r_1.tracks;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_2 = ArrayList_init_$Create$();
   var inductionVariable_2 = 0;
@@ -35998,9 +36190,9 @@ function drawList($this) {
   drawList$section($this, 'tracks', '\u0422\u0440\u0435\u043A\u0438', tmp_2, MapView$drawList$lambda_2(trs, $this));
   // Inline function 'kotlin.collections.isNotEmpty' call
   // Inline function 'kotlin.collections.isEmpty' call
-  if (!($this.h2r_1.measures.length === 0)) {
+  if (!($this.k2r_1.measures.length === 0)) {
     // Inline function 'kotlin.collections.filter' call
-    var tmp0_3 = $this.h2r_1.measures;
+    var tmp0_3 = $this.k2r_1.measures;
     // Inline function 'kotlin.collections.filterTo' call
     var destination_3 = ArrayList_init_$Create$();
     var inductionVariable_3 = 0;
@@ -36020,8 +36212,8 @@ function drawList($this) {
 function showProps($this) {
   clearProfileMarker($this);
   clear(_get_props__coyxsv($this));
-  var kind = $this.w2r_1;
-  var id = $this.x2r_1;
+  var kind = $this.z2r_1;
+  var id = $this.a2s_1;
   var wasHidden = _get_props__coyxsv($this).classList.contains('hide');
   toggleClass(_get_props__coyxsv($this), 'hide', kind == null);
   var tmp0_safe_receiver = _get_props__coyxsv($this).parentElement;
@@ -36031,7 +36223,7 @@ function showProps($this) {
     // Inline function 'kotlin.let' call
     toggleClass(tmp0_safe_receiver instanceof HTMLElement ? tmp0_safe_receiver : THROW_CCE(), 'has-props', !(kind == null));
   }
-  if (!(wasHidden === (kind == null)) && $this.j2r_1 != null) {
+  if (!(wasHidden === (kind == null)) && $this.m2r_1 != null) {
     var tmp = window;
     tmp.setTimeout(MapView$showProps$lambda($this), 0);
   }
@@ -36039,7 +36231,7 @@ function showProps($this) {
     return Unit_instance;
   switch (kind) {
     case 'point':
-      var tmp0 = $this.h2r_1.points;
+      var tmp0 = $this.k2r_1.points;
       var tmp$ret$3;
       $l$block: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -36066,7 +36258,7 @@ function showProps($this) {
 
       break;
     case 'shape':
-      var tmp0_0 = $this.h2r_1.shapes;
+      var tmp0_0 = $this.k2r_1.shapes;
       var tmp$ret$7;
       $l$block_0: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -36093,7 +36285,7 @@ function showProps($this) {
 
       break;
     case 'route':
-      var tmp0_1 = $this.h2r_1.routes;
+      var tmp0_1 = $this.k2r_1.routes;
       var tmp$ret$11;
       $l$block_1: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -36120,7 +36312,7 @@ function showProps($this) {
 
       break;
     case 'track':
-      var tmp0_2 = $this.h2r_1.tracks;
+      var tmp0_2 = $this.k2r_1.tracks;
       var tmp$ret$15;
       $l$block_2: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -36147,7 +36339,7 @@ function showProps($this) {
 
       break;
     case 'measure':
-      var tmp0_3 = $this.h2r_1.measures;
+      var tmp0_3 = $this.k2r_1.measures;
       var tmp$ret$19;
       $l$block_3: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -36179,7 +36371,7 @@ function actions($this, _this__u8e3s4, block) {
   return div(_this__u8e3s4, 'row', MapView$actions$lambda(block));
 }
 function coordFields($this, _this__u8e3s4, lat, lon, onMove) {
-  var s = MapCoords_instance.w2o($this.h2r_1);
+  var s = MapCoords_instance.z2o($this.k2r_1);
   var sys = s.v1m();
   var c = s.w1m(lat, lon, sys);
   var _destruct__k2r9zo = CoordinateFormat_instance.a1t(c, sys);
@@ -36260,10 +36452,10 @@ function trackToRoute($this, t) {
   dialog('\u041C\u0430\u0440\u0448\u0440\u0443\u0442 \u043F\u043E \u0442\u0440\u0435\u043A\u0443', VOID, MapView$trackToRoute$lambda(t, $this));
 }
 function elevationProfile($this, parent, t, profile) {
-  var pts = profile.n2s_1;
-  var minA = profile.o2s_1;
-  var maxA = profile.p2s_1;
-  var total = profile.m2s_1;
+  var pts = profile.q2s_1;
+  var minA = profile.r2s_1;
+  var maxA = profile.s2s_1;
+  var total = profile.p2s_1;
   var w = 300.0;
   var h = 110.0;
   var pad = 4.0;
@@ -36273,7 +36465,7 @@ function elevationProfile($this, parent, t, profile) {
   var this_0 = StringBuilder_init_$Create$();
   var bottom = h - pad;
   this_0.t7('<svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none">');
-  var _iterator__ex2g4s = profile.l2s_1.j();
+  var _iterator__ex2g4s = profile.o2s_1.j();
   while (_iterator__ex2g4s.k()) {
     var part = _iterator__ex2g4s.l();
     if (part.o() === 1) {
@@ -36317,12 +36509,12 @@ function saveTrackDrawing($this, action, track, title, source, draw) {
   tmp_2.catch(MapView$saveTrackDrawing$lambda_0(action));
 }
 function clearProfileMarker($this) {
-  var tmp0_safe_receiver = $this.u2r_1;
+  var tmp0_safe_receiver = $this.x2r_1;
   if (tmp0_safe_receiver == null)
     null;
   else
     tmp0_safe_receiver.remove();
-  $this.u2r_1 = null;
+  $this.x2r_1 = null;
 }
 function measureProps($this, me, header) {
   header('\u0418\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435', 'straighten');
@@ -36334,7 +36526,7 @@ function newPointDialog($this, p) {
   dialog('\u041D\u043E\u0432\u0430\u044F \u0442\u043E\u0447\u043A\u0430', VOID, MapView$newPointDialog$lambda($this, p));
 }
 function coordinatePointDialog($this) {
-  var s = MapCoords_instance.w2o($this.h2r_1);
+  var s = MapCoords_instance.z2o($this.k2r_1);
   var sys = s.v1m();
   dialog('\u0422\u043E\u0447\u043A\u0430 \u043F\u043E \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u0430\u043C', VOID, MapView$coordinatePointDialog$lambda($this, sys, s));
 }
@@ -36358,7 +36550,7 @@ function drawList$section(this$0, key, title, count, block) {
 function drawList$match(this$0, s) {
   var tmp;
   // Inline function 'kotlin.text.isEmpty' call
-  var this_0 = this$0.d2s_1;
+  var this_0 = this$0.g2s_1;
   if (charSequenceLength(this_0) === 0) {
     tmp = true;
   } else {
@@ -36373,7 +36565,7 @@ function drawList$match(this$0, s) {
         // Inline function 'kotlin.text.lowercase' call
         // Inline function 'kotlin.js.asDynamic' call
         var tmp$ret$2 = element.toLowerCase();
-        if (contains_1(tmp$ret$2, this$0.d2s_1)) {
+        if (contains_1(tmp$ret$2, this$0.g2s_1)) {
           tmp$ret$4 = true;
           break $l$block;
         }
@@ -36385,7 +36577,7 @@ function drawList$match(this$0, s) {
   return tmp;
 }
 function drawList$row(this$0, parent, kind, id, swatch, title, sub, zoom) {
-  var tmp = this$0.w2r_1 === kind && this$0.x2r_1 === id ? 'map-item on' : 'map-item';
+  var tmp = this$0.z2r_1 === kind && this$0.a2s_1 === id ? 'map-item on' : 'map-item';
   div(parent, tmp, MapView$drawList$row$lambda(swatch, sub, title, this$0, kind, id, zoom));
 }
 function showProps$header(this$0, title, iconName) {
@@ -36393,10 +36585,10 @@ function showProps$header(this$0, title, iconName) {
   return div(tmp, 'map-props-head', MapView$showProps$header$lambda(iconName, title, this$0));
 }
 function elevationProfile$x(pad, total, plotWidth, p) {
-  return pad + p.q2s_1 / total * plotWidth;
+  return pad + p.t2s_1 / total * plotWidth;
 }
 function elevationProfile$y(maxA, minA, h, pad, p) {
-  return maxA === minA ? h / 2 : h - pad - (p.r2s_1 - minA) / (maxA - minA) * (h - 2 * pad - 14);
+  return maxA === minA ? h / 2 : h - pad - (p.u2s_1 - minA) / (maxA - minA) * (h - 2 * pad - 14);
 }
 function MapView$show$lambda$lambda$lambda() {
   App_getInstance().i22();
@@ -36404,7 +36596,7 @@ function MapView$show$lambda$lambda$lambda() {
 }
 function MapView$show$lambda$lambda(this$0) {
   return function (it) {
-    pickMapFile(this$0.h2r_1, MapView$show$lambda$lambda$lambda);
+    pickMapFile(this$0.k2r_1, MapView$show$lambda$lambda$lambda);
     return Unit_instance;
   };
 }
@@ -36425,7 +36617,7 @@ function MapView$show$lambda_0($mapEl, this$0) {
   return function (l) {
     var tmp;
     if ($mapEl.isConnected) {
-      this$0.i2r_1 = l;
+      this$0.l2r_1 = l;
       init(this$0, $mapEl);
       tmp = Unit_instance;
     }
@@ -36473,14 +36665,14 @@ function MapView$init$lambda_1(this$0) {
 function MapView$init$lambda_2(this$0) {
   return function (_unused_var__etf5q3) {
     var tmp;
-    if (!this$0.f2s_1) {
-      var c = this$0.j2r_1.getCenter().wrap();
-      var tmp0_safe_receiver = Companion_instance_6.c2n(num_0(c.lat), num_0(c.lng), num_0(this$0.j2r_1.getZoom()));
+    if (!this$0.i2s_1) {
+      var c = this$0.m2r_1.getCenter().wrap();
+      var tmp0_safe_receiver = Companion_instance_6.f2n(num_0(c.lat), num_0(c.lng), num_0(this$0.m2r_1.getZoom()));
       if (tmp0_safe_receiver == null)
         null;
       else {
         // Inline function 'kotlin.let' call
-        MapStore_instance.o2n(this$0.h2r_1.id, tmp0_safe_receiver);
+        MapStore_instance.r2n(this$0.k2r_1.id, tmp0_safe_receiver);
       }
       tmp = Unit_instance;
     }
@@ -36493,7 +36685,7 @@ function MapView$init$lambda_3(this$0) {
     var tmp_0 = e.latlng.lat;
     var tmp_1 = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
     var tmp_2 = e.latlng.lng;
-    tmp.e2s_1 = geoPt(tmp_1, (!(tmp_2 == null) ? typeof tmp_2 === 'number' : false) ? tmp_2 : THROW_CCE());
+    tmp.h2s_1 = geoPt(tmp_1, (!(tmp_2 == null) ? typeof tmp_2 === 'number' : false) ? tmp_2 : THROW_CCE());
     updateCoords(this$0);
     return Unit_instance;
   };
@@ -36505,7 +36697,7 @@ function MapView$init$lambda_4(this$0) {
     var tmp1_elvis_lhs = (!(tmp == null) ? typeof tmp === 'number' : false) ? tmp : null;
     var second = (tmp1_elvis_lhs == null ? 1 : tmp1_elvis_lhs) >= 2;
     var tmp_0;
-    if (second && listOf(['line', 'polygon', 'route']).r(this$0.v2r_1)) {
+    if (second && listOf(['line', 'polygon', 'route']).r(this$0.y2r_1)) {
       finishDraw(this$0);
       tmp_0 = Unit_instance;
     } else {
@@ -36559,7 +36751,7 @@ function MapView$centerByIp$lambda$lambda(o) {
 function MapView$centerByIp$lambda_4($timeout, this$0, $cancel, $controller) {
   return function (data) {
     window.clearTimeout($timeout);
-    this$0.j2r_1.off('movestart', $cancel);
+    this$0.m2r_1.off('movestart', $cancel);
     var tmp = data == null ? null : data.latitude;
     var tmp1_safe_receiver = (!(tmp == null) ? typeof tmp === 'string' : false) ? tmp : null;
     var lat = tmp1_safe_receiver == null ? null : toDoubleOrNull(tmp1_safe_receiver);
@@ -36572,7 +36764,7 @@ function MapView$centerByIp$lambda_4($timeout, this$0, $cancel, $controller) {
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.js.asDynamic' call
       var tmp_2 = [lat, lon];
-      this$0.j2r_1.setView(tmp_2, 10, obj(MapView$centerByIp$lambda$lambda));
+      this$0.m2r_1.setView(tmp_2, 10, obj(MapView$centerByIp$lambda$lambda));
       tmp_1 = Unit_instance;
     }
     return Unit_instance;
@@ -36581,14 +36773,14 @@ function MapView$centerByIp$lambda_4($timeout, this$0, $cancel, $controller) {
 function MapView$centerByIp$lambda_5($timeout, this$0, $cancel) {
   return function (it) {
     window.clearTimeout($timeout);
-    return this$0.j2r_1.off('movestart', $cancel);
+    return this$0.m2r_1.off('movestart', $cancel);
   };
 }
 function MapView$keyHandler$lambda(this$0) {
   return function (e) {
     var tmp;
     if (!ensureNotNull(document.body).contains(_get_panel__cycb77(this$0))) {
-      document.removeEventListener('keydown', this$0.g2s_1);
+      document.removeEventListener('keydown', this$0.j2s_1);
       return Unit_instance;
     }
     var tmp_0;
@@ -36615,10 +36807,10 @@ function MapView$keyHandler$lambda(this$0) {
         var tmp_6;
         // Inline function 'kotlin.collections.isNotEmpty' call
 
-        if (!this$0.y2r_1.n()) {
+        if (!this$0.b2s_1.n()) {
           tmp_6 = true;
         } else {
-          tmp_6 = !(this$0.a2s_1 == null);
+          tmp_6 = !(this$0.d2s_1 == null);
         }
 
         if (tmp_6) {
@@ -36636,7 +36828,7 @@ function MapView$keyHandler$lambda(this$0) {
         var tmp_7;
         // Inline function 'kotlin.collections.isNotEmpty' call
 
-        if (!this$0.y2r_1.n()) {
+        if (!this$0.b2s_1.n()) {
           finishDraw(this$0);
           tmp_7 = Unit_instance;
         }
@@ -36647,10 +36839,10 @@ function MapView$keyHandler$lambda(this$0) {
         var tmp_8;
         // Inline function 'kotlin.collections.isNotEmpty' call
 
-        if (!this$0.y2r_1.n()) {
+        if (!this$0.b2s_1.n()) {
           e.preventDefault();
-          this$0.y2r_1.v3(this$0.y2r_1.o() - 1 | 0);
-          this$0.z2r_1.v3(this$0.z2r_1.o() - 1 | 0);
+          this$0.b2s_1.v3(this$0.b2s_1.o() - 1 | 0);
+          this$0.c2s_1.v3(this$0.c2s_1.o() - 1 | 0);
           drawDraft(this$0);
           tmp_8 = Unit_instance;
         }
@@ -36659,7 +36851,7 @@ function MapView$keyHandler$lambda(this$0) {
         break;
       case 'Delete':
         var tmp_9;
-        if (!(this$0.w2r_1 == null)) {
+        if (!(this$0.z2r_1 == null)) {
           deleteSelected(this$0);
           tmp_9 = Unit_instance;
         }
@@ -36681,7 +36873,7 @@ function MapView$setBasemap$lambda($b) {
 }
 function MapView$buildToolbar$lambda(this$0, $t) {
   return function (it) {
-    setTool(this$0, $t.i2s_1);
+    setTool(this$0, $t.l2s_1);
     return Unit_instance;
   };
 }
@@ -36710,14 +36902,14 @@ function MapView$buildToolbar$lambda_2(this$0) {
 function MapView$buildToolbar$lambda$lambda(this$0) {
   return function () {
     updateCoords(this$0);
-    select(this$0, this$0.w2r_1, this$0.x2r_1);
+    select(this$0, this$0.z2r_1, this$0.a2s_1);
     return Unit_instance;
   };
 }
 function MapView$buildToolbar$lambda_3(this$0) {
   return function (it) {
     var tmp = MapCoords_instance;
-    tmp.g2r(this$0.h2r_1, MapView$buildToolbar$lambda$lambda(this$0));
+    tmp.j2r(this$0.k2r_1, MapView$buildToolbar$lambda$lambda(this$0));
     return Unit_instance;
   };
 }
@@ -36733,13 +36925,13 @@ function MapView$updateCoords$lambda($this$span) {
 }
 function MapView$updateCoords$lambda_0($s, $p) {
   return function ($this$span) {
-    text($this$span, MapCoords_instance.f2r($s, $p.lat, $p.lon));
+    text($this$span, MapCoords_instance.i2r($s, $p.lat, $p.lon));
     return Unit_instance;
   };
 }
 function MapView$updateCoords$lambda_1($s, $p, $system) {
   return function ($this$span) {
-    text($this$span, ' \xB7 ' + MapCoords_instance.e2r($s, $p.lat, $p.lon, $system));
+    text($this$span, ' \xB7 ' + MapCoords_instance.h2r($s, $p.lat, $p.lon, $system));
     return Unit_instance;
   };
 }
@@ -36757,14 +36949,14 @@ function MapView$drawDraft$lambda_0($color, this$0) {
   return function (o) {
     o.color = $color;
     o.weight = 3;
-    o.dashArray = this$0.v2r_1 === 'ruler' ? '6 6' : null;
+    o.dashArray = this$0.y2r_1 === 'ruler' ? '6 6' : null;
     o.interactive = false;
     return Unit_instance;
   };
 }
 function MapView$drawDraft$lambda_1(this$0, $color) {
   return function (o) {
-    o.radius = this$0.v2r_1 === 'route' ? 7 : 5;
+    o.radius = this$0.y2r_1 === 'route' ? 7 : 5;
     o.color = '#fff';
     o.weight = 2;
     o.fillColor = $color;
@@ -36790,7 +36982,7 @@ function MapView$drawDraft$lambda$lambda($i) {
 }
 function MapView$drawDraft$lambda_2(this$0, $i) {
   return function (o) {
-    o.icon = this$0.i2r_1.divIcon(obj(MapView$drawDraft$lambda$lambda($i)));
+    o.icon = this$0.l2r_1.divIcon(obj(MapView$drawDraft$lambda$lambda($i)));
     o.interactive = false;
     return Unit_instance;
   };
@@ -36816,10 +37008,10 @@ function MapView$drawDraft$lambda$lambda_2(this$0) {
 function MapView$drawDraft$lambda_3(this$0) {
   return function ($this$showStatus) {
     var tmp;
-    if (this$0.v2r_1 === 'ruler' && this$0.y2r_1.o() > 1) {
+    if (this$0.y2r_1 === 'ruler' && this$0.b2s_1.o() > 1) {
       button($this$showStatus, 'btn small tonal', '\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u043A\u0430\u043A \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u0435', VOID, MapView$drawDraft$lambda$lambda_0(this$0));
       tmp = Unit_instance;
-    } else if (!(this$0.v2r_1 === 'ruler')) {
+    } else if (!(this$0.y2r_1 === 'ruler')) {
       button($this$showStatus, 'btn small', '\u0413\u043E\u0442\u043E\u0432\u043E', 'done', MapView$drawDraft$lambda$lambda_1(this$0));
       tmp = Unit_instance;
     }
@@ -36837,9 +37029,9 @@ function MapView$render$lambda($t, $sel) {
 }
 function MapView$render$lambda_0(this$0, $t) {
   return function (e) {
-    this$0.i2r_1.DomEvent.stopPropagation(e);
+    this$0.l2r_1.DomEvent.stopPropagation(e);
     var tmp;
-    if (this$0.v2r_1 === 'select') {
+    if (this$0.y2r_1 === 'select') {
       select(this$0, 'track', $t.id);
       tmp = Unit_instance;
     }
@@ -36864,9 +37056,9 @@ function MapView$render$lambda_2($sh, $selected, this$0) {
 }
 function MapView$render$lambda_3(this$0, $sh) {
   return function (e) {
-    this$0.i2r_1.DomEvent.stopPropagation(e);
+    this$0.l2r_1.DomEvent.stopPropagation(e);
     var tmp;
-    if (this$0.v2r_1 === 'select') {
+    if (this$0.y2r_1 === 'select') {
       select(this$0, 'shape', $sh.id);
       tmp = Unit_instance;
     } else {
@@ -36898,9 +37090,9 @@ function MapView$render$lambda_5($selected) {
 }
 function MapView$render$lambda_6(this$0, $me) {
   return function (e) {
-    this$0.i2r_1.DomEvent.stopPropagation(e);
+    this$0.l2r_1.DomEvent.stopPropagation(e);
     var tmp;
-    if (this$0.v2r_1 === 'select') {
+    if (this$0.y2r_1 === 'select') {
       select(this$0, 'measure', $me.id);
       tmp = Unit_instance;
     }
@@ -36921,9 +37113,9 @@ function MapView$render$lambda_8($r, $selected) {
 }
 function MapView$render$lambda_9(this$0, $r) {
   return function (e) {
-    this$0.i2r_1.DomEvent.stopPropagation(e);
+    this$0.l2r_1.DomEvent.stopPropagation(e);
     var tmp;
-    if (this$0.v2r_1 === 'select') {
+    if (this$0.y2r_1 === 'select') {
       select(this$0, 'route', $r.id);
       tmp = Unit_instance;
     }
@@ -36952,7 +37144,7 @@ function MapView$render$lambda$lambda($i) {
 function MapView$render$lambda_11(this$0, $i) {
   return function (o) {
     o.interactive = false;
-    o.icon = this$0.i2r_1.divIcon(obj(MapView$render$lambda$lambda($i)));
+    o.icon = this$0.l2r_1.divIcon(obj(MapView$render$lambda$lambda($i)));
     return Unit_instance;
   };
 }
@@ -36977,22 +37169,22 @@ function MapView$render$lambda$lambda_0($selected, $ic, $mw, $mh, $my, $ty) {
 }
 function MapView$render$lambda_12(this$0, $selected, $ic, $mw, $mh, $my, $ty) {
   return function (o) {
-    o.icon = this$0.i2r_1.divIcon(obj(MapView$render$lambda$lambda_0($selected, $ic, $mw, $mh, $my, $ty)));
-    o.draggable = ($selected && this$0.v2r_1 === 'select');
+    o.icon = this$0.l2r_1.divIcon(obj(MapView$render$lambda$lambda_0($selected, $ic, $mw, $mh, $my, $ty)));
+    o.draggable = ($selected && this$0.y2r_1 === 'select');
     o.keyboard = false;
     return Unit_instance;
   };
 }
 function MapView$render$lambda_13(this$0, $pt) {
   return function (e) {
-    this$0.i2r_1.DomEvent.stopPropagation(e);
+    this$0.l2r_1.DomEvent.stopPropagation(e);
     var tmp;
     var tmp_0;
     var tmp0_safe_receiver = e.originalEvent;
     var tmp_1 = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.detail;
     var tmp1_elvis_lhs = (!(tmp_1 == null) ? typeof tmp_1 === 'number' : false) ? tmp_1 : null;
     if ((tmp1_elvis_lhs == null ? 1 : tmp1_elvis_lhs) >= 2) {
-      tmp_0 = listOf(['line', 'polygon', 'route']).r(this$0.v2r_1);
+      tmp_0 = listOf(['line', 'polygon', 'route']).r(this$0.y2r_1);
     } else {
       tmp_0 = false;
     }
@@ -37014,7 +37206,7 @@ function MapView$render$lambda_14($pt, this$0) {
     var tmp_0 = ll.lng;
     $pt.lon = (!(tmp_0 == null) ? typeof tmp_0 === 'number' : false) ? tmp_0 : THROW_CCE();
     // Inline function 'kotlin.collections.forEach' call
-    var indexedObject = this$0.h2r_1.routes;
+    var indexedObject = this$0.k2r_1.routes;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
@@ -37098,7 +37290,7 @@ function MapView$drawEditHandles$lambda$lambda(di) {
 function MapView$drawEditHandles$lambda_1(this$0) {
   return function (o) {
     o.draggable = true;
-    o.icon = this$0.i2r_1.divIcon(obj(MapView$drawEditHandles$lambda$lambda));
+    o.icon = this$0.l2r_1.divIcon(obj(MapView$drawEditHandles$lambda$lambda));
     return Unit_instance;
   };
 }
@@ -37134,7 +37326,7 @@ function MapView$drawEditHandles$lambda_4($pts, $i, this$0) {
 }
 function MapView$drawEditHandles$lambda_5(this$0, $closed, $pts, $i) {
   return function (e) {
-    this$0.i2r_1.DomEvent.preventDefault(e.originalEvent);
+    this$0.l2r_1.DomEvent.preventDefault(e.originalEvent);
     var min = $closed ? 3 : 2;
     var tmp;
     if ($pts.o() <= min) {
@@ -37162,7 +37354,7 @@ function MapView$drawEditHandles$lambda$lambda_0(di) {
 function MapView$drawEditHandles$lambda_6(this$0) {
   return function (o) {
     o.draggable = true;
-    o.icon = this$0.i2r_1.divIcon(obj(MapView$drawEditHandles$lambda$lambda_0));
+    o.icon = this$0.l2r_1.divIcon(obj(MapView$drawEditHandles$lambda$lambda_0));
     return Unit_instance;
   };
 }
@@ -37187,8 +37379,8 @@ function MapView$drawEditHandles$lambda_8($pts, $a, this$0) {
 }
 function MapView$drawEditHandles$lambda$lambda_1(this$0) {
   return function (it) {
-    this$0.a2s_1 = null;
-    this$0.t2r_1.clearLayers();
+    this$0.d2s_1 = null;
+    this$0.w2r_1.clearLayers();
     setTool(this$0, 'select');
     render_0(this$0);
     showProps(this$0);
@@ -37204,11 +37396,11 @@ function MapView$drawEditHandles$lambda_9(this$0) {
 function MapView$deleteSelected$lambda($before, this$0) {
   return function () {
     var old = JSON.parse($before);
-    this$0.h2r_1.points = old.points;
-    this$0.h2r_1.shapes = old.shapes;
-    this$0.h2r_1.routes = old.routes;
-    this$0.h2r_1.tracks = old.tracks;
-    this$0.h2r_1.measures = old.measures;
+    this$0.k2r_1.points = old.points;
+    this$0.k2r_1.shapes = old.shapes;
+    this$0.k2r_1.routes = old.routes;
+    this$0.k2r_1.tracks = old.tracks;
+    this$0.k2r_1.measures = old.measures;
     save_3(this$0);
     render_0(this$0);
     drawList(this$0);
@@ -37227,14 +37419,14 @@ function MapView$buildPanel$lambda_0(this$0, $input) {
     var this_0 = $input.value;
     // Inline function 'kotlin.text.lowercase' call
     // Inline function 'kotlin.js.asDynamic' call
-    tmp.d2s_1 = toString(trim(isCharSequence(this_0) ? this_0 : THROW_CCE())).toLowerCase();
+    tmp.g2s_1 = toString(trim(isCharSequence(this_0) ? this_0 : THROW_CCE())).toLowerCase();
     drawList(this$0);
     return Unit_instance;
   };
 }
 function MapView$buildPanel$lambda_1(this$0) {
   return function (it) {
-    this$0.c2s_1 = it;
+    this$0.f2s_1 = it;
     Store_instance.u23('map.labels', it ? '1' : '0');
     render_0(this$0);
     return Unit_instance;
@@ -37260,7 +37452,7 @@ function MapView$drawList$lambda($pts, this$0) {
       var tmp = element.id;
       var tmp_0 = MapView$drawList$lambda$lambda(element);
       var tmp_1 = element.name;
-      var tmp_2 = pointIcon_0(element).g2o_1 + (!(element.photo == null) ? ' \xB7 \u0444\u043E\u0442\u043E' : '');
+      var tmp_2 = pointIcon_0(element).j2o_1 + (!(element.photo == null) ? ' \xB7 \u0444\u043E\u0442\u043E' : '');
       drawList$row(this$0, $this$section, 'point', tmp, tmp_0, tmp_1, tmp_2, MapView$drawList$lambda$lambda_0(element));
     }
     return Unit_instance;
@@ -37290,7 +37482,7 @@ function MapView$drawList$lambda_0($shs, this$0) {
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
       var list = toList_0(element.pts);
-      var sub = element.type === 'POLYGON' ? '\u041F\u043E\u043B\u0438\u0433\u043E\u043D \xB7 ' + Geo_instance.x2n(Geo_instance.v2n(list)) : element.type === 'MARKER' ? '\u041C\u0435\u0442\u043A\u0430' : '\u041B\u0438\u043D\u0438\u044F \xB7 ' + Geo_instance.w2n(Geo_instance.u2n(list));
+      var sub = element.type === 'POLYGON' ? '\u041F\u043E\u043B\u0438\u0433\u043E\u043D \xB7 ' + Geo_instance.a2o(Geo_instance.y2n(list)) : element.type === 'MARKER' ? '\u041C\u0435\u0442\u043A\u0430' : '\u041B\u0438\u043D\u0438\u044F \xB7 ' + Geo_instance.z2n(Geo_instance.x2n(list));
       var tmp = element.id;
       var tmp_0 = MapView$drawList$lambda$lambda_1(element);
       // Inline function 'kotlin.text.ifBlank' call
@@ -37334,7 +37526,7 @@ function MapView$drawList$lambda_1($rts, this$0) {
       var tmp = element.id;
       var tmp_0 = MapView$drawList$lambda$lambda_3(element);
       var tmp_1 = element.name;
-      var tmp_2 = '' + element.wps.length + ' \u0442\u043E\u0447\u0435\u043A \xB7 ' + Geo_instance.w2n(Geo_instance.u2n(p)) + (!element.visible ? ' \xB7 \u0441\u043A\u0440\u044B\u0442' : '');
+      var tmp_2 = '' + element.wps.length + ' \u0442\u043E\u0447\u0435\u043A \xB7 ' + Geo_instance.z2n(Geo_instance.x2n(p)) + (!element.visible ? ' \xB7 \u0441\u043A\u0440\u044B\u0442' : '');
       drawList$row(this$0, $this$section, 'route', tmp, tmp_0, tmp_1, tmp_2, MapView$drawList$lambda$lambda_4(p));
     }
     return Unit_instance;
@@ -37382,7 +37574,7 @@ function MapView$drawList$lambda_2($trs, this$0) {
       var tmp = element.id;
       var tmp_0 = MapView$drawList$lambda$lambda_5(element);
       var tmp_1 = element.name;
-      var tmp_2 = Geo_instance.w2n(s.y2n_1) + ' \xB7 ' + durationText(s.z2n_1) + (!element.visible ? ' \xB7 \u0441\u043A\u0440\u044B\u0442' : '');
+      var tmp_2 = Geo_instance.z2n(s.b2o_1) + ' \xB7 ' + durationText(s.c2o_1) + (!element.visible ? ' \xB7 \u0441\u043A\u0440\u044B\u0442' : '');
       drawList$row(this$0, $this$section, 'track', tmp, tmp_0, tmp_1, tmp_2, MapView$drawList$lambda$lambda_6(element));
     }
     return Unit_instance;
@@ -37410,7 +37602,7 @@ function MapView$drawList$lambda_3($ms, this$0) {
       var tmp = element.id;
       var tmp_0 = MapView$drawList$lambda$lambda_7;
       var tmp_1 = element.name;
-      var tmp_2 = Geo_instance.w2n(Geo_instance.u2n(toList_0(element.pts)));
+      var tmp_2 = Geo_instance.z2n(Geo_instance.x2n(toList_0(element.pts)));
       drawList$row(this$0, $this$section, 'measure', tmp, tmp_0, tmp_1, tmp_2, MapView$drawList$lambda$lambda_8(element));
     }
     return Unit_instance;
@@ -37523,7 +37715,7 @@ function MapView$pointProps$lambda$lambda_1($pt, this$0) {
     $pt.lat = la;
     $pt.lon = lo;
     // Inline function 'kotlin.collections.forEach' call
-    var indexedObject = this$0.h2r_1.routes;
+    var indexedObject = this$0.k2r_1.routes;
     var inductionVariable = 0;
     var last = indexedObject.length;
     while (inductionVariable < last) {
@@ -37599,7 +37791,7 @@ function MapView$pointProps$lambda($pt, this$0) {
   return function ($this$div) {
     var tmp0_initial = $pt.name;
     field($this$div, '\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', null, VOID, VOID, false, tmp0_initial, MapView$pointProps$lambda$lambda($pt, this$0));
-    var tmp = pointIcon_0($pt).f2o_1;
+    var tmp = pointIcon_0($pt).i2o_1;
     iconPicker(this$0, $this$div, tmp, MapView$pointProps$lambda$lambda_0($pt, this$0));
     photoBlock(this$0, $this$div, $pt);
     var tmp_0 = $pt.lat;
@@ -37647,8 +37839,8 @@ function MapView$photoBlock$lambda$lambda$lambda$lambda($pt, $k, this$0) {
 }
 function MapView$photoBlock$lambda$lambda$lambda($pt, this$0) {
   return function (blob) {
-    var k = PhotoStore_instance.t2s();
-    var tmp = PhotoStore_instance.u2s(k, blob);
+    var k = PhotoStore_instance.w2s();
+    var tmp = PhotoStore_instance.x2s(k, blob);
     return tmp.then(MapView$photoBlock$lambda$lambda$lambda$lambda($pt, k, this$0));
   };
 }
@@ -37668,7 +37860,7 @@ function MapView$photoBlock$lambda$lambda_1($input, $pt, this$0) {
       tmp = tmp1_elvis_lhs;
     }
     var f = tmp;
-    var tmp0 = PhotoStore_instance.v2s(f);
+    var tmp0 = PhotoStore_instance.y2s(f);
     // Inline function 'kotlin.js.then' call
     var onFulfilled = MapView$photoBlock$lambda$lambda$lambda($pt, this$0);
     // Inline function 'kotlin.js.unsafeCast' call
@@ -37714,7 +37906,7 @@ function MapView$photoBlock$lambda($pt, this$0) {
     if (!(key == null)) {
       var img = add($this$div, 'img', 'photo-thumb');
       attr(img, 'alt', $pt.name);
-      PhotoStore_instance.w2s(img, key);
+      PhotoStore_instance.z2s(img, key);
       on(img, 'click', MapView$photoBlock$lambda$lambda_0(this$0, $pt));
       tmp = Unit_instance;
     }
@@ -37736,7 +37928,7 @@ function MapView$photoDialog$lambda$lambda($d) {
 function MapView$photoDialog$lambda($key) {
   return function ($this$dialog, d) {
     var img = add($this$dialog, 'img', 'photo-full');
-    PhotoStore_instance.w2s(img, $key);
+    PhotoStore_instance.z2s(img, $key);
     button(d.q26_1, 'btn', '\u0417\u0430\u043A\u0440\u044B\u0442\u044C', VOID, MapView$photoDialog$lambda$lambda(d));
     return Unit_instance;
   };
@@ -37750,7 +37942,7 @@ function invoke$refresh_0(cells, cur) {
     var _unary__edvuaz = index;
     index = _unary__edvuaz + 1 | 0;
     var i = checkIndexOverflow(_unary__edvuaz);
-    toggleClass(item, 'on', get_pointIcons().m(i).f2o_1 === cur._v);
+    toggleClass(item, 'on', get_pointIcons().m(i).i2o_1 === cur._v);
   }
   return Unit_instance;
 }
@@ -37769,7 +37961,7 @@ function MapView$iconPicker$lambda$lambda_1($ic) {
 }
 function MapView$iconPicker$lambda$lambda_2($cur, $i, $onPick, $cells) {
   return function (it) {
-    $cur._v = get_pointIcons().m($i).f2o_1;
+    $cur._v = get_pointIcons().m($i).i2o_1;
     invoke$refresh_0($cells, $cur);
     $onPick($cur._v);
     return Unit_instance;
@@ -37789,7 +37981,7 @@ function MapView$iconPicker$lambda($selected, $onPick) {
       var item = _iterator__ex2g4s.l();
       // Inline function 'kotlin.also' call
       var this_1 = button(grid, 'icon-cell', null, VOID, MapView$iconPicker$lambda$lambda_0);
-      attr(this_1, 'title', item.g2o_1);
+      attr(this_1, 'title', item.j2o_1);
       span(this_1, VOID, MapView$iconPicker$lambda$lambda_1(item));
       destination.f(this_1);
     }
@@ -37928,7 +38120,7 @@ function MapView$shapeProps$lambda$lambda_3($sh, this$0) {
 function MapView$shapeProps$lambda$lambda$lambda_3(this$0) {
   return function (it) {
     setTool(this$0, 'select');
-    this$0.a2s_1 = 'shape';
+    this$0.d2s_1 = 'shape';
     render_0(this$0);
     return Unit_instance;
   };
@@ -37940,7 +38132,7 @@ function MapView$shapeProps$lambda$lambda$lambda_4($sh, this$0, $list) {
     var this_0 = $sh.name;
     var tmp_0;
     if (isBlank(this_0)) {
-      tmp_0 = '\u041C\u0430\u0440\u0448\u0440\u0443\u0442 ' + (this$0.h2r_1.routes.length + 1 | 0);
+      tmp_0 = '\u041C\u0430\u0440\u0448\u0440\u0443\u0442 ' + (this$0.k2r_1.routes.length + 1 | 0);
     } else {
       tmp_0 = this_0;
     }
@@ -37965,8 +38157,8 @@ function MapView$shapeProps$lambda$lambda$lambda_4($sh, this$0, $list) {
       this_2.markerId = null;
       destination.f(this_2);
     }
-    var r = tmp.t2o(tmp_1, destination);
-    var _receiver__tnumb7 = this$0.h2r_1;
+    var r = tmp.w2o(tmp_1, destination);
+    var _receiver__tnumb7 = this$0.k2r_1;
     // Inline function 'kotlin.collections.plus' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp$ret$7 = _receiver__tnumb7.routes;
@@ -38007,7 +38199,7 @@ function MapView$shapeProps$lambda($sh, $polygon, $list, this$0) {
   return function ($this$div) {
     var tmp0_initial = $sh.name;
     field($this$div, '\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', null, VOID, VOID, false, tmp0_initial, MapView$shapeProps$lambda$lambda($sh, this$0));
-    kv($this$div, listOfNotNull_0([to($polygon ? '\u041F\u0435\u0440\u0438\u043C\u0435\u0442\u0440' : '\u0414\u043B\u0438\u043D\u0430', Geo_instance.w2n(Geo_instance.u2n($list) + ($polygon && $list.o() > 2 ? Geo_instance.r2n(last($list), first($list)) : 0.0))), $polygon ? to('\u041F\u043B\u043E\u0449\u0430\u0434\u044C', Geo_instance.x2n(Geo_instance.v2n($list))) : null, to('\u0412\u0435\u0440\u0448\u0438\u043D', $list.o().toString())]));
+    kv($this$div, listOfNotNull_0([to($polygon ? '\u041F\u0435\u0440\u0438\u043C\u0435\u0442\u0440' : '\u0414\u043B\u0438\u043D\u0430', Geo_instance.z2n(Geo_instance.x2n($list) + ($polygon && $list.o() > 2 ? Geo_instance.u2n(last($list), first($list)) : 0.0))), $polygon ? to('\u041F\u043B\u043E\u0449\u0430\u0434\u044C', Geo_instance.a2o(Geo_instance.y2n($list))) : null, to('\u0412\u0435\u0440\u0448\u0438\u043D', $list.o().toString())]));
     div($this$div, 'fields c2', MapView$shapeProps$lambda$lambda_0(this$0, $sh));
     var tmp = listOf([to('SOLID', '\u0421\u043F\u043B\u043E\u0448\u043D\u0430\u044F'), to('DASHED', '\u041F\u0443\u043D\u043A\u0442\u0438\u0440'), to('DOTTED', '\u0422\u043E\u0447\u043A\u0438')]);
     var tmp_0 = $sh.style;
@@ -38081,7 +38273,7 @@ function MapView$routeProps$lambda$lambda_3($this$div) {
 function MapView$routeProps$lambda$lambda$lambda_1(this$0) {
   return function (it) {
     setTool(this$0, 'select');
-    this$0.a2s_1 = 'route';
+    this$0.d2s_1 = 'route';
     render_0(this$0);
     return Unit_instance;
   };
@@ -38098,7 +38290,7 @@ function MapView$routeProps$lambda$lambda$lambda_2($r, this$0) {
 }
 function MapView$routeProps$lambda$lambda$lambda_3($r) {
   return function (it) {
-    download($r.name + '.gpx', MapFormats_instance.u2o($r.name, emptyList(), listOf_0($r), emptyList()), 'application/gpx+xml');
+    download($r.name + '.gpx', MapFormats_instance.x2o($r.name, emptyList(), listOf_0($r), emptyList()), 'application/gpx+xml');
     return Unit_instance;
   };
 }
@@ -38135,7 +38327,7 @@ function MapView$routeProps$lambda($r, $pts, this$0) {
       inductionVariable = inductionVariable + 1 | 0;
       var _unary__edvuaz = index;
       index = _unary__edvuaz + 1 | 0;
-      var d = _unary__edvuaz > 0 ? Geo_instance.r2n($pts.m(_unary__edvuaz - 1 | 0), $pts.m(_unary__edvuaz)) : 0.0;
+      var d = _unary__edvuaz > 0 ? Geo_instance.u2n($pts.m(_unary__edvuaz - 1 | 0), $pts.m(_unary__edvuaz)) : 0.0;
       cum = cum + d;
       var tmp = '' + (_unary__edvuaz + 1 | 0);
       // Inline function 'kotlin.text.ifBlank' call
@@ -38147,7 +38339,7 @@ function MapView$routeProps$lambda($r, $pts, this$0) {
         tmp_0 = this_1;
       }
       var tmp$ret$1 = tmp_0;
-      var tmp$ret$2 = listOf([tmp, tmp$ret$1 + (!(item.markerId == null) ? ' \u2316' : ''), _unary__edvuaz > 0 ? fmt(d, 1) : '', _unary__edvuaz > 0 ? fmt(Geo_instance.t2n($pts.m(_unary__edvuaz - 1 | 0), $pts.m(_unary__edvuaz)), 1) + '\xB0' : '', fmt(cum, 1)]);
+      var tmp$ret$2 = listOf([tmp, tmp$ret$1 + (!(item.markerId == null) ? ' \u2316' : ''), _unary__edvuaz > 0 ? fmt(d, 1) : '', _unary__edvuaz > 0 ? fmt(Geo_instance.w2n($pts.m(_unary__edvuaz - 1 | 0), $pts.m(_unary__edvuaz)), 1) + '\xB0' : '', fmt(cum, 1)]);
       destination.f(tmp$ret$2);
     }
     var rows = destination;
@@ -38309,12 +38501,12 @@ function MapView$trackProps$lambda$lambda_0(this$0, $t) {
 }
 function MapView$trackProps$lambda$lambda$lambda$lambda_0($plan) {
   return function (it) {
-    return $plan.x2s_1;
+    return $plan.a2t_1;
   };
 }
 function MapView$trackProps$lambda$lambda$lambda_1($t, this$0) {
   return function (event) {
-    var plan = Companion_instance_9.z2s($t, MapCoords_instance.w2o(this$0.h2r_1));
+    var plan = Companion_instance_9.c2t($t, MapCoords_instance.z2o(this$0.k2r_1));
     var tmp;
     if (plan == null) {
       var tmp_0;
@@ -38329,14 +38521,14 @@ function MapView$trackProps$lambda$lambda$lambda_1($t, this$0) {
     }
     var tmp_1 = event.currentTarget;
     var tmp_2 = tmp_1 instanceof HTMLButtonElement ? tmp_1 : THROW_CCE();
-    var tmp_3 = '\u041A\u0430\u0440\u0442\u0430, \u043F\u043B\u0430\u043D \u0442\u0440\u0435\u043A\u0430 \xB7 ' + plan.y2s_1;
+    var tmp_3 = '\u041A\u0430\u0440\u0442\u0430, \u043F\u043B\u0430\u043D \u0442\u0440\u0435\u043A\u0430 \xB7 ' + plan.b2t_1;
     saveTrackDrawing(this$0, tmp_2, $t, '\u041F\u043B\u0430\u043D \u0442\u0440\u0435\u043A\u0430', tmp_3, MapView$trackProps$lambda$lambda$lambda$lambda_0(plan));
     return Unit_instance;
   };
 }
 function MapView$trackProps$lambda$lambda$lambda_2($t) {
   return function (it) {
-    download($t.name + '.gpx', MapFormats_instance.u2o($t.name, emptyList(), emptyList(), listOf_0($t)), 'application/gpx+xml');
+    download($t.name + '.gpx', MapFormats_instance.x2o($t.name, emptyList(), emptyList(), listOf_0($t)), 'application/gpx+xml');
     return Unit_instance;
   };
 }
@@ -38366,8 +38558,8 @@ function MapView$trackProps$lambda($t, $s, this$0) {
     var tmp0_initial = $t.name;
     field($this$div, '\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', null, VOID, VOID, false, tmp0_initial, MapView$trackProps$lambda$lambda($t, this$0));
     div($this$div, 'fields c2', MapView$trackProps$lambda$lambda_0(this$0, $t));
-    kv($this$div, listOfNotNull_0([to('\u0414\u043B\u0438\u043D\u0430', Geo_instance.w2n($s.y2n_1)), to('\u0412\u0440\u0435\u043C\u044F \u0432 \u0434\u0432\u0438\u0436\u0435\u043D\u0438\u0438', durationText($s.z2n_1)), $s.z2n_1 > 0 ? to('\u0421\u0440\u0435\u0434\u043D\u044F\u044F \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C', fmt($s.y2n_1 / ($s.z2n_1 / 1000) * 3.6, 1) + ' \u043A\u043C/\u0447') : null, to('\u041D\u0430\u0447\u0430\u043B\u043E', dateText($t.started)), to('\u0422\u043E\u0447\u0435\u043A / \u0447\u0430\u0441\u0442\u0435\u0439', '' + $s.a2o_1 + ' / ' + $s.e2o_1), !($s.b2o_1 == null) ? to('\u0412\u044B\u0441\u043E\u0442\u044B', fmt($s.b2o_1, 1) + ' \u2026 ' + fmt(ensureNotNull($s.c2o_1), 1) + ' \u043C, \u043D\u0430\u0431\u043E\u0440 ' + fmt($s.d2o_1, 0) + ' \u043C') : null]));
-    var tmp1_safe_receiver = Companion_instance_10.a2t($t);
+    kv($this$div, listOfNotNull_0([to('\u0414\u043B\u0438\u043D\u0430', Geo_instance.z2n($s.b2o_1)), to('\u0412\u0440\u0435\u043C\u044F \u0432 \u0434\u0432\u0438\u0436\u0435\u043D\u0438\u0438', durationText($s.c2o_1)), $s.c2o_1 > 0 ? to('\u0421\u0440\u0435\u0434\u043D\u044F\u044F \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C', fmt($s.b2o_1 / ($s.c2o_1 / 1000) * 3.6, 1) + ' \u043A\u043C/\u0447') : null, to('\u041D\u0430\u0447\u0430\u043B\u043E', dateText($t.started)), to('\u0422\u043E\u0447\u0435\u043A / \u0447\u0430\u0441\u0442\u0435\u0439', '' + $s.d2o_1 + ' / ' + $s.h2o_1), !($s.e2o_1 == null) ? to('\u0412\u044B\u0441\u043E\u0442\u044B', fmt($s.e2o_1, 1) + ' \u2026 ' + fmt(ensureNotNull($s.f2o_1), 1) + ' \u043C, \u043D\u0430\u0431\u043E\u0440 ' + fmt($s.g2o_1, 0) + ' \u043C') : null]));
+    var tmp1_safe_receiver = Companion_instance_10.d2t($t);
     if (tmp1_safe_receiver == null)
       null;
     else {
@@ -38412,7 +38604,7 @@ function MapView$trackToRoute$lambda$lambda_0($step, $t, this$0, $d) {
       var element = _iterator__ex2g4s.l();
       var a = element.xb();
       var b = element.yb();
-      acc = acc + Geo_instance.r2n(a, b);
+      acc = acc + Geo_instance.u2n(a, b);
       if (acc >= st) {
         // Inline function 'kotlin.collections.plusAssign' call
         out.f(b);
@@ -38447,8 +38639,8 @@ function MapView$trackToRoute$lambda$lambda_0($step, $t, this$0, $d) {
       this_1.markerId = null;
       destination_0.f(this_1);
     }
-    var r = tmp_3.t2o(tmp_4, destination_0);
-    var _receiver__tnumb7 = this$0.h2r_1;
+    var r = tmp_3.w2o(tmp_4, destination_0);
+    var _receiver__tnumb7 = this$0.k2r_1;
     // Inline function 'kotlin.collections.plus' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp$ret$12 = _receiver__tnumb7.routes;
@@ -38479,7 +38671,7 @@ function MapView$elevationProfile$lambda($pad, $total, $plotWidth, $maxA, $minA,
 }
 function MapView$elevationProfile$lambda$lambda($minA, $maxA, $total) {
   return function ($this$div) {
-    text($this$div, '\u041F\u0440\u043E\u0444\u0438\u043B\u044C \u0432\u044B\u0441\u043E\u0442 \xB7 ' + fmt($minA, 0) + '\u2013' + fmt($maxA, 0) + ' \u043C \u043D\u0430 ' + Geo_instance.w2n($total));
+    text($this$div, '\u041F\u0440\u043E\u0444\u0438\u043B\u044C \u0432\u044B\u0441\u043E\u0442 \xB7 ' + fmt($minA, 0) + '\u2013' + fmt($maxA, 0) + ' \u043C \u043D\u0430 ' + Geo_instance.z2n($total));
     return Unit_instance;
   };
 }
@@ -38495,7 +38687,7 @@ function MapView$elevationProfile$lambda$lambda_1($this$span) {
 }
 function MapView$elevationProfile$lambda$lambda$lambda($key) {
   return function (it) {
-    var tmp$ret$0 = it.q2s_1;
+    var tmp$ret$0 = it.t2s_1;
     return compareValues(tmp$ret$0, $key);
   };
 }
@@ -38516,7 +38708,7 @@ function MapView$elevationProfile$lambda$lambda$lambda_0(this$0) {
     o.interactive = false;
     o.keyboard = false;
     o.zIndexOffset = 1000;
-    o.icon = this$0.i2r_1.divIcon(obj(MapView$elevationProfile$lambda$lambda$lambda$lambda));
+    o.icon = this$0.l2r_1.divIcon(obj(MapView$elevationProfile$lambda$lambda$lambda$lambda));
     return Unit_instance;
   };
 }
@@ -38530,9 +38722,9 @@ function MapView$elevationProfile$lambda$lambda_2($plot, $w, $pad, $plotWidth, $
     var cursorX = ((event instanceof MouseEvent ? event : THROW_CCE()).clientX - bounds.left) / bounds.width * $w;
     var distance = (cursorX - $pad) / $plotWidth * $total;
     var tmp_0;
-    if (distance <= first($pts).q2s_1) {
+    if (distance <= first($pts).t2s_1) {
       tmp_0 = 0;
-    } else if (distance >= last($pts).q2s_1) {
+    } else if (distance >= last($pts).t2s_1) {
       tmp_0 = get_lastIndex($pts);
     } else {
       // Inline function 'kotlin.collections.binarySearchBy' call
@@ -38544,7 +38736,7 @@ function MapView$elevationProfile$lambda$lambda_2($plot, $w, $pad, $plotWidth, $
         tmp_1 = match;
       } else {
         var next = (-match | 0) - 1 | 0;
-        tmp_1 = distance - $pts.m(next - 1 | 0).q2s_1 <= $pts.m(next).q2s_1 - distance ? next - 1 | 0 : next;
+        tmp_1 = distance - $pts.m(next - 1 | 0).t2s_1 <= $pts.m(next).t2s_1 - distance ? next - 1 | 0 : next;
       }
       tmp_0 = tmp_1;
     }
@@ -38553,21 +38745,21 @@ function MapView$elevationProfile$lambda$lambda_2($plot, $w, $pad, $plotWidth, $
     $mark.style.left = '' + elevationProfile$x($pad, $total, $plotWidth, p) / $w * 100 + '%';
     $mark.style.top = '' + elevationProfile$y($maxA, $minA, $h, $pad, p) / $h * 100 + '%';
     toggleClass($mark, 'label-left', elevationProfile$x($pad, $total, $plotWidth, p) > $w / 2);
-    $height.textContent = fmt(p.r2s_1, 1) + ' \u043C';
+    $height.textContent = fmt(p.u2s_1, 1) + ' \u043C';
     $mark.hidden = false;
     var tmp_2;
-    if (this$0.j2r_1 != null && $t.visible && !this$0.b2s_1.r('tracks')) {
+    if (this$0.m2r_1 != null && $t.visible && !this$0.e2s_1.r('tracks')) {
       // Inline function 'kotlin.arrayOf' call
       // Inline function 'kotlin.js.unsafeCast' call
       // Inline function 'kotlin.js.asDynamic' call
-      var latLng = [p.s2s_1.lat, p.s2s_1.lon];
+      var latLng = [p.v2s_1.lat, p.v2s_1.lon];
       var tmp_3;
-      if (this$0.u2r_1 == null) {
+      if (this$0.x2r_1 == null) {
         var tmp_4 = this$0;
-        tmp_4.u2r_1 = this$0.i2r_1.marker(latLng, obj(MapView$elevationProfile$lambda$lambda$lambda_0(this$0))).addTo(this$0.j2r_1);
+        tmp_4.x2r_1 = this$0.l2r_1.marker(latLng, obj(MapView$elevationProfile$lambda$lambda$lambda_0(this$0))).addTo(this$0.m2r_1);
         tmp_3 = Unit_instance;
       } else {
-        this$0.u2r_1.setLatLng(latLng);
+        this$0.x2r_1.setLatLng(latLng);
         tmp_3 = Unit_instance;
       }
       tmp_2 = tmp_3;
@@ -38584,7 +38776,7 @@ function MapView$elevationProfile$lambda$lambda_3($mark, this$0) {
 }
 function TrackProfile$drawing$ref(p0) {
   var l = function (_this__u8e3s4) {
-    return p0.b2t(_this__u8e3s4);
+    return p0.e2t(_this__u8e3s4);
   };
   l.callableName = 'drawing';
   return l;
@@ -38660,7 +38852,7 @@ function MapView$measureProps$lambda($me, $list, this$0) {
   return function ($this$div) {
     var tmp0_initial = $me.name;
     field($this$div, '\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', null, VOID, VOID, false, tmp0_initial, MapView$measureProps$lambda$lambda($me, this$0));
-    var tmp = listOf([to('\u0414\u043B\u0438\u043D\u0430', Geo_instance.w2n(Geo_instance.u2n($list))), to('\u0422\u043E\u0447\u0435\u043A', $list.o().toString())]);
+    var tmp = listOf([to('\u0414\u043B\u0438\u043D\u0430', Geo_instance.z2n(Geo_instance.x2n($list))), to('\u0422\u043E\u0447\u0435\u043A', $list.o().toString())]);
     // Inline function 'kotlin.collections.mapIndexed' call
     var this_0 = zipWithNext($list);
     // Inline function 'kotlin.collections.mapIndexedTo' call
@@ -38674,7 +38866,7 @@ function MapView$measureProps$lambda($me, $list, this$0) {
       var i = checkIndexOverflow(_unary__edvuaz);
       var a = item.xb();
       var b = item.yb();
-      var tmp$ret$0 = to('\u041E\u0442\u0440\u0435\u0437\u043E\u043A ' + (i + 1 | 0), Geo_instance.w2n(Geo_instance.r2n(a, b)) + ' \xB7 ' + fmt(Geo_instance.t2n(a, b), 1) + '\xB0');
+      var tmp$ret$0 = to('\u041E\u0442\u0440\u0435\u0437\u043E\u043A ' + (i + 1 | 0), Geo_instance.z2n(Geo_instance.u2n(a, b)) + ' \xB7 ' + fmt(Geo_instance.w2n(a, b), 1) + '\xB0');
       destination.f(tmp$ret$0);
     }
     kv($this$div, plus_0(tmp, destination));
@@ -38691,7 +38883,7 @@ function MapView$newPointDialog$lambda$lambda($icon) {
 function MapView$newPointDialog$lambda$lambda_0(this$0, $p) {
   return function ($this$div) {
     attr($this$div, 'style', 'margin-top:8px');
-    text($this$div, MapCoords_instance.f2r(MapCoords_instance.w2o(this$0.h2r_1), $p.lat, $p.lon));
+    text($this$div, MapCoords_instance.i2r(MapCoords_instance.z2o(this$0.k2r_1), $p.lat, $p.lon));
     return Unit_instance;
   };
 }
@@ -38705,7 +38897,7 @@ function MapView$newPointDialog$lambda$lambda_2($name, $p, $icon, this$0, $d) {
   return function (it) {
     // Inline function 'kotlin.also' call
     var this_0 = newObj();
-    this_0.id = JournalStore_getInstance().g2k().b3();
+    this_0.id = JournalStore_getInstance().j2k().b3();
     // Inline function 'kotlin.text.trim' call
     var this_1 = $name.z();
     this_0.name = toString(trim(isCharSequence(this_1) ? this_1 : THROW_CCE()));
@@ -38717,7 +38909,7 @@ function MapView$newPointDialog$lambda$lambda_2($name, $p, $icon, this$0, $d) {
     this_0.label = true;
     this_0.created = Date.now();
     var pt = this_0;
-    var _receiver__tnumb7 = this$0.h2r_1;
+    var _receiver__tnumb7 = this$0.k2r_1;
     // Inline function 'kotlin.collections.plus' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp$ret$3 = _receiver__tnumb7.points;
@@ -38752,7 +38944,7 @@ function MapView$newPointDialog$lambda$lambda_3($d) {
 }
 function MapView$newPointDialog$lambda(this$0, $p) {
   return function ($this$dialog, d) {
-    var tmp0_initial = '' + (this$0.h2r_1.points.length + 1 | 0);
+    var tmp0_initial = '' + (this$0.k2r_1.points.length + 1 | 0);
     var name = field($this$dialog, '\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', null, VOID, VOID, false, tmp0_initial);
     var icon = {_v: 'pin'};
     var tmp = icon._v;
@@ -38809,8 +39001,8 @@ function MapView$coordinatePointDialog$lambda$lambda_0($f1, $f2) {
     var tmp_2;
     if (parts.o() >= 2) {
       e.preventDefault();
-      $f1.d2i(parts.m(0));
-      $f2.d2i(parts.m(1));
+      $f1.g2i(parts.m(0));
+      $f2.g2i(parts.m(1));
       tmp_2 = Unit_instance;
     }
     return Unit_instance;
@@ -38850,7 +39042,7 @@ function MapView$coordinatePointDialog$lambda$lambda_4($s, $f1, $f2, $fz, $sys, 
     var gp = tmp_1;
     // Inline function 'kotlin.also' call
     var this_0 = newObj();
-    this_0.id = JournalStore_getInstance().g2k().b3();
+    this_0.id = JournalStore_getInstance().j2k().b3();
     // Inline function 'kotlin.text.trim' call
     var this_1 = $name.z();
     this_0.name = toString(trim(isCharSequence(this_1) ? this_1 : THROW_CCE()));
@@ -38862,7 +39054,7 @@ function MapView$coordinatePointDialog$lambda$lambda_4($s, $f1, $f2, $fz, $sys, 
     this_0.label = true;
     this_0.created = Date.now();
     var pt = this_0;
-    var _receiver__tnumb7 = this$0.h2r_1;
+    var _receiver__tnumb7 = this$0.k2r_1;
     // Inline function 'kotlin.collections.plus' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp$ret$4 = _receiver__tnumb7.points;
@@ -38881,7 +39073,7 @@ function MapView$coordinatePointDialog$lambda$lambda_4($s, $f1, $f2, $fz, $sys, 
 function MapView$coordinatePointDialog$lambda(this$0, $sys, $s) {
   return function ($this$dialog, d) {
     div($this$dialog, 'muted small', MapView$coordinatePointDialog$lambda$lambda($s, $sys));
-    var tmp0_initial = '' + (this$0.h2r_1.points.length + 1 | 0);
+    var tmp0_initial = '' + (this$0.k2r_1.points.length + 1 | 0);
     var name = field($this$dialog, '\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435', null, VOID, VOID, false, tmp0_initial);
     var utm = $sys.c1m_1.equals(MapProjection_UTM_getInstance());
     var g = div($this$dialog, utm ? 'fields c3' : 'fields c2');
@@ -38902,7 +39094,7 @@ function MapView$coordinatePointDialog$lambda(this$0, $sys, $s) {
 function MapView$basemapDialog$lambda$lambda($d, this$0) {
   return function (it) {
     $d.r26();
-    _get_rasters__t4erwl(this$0).c2r();
+    _get_rasters__t4erwl(this$0).f2r();
     return Unit_instance;
   };
 }
@@ -39134,21 +39326,21 @@ function MapView$keysDialog$lambda(this$0) {
 function MapView$exportDialog$lambda$lambda$lambda($d, this$0) {
   return function (it) {
     $d.r26();
-    copyPicker(this$0.h2r_1);
+    copyPicker(this$0.k2r_1);
     return Unit_instance;
   };
 }
 function MapView$exportDialog$lambda$lambda$lambda_0($d, this$0) {
   return function (it) {
     $d.r26();
-    download(this$0.h2r_1.name + '.gpx', MapFormats_instance.u2o(this$0.h2r_1.name, toList_0(this$0.h2r_1.points), toList_0(this$0.h2r_1.routes), toList_0(this$0.h2r_1.tracks)), 'application/gpx+xml');
+    download(this$0.k2r_1.name + '.gpx', MapFormats_instance.x2o(this$0.k2r_1.name, toList_0(this$0.k2r_1.points), toList_0(this$0.k2r_1.routes), toList_0(this$0.k2r_1.tracks)), 'application/gpx+xml');
     return Unit_instance;
   };
 }
 function MapView$exportDialog$lambda$lambda$lambda_1($d, this$0) {
   return function (it) {
     $d.r26();
-    download(this$0.h2r_1.name + '.geojson', MapFormats_instance.v2o(this$0.h2r_1), 'application/geo+json');
+    download(this$0.k2r_1.name + '.geojson', MapFormats_instance.y2o(this$0.k2r_1), 'application/geo+json');
     return Unit_instance;
   };
 }
@@ -39187,10 +39379,10 @@ function MapView$drawList$section$lambda$lambda($title, $count) {
 }
 function MapView$drawList$section$lambda$lambda_0(this$0, $key) {
   return function (it) {
-    if (this$0.b2s_1.r($key))
-      this$0.b2s_1.m3($key);
+    if (this$0.e2s_1.r($key))
+      this$0.e2s_1.m3($key);
     else
-      this$0.b2s_1.f($key);
+      this$0.e2s_1.f($key);
     render_0(this$0);
     drawList(this$0);
     return Unit_instance;
@@ -39199,8 +39391,8 @@ function MapView$drawList$section$lambda$lambda_0(this$0, $key) {
 function MapView$drawList$section$lambda(this$0, $key, $title, $count) {
   return function ($this$div) {
     span($this$div, 'grow', MapView$drawList$section$lambda$lambda($title, $count));
-    var eye = button($this$div, 'icon-btn', null, this$0.b2s_1.r($key) ? 'visibility_off' : 'visibility');
-    attr(eye, 'title', this$0.b2s_1.r($key) ? '\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043D\u0430 \u043A\u0430\u0440\u0442\u0435' : '\u0421\u043A\u0440\u044B\u0442\u044C \u0441 \u043A\u0430\u0440\u0442\u044B');
+    var eye = button($this$div, 'icon-btn', null, this$0.e2s_1.r($key) ? 'visibility_off' : 'visibility');
+    attr(eye, 'title', this$0.e2s_1.r($key) ? '\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043D\u0430 \u043A\u0430\u0440\u0442\u0435' : '\u0421\u043A\u0440\u044B\u0442\u044C \u0441 \u043A\u0430\u0440\u0442\u044B');
     on(eye, 'click', MapView$drawList$section$lambda$lambda_0(this$0, $key));
     return Unit_instance;
   };
@@ -39288,48 +39480,48 @@ function MapView$showProps$header$lambda($iconName, $title, this$0) {
   };
 }
 function MapView(m) {
-  this.h2r_1 = m;
-  this.i2r_1 = null;
-  this.j2r_1 = null;
-  this.r2r_1 = null;
-  this.s2r_1 = null;
-  this.t2r_1 = null;
+  this.k2r_1 = m;
+  this.l2r_1 = null;
+  this.m2r_1 = null;
   this.u2r_1 = null;
-  this.v2r_1 = 'select';
+  this.v2r_1 = null;
   this.w2r_1 = null;
   this.x2r_1 = null;
+  this.y2r_1 = 'select';
+  this.z2r_1 = null;
+  this.a2s_1 = null;
   var tmp = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp.y2r_1 = ArrayList_init_$Create$();
+  tmp.b2s_1 = ArrayList_init_$Create$();
   var tmp_0 = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp_0.z2r_1 = ArrayList_init_$Create$();
-  this.a2s_1 = null;
+  tmp_0.c2s_1 = ArrayList_init_$Create$();
+  this.d2s_1 = null;
   var tmp_1 = this;
   // Inline function 'kotlin.collections.mutableSetOf' call
-  tmp_1.b2s_1 = LinkedHashSet_init_$Create$();
-  this.c2s_1 = !(Store_instance.r9('map.labels') === '0');
-  this.d2s_1 = '';
-  this.e2s_1 = null;
-  this.f2s_1 = false;
+  tmp_1.e2s_1 = LinkedHashSet_init_$Create$();
+  this.f2s_1 = !(Store_instance.r9('map.labels') === '0');
+  this.g2s_1 = '';
+  this.h2s_1 = null;
+  this.i2s_1 = false;
   var tmp_2 = this;
-  tmp_2.g2s_1 = MapView$keyHandler$lambda(this);
-  this.h2s_1 = listOf([new Tool('select', 'ads_click', '\u0412\u044B\u0431\u043E\u0440 \u0438 \u043F\u0440\u0430\u0432\u043A\u0430 (Esc)'), new Tool('point', 'add_location_alt', '\u0422\u043E\u0447\u043A\u0430 \u2014 \u0449\u0435\u043B\u0447\u043E\u043A \u043F\u043E \u043A\u0430\u0440\u0442\u0435'), new Tool('line', 'timeline', '\u041B\u0438\u043D\u0438\u044F \u2014 \u0449\u0435\u043B\u0447\u043A\u0438 \u043F\u043E \u0432\u0435\u0440\u0448\u0438\u043D\u0430\u043C, \u0434\u0432\u043E\u0439\u043D\u043E\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u0438\u043B\u0438 Enter \u2014 \u0433\u043E\u0442\u043E\u0432\u043E'), new Tool('polygon', 'pentagon', '\u041F\u043E\u043B\u0438\u0433\u043E\u043D \u2014 \u0449\u0435\u043B\u0447\u043A\u0438 \u043F\u043E \u0432\u0435\u0440\u0448\u0438\u043D\u0430\u043C, \u0434\u0432\u043E\u0439\u043D\u043E\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u0438\u043B\u0438 Enter \u2014 \u0433\u043E\u0442\u043E\u0432\u043E'), new Tool('route', 'route', '\u041C\u0430\u0440\u0448\u0440\u0443\u0442 \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u0438 \u2014 \u0449\u0435\u043B\u0447\u043A\u0438 \u043F\u043E \u043A\u0430\u0440\u0442\u0435 \u0438\u043B\u0438 \u043F\u043E \u0442\u043E\u0447\u043A\u0430\u043C \u043A\u0430\u0440\u0442\u044B'), new Tool('ruler', 'straighten', '\u041B\u0438\u043D\u0435\u0439\u043A\u0430 \u2014 \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0435, \u0430\u0437\u0438\u043C\u0443\u0442 \u0438 \u043F\u043B\u043E\u0449\u0430\u0434\u044C')]);
+  tmp_2.j2s_1 = MapView$keyHandler$lambda(this);
+  this.k2s_1 = listOf([new Tool('select', 'ads_click', '\u0412\u044B\u0431\u043E\u0440 \u0438 \u043F\u0440\u0430\u0432\u043A\u0430 (Esc)'), new Tool('point', 'add_location_alt', '\u0422\u043E\u0447\u043A\u0430 \u2014 \u0449\u0435\u043B\u0447\u043E\u043A \u043F\u043E \u043A\u0430\u0440\u0442\u0435'), new Tool('line', 'timeline', '\u041B\u0438\u043D\u0438\u044F \u2014 \u0449\u0435\u043B\u0447\u043A\u0438 \u043F\u043E \u0432\u0435\u0440\u0448\u0438\u043D\u0430\u043C, \u0434\u0432\u043E\u0439\u043D\u043E\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u0438\u043B\u0438 Enter \u2014 \u0433\u043E\u0442\u043E\u0432\u043E'), new Tool('polygon', 'pentagon', '\u041F\u043E\u043B\u0438\u0433\u043E\u043D \u2014 \u0449\u0435\u043B\u0447\u043A\u0438 \u043F\u043E \u0432\u0435\u0440\u0448\u0438\u043D\u0430\u043C, \u0434\u0432\u043E\u0439\u043D\u043E\u0439 \u0449\u0435\u043B\u0447\u043E\u043A \u0438\u043B\u0438 Enter \u2014 \u0433\u043E\u0442\u043E\u0432\u043E'), new Tool('route', 'route', '\u041C\u0430\u0440\u0448\u0440\u0443\u0442 \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u0438 \u2014 \u0449\u0435\u043B\u0447\u043A\u0438 \u043F\u043E \u043A\u0430\u0440\u0442\u0435 \u0438\u043B\u0438 \u043F\u043E \u0442\u043E\u0447\u043A\u0430\u043C \u043A\u0430\u0440\u0442\u044B'), new Tool('ruler', 'straighten', '\u041B\u0438\u043D\u0435\u0439\u043A\u0430 \u2014 \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0435, \u0430\u0437\u0438\u043C\u0443\u0442 \u0438 \u043F\u043B\u043E\u0449\u0430\u0434\u044C')]);
 }
-protoOf(MapView).v2m = function () {
+protoOf(MapView).y2m = function () {
   var tmp = Page_instance;
-  var tmp_0 = this.h2r_1.name;
-  var tmp_1 = '\u041A\u0430\u0440\u0442\u0430 \xB7 \u0442\u043E\u0447\u0435\u043A ' + this.h2r_1.points.length + ', \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 ' + this.h2r_1.shapes.length + ', \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u043E\u0432 ' + this.h2r_1.routes.length + ', \u0442\u0440\u0435\u043A\u043E\u0432 ' + this.h2r_1.tracks.length;
+  var tmp_0 = this.k2r_1.name;
+  var tmp_1 = '\u041A\u0430\u0440\u0442\u0430 \xB7 \u0442\u043E\u0447\u0435\u043A ' + this.k2r_1.points.length + ', \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 ' + this.k2r_1.shapes.length + ', \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u043E\u0432 ' + this.k2r_1.routes.length + ', \u0442\u0440\u0435\u043A\u043E\u0432 ' + this.k2r_1.tracks.length;
   var main = tmp.z21(tmp_0, tmp_1, 'map', VOID, true, VOID, MapView$show$lambda(this));
   var shell = div(main, 'map-shell');
-  this.l2r_1 = div(shell, 'map-panel');
+  this.o2r_1 = div(shell, 'map-panel');
   var stage = div(shell, 'map-stage');
-  this.m2r_1 = div(shell, 'map-props hide');
+  this.p2r_1 = div(shell, 'map-props hide');
   var mapEl = div(stage, 'map-canvas');
   var controls = div(stage, 'map-controls');
-  this.q2r_1 = div(controls, 'map-tools');
-  this.o2r_1 = div(controls, 'map-status hide');
-  this.p2r_1 = div(stage, 'map-coords');
+  this.t2r_1 = div(controls, 'map-tools');
+  this.r2r_1 = div(controls, 'map-status hide');
+  this.s2r_1 = div(stage, 'map-coords');
   buildPanel(this);
   var tmp0 = loadLeaflet();
   // Inline function 'kotlin.js.then' call
@@ -39348,16 +39540,16 @@ function iconBadge(_this__u8e3s4, ic, size) {
   span(_this__u8e3s4, 'badge', iconBadge$lambda(ic, size));
 }
 function sam$kotlin_Comparator$0_7(function_0) {
-  this.c2t_1 = function_0;
+  this.f2t_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_7).ia = function (a, b) {
-  return this.c2t_1(a, b);
+  return this.f2t_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_7).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_7).c3 = function () {
-  return this.c2t_1;
+  return this.f2t_1;
 };
 protoOf(sam$kotlin_Comparator$0_7).equals = function (other) {
   var tmp;
@@ -39477,7 +39669,7 @@ function mapScreen$lambda$lambda$lambda$lambda$lambda$lambda_0($d, $m) {
 }
 function mapScreen$lambda$lambda$lambda$lambda$lambda$lambda$lambda($m) {
   return function () {
-    MapStore_instance.j2n($m);
+    MapStore_instance.m2n($m);
     App_getInstance().i22();
     return Unit_instance;
   };
@@ -39485,7 +39677,7 @@ function mapScreen$lambda$lambda$lambda$lambda$lambda$lambda$lambda($m) {
 function mapScreen$lambda$lambda$lambda$lambda$lambda$lambda_1($d, $m) {
   return function (it) {
     $d.r26();
-    MapStore_instance.p2n($m.id);
+    MapStore_instance.s2n($m.id);
     App_getInstance().i22();
     var tmp = '\u041A\u0430\u0440\u0442\u0430 \xAB' + $m.name + '\xBB \u0443\u0434\u0430\u043B\u0435\u043D\u0430';
     undoToast(tmp, mapScreen$lambda$lambda$lambda$lambda$lambda$lambda$lambda($m));
@@ -39569,7 +39761,7 @@ function newMapDialog$lambda$lambda_0($name, $d) {
     var tmp$ret$3 = tmp;
     var m = newMap(tmp$ret$3);
     var tmp_0;
-    if (MapStore_instance.j2n(m)) {
+    if (MapStore_instance.m2n(m)) {
       $d.r26();
       App_getInstance().m22('map/' + numberToLong(m.id).toString());
       tmp_0 = Unit_instance;
@@ -39598,7 +39790,7 @@ function renameMap$lambda$lambda_0($m, $name, $d) {
     }
     var tmp$ret$3 = tmp;
     $m.name = tmp$ret$3;
-    MapStore_instance.j2n($m);
+    MapStore_instance.m2n($m);
     $d.r26();
     App_getInstance().i22();
     return Unit_instance;
@@ -39636,12 +39828,12 @@ function openMapFile$lambda($target, $file, $reader, $onDone) {
       var tmp_0 = MapFormats_instance;
       var tmp_1 = $file.name;
       var tmp_2 = $reader.result;
-      var res = tmp_0.p2o(m, tmp_1, (!(tmp_2 == null) ? typeof tmp_2 === 'string' : false) ? tmp_2 : THROW_CCE());
+      var res = tmp_0.s2o(m, tmp_1, (!(tmp_2 == null) ? typeof tmp_2 === 'string' : false) ? tmp_2 : THROW_CCE());
       var tmp_3;
-      if (res.o2o() === 0) {
+      if (res.r2o() === 0) {
         toast('\u0412 \u0444\u0430\u0439\u043B\u0435 ' + $file.name + ' \u043D\u0435 \u043D\u0430\u0448\u043B\u043E\u0441\u044C \u0442\u043E\u0447\u0435\u043A, \u043B\u0438\u043D\u0438\u0439, \u0442\u0440\u0435\u043A\u043E\u0432 \u0438\u043B\u0438 \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u043E\u0432');
         tmp_3 = Unit_instance;
-      } else if (MapStore_instance.j2n(m)) {
+      } else if (MapStore_instance.m2n(m)) {
         toast('\u0414\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u043E \u0438\u0437 ' + $file.name + ': ' + res.toString());
         if ($target == null) {
           App_getInstance().m22('map/' + numberToLong(m.id).toString());
@@ -39813,7 +40005,7 @@ function project($this, parts, settings, system) {
 }
 function Companion_3() {
 }
-protoOf(Companion_3).z2s = function (track, settings) {
+protoOf(Companion_3).c2t = function (track, settings) {
   // Inline function 'kotlin.collections.isEmpty' call
   if (track.pts.length === 0)
     return null;
@@ -39890,21 +40082,21 @@ function Companion_getInstance_7() {
   return Companion_instance_9;
 }
 function MapTrackPlan(drawing, systemLabel) {
-  this.x2s_1 = drawing;
-  this.y2s_1 = systemLabel;
+  this.a2t_1 = drawing;
+  this.b2t_1 = systemLabel;
 }
 function TrackProfilePoint(distance, height, location) {
-  this.q2s_1 = distance;
-  this.r2s_1 = height;
-  this.s2s_1 = location;
+  this.t2s_1 = distance;
+  this.u2s_1 = height;
+  this.v2s_1 = location;
 }
 protoOf(TrackProfilePoint).toString = function () {
-  return 'TrackProfilePoint(distance=' + this.q2s_1 + ', height=' + this.r2s_1 + ', location=' + toString(this.s2s_1) + ')';
+  return 'TrackProfilePoint(distance=' + this.t2s_1 + ', height=' + this.u2s_1 + ', location=' + toString(this.v2s_1) + ')';
 };
 protoOf(TrackProfilePoint).hashCode = function () {
-  var result = getNumberHashCode(this.q2s_1);
-  result = imul(result, 31) + getNumberHashCode(this.r2s_1) | 0;
-  result = imul(result, 31) + hashCode(this.s2s_1) | 0;
+  var result = getNumberHashCode(this.t2s_1);
+  result = imul(result, 31) + getNumberHashCode(this.u2s_1) | 0;
+  result = imul(result, 31) + hashCode(this.v2s_1) | 0;
   return result;
 };
 protoOf(TrackProfilePoint).equals = function (other) {
@@ -39913,17 +40105,17 @@ protoOf(TrackProfilePoint).equals = function (other) {
   if (!(other instanceof TrackProfilePoint))
     return false;
   var tmp0_other_with_cast = other instanceof TrackProfilePoint ? other : THROW_CCE();
-  if (!equals(this.q2s_1, tmp0_other_with_cast.q2s_1))
+  if (!equals(this.t2s_1, tmp0_other_with_cast.t2s_1))
     return false;
-  if (!equals(this.r2s_1, tmp0_other_with_cast.r2s_1))
+  if (!equals(this.u2s_1, tmp0_other_with_cast.u2s_1))
     return false;
-  if (!equals(this.s2s_1, tmp0_other_with_cast.s2s_1))
+  if (!equals(this.v2s_1, tmp0_other_with_cast.v2s_1))
     return false;
   return true;
 };
 function Companion_4() {
 }
-protoOf(Companion_4).a2t = function (track) {
+protoOf(Companion_4).d2t = function (track) {
   // Inline function 'kotlin.collections.mutableListOf' call
   var segments = ArrayList_init_$Create$();
   var current = null;
@@ -39946,7 +40138,7 @@ protoOf(Companion_4).a2t = function (track) {
         null;
       else {
         // Inline function 'kotlin.let' call
-        distance = distance + Geo_instance.r2n(tmp0_safe_receiver, location);
+        distance = distance + Geo_instance.u2n(tmp0_safe_receiver, location);
       }
     } else {
       current = null;
@@ -39986,7 +40178,7 @@ protoOf(Companion_4).a2t = function (track) {
     tmp_4 = tmp3_elvis_lhs;
   }
   var first_0 = tmp_4;
-  if (!isFinite(distance) || last(last(segments)).q2s_1 <= first_0.q2s_1)
+  if (!isFinite(distance) || last(last(segments)).t2s_1 <= first_0.t2s_1)
     return null;
   return new TrackProfile(segments, distance);
 };
@@ -40002,42 +40194,42 @@ function drawing$decimals(step) {
   return coerceIn_0(numberToInt(tmp$ret$1), 0, 3);
 }
 function TrackProfile(segments, length) {
-  this.l2s_1 = segments;
-  this.m2s_1 = length;
-  this.n2s_1 = flatten_0(this.l2s_1);
+  this.o2s_1 = segments;
+  this.p2s_1 = length;
+  this.q2s_1 = flatten_0(this.o2s_1);
   var tmp = this;
   // Inline function 'kotlin.collections.minOf' call
-  var iterator = this.n2s_1.j();
+  var iterator = this.q2s_1.j();
   if (!iterator.k())
     throw NoSuchElementException_init_$Create$_0();
-  var minValue = iterator.l().r2s_1;
+  var minValue = iterator.l().u2s_1;
   while (iterator.k()) {
-    var v = iterator.l().r2s_1;
+    var v = iterator.l().u2s_1;
     // Inline function 'kotlin.comparisons.minOf' call
     var a = minValue;
     minValue = Math.min(a, v);
   }
-  tmp.o2s_1 = minValue;
+  tmp.r2s_1 = minValue;
   var tmp_0 = this;
   // Inline function 'kotlin.collections.maxOf' call
-  var iterator_0 = this.n2s_1.j();
+  var iterator_0 = this.q2s_1.j();
   if (!iterator_0.k())
     throw NoSuchElementException_init_$Create$_0();
-  var maxValue = iterator_0.l().r2s_1;
+  var maxValue = iterator_0.l().u2s_1;
   while (iterator_0.k()) {
-    var v_0 = iterator_0.l().r2s_1;
+    var v_0 = iterator_0.l().u2s_1;
     // Inline function 'kotlin.comparisons.maxOf' call
     var a_0 = maxValue;
     maxValue = Math.max(a_0, v_0);
   }
-  tmp_0.p2s_1 = maxValue;
+  tmp_0.s2s_1 = maxValue;
 }
-protoOf(TrackProfile).b2t = function (name) {
-  var hScale = this.m2s_1 < 40.0 ? CadBuildKit_getInstance().dg(this.m2s_1 * 5.0) : CadBuildKit_getInstance().mf(this.m2s_1, 300.0);
-  var vScale = coerceAtLeast_0(LevelingCadBuilder_getInstance().c1a(this.p2s_1 - this.o2s_1, hScale), 1.0);
-  var xStep = coerceAtLeast_0(CadBuildKit_getInstance().cg(this.m2s_1 / 8), 0.001);
+protoOf(TrackProfile).e2t = function (name) {
+  var hScale = this.p2s_1 < 40.0 ? CadBuildKit_getInstance().dg(this.p2s_1 * 5.0) : CadBuildKit_getInstance().mf(this.p2s_1, 300.0);
+  var vScale = coerceAtLeast_0(LevelingCadBuilder_getInstance().c1a(this.s2s_1 - this.r2s_1, hScale), 1.0);
+  var xStep = coerceAtLeast_0(CadBuildKit_getInstance().cg(this.p2s_1 / 8), 0.001);
   var tmp = CadBuildKit_getInstance();
-  var tmp0 = (this.p2s_1 - this.o2s_1) / 5;
+  var tmp0 = (this.s2s_1 - this.r2s_1) / 5;
   // Inline function 'kotlin.comparisons.maxOf' call
   var b = vScale / 100;
   var tmp$ret$0 = Math.max(tmp0, b);
@@ -40047,14 +40239,14 @@ protoOf(TrackProfile).b2t = function (name) {
   var grid = new CadLayer('\u0421\u0435\u0442\u043A\u0430 \u043F\u0440\u043E\u0444\u0438\u043B\u044F', 8);
   var labels = new CadLayer('\u041F\u043E\u0434\u043F\u0438\u0441\u0438');
   // Inline function 'kotlin.math.floor' call
-  var x = this.o2s_1 / hStep;
+  var x = this.r2s_1 / hStep;
   var datum = (Math.floor(x) - 1) * hStep;
   // Inline function 'kotlin.math.ceil' call
-  var x_0 = this.m2s_1 / xStep;
+  var x_0 = this.p2s_1 / xStep;
   var tmp$ret$2 = Math.ceil(x_0);
   var columns = numberToInt(tmp$ret$2);
   // Inline function 'kotlin.math.ceil' call
-  var x_1 = (this.p2s_1 - datum) / hStep;
+  var x_1 = (this.s2s_1 - datum) / hStep;
   var tmp$ret$3 = Math.ceil(x_1);
   var rows = numberToInt(tmp$ret$3) + 1 | 0;
   var right = columns * xStep;
@@ -40104,7 +40296,7 @@ protoOf(TrackProfile).b2t = function (name) {
   var element_6 = new CadText(VOID, labels.pl_1, new Vec(0.0, top + settings.ag(18.0)), name, settings.ag(3.5));
   entities.f(element_6);
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = this.l2s_1.j();
+  var _iterator__ex2g4s = this.o2s_1.j();
   while (_iterator__ex2g4s.k()) {
     var element_7 = _iterator__ex2g4s.l();
     // Inline function 'kotlin.collections.map' call
@@ -40113,7 +40305,7 @@ protoOf(TrackProfile).b2t = function (name) {
     var _iterator__ex2g4s_0 = element_7.j();
     while (_iterator__ex2g4s_0.k()) {
       var item = _iterator__ex2g4s_0.l();
-      var tmp$ret$13 = new Vec(item.q2s_1, (item.r2s_1 - datum) * exaggeration);
+      var tmp$ret$13 = new Vec(item.t2s_1, (item.u2s_1 - datum) * exaggeration);
       destination.f(tmp$ret$13);
     }
     var vertices = destination;
@@ -40154,19 +40346,19 @@ protoOf(TrackProfile).b2t = function (name) {
 };
 function Content(leveling, traverse, maps, drawings) {
   drawings = drawings === VOID ? emptyList() : drawings;
-  this.d2t_1 = leveling;
-  this.e2t_1 = traverse;
-  this.f2t_1 = maps;
-  this.g2t_1 = drawings;
-  this.h2t_1 = emptyList();
+  this.g2t_1 = leveling;
+  this.h2t_1 = traverse;
+  this.i2t_1 = maps;
+  this.j2t_1 = drawings;
+  this.k2t_1 = emptyList();
   var tmp = this;
   // Inline function 'kotlin.collections.mutableMapOf' call
-  tmp.i2t_1 = LinkedHashMap_init_$Create$();
-  this.j2t_1 = false;
+  tmp.l2t_1 = LinkedHashMap_init_$Create$();
+  this.m2t_1 = false;
 }
-protoOf(Content).k2t = function (maps, includeLibrary) {
+protoOf(Content).n2t = function (maps, includeLibrary) {
   if (includeLibrary)
-    return this.h2t_1;
+    return this.k2t_1;
   // Inline function 'kotlin.collections.flatMap' call
   // Inline function 'kotlin.collections.flatMapTo' call
   var destination = ArrayList_init_$Create$();
@@ -40199,7 +40391,7 @@ protoOf(Content).k2t = function (maps, includeLibrary) {
   }
   var linkedIds = toSet(destination);
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = this.h2t_1;
+  var tmp0 = this.k2t_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_1 = ArrayList_init_$Create$();
   var _iterator__ex2g4s_0 = tmp0.j();
@@ -40212,20 +40404,20 @@ protoOf(Content).k2t = function (maps, includeLibrary) {
   return destination_1;
 };
 function ImportedDrawing(name, json, source, count, favorite, created, updated) {
-  this.l2t_1 = name;
-  this.m2t_1 = json;
-  this.n2t_1 = source;
-  this.o2t_1 = count;
-  this.p2t_1 = favorite;
-  this.q2t_1 = created;
-  this.r2t_1 = updated;
+  this.o2t_1 = name;
+  this.p2t_1 = json;
+  this.q2t_1 = source;
+  this.r2t_1 = count;
+  this.s2t_1 = favorite;
+  this.t2t_1 = created;
+  this.u2t_1 = updated;
 }
 function DrawingOut(rec, json) {
-  this.s2t_1 = rec;
-  this.t2t_1 = json;
+  this.v2t_1 = rec;
+  this.w2t_1 = json;
 }
 function sql($this) {
-  var tmp0_safe_receiver = $this.v2h_1;
+  var tmp0_safe_receiver = $this.y2h_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -40233,7 +40425,7 @@ function sql($this) {
     return tmp0_safe_receiver;
   }
   var p = new Promise(NivelFile$sql$lambda);
-  $this.v2h_1 = p;
+  $this.y2h_1 = p;
   return p;
 }
 function unzipEntry($this, buffer, name) {
@@ -40332,13 +40524,13 @@ function importRasters($this, buf, c) {
   // Inline function 'kotlin.collections.mutableMapOf' call
   var renamed = LinkedHashMap_init_$Create$();
   // Inline function 'kotlin.collections.flatMap' call
-  var tmp0 = c.g2t_1;
+  var tmp0 = c.j2t_1;
   // Inline function 'kotlin.collections.flatMapTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var list = rasterNames(NivelFile_instance, element.m2t_1);
+    var list = rasterNames(NivelFile_instance, element.p2t_1);
     addAll(destination, list);
   }
   // Inline function 'kotlin.collections.forEach' call
@@ -40493,7 +40685,7 @@ function extOf($this, mime) {
 function importPhotos($this, buf, manifest, c) {
   var chain = Promise.resolve(null);
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s = c.f2t_1.j();
+  var _iterator__ex2g4s = c.i2t_1.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     // Inline function 'kotlin.collections.forEach' call
@@ -40609,7 +40801,7 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
       var tmp_1;
       try {
         // Inline function 'kotlin.Companion.success' call
-        var value = JournalStore_getInstance().b2m(JSON.parse(tmp0_safe_receiver));
+        var value = JournalStore_getInstance().e2m(JSON.parse(tmp0_safe_receiver));
         tmp_1 = _Result___init__impl__xyqfz8(value);
       } catch ($p) {
         var tmp_2;
@@ -40642,7 +40834,7 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
     var _iterator__ex2g4s_0 = this_2.j();
     while (_iterator__ex2g4s_0.k()) {
       var item_0 = _iterator__ex2g4s_0.l();
-      var tmp$ret$7 = new PlainLevelingStation(JournalStore_getInstance().g2k(), VOID, s(NivelFile_instance, item_0.backPointName), s(NivelFile_instance, item_0.forePointName), d(NivelFile_instance, item_0.back1Upper), d(NivelFile_instance, item_0.back1Middle), d(NivelFile_instance, item_0.back1Lower), d(NivelFile_instance, item_0.fore1Upper), d(NivelFile_instance, item_0.fore1Middle), d(NivelFile_instance, item_0.fore1Lower), d(NivelFile_instance, item_0.back2Middle), d(NivelFile_instance, item_0.fore2Middle), d(NivelFile_instance, item_0.back3Middle), d(NivelFile_instance, item_0.fore3Middle), d(NivelFile_instance, item_0.back2Distance), d(NivelFile_instance, item_0.fore2Distance), d(NivelFile_instance, item_0.back3Distance), d(NivelFile_instance, item_0.fore3Distance), d(NivelFile_instance, item_0.backDistance), d(NivelFile_instance, item_0.foreDistance), d(NivelFile_instance, item_0.excess), d(NivelFile_instance, item_0.armDiff), numberToInt(d(NivelFile_instance, item_0.orderIndex)), s(NivelFile_instance, item_0.direction) === 'BACKWARD' ? RunDirection_BACKWARD_getInstance() : RunDirection_FORWARD_getInstance());
+      var tmp$ret$7 = new PlainLevelingStation(JournalStore_getInstance().j2k(), VOID, s(NivelFile_instance, item_0.backPointName), s(NivelFile_instance, item_0.forePointName), d(NivelFile_instance, item_0.back1Upper), d(NivelFile_instance, item_0.back1Middle), d(NivelFile_instance, item_0.back1Lower), d(NivelFile_instance, item_0.fore1Upper), d(NivelFile_instance, item_0.fore1Middle), d(NivelFile_instance, item_0.fore1Lower), d(NivelFile_instance, item_0.back2Middle), d(NivelFile_instance, item_0.fore2Middle), d(NivelFile_instance, item_0.back3Middle), d(NivelFile_instance, item_0.fore3Middle), d(NivelFile_instance, item_0.back2Distance), d(NivelFile_instance, item_0.fore2Distance), d(NivelFile_instance, item_0.back3Distance), d(NivelFile_instance, item_0.fore3Distance), d(NivelFile_instance, item_0.backDistance), d(NivelFile_instance, item_0.foreDistance), d(NivelFile_instance, item_0.excess), d(NivelFile_instance, item_0.armDiff), numberToInt(d(NivelFile_instance, item_0.orderIndex)), s(NivelFile_instance, item_0.direction) === 'BACKWARD' ? RunDirection_BACKWARD_getInstance() : RunDirection_FORWARD_getInstance());
       destination_0.f(tmp$ret$7);
     }
     var stations = destination_0;
@@ -40653,11 +40845,11 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
     var _iterator__ex2g4s_1 = this_3.j();
     while (_iterator__ex2g4s_1.k()) {
       var item_1 = _iterator__ex2g4s_1.l();
-      var tmp$ret$10 = new PlainBenchmark(JournalStore_getInstance().g2k(), VOID, s(NivelFile_instance, item_1.name), num_0(item_1.height));
+      var tmp$ret$10 = new PlainBenchmark(JournalStore_getInstance().j2k(), VOID, s(NivelFile_instance, item_1.name), num_0(item_1.height));
       destination_1.f(tmp$ret$10);
     }
     var benchmarks = destination_1;
-    var tmp_5 = JournalStore_getInstance().g2k();
+    var tmp_5 = JournalStore_getInstance().j2k();
     // Inline function 'kotlin.text.ifEmpty' call
     var this_4 = s(NivelFile_instance, item.name);
     var tmp_6;
@@ -40697,7 +40889,7 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
       var tmp_10;
       try {
         // Inline function 'kotlin.Companion.success' call
-        var value_1 = JournalStore_getInstance().g2m(JSON.parse(tmp0_safe_receiver_0));
+        var value_1 = JournalStore_getInstance().j2m(JSON.parse(tmp0_safe_receiver_0));
         tmp_10 = _Result___init__impl__xyqfz8(value_1);
       } catch ($p) {
         var tmp_11;
@@ -40730,7 +40922,7 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
     var _iterator__ex2g4s_3 = this_8.j();
     while (_iterator__ex2g4s_3.k()) {
       var item_3 = _iterator__ex2g4s_3.l();
-      var tmp_14 = JournalStore_getInstance().g2k();
+      var tmp_14 = JournalStore_getInstance().j2k();
       var tmp_15 = numberToInt(d(NivelFile_instance, item_3.orderIndex));
       var tmp_16 = s(NivelFile_instance, item_3.stationName);
       var tmp_17 = s(NivelFile_instance, item_3.backName);
@@ -40746,7 +40938,7 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
         var tmp_21;
         try {
           // Inline function 'kotlin.Companion.success' call
-          var value_2 = JournalStore_getInstance().h2m(JSON.parse(tmp0_safe_receiver_1));
+          var value_2 = JournalStore_getInstance().k2m(JSON.parse(tmp0_safe_receiver_1));
           tmp_21 = _Result___init__impl__xyqfz8(value_2);
         } catch ($p) {
           var tmp_22;
@@ -40782,11 +40974,11 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
     var _iterator__ex2g4s_4 = this_10.j();
     while (_iterator__ex2g4s_4.k()) {
       var item_4 = _iterator__ex2g4s_4.l();
-      var tmp$ret$39 = new PlainControlPoint(JournalStore_getInstance().g2k(), VOID, s(NivelFile_instance, item_4.name), d(NivelFile_instance, item_4.x), d(NivelFile_instance, item_4.y));
+      var tmp$ret$39 = new PlainControlPoint(JournalStore_getInstance().j2k(), VOID, s(NivelFile_instance, item_4.name), d(NivelFile_instance, item_4.x), d(NivelFile_instance, item_4.y));
       destination_4.f(tmp$ret$39);
     }
     var controls = destination_4;
-    var tmp_25 = JournalStore_getInstance().g2k();
+    var tmp_25 = JournalStore_getInstance().j2k();
     // Inline function 'kotlin.text.ifEmpty' call
     var this_11 = s(NivelFile_instance, item_2.name);
     var tmp_26;
@@ -40809,7 +41001,7 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
   // Inline function 'kotlin.collections.mutableMapOf' call
   var importedViewports = LinkedHashMap_init_$Create$();
   var tmp_28 = MapCoords_instance;
-  var tmp_29 = tmp_28.d2r(prefs == null ? null : prefs.coordinate_settings);
+  var tmp_29 = tmp_28.g2r(prefs == null ? null : prefs.coordinate_settings);
   var maps = readMaps($this, db, tmp_29, hasRasterLinks, NivelFile$readDatabase$lambda(viewports, prefs, isBackup, importedViewports));
   // Inline function 'kotlin.collections.map' call
   var this_13 = rows($this, db, 'SELECT * FROM cad_drawings ORDER BY id');
@@ -40841,7 +41033,7 @@ function readDatabase($this, db, isBackup, prefs, viewports, hasRasterLinks) {
   var drawings = destination_5;
   // Inline function 'kotlin.also' call
   var this_15 = new Content(lev, tr, maps, drawings);
-  this_15.i2t_1.s4(importedViewports);
+  this_15.l2t_1.s4(importedViewports);
   return this_15;
 }
 function remapOrigin($this, content, leveling, traverse) {
@@ -41012,7 +41204,7 @@ function readMaps($this, db, legacyCoordinates, hasRasterLinks, onMap) {
     while (_iterator__ex2g4s_1.k()) {
       var element = _iterator__ex2g4s_1.l();
       // Inline function 'kotlin.collections.plusAssign' call
-      var pair = to(numberToLong(d(NivelFile_instance, element.id)), JournalStore_getInstance().g2k().b3());
+      var pair = to(numberToLong(d(NivelFile_instance, element.id)), JournalStore_getInstance().j2k().b3());
       destination_1.l3(pair.vb_1, pair.wb_1);
     }
     var trackIds = destination_1;
@@ -41027,7 +41219,7 @@ function readMaps($this, db, legacyCoordinates, hasRasterLinks, onMap) {
       var item_1 = _iterator__ex2g4s_2.l();
       // Inline function 'kotlin.also' call
       var this_4 = newObj();
-      this_4.id = JournalStore_getInstance().g2k().b3();
+      this_4.id = JournalStore_getInstance().j2k().b3();
       var tmp2 = numberToLong(d(NivelFile_instance, item_1.id));
       // Inline function 'kotlin.collections.set' call
       var value = this_4.id;
@@ -41074,7 +41266,7 @@ function readMaps($this, db, legacyCoordinates, hasRasterLinks, onMap) {
       var item_2 = _iterator__ex2g4s_3.l();
       // Inline function 'kotlin.also' call
       var this_7 = newObj();
-      this_7.id = JournalStore_getInstance().g2k().b3();
+      this_7.id = JournalStore_getInstance().j2k().b3();
       this_7.name = s(NivelFile_instance, item_2.name);
       // Inline function 'kotlin.text.ifEmpty' call
       var this_8 = s(NivelFile_instance, item_2.type);
@@ -41131,7 +41323,7 @@ function readMaps($this, db, legacyCoordinates, hasRasterLinks, onMap) {
       var item_3 = _iterator__ex2g4s_4.l();
       // Inline function 'kotlin.also' call
       var this_12 = newObj();
-      this_12.id = JournalStore_getInstance().g2k().b3();
+      this_12.id = JournalStore_getInstance().j2k().b3();
       this_12.name = s(NivelFile_instance, item_3.name);
       this_12.pts = geoList(NivelFile_instance, item_3.points);
       var tmp0_elvis_lhs_3 = num_0(item_3.createdAt);
@@ -41185,7 +41377,7 @@ function readMaps($this, db, legacyCoordinates, hasRasterLinks, onMap) {
       var item_6 = _iterator__ex2g4s_7.l();
       // Inline function 'kotlin.also' call
       var this_16 = newObj();
-      this_16.id = JournalStore_getInstance().g2k().b3();
+      this_16.id = JournalStore_getInstance().j2k().b3();
       this_16.name = s(NivelFile_instance, item_6.name);
       this_16.color = numberToInt(d(NivelFile_instance, item_6.color));
       this_16.visible = !(d(NivelFile_instance, item_6.visible) === 0.0);
@@ -41378,7 +41570,7 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
   var _iterator__ex2g4s = leveling.j();
   while (_iterator__ex2g4s.k()) {
     var element_3 = _iterator__ex2g4s.l();
-    var pid = writeDatabase$insert(db, 'INSERT INTO projects (name, isFavorite, settings, initialBM, allowableError, createdAt) VALUES (?, 0, ?, 100.0, 20.0, ?)', [element_3.l24_1, JSON.stringify(JournalStore_getInstance().u2l(element_3.n24_1)), element_3.m24_1]);
+    var pid = writeDatabase$insert(db, 'INSERT INTO projects (name, isFavorite, settings, initialBM, allowableError, createdAt) VALUES (?, 0, ?, 100.0, 20.0, ?)', [element_3.l24_1, JSON.stringify(JournalStore_getInstance().x2l(element_3.n24_1)), element_3.m24_1]);
     var tmp2 = element_3.k24_1;
     // Inline function 'kotlin.collections.set' call
     var value = numberToLong(pid);
@@ -41404,7 +41596,7 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
   var _iterator__ex2g4s_2 = traverse.j();
   while (_iterator__ex2g4s_2.k()) {
     var element_5 = _iterator__ex2g4s_2.l();
-    var pid_0 = writeDatabase$insert(db, 'INSERT INTO traverse_projects (name, isFavorite, settings, createdAt) VALUES (?, 0, ?, ?)', [element_5.s24_1, JSON.stringify(JournalStore_getInstance().x2l(element_5.u24_1)), element_5.t24_1]);
+    var pid_0 = writeDatabase$insert(db, 'INSERT INTO traverse_projects (name, isFavorite, settings, createdAt) VALUES (?, 0, ?, ?)', [element_5.s24_1, JSON.stringify(JournalStore_getInstance().a2m(element_5.u24_1)), element_5.t24_1]);
     var tmp2_0 = element_5.r24_1;
     // Inline function 'kotlin.collections.set' call
     var value_0 = numberToLong(pid_0);
@@ -41417,7 +41609,7 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
       var _unary__edvuaz_0 = index_0;
       index_0 = _unary__edvuaz_0 + 1 | 0;
       var i_0 = checkIndexOverflow(_unary__edvuaz_0);
-      writeDatabase$insert(db, 'INSERT INTO traverse_stations (projectId, orderIndex, stationName, backName, foreName, rounds, backDistance, foreDistance, createdAt) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', [pid_0, i_0, item_0.p1e_1, item_0.q1e_1, item_0.r1e_1, JSON.stringify(JournalStore_getInstance().w2l(item_0.s1e_1)), item_0.t1e_1, item_0.u1e_1, Date.now()]);
+      writeDatabase$insert(db, 'INSERT INTO traverse_stations (projectId, orderIndex, stationName, backName, foreName, rounds, backDistance, foreDistance, createdAt) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)', [pid_0, i_0, item_0.p1e_1, item_0.q1e_1, item_0.r1e_1, JSON.stringify(JournalStore_getInstance().z2l(item_0.s1e_1)), item_0.t1e_1, item_0.u1e_1, Date.now()]);
     }
     // Inline function 'kotlin.collections.forEach' call
     var _iterator__ex2g4s_4 = element_5.w24_1.j();
@@ -41434,7 +41626,7 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
   while (_iterator__ex2g4s_5.k()) {
     var element_7 = _iterator__ex2g4s_5.l();
     // Inline function 'kotlin.collections.plusAssign' call
-    var pair = to(element_7.et().toString(), writeDatabase$insert(db, 'INSERT INTO map_rasters (definition) VALUES (?)', [JSON.stringify(element_7.k2q())]));
+    var pair = to(element_7.et().toString(), writeDatabase$insert(db, 'INSERT INTO map_rasters (definition) VALUES (?)', [JSON.stringify(element_7.n2q())]));
     destination.l3(pair.vb_1, pair.wb_1);
   }
   var rasterRows = destination;
@@ -41446,7 +41638,7 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
     var element_8 = _iterator__ex2g4s_6.l();
     normalize(element_8);
     var mid = writeDatabase$insert(db, 'INSERT INTO map_projects (name, description, createdAt, updatedAt, coordinateSettings) VALUES (?, ?, ?, ?, ?)', [element_8.name, element_8.desc, element_8.created, element_8.updated, element_8.coordinateSettings]);
-    var tmp0_safe_receiver_1 = MapStore_instance.n2n(element_8.id);
+    var tmp0_safe_receiver_1 = MapStore_instance.q2n(element_8.id);
     if (tmp0_safe_receiver_1 == null)
       null;
     else {
@@ -41506,7 +41698,7 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
       var tmp_14 = element_9.visible ? 1 : 0;
       var tmp_15 = element_9.started;
       var tmp0_elvis_lhs_0 = element_9.ended;
-      var tid = writeDatabase$insert(db, 'INSERT INTO map_tracks (mapProjectId, name, color, strokeWidth, visible, startedAt, endedAt, distanceMeters, durationMs, pointCount) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [mid, tmp_11, tmp_12, tmp_13, tmp_14, tmp_15, tmp0_elvis_lhs_0 == null ? element_9.started + sum_0.z2n_1 : tmp0_elvis_lhs_0, sum_0.y2n_1, sum_0.z2n_1, element_9.pts.length]);
+      var tid = writeDatabase$insert(db, 'INSERT INTO map_tracks (mapProjectId, name, color, strokeWidth, visible, startedAt, endedAt, distanceMeters, durationMs, pointCount) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [mid, tmp_11, tmp_12, tmp_13, tmp_14, tmp_15, tmp0_elvis_lhs_0 == null ? element_9.started + sum_0.c2o_1 : tmp0_elvis_lhs_0, sum_0.b2o_1, sum_0.c2o_1, element_9.pts.length]);
       // Inline function 'kotlin.collections.forEach' call
       var indexedObject_2 = element_9.pts;
       var inductionVariable_5 = 0;
@@ -41576,7 +41768,7 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
         var item_1 = _iterator__ex2g4s_7.l();
         var a = item_1.xb();
         var b = item_1.yb();
-        var tmp$ret$51 = Geo_instance.r2n(a, b);
+        var tmp$ret$51 = Geo_instance.u2n(a, b);
         destination_1.f(tmp$ret$51);
       }
       var segs = destination_1;
@@ -41616,17 +41808,17 @@ function writeDatabase($this, db, schema, leveling, traverse, maps, photos, draw
   var _iterator__ex2g4s_8 = drawings.j();
   while (_iterator__ex2g4s_8.k()) {
     var element_15 = _iterator__ex2g4s_8.l();
-    writeDatabase$insert(db, 'INSERT INTO cad_drawings (name, content, source, entityCount, isFavorite, createdAt, updatedAt) VALUES (?, ?, ?, ?, ?, ?, ?)', [element_15.s2t_1.z24_1, remapOrigin(NivelFile_instance, element_15.t2t_1, levRows, trRows), element_15.s2t_1.a25_1, element_15.s2t_1.e25_1, element_15.s2t_1.b25_1 ? 1 : 0, element_15.s2t_1.c25_1, element_15.s2t_1.d25_1]);
+    writeDatabase$insert(db, 'INSERT INTO cad_drawings (name, content, source, entityCount, isFavorite, createdAt, updatedAt) VALUES (?, ?, ?, ?, ?, ?, ?)', [element_15.v2t_1.z24_1, remapOrigin(NivelFile_instance, element_15.w2t_1, levRows, trRows), element_15.v2t_1.a25_1, element_15.v2t_1.e25_1, element_15.v2t_1.b25_1 ? 1 : 0, element_15.v2t_1.c25_1, element_15.v2t_1.d25_1]);
   }
   db.run('COMMIT');
   return to(version, viewports);
 }
 function importDialog($this, fileName, c) {
-  var lev = c.d2t_1;
-  var tr = c.e2t_1;
-  var maps = c.f2t_1;
-  var drs = c.g2t_1;
-  if (lev.n() && tr.n() && maps.n() && drs.n() && c.h2t_1.n()) {
+  var lev = c.g2t_1;
+  var tr = c.h2t_1;
+  var maps = c.i2t_1;
+  var drs = c.j2t_1;
+  if (lev.n() && tr.n() && maps.n() && drs.n() && c.k2t_1.n()) {
     toast('\u0412 \u0444\u0430\u0439\u043B\u0435 \u043D\u0435\u0442 \u0436\u0443\u0440\u043D\u0430\u043B\u043E\u0432, \u043A\u0430\u0440\u0442, \u0440\u0430\u0441\u0442\u0440\u043E\u0432 \u043A\u0430\u0440\u0442\u044B \u0438\u043B\u0438 \u0447\u0435\u0440\u0442\u0435\u0436\u0435\u0439');
     return Unit_instance;
   }
@@ -41734,22 +41926,22 @@ function NivelFile$read$lambda$lambda$lambda$lambda$lambda($buf, $manifest, $con
 }
 function NivelFile$read$lambda$lambda$lambda$lambda($content, $definitions, $buf, $manifest) {
   return function (rasters) {
-    $content.h2t_1 = rasters;
+    $content.k2t_1 = rasters;
     var tmp;
     var tmp_0;
-    if ($content.f2t_1.n()) {
+    if ($content.i2t_1.n()) {
       // Inline function 'kotlin.collections.isNotEmpty' call
       tmp_0 = !rasters.n();
     } else {
       tmp_0 = false;
     }
     if (tmp_0) {
-      $content.j2t_1 = true;
+      $content.m2t_1 = true;
       tmp = Unit_instance;
     }
     var tmp_1;
     if ($definitions == null) {
-      var _iterator__ex2g4s = $content.f2t_1.j();
+      var _iterator__ex2g4s = $content.i2t_1.j();
       while (_iterator__ex2g4s.k()) {
         var map = _iterator__ex2g4s.l();
         // Inline function 'kotlin.collections.map' call
@@ -41758,7 +41950,7 @@ function NivelFile$read$lambda$lambda$lambda$lambda($content, $definitions, $buf
         var _iterator__ex2g4s_0 = rasters.j();
         while (_iterator__ex2g4s_0.k()) {
           var item = _iterator__ex2g4s_0.l();
-          var tmp$ret$1 = rasterLink(item.et(), item.o2k_1.bu_1, item.o2k_1.au_1);
+          var tmp$ret$1 = rasterLink(item.et(), item.r2k_1.bu_1, item.r2k_1.au_1);
           destination.f(tmp$ret$1);
         }
         // Inline function 'kotlin.collections.toTypedArray' call
@@ -41827,7 +42019,7 @@ function NivelFile$read$lambda$lambda$lambda($database, $manifest, $prefs, $view
       var tmp$ret$4 = tmp_8;
       tmp_6 = contains_2(tmp$ret$4, 'mapRasters');
     }
-    tmp_5.j2t_1 = tmp_6;
+    tmp_5.m2t_1 = tmp_6;
     var tmp_9 = readMapRasters(NivelFile_instance, $buf, definitions_0);
     return tmp_9.then(NivelFile$read$lambda$lambda$lambda$lambda(content_0, definitions_0, $buf, $manifest));
   };
@@ -41923,7 +42115,7 @@ function NivelFile$importRasters$lambda$lambda$lambda($renamed, $name) {
 }
 function NivelFile$importRasters$lambda$lambda($name, $renamed) {
   return function (blob) {
-    var tmp = CadRasterStore_instance.w2j(blob, substringAfterLast($name, _Char___init__impl__6a9atx(46), 'png'));
+    var tmp = CadRasterStore_instance.z2j(blob, substringAfterLast($name, _Char___init__impl__6a9atx(46), 'png'));
     return tmp.then(NivelFile$importRasters$lambda$lambda$lambda($renamed, $name));
   };
 }
@@ -41940,10 +42132,10 @@ function NivelFile$importRasters$lambda($buf, $name, $renamed) {
 function NivelFile$importRasters$lambda_0($c, $renamed) {
   return function (_unused_var__etf5q3) {
     // Inline function 'kotlin.collections.forEach' call
-    var _iterator__ex2g4s = $c.g2t_1.j();
+    var _iterator__ex2g4s = $c.j2t_1.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      var o = JSON.parse(element.m2t_1);
+      var o = JSON.parse(element.p2t_1);
       var tmp = o.rasters;
       var tmp0_safe_receiver = (!(tmp == null) ? isArray(tmp) : false) ? tmp : null;
       if (tmp0_safe_receiver == null)
@@ -41960,7 +42152,7 @@ function NivelFile$importRasters$lambda_0($c, $renamed) {
           element_0.file = tmp0_elvis_lhs == null ? element_0.file : tmp0_elvis_lhs;
         }
       }
-      element.m2t_1 = JSON.stringify(o);
+      element.p2t_1 = JSON.stringify(o);
     }
     return $c;
   };
@@ -41971,7 +42163,7 @@ function NivelFile$readRasterImage$lambda($name) {
     if (bytes == null) {
       throw IllegalStateException_init_$Create$('\u0412 \u0430\u0440\u0445\u0438\u0432\u0435 \u043D\u0435\u0442 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u043F\u043E\u0434\u043B\u043E\u0436\u043A\u0438 ' + $name);
     }
-    var mime = CadRasterStore_instance.x2j($name);
+    var mime = CadRasterStore_instance.a2k($name);
     return new Blob([bytes], {type: mime});
   };
 }
@@ -42005,7 +42197,7 @@ function NivelFile$readMapRasters$lambda(bytes) {
 }
 function NivelFile$readMapRasters$lambda$lambda($raster, $entry) {
   return function (blob) {
-    return new MapRaster($raster, Companion_instance_8.g2q($entry.crs), blob, VOID, $entry.embeddedGeoref == true);
+    return new MapRaster($raster, Companion_instance_8.j2q($entry.crs), blob, VOID, $entry.embeddedGeoref == true);
   };
 }
 function NivelFile$readMapRasters$lambda$lambda_0(it) {
@@ -42064,8 +42256,8 @@ function NivelFile$importPhotos$lambda$lambda($path, $pt) {
     } else {
       var mime = mimeOf(NivelFile_instance, ensureNotNull($path));
       var blob = new Blob([data], {type: mime});
-      var key = PhotoStore_instance.t2s();
-      var tmp_0 = PhotoStore_instance.u2s(key, blob);
+      var key = PhotoStore_instance.w2s();
+      var tmp_0 = PhotoStore_instance.x2s(key, blob);
       tmp = tmp_0.then(NivelFile$importPhotos$lambda$lambda$lambda($pt, key));
     }
     return tmp;
@@ -42126,7 +42318,7 @@ function NivelFile$readDatabase$lambda($viewports, $prefs, $isBackup, $importedV
     }
     var old = tmp_1;
     var tmp_3 = Companion_instance_6;
-    var tmp3_safe_receiver = tmp_3.b2n(portable == null ? old : portable);
+    var tmp3_safe_receiver = tmp_3.e2n(portable == null ? old : portable);
     if (tmp3_safe_receiver == null)
       null;
     else {
@@ -42203,7 +42395,7 @@ function NivelFile$export$lambda$lambda$lambda$lambda_1($it) {
 function NivelFile$export$lambda$lambda$lambda$lambda_2($it) {
   return function (o) {
     o.kind = 'drawings';
-    o.name = $it.s2t_1.z24_1;
+    o.name = $it.v2t_1.z24_1;
     return Unit_instance;
   };
 }
@@ -42309,7 +42501,7 @@ function NivelFile$export$lambda$lambda$lambda$lambda_3($viewports) {
       var id = element.y();
       // Inline function 'kotlin.collections.component2' call
       var view = element.z();
-      o[id.toString()] = view.g2n();
+      o[id.toString()] = view.j2n();
     }
     return Unit_instance;
   };
@@ -42328,7 +42520,7 @@ function NivelFile$export$lambda$lambda$lambda_2($encoder, $manifest, $bytes, $m
       var _iterator__ex2g4s = this_0.j();
       while (_iterator__ex2g4s.k()) {
         var item = _iterator__ex2g4s.l();
-        var tmp$ret$1 = item.k2q();
+        var tmp$ret$1 = item.n2q();
         destination.f(tmp$ret$1);
       }
       // Inline function 'kotlin.collections.toTypedArray' call
@@ -42347,7 +42539,7 @@ function NivelFile$export$lambda$lambda$lambda_2($encoder, $manifest, $bytes, $m
       files.f(element_0);
       tmp_1 = Unit_instance;
     }
-    return Zip_getInstance().v2t(plus_4(files, extra));
+    return Zip_getInstance().y2t(plus_4(files, extra));
   };
 }
 function NivelFile$export$lambda$lambda($schema, $leveling, $traverse, $maps, $photos, $drawings, $mapRasters, $rasters, $includeRasterLibrary) {
@@ -42393,12 +42585,12 @@ function NivelFile$export$lambda$lambda($schema, $leveling, $traverse, $maps, $p
     var _iterator__ex2g4s_0 = $mapRasters.j();
     while (_iterator__ex2g4s_0.k()) {
       var element = _iterator__ex2g4s_0.l();
-      if (element.q2k_1 == null)
-        throw IllegalStateException_init_$Create$('\u041D\u0435\u0442 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u043F\u043E\u0434\u043B\u043E\u0436\u043A\u0438 ' + element.o2k_1.tt_1);
+      if (element.t2k_1 == null)
+        throw IllegalStateException_init_$Create$('\u041D\u0435\u0442 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F \u043F\u043E\u0434\u043B\u043E\u0436\u043A\u0438 ' + element.r2k_1.tt_1);
       var tmp0_0 = $rasters;
-      var tmp2 = element.o2k_1.ut_1;
+      var tmp2 = element.r2k_1.ut_1;
       // Inline function 'kotlin.collections.set' call
-      var value = element.q2k_1;
+      var value = element.t2k_1;
       tmp0_0.l3(tmp2, value);
     }
     // Inline function 'kotlin.collections.map' call
@@ -42606,7 +42798,7 @@ function NivelFile$importDialog$lambda$lambda$lambda$lambda($l, $t, $ms, $ds, $i
     }
     var tmp_10 = tmp_9;
     // Inline function 'kotlin.takeIf' call
-    var this_4 = $imported.o2q_1;
+    var this_4 = $imported.r2q_1;
     var tmp_11;
     if (this_4 > 0) {
       tmp_11 = this_4;
@@ -42681,27 +42873,27 @@ function NivelFile$importDialog$lambda$lambda$lambda($ms, $c, $l, $t, $ds) {
           suffix = _unary__edvuaz + 1 | 0;
           map.name = name + ' (' + _unary__edvuaz + ')';
         }
-        map.rasterLinks = imported.p2q(map);
+        map.rasterLinks = imported.s2q(map);
       }
       // Inline function 'kotlin.check' call
-      if (!MapStore_instance.i2n(plus_0($ms, existing))) {
+      if (!MapStore_instance.l2n(plus_0($ms, existing))) {
         var message = '\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C \u043A\u0430\u0440\u0442\u044B';
         throw IllegalStateException_init_$Create$(toString(message));
       }
       var _iterator__ex2g4s_1 = $ms.j();
       while (_iterator__ex2g4s_1.k()) {
         var map_0 = _iterator__ex2g4s_1.l();
-        var tmp0_safe_receiver = $c.i2t_1.i2(map_0.id);
+        var tmp0_safe_receiver = $c.l2t_1.i2(map_0.id);
         if (tmp0_safe_receiver == null)
           null;
         else {
           // Inline function 'kotlin.let' call
-          MapStore_instance.o2n(map_0.id, tmp0_safe_receiver);
+          MapStore_instance.r2n(map_0.id, tmp0_safe_receiver);
         }
       }
       tmp = Unit_instance;
     }
-    DataFiles_instance.x2k($l, $t);
+    DataFiles_instance.a2l($l, $t);
     // Inline function 'kotlin.collections.map' call
     var this_0 = $ds;
     // Inline function 'kotlin.collections.mapTo' call
@@ -42709,7 +42901,7 @@ function NivelFile$importDialog$lambda$lambda$lambda($ms, $c, $l, $t, $ds) {
     var _iterator__ex2g4s_2 = this_0.j();
     while (_iterator__ex2g4s_2.k()) {
       var item_0 = _iterator__ex2g4s_2.l();
-      var tmp$ret$8 = CadStore_instance.i2k(item_0.l2t_1, item_0.m2t_1, item_0.n2t_1, item_0.o2t_1, item_0.p2t_1, item_0.q2t_1, item_0.r2t_1);
+      var tmp$ret$8 = CadStore_instance.l2k(item_0.o2t_1, item_0.p2t_1, item_0.q2t_1, item_0.r2t_1, item_0.s2t_1, item_0.t2t_1, item_0.u2t_1);
       destination_0.f(tmp$ret$8);
     }
     var added = destination_0;
@@ -42795,13 +42987,13 @@ function NivelFile$importDialog$lambda$lambda_10($lev, $chosenLev, $tr, $chosenT
     }
     var ds = destination_2;
     var tmp0_safe_receiver = $includeRasters;
-    var rs = $c.k2t(ms, (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.checked) === true);
+    var rs = $c.n2t(ms, (tmp0_safe_receiver == null ? null : tmp0_safe_receiver.checked) === true);
     var tmp;
     if (l.n() && t.n() && ms.n() && ds.n() && rs.n()) {
       return Unit_instance;
     }
     $d.r26();
-    var tmp_0 = MapRasterStore_instance.s2q(rs);
+    var tmp_0 = MapRasterStore_instance.v2q(rs);
     // Inline function 'kotlin.js.unsafeCast' call
     // Inline function 'kotlin.js.asDynamic' call
     var tmp_1 = tmp_0.then(NivelFile$importDialog$lambda$lambda$lambda(ms, $c, l, t, ds));
@@ -42875,21 +43067,21 @@ function NivelFile$importDialog$lambda($lev, $tr, $maps, $drs, $c, $chosenLev, $
         var _unary__edvuaz_2 = index_2;
         index_2 = _unary__edvuaz_2 + 1 | 0;
         var i_2 = checkIndexOverflow(_unary__edvuaz_2);
-        var tmp_6 = item_2.l2t_1 + ' \xB7 \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 ' + item_2.o2t_1;
+        var tmp_6 = item_2.o2t_1 + ' \xB7 \u043E\u0431\u044A\u0435\u043A\u0442\u043E\u0432 ' + item_2.r2t_1;
         checkbox($this$dialog, tmp_6, true, NivelFile$importDialog$lambda$lambda_7($chosenDrs, i_2));
       }
       tmp_5 = Unit_instance;
     }
     var tmp_7;
     var tmp_8;
-    if ($c.j2t_1) {
+    if ($c.m2t_1) {
       // Inline function 'kotlin.collections.isNotEmpty' call
-      tmp_8 = !$c.h2t_1.n();
+      tmp_8 = !$c.k2t_1.n();
     } else {
       tmp_8 = false;
     }
     if (tmp_8) {
-      var tmp_9 = '\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u043E\u0432 \xB7 ' + $c.h2t_1.o();
+      var tmp_9 = '\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 \u0440\u0430\u0441\u0442\u0440\u043E\u0432 \xB7 ' + $c.k2t_1.o();
       tmp_7 = checkbox($this$dialog, tmp_9, true, NivelFile$importDialog$lambda$lambda_8);
     } else {
       tmp_7 = null;
@@ -42908,23 +43100,23 @@ function NivelFile$writeDatabase$_anonymous_$geoJson$lambda_4gwxw9($it) {
   };
 }
 function NivelFile() {
-  this.r2h_1 = 'mapRasters';
-  this.s2h_1 = 'files/map_rasters.json';
-  this.t2h_1 = 'map-viewports.json';
-  this.u2h_1 = 'files/cad_rasters/';
-  this.v2h_1 = null;
-  this.w2h_1 = '/nivel-web/Pictures';
+  this.u2h_1 = 'mapRasters';
+  this.v2h_1 = 'files/map_rasters.json';
+  this.w2h_1 = 'map-viewports.json';
+  this.x2h_1 = 'files/cad_rasters/';
+  this.y2h_1 = null;
+  this.z2h_1 = '/nivel-web/Pictures';
 }
-protoOf(NivelFile).t2k = function (file) {
-  return this.w2t(file, NivelFile$open$lambda(file));
+protoOf(NivelFile).w2k = function (file) {
+  return this.z2t(file, NivelFile$open$lambda(file));
 };
-protoOf(NivelFile).w2t = function (file, onContent) {
+protoOf(NivelFile).z2t = function (file, onContent) {
   toast('\u0427\u0438\u0442\u0430\u044E ' + file.name + '\u2026');
   // Inline function 'kotlin.js.asDynamic' call
   var start = file.arrayBuffer();
   start.then(NivelFile$read$lambda).then(NivelFile$read$lambda_0(onContent)).catch(NivelFile$read$lambda_1);
 };
-protoOf(NivelFile).m2k = function (leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary) {
+protoOf(NivelFile).p2k = function (leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary) {
   if (leveling.n() && traverse.n() && maps.n() && drawings.n() && mapRasters.n()) {
     toast('\u041D\u0435\u0442 \u0434\u0430\u043D\u043D\u044B\u0445 \u0434\u043B\u044F \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u044F');
     return Unit_instance;
@@ -42986,7 +43178,7 @@ protoOf(NivelFile).m2k = function (leveling, traverse, name, maps, drawings, onS
   var _iterator__ex2g4s_1 = drawings.j();
   while (_iterator__ex2g4s_1.k()) {
     var element_1 = _iterator__ex2g4s_1.l();
-    var list_0 = rasterNames(NivelFile_instance, element_1.t2t_1);
+    var list_0 = rasterNames(NivelFile_instance, element_1.w2t_1);
     addAll(destination_2, list_0);
   }
   // Inline function 'kotlin.collections.map' call
@@ -43039,7 +43231,7 @@ protoOf(NivelFile).m2k = function (leveling, traverse, name, maps, drawings, onS
   var tmp_3 = tmp0_4.then(onFulfilled_3);
   tmp_3.catch(NivelFile$export$lambda_5);
 };
-protoOf(NivelFile).x2h = function (leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary, $super) {
+protoOf(NivelFile).a2i = function (leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary, $super) {
   maps = maps === VOID ? emptyList() : maps;
   drawings = drawings === VOID ? emptyList() : drawings;
   onSaved = onSaved === VOID ? null : onSaved;
@@ -43047,10 +43239,10 @@ protoOf(NivelFile).x2h = function (leveling, traverse, name, maps, drawings, onS
   includeRasterLibrary = includeRasterLibrary === VOID ? false : includeRasterLibrary;
   var tmp;
   if ($super === VOID) {
-    this.m2k(leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary);
+    this.p2k(leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary);
     tmp = Unit_instance;
   } else {
-    tmp = $super.m2k.call(this, leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary);
+    tmp = $super.p2k.call(this, leveling, traverse, name, maps, drawings, onSaved, mapRasters, includeRasterLibrary);
   }
   return tmp;
 };
@@ -43059,7 +43251,7 @@ function NivelFile_getInstance() {
   return NivelFile_instance;
 }
 function db_2($this) {
-  var tmp0_safe_receiver = $this.z2m_1;
+  var tmp0_safe_receiver = $this.c2n_1;
   if (tmp0_safe_receiver == null)
     null;
   else {
@@ -43067,7 +43259,7 @@ function db_2($this) {
     return tmp0_safe_receiver;
   }
   var p = new Promise(PhotoStore$db$lambda);
-  $this.z2m_1 = p;
+  $this.c2n_1 = p;
   return p;
 }
 function request_1($this, mode, block) {
@@ -43251,12 +43443,12 @@ function PhotoStore$show$lambda($img) {
   };
 }
 function PhotoStore() {
-  this.z2m_1 = null;
+  this.c2n_1 = null;
 }
-protoOf(PhotoStore).t2s = function () {
-  return 'ph' + JournalStore_getInstance().g2k().toString();
+protoOf(PhotoStore).w2s = function () {
+  return 'ph' + JournalStore_getInstance().j2k().toString();
 };
-protoOf(PhotoStore).u2s = function (key, blob) {
+protoOf(PhotoStore).x2s = function (key, blob) {
   return request_1(this, 'readwrite', PhotoStore$put$lambda(blob, key));
 };
 protoOf(PhotoStore).r9 = function (key) {
@@ -43268,12 +43460,12 @@ protoOf(PhotoStore).at = function () {
 protoOf(PhotoStore).b21 = function (key) {
   return request_1(this, 'readwrite', PhotoStore$remove$lambda(key));
 };
-protoOf(PhotoStore).a2n = function () {
+protoOf(PhotoStore).d2n = function () {
   var tmp = this.at();
   var tmp_0 = tmp.then(PhotoStore$gc$lambda);
   tmp_0.catch(PhotoStore$gc$lambda_0);
 };
-protoOf(PhotoStore).x2t = function (file, maxSide) {
+protoOf(PhotoStore).a2u = function (file, maxSide) {
   // Inline function 'kotlin.js.unsafeCast' call
   var tmp0 = createImageBitmap(file);
   // Inline function 'kotlin.js.then' call
@@ -43284,11 +43476,11 @@ protoOf(PhotoStore).x2t = function (file, maxSide) {
   // Inline function 'kotlin.js.asDynamic' call
   return tmp0.then(onFulfilled);
 };
-protoOf(PhotoStore).v2s = function (file, maxSide, $super) {
+protoOf(PhotoStore).y2s = function (file, maxSide, $super) {
   maxSide = maxSide === VOID ? 2048 : maxSide;
-  return $super === VOID ? this.x2t(file, maxSide) : $super.x2t.call(this, file, maxSide);
+  return $super === VOID ? this.a2u(file, maxSide) : $super.a2u.call(this, file, maxSide);
 };
-protoOf(PhotoStore).w2s = function (img, key) {
+protoOf(PhotoStore).z2s = function (img, key) {
   var tmp0 = this.r9(key);
   // Inline function 'kotlin.js.then' call
   var onFulfilled = PhotoStore$show$lambda(img);
@@ -43465,7 +43657,7 @@ function Screens$registerAll$lambda($r) {
 }
 function Screens() {
 }
-protoOf(Screens).y2m = function () {
+protoOf(Screens).b2n = function () {
   var tmp = App_getInstance();
   tmp.l22('direct', directScreen$ref());
   var tmp_0 = App_getInstance();
@@ -43516,17 +43708,17 @@ function Screens_getInstance() {
   return Screens_instance;
 }
 function Item_1(id, title, subtitle) {
-  this.l2l_1 = id;
-  this.m2l_1 = title;
-  this.n2l_1 = subtitle;
+  this.o2l_1 = id;
+  this.p2l_1 = title;
+  this.q2l_1 = subtitle;
 }
 protoOf(Item_1).toString = function () {
-  return 'Item(id=' + this.l2l_1 + ', title=' + this.m2l_1 + ', subtitle=' + this.n2l_1 + ')';
+  return 'Item(id=' + this.o2l_1 + ', title=' + this.p2l_1 + ', subtitle=' + this.q2l_1 + ')';
 };
 protoOf(Item_1).hashCode = function () {
-  var result = getStringHashCode(this.l2l_1);
-  result = imul(result, 31) + getStringHashCode(this.m2l_1) | 0;
-  result = imul(result, 31) + getStringHashCode(this.n2l_1) | 0;
+  var result = getStringHashCode(this.o2l_1);
+  result = imul(result, 31) + getStringHashCode(this.p2l_1) | 0;
+  result = imul(result, 31) + getStringHashCode(this.q2l_1) | 0;
   return result;
 };
 protoOf(Item_1).equals = function (other) {
@@ -43535,11 +43727,11 @@ protoOf(Item_1).equals = function (other) {
   if (!(other instanceof Item_1))
     return false;
   var tmp0_other_with_cast = other instanceof Item_1 ? other : THROW_CCE();
-  if (!(this.l2l_1 === tmp0_other_with_cast.l2l_1))
+  if (!(this.o2l_1 === tmp0_other_with_cast.o2l_1))
     return false;
-  if (!(this.m2l_1 === tmp0_other_with_cast.m2l_1))
+  if (!(this.p2l_1 === tmp0_other_with_cast.p2l_1))
     return false;
-  if (!(this.n2l_1 === tmp0_other_with_cast.n2l_1))
+  if (!(this.q2l_1 === tmp0_other_with_cast.q2l_1))
     return false;
   return true;
 };
@@ -43547,7 +43739,7 @@ function Verifications() {
   Verifications_instance = this;
   var tmp = this;
   // Inline function 'kotlin.collections.mutableListOf' call
-  tmp.k2l_1 = ArrayList_init_$Create$();
+  tmp.n2l_1 = ArrayList_init_$Create$();
 }
 var Verifications_instance;
 function Verifications_getInstance() {
@@ -44317,9 +44509,9 @@ function IxType_initEntries() {
 var $ENTRIES_4;
 function IxType(name, ordinal, label, title, hint) {
   Enum.call(this, name, ordinal);
-  this.a2u_1 = label;
-  this.b2u_1 = title;
-  this.c2u_1 = hint;
+  this.d2u_1 = label;
+  this.e2u_1 = title;
+  this.f2u_1 = hint;
 }
 function ixScheme(type, control, side, pts, f, resultName, outcome) {
   _init_properties_Survey_kt__jaue6e();
@@ -44334,7 +44526,7 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
     var tmp0_safe_receiver = pts.i2(element);
-    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i2u();
+    var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.l2u();
     var tmp;
     if (tmp1_safe_receiver == null) {
       tmp = null;
@@ -44393,12 +44585,12 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
   // Inline function 'kotlin.collections.mutableListOf' call
   var angles = ArrayList_init_$Create$();
   var tmp0_safe_receiver_1 = pts.i2('A');
-  var pa = tmp0_safe_receiver_1 == null ? null : tmp0_safe_receiver_1.i2u();
+  var pa = tmp0_safe_receiver_1 == null ? null : tmp0_safe_receiver_1.l2u();
   var tmp1_safe_receiver_0 = pts.i2('B');
-  var pb = tmp1_safe_receiver_0 == null ? null : tmp1_safe_receiver_0.i2u();
+  var pb = tmp1_safe_receiver_0 == null ? null : tmp1_safe_receiver_0.l2u();
   var tmp2_safe_receiver = pts.i2('C');
   // Inline function 'kotlin.takeIf' call
-  var this_2 = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.i2u();
+  var this_2 = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.l2u();
   var tmp_2;
   if (needC) {
     tmp_2 = this_2;
@@ -44408,7 +44600,7 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
   var pc = tmp_2;
   var tmp3_safe_receiver = pts.i2('D');
   // Inline function 'kotlin.takeIf' call
-  var this_3 = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.i2u();
+  var this_3 = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.l2u();
   var tmp_3;
   if (needD) {
     tmp_3 = this_3;
@@ -44526,7 +44718,7 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
           else {
             // Inline function 'kotlin.let' call
             // Inline function 'kotlin.collections.plusAssign' call
-            var element_6 = Companion_instance_11.j2u(pa, pb, p_0, '\u03B2\u2081 ' + tmp6_safe_receiver);
+            var element_6 = Companion_instance_11.m2u(pa, pb, p_0, '\u03B2\u2081 ' + tmp6_safe_receiver);
             angles.f(element_6);
           }
           var tmp7_safe_receiver = ixScheme$angleText(f, 'betaB');
@@ -44535,7 +44727,7 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
           else {
             // Inline function 'kotlin.let' call
             // Inline function 'kotlin.collections.plusAssign' call
-            var element_7 = Companion_instance_11.j2u(pb, pa, p_0, '\u03B2\u2082 ' + tmp7_safe_receiver);
+            var element_7 = Companion_instance_11.m2u(pb, pa, p_0, '\u03B2\u2082 ' + tmp7_safe_receiver);
             angles.f(element_7);
           }
           if (control && !(pc == null)) {
@@ -44545,7 +44737,7 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
             else {
               // Inline function 'kotlin.let' call
               // Inline function 'kotlin.collections.plusAssign' call
-              var element_8 = Companion_instance_11.j2u(pb, pc, p_0, '\u03B2\u2083 ' + tmp8_safe_receiver);
+              var element_8 = Companion_instance_11.m2u(pb, pc, p_0, '\u03B2\u2083 ' + tmp8_safe_receiver);
               angles.f(element_8);
             }
             var tmp9_safe_receiver = ixScheme$angleText(f, 'betaCB');
@@ -44554,7 +44746,7 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
             else {
               // Inline function 'kotlin.let' call
               // Inline function 'kotlin.collections.plusAssign' call
-              var element_9 = Companion_instance_11.j2u(pc, pb, p_0, '\u03B2\u2084 ' + tmp9_safe_receiver);
+              var element_9 = Companion_instance_11.m2u(pc, pb, p_0, '\u03B2\u2084 ' + tmp9_safe_receiver);
               angles.f(element_9);
             }
           }
@@ -44709,7 +44901,7 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
             var b = 360.0 - diff;
             var tmp$ret$77 = Math.min(diff, b);
             // Inline function 'kotlin.collections.plusAssign' call
-            var element_14 = tmp_26.j2u(p_0, from_0.vb_1, to_0.vb_1, fmtAngle(tmp$ret$77));
+            var element_14 = tmp_26.m2u(p_0, from_0.vb_1, to_0.vb_1, fmtAngle(tmp$ret$77));
             angles.f(element_14);
           }
         }
@@ -44737,9 +44929,9 @@ function ixScheme(type, control, side, pts, f, resultName, outcome) {
     var iterator = known.j();
     if (!iterator.k())
       throw NoSuchElementException_init_$Create$_0();
-    var maxValue = iterator.l().l2u_1.r1o(p_0);
+    var maxValue = iterator.l().o2u_1.r1o(p_0);
     while (iterator.k()) {
-      var v = iterator.l().l2u_1.r1o(p_0);
+      var v = iterator.l().o2u_1.r1o(p_0);
       // Inline function 'kotlin.comparisons.maxOf' call
       var a = maxValue;
       maxValue = Math.max(a, v);
@@ -44804,7 +44996,7 @@ function ixToCad(scheme, used, resultName, result, type, helpersOn, setHelpers) 
   var _iterator__ex2g4s = used.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
-    var tmp$ret$0 = item.o2u_1;
+    var tmp$ret$0 = item.r2u_1;
     destination.f(tmp$ret$0);
   }
   var pts = plus(destination, result);
@@ -44863,7 +45055,7 @@ function ixToCad(scheme, used, resultName, result, type, helpersOn, setHelpers) 
   var tmp_3 = new CadLayer('\u0417\u0430\u0441\u0435\u0447\u043A\u0438', 1);
   var tmp_4 = CadBuildKit_getInstance().nf(extent);
   var tmp_5 = ixToCad$lambda(cadHelpers, setHelpers, type);
-  tmp_1.a2l(tmp_2, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', tmp_3, tmp_4, tmp_5, ixToCad$lambda_0(cadHelpers, scheme, used, resultName, result));
+  tmp_1.d2l(tmp_2, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', tmp_3, tmp_4, tmp_5, ixToCad$lambda_0(cadHelpers, scheme, used, resultName, result));
 }
 function intersectionsScreen(args) {
   _init_properties_Survey_kt__jaue6e();
@@ -44906,7 +45098,7 @@ function intersectionsScreen(args) {
   var _iterator__ex2g4s_0 = this_0.j();
   while (_iterator__ex2g4s_0.k()) {
     var item = _iterator__ex2g4s_0.l();
-    var tmp$ret$4 = to(item, item.a2u_1);
+    var tmp$ret$4 = to(item, item.d2u_1);
     destination.f(tmp$ret$4);
   }
   var tmp_0 = destination;
@@ -44944,9 +45136,9 @@ function StakeMethod_initEntries() {
 var $ENTRIES_5;
 function StakeMethod(name, ordinal, label, title, hint) {
   Enum.call(this, name, ordinal);
-  this.r2u_1 = label;
-  this.s2u_1 = title;
-  this.t2u_1 = hint;
+  this.u2u_1 = label;
+  this.v2u_1 = title;
+  this.w2u_1 = hint;
 }
 function stakeScheme(method, byPoint, pts, ts) {
   _init_properties_Survey_kt__jaue6e();
@@ -44956,7 +45148,7 @@ function stakeScheme(method, byPoint, pts, ts) {
   var lines = ArrayList_init_$Create$();
   if (method.equals(StakeMethod_POLAR_getInstance())) {
     var tmp0_safe_receiver = pts.i2('st');
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i2u();
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.l2u();
     var tmp;
     if (tmp1_elvis_lhs == null) {
       return null;
@@ -44978,7 +45170,7 @@ function stakeScheme(method, byPoint, pts, ts) {
     var element = new SketchMark(tmp$ret$4, st, SketchKind_STATION_getInstance());
     marks.f(element);
     var tmp2_safe_receiver = pts.i2('bs');
-    var bs = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.i2u();
+    var bs = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.l2u();
     if (byPoint && !(bs == null)) {
       // Inline function 'kotlin.text.ifEmpty' call
       var this_1 = ensureNotNull(pts.i2('bs')).ax();
@@ -45007,7 +45199,7 @@ function stakeScheme(method, byPoint, pts, ts) {
     }
   } else {
     var tmp3_safe_receiver = pts.i2('A');
-    var tmp4_elvis_lhs = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.i2u();
+    var tmp4_elvis_lhs = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.l2u();
     var tmp_2;
     if (tmp4_elvis_lhs == null) {
       return null;
@@ -45016,7 +45208,7 @@ function stakeScheme(method, byPoint, pts, ts) {
     }
     var pa = tmp_2;
     var tmp5_safe_receiver = pts.i2('B');
-    var tmp6_elvis_lhs = tmp5_safe_receiver == null ? null : tmp5_safe_receiver.i2u();
+    var tmp6_elvis_lhs = tmp5_safe_receiver == null ? null : tmp5_safe_receiver.l2u();
     var tmp_3;
     if (tmp6_elvis_lhs == null) {
       return null;
@@ -45090,7 +45282,7 @@ function stakeEntities(method, byPoint, pts, zero, ts, drawing) {
   var s = drawing.al_1;
   if (method.equals(StakeMethod_POLAR_getInstance())) {
     var tmp0_safe_receiver = pts.i2('st');
-    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i2u();
+    var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.l2u();
     var tmp;
     if (tmp1_elvis_lhs == null) {
       return emptyList();
@@ -45129,7 +45321,7 @@ function stakeEntities(method, byPoint, pts, zero, ts, drawing) {
     return CadStakeout_instance.b14(toCad(st), ensureNotNull(pts.i2('st')).ax(), back, rows, s, drawing.el(), '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430');
   }
   var tmp4_safe_receiver = pts.i2('A');
-  var tmp5_elvis_lhs = tmp4_safe_receiver == null ? null : tmp4_safe_receiver.i2u();
+  var tmp5_elvis_lhs = tmp4_safe_receiver == null ? null : tmp4_safe_receiver.l2u();
   var tmp_2;
   if (tmp5_elvis_lhs == null) {
     return emptyList();
@@ -45138,7 +45330,7 @@ function stakeEntities(method, byPoint, pts, zero, ts, drawing) {
   }
   var pa = tmp_2;
   var tmp6_safe_receiver = pts.i2('B');
-  var tmp7_elvis_lhs = tmp6_safe_receiver == null ? null : tmp6_safe_receiver.i2u();
+  var tmp7_elvis_lhs = tmp6_safe_receiver == null ? null : tmp6_safe_receiver.l2u();
   var tmp_3;
   if (tmp7_elvis_lhs == null) {
     return emptyList();
@@ -45277,7 +45469,7 @@ function stakeEntities(method, byPoint, pts, zero, ts, drawing) {
   }
   var box = tmp_8;
   // Inline function 'kotlin.collections.plusAssign' call
-  var elements = CadBuildKit_getInstance().bg(new Vec(box.jl_1 + s.ag(15.0), box.kl_1), method.s2u_1 + ': \u043B\u0438\u043D\u0438\u044F ' + ensureNotNull(pts.i2('A')).ax() + '\u2192' + ensureNotNull(pts.i2('B')).ax(), header, widths, rows_0, s, '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430');
+  var elements = CadBuildKit_getInstance().bg(new Vec(box.jl_1 + s.ag(15.0), box.kl_1), method.v2u_1 + ': \u043B\u0438\u043D\u0438\u044F ' + ensureNotNull(pts.i2('A')).ax() + '\u2192' + ensureNotNull(pts.i2('B')).ax(), header, widths, rows_0, s, '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430');
   addAll(out, elements);
   return out;
 }
@@ -45294,7 +45486,7 @@ function stakePoints(method, byPoint, pts, ts, drawing) {
     destination.f(tmp$ret$0);
   }
   var targets = destination;
-  var tmp = SurveyCad_instance.j2l(drawing, '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', known, PointSymbol_TRIANGLE_getInstance());
+  var tmp = SurveyCad_instance.m2l(drawing, '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', known, PointSymbol_TRIANGLE_getInstance());
   var tmp_0 = SurveyCad_instance;
   // Inline function 'kotlin.collections.filter' call
   // Inline function 'kotlin.collections.filterTo' call
@@ -45318,7 +45510,7 @@ function stakePoints(method, byPoint, pts, ts, drawing) {
       var _iterator__ex2g4s_1 = known.j();
       while (_iterator__ex2g4s_1.k()) {
         var element_0 = _iterator__ex2g4s_1.l();
-        if (element_0.o2u_1.equals(element.o2u_1)) {
+        if (element_0.r2u_1.equals(element.r2u_1)) {
           tmp$ret$3 = false;
           break $l$block_0;
         }
@@ -45329,7 +45521,7 @@ function stakePoints(method, byPoint, pts, ts, drawing) {
       destination_0.f(element);
     }
   }
-  return plus_0(tmp, tmp_0.j2l(drawing, '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', destination_0, PointSymbol_CROSS_getInstance()));
+  return plus_0(tmp, tmp_0.m2l(drawing, '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', destination_0, PointSymbol_CROSS_getInstance()));
 }
 function stakeoutScreen(args) {
   _init_properties_Survey_kt__jaue6e();
@@ -45366,7 +45558,7 @@ function stakeoutScreen(args) {
   var main = tmp_0.z21('\u0412\u044B\u043D\u043E\u0441 \u0432 \u043D\u0430\u0442\u0443\u0440\u0443', '\u0420\u0430\u0437\u0431\u0438\u0432\u043E\u0447\u043D\u044B\u0435 \u044D\u043B\u0435\u043C\u0435\u043D\u0442\u044B \u0438 \u043A\u043E\u043D\u0442\u0440\u043E\u043B\u044C \u0432\u044B\u043D\u0435\u0441\u0435\u043D\u043D\u043E\u0439 \u0442\u043E\u0447\u043A\u0438', 'tasks', VOID, VOID, VOID, stakeoutScreen$lambda(draft));
   if (Store_instance.r9('lastfix.pending') === '1') {
     Store_instance.u23('lastfix.pending', null);
-    var tmp1_safe_receiver = LastFix_instance.l2k();
+    var tmp1_safe_receiver = LastFix_instance.o2k();
     if (tmp1_safe_receiver == null)
       null;
     else {
@@ -45405,7 +45597,7 @@ function stakeoutScreen(args) {
   var _iterator__ex2g4s_0 = this_1.j();
   while (_iterator__ex2g4s_0.k()) {
     var item = _iterator__ex2g4s_0.l();
-    var tmp$ret$9 = to(item, item.r2u_1);
+    var tmp$ret$9 = to(item, item.u2u_1);
     destination.f(tmp$ret$9);
   }
   var tmp_3 = destination;
@@ -45459,13 +45651,13 @@ function intersectionsScreen$recompute(out, pts, type, control, side, resultName
   }
   clear(tmp);
   var tmp0_safe_receiver = pts.i2('A');
-  var a = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i2u();
+  var a = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.l2u();
   var tmp1_safe_receiver = pts.i2('B');
-  var b = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.i2u();
+  var b = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.l2u();
   var tmp2_safe_receiver = pts.i2('C');
-  var c = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.i2u();
+  var c = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.l2u();
   var tmp3_safe_receiver = pts.i2('D');
-  var d = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.i2u();
+  var d = tmp3_safe_receiver == null ? null : tmp3_safe_receiver.l2u();
   var needC = type._v.equals(IxType_RESECTION_getInstance()) || control._v;
   // Inline function 'kotlin.collections.mutableListOf' call
   var missing = ArrayList_init_$Create$();
@@ -45609,7 +45801,7 @@ function stakePoints$named($pts, k) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    var tmp0_safe_receiver_0 = tmp0_safe_receiver.i2u();
+    var tmp0_safe_receiver_0 = tmp0_safe_receiver.l2u();
     var tmp_0;
     if (tmp0_safe_receiver_0 == null) {
       tmp_0 = null;
@@ -45657,7 +45849,7 @@ function stakeoutScreen$targets(targetsText) {
 }
 function stakeoutScreen$zero(pts, byPoint, f) {
   var tmp0_safe_receiver = pts.i2('st');
-  var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i2u();
+  var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.l2u();
   var tmp;
   if (tmp1_elvis_lhs == null) {
     return to(null, '\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B \u0441\u0442\u0430\u043D\u0446\u0438\u0438');
@@ -45668,7 +45860,7 @@ function stakeoutScreen$zero(pts, byPoint, f) {
   var tmp_0;
   if (byPoint._v) {
     var tmp2_safe_receiver = pts.i2('bs');
-    var tmp3_elvis_lhs = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.i2u();
+    var tmp3_elvis_lhs = tmp2_safe_receiver == null ? null : tmp2_safe_receiver.l2u();
     var tmp_1;
     if (tmp3_elvis_lhs == null) {
       return to(null, '\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B \u043E\u0440\u0438\u0435\u043D\u0442\u0438\u0440\u0430');
@@ -45715,21 +45907,21 @@ function stakeoutScreen$recompute(out, pts, method, tab, targetsText, byPoint, f
   var ts = stakeoutScreen$targets(targetsText);
   var scheme = {_v: null};
   var tmp0_safe_receiver = pts.i2('st');
-  var st = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i2u();
+  var st = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.l2u();
   var _destruct__k2r9zo = method._v.equals(StakeMethod_POLAR_getInstance()) || tab._v === 'control' ? stakeoutScreen$zero(pts, byPoint, f) : to(null, null);
   var z = _destruct__k2r9zo.xb();
   var zMsg = _destruct__k2r9zo.yb();
   var tmp_0;
   if (!method._v.equals(StakeMethod_POLAR_getInstance())) {
     var tmp1_safe_receiver = pts.i2('A');
-    var tmp2_safe_receiver = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.i2u();
+    var tmp2_safe_receiver = tmp1_safe_receiver == null ? null : tmp1_safe_receiver.l2u();
     var tmp_1;
     if (tmp2_safe_receiver == null) {
       tmp_1 = null;
     } else {
       // Inline function 'kotlin.let' call
       var tmp0_safe_receiver_0 = pts.i2('B');
-      var tmp1_safe_receiver_0 = tmp0_safe_receiver_0 == null ? null : tmp0_safe_receiver_0.i2u();
+      var tmp1_safe_receiver_0 = tmp0_safe_receiver_0 == null ? null : tmp0_safe_receiver_0.l2u();
       var tmp_2;
       if (tmp1_safe_receiver_0 == null) {
         tmp_2 = null;
@@ -45829,9 +46021,9 @@ function ixToCad$lambda_0($cadHelpers, $scheme, $used, $resultName, $result) {
       tmp = null;
     }
     var helpersLayer = tmp;
-    var measured = SurveyCad_instance.i2l($scheme, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', drawing.al_1, helpersLayer);
+    var measured = SurveyCad_instance.l2l($scheme, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', drawing.al_1, helpersLayer);
     var target = !(helpersLayer == null) ? drawing.xv(new CadLayer(helpersLayer, 8)) : drawing;
-    return target.sv(plus_0(plus_0(measured, SurveyCad_instance.j2l(drawing, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', $used, PointSymbol_TRIANGLE_getInstance())), SurveyCad_instance.j2l(drawing, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', listOf_0(new NamedPoint($resultName, $result)), PointSymbol_CIRCLE_getInstance())));
+    return target.sv(plus_0(plus_0(measured, SurveyCad_instance.m2l(drawing, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', $used, PointSymbol_TRIANGLE_getInstance())), SurveyCad_instance.m2l(drawing, '\u0417\u0430\u0441\u0435\u0447\u043A\u0438', listOf_0(new NamedPoint($resultName, $result)), PointSymbol_CIRCLE_getInstance())));
   };
 }
 function intersectionsScreen$lambda$lambda($draft) {
@@ -45914,7 +46106,7 @@ function intersectionsScreen$recompute$lambda$lambda_0($this$div) {
 }
 function intersectionsScreen$recompute$lambda$lambda$lambda($name, $p, $o) {
   return function (it) {
-    LastFix_instance.u2u($name, $p, $o.b1p_1.i1p_1);
+    LastFix_instance.x2u($name, $p, $o.b1p_1.i1p_1);
     Store_instance.u23('lastfix.pending', '1');
     App_getInstance().m22('stakeout');
     return Unit_instance;
@@ -45948,7 +46140,7 @@ function intersectionsScreen$recompute$lambda$lambda$lambda_0($pts, $scheme, $na
     while (_iterator__ex2g4s_0.k()) {
       var element_0 = _iterator__ex2g4s_0.l();
       var tmp0_safe_receiver = $pts.i2(element_0);
-      var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.i2u();
+      var tmp1_safe_receiver = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.l2u();
       var tmp;
       if (tmp1_safe_receiver == null) {
         tmp = null;
@@ -46083,7 +46275,7 @@ function intersectionsScreen$recompute$lambda$lambda_4($type) {
 }
 function intersectionsScreen$recompute$lambda$lambda_5($helpers, $scheme) {
   return function ($this$div) {
-    svgMarkup($this$div, SchemeSvg_instance.h2l($helpers._v ? $scheme : $scheme.f2l()));
+    svgMarkup($this$div, SchemeSvg_instance.k2l($helpers._v ? $scheme : $scheme.i2l()));
     return Unit_instance;
   };
 }
@@ -46135,7 +46327,7 @@ function invoke$acc($this_div, accuracy, draft, out, pts, type, control, side, r
 }
 function intersectionsScreen$buildForm$lambda$lambda($type) {
   return function ($this$div) {
-    text($this$div, $type._v.c2u_1);
+    text($this$div, $type._v.f2u_1);
     return Unit_instance;
   };
 }
@@ -46374,7 +46566,7 @@ function stakeoutScreen$recompute$lambda$lambda$lambda_1($method, $byPoint, $pts
   return function (it) {
     var tmp = SurveyCad_instance;
     var tmp_0 = new CadLayer('\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', 30);
-    tmp.v2u('\u0420\u0430\u0437\u0431\u0438\u0432\u043E\u0447\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u2014 \u0432 \u0447\u0435\u0440\u0442\u0451\u0436', '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', '\u0412\u044B\u043D\u043E\u0441 \u0432 \u043D\u0430\u0442\u0443\u0440\u0443', tmp_0, VOID, VOID, stakeoutScreen$recompute$lambda$lambda$lambda$lambda($method, $byPoint, $pts, $z, $ts));
+    tmp.y2u('\u0420\u0430\u0437\u0431\u0438\u0432\u043E\u0447\u043D\u044B\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u2014 \u0432 \u0447\u0435\u0440\u0442\u0451\u0436', '\u0420\u0430\u0437\u0431\u0438\u0432\u043A\u0430', '\u0412\u044B\u043D\u043E\u0441 \u0432 \u043D\u0430\u0442\u0443\u0440\u0443', tmp_0, VOID, VOID, stakeoutScreen$recompute$lambda$lambda$lambda$lambda($method, $byPoint, $pts, $z, $ts));
     return Unit_instance;
   };
 }
@@ -46711,7 +46903,7 @@ function stakeoutScreen$recompute$lambda$lambda_10($this$h2) {
 }
 function stakeoutScreen$recompute$lambda$lambda_11($sc) {
   return function ($this$div) {
-    svgMarkup($this$div, SchemeSvg_instance.h2l($sc));
+    svgMarkup($this$div, SchemeSvg_instance.k2l($sc));
     return Unit_instance;
   };
 }
@@ -46724,7 +46916,7 @@ function stakeoutScreen$recompute$lambda_1($sc) {
 }
 function stakeoutScreen$buildForm$lambda$lambda($method) {
   return function ($this$div) {
-    text($this$div, $method._v.t2u_1);
+    text($this$div, $method._v.w2u_1);
     return Unit_instance;
   };
 }
@@ -47087,13 +47279,13 @@ function PointInput$lambda$lambda$lambda$lambda(this$0, $onChange) {
       // Inline function 'kotlin.text.isNotEmpty' call
       var this_0 = p.vb_1;
       if (charSequenceLength(this_0) > 0) {
-        this$0.y1c().d2i(p.vb_1);
+        this$0.y1c().g2i(p.vb_1);
       }
-      this$0.b1f().d2i(fmt(p.wb_1.p1o_1, 3));
-      this$0.c1f().d2i(fmt(p.wb_1.q1o_1, 3));
-      this$0.d2u_1.u21(this$0.e2u_1 + '.n', this$0.y1c().z());
-      this$0.d2u_1.u21(this$0.e2u_1 + '.x', this$0.b1f().z());
-      this$0.d2u_1.u21(this$0.e2u_1 + '.y', this$0.c1f().z());
+      this$0.b1f().g2i(fmt(p.wb_1.p1o_1, 3));
+      this$0.c1f().g2i(fmt(p.wb_1.q1o_1, 3));
+      this$0.g2u_1.u21(this$0.h2u_1 + '.n', this$0.y1c().z());
+      this$0.g2u_1.u21(this$0.h2u_1 + '.x', this$0.b1f().z());
+      this$0.g2u_1.u21(this$0.h2u_1 + '.y', this$0.c1f().z());
       tmp = $onChange();
     }
     return Unit_instance;
@@ -47134,14 +47326,14 @@ function PointInput$lambda$lambda_0(this$0, $defaultName, $onChange) {
   return function ($this$div) {
     attr($this$div, 'style', 'grid-template-columns: minmax(0,.7fr) minmax(0,1fr) minmax(0,1fr)');
     var tmp = this$0;
-    var tmp_0 = this$0.e2u_1 + '.n';
-    tmp.f2u_1 = field($this$div, '\u0418\u043C\u044F', null, this$0.d2u_1, tmp_0, false, $defaultName, PointInput$lambda$lambda$lambda_1($onChange));
+    var tmp_0 = this$0.h2u_1 + '.n';
+    tmp.i2u_1 = field($this$div, '\u0418\u043C\u044F', null, this$0.g2u_1, tmp_0, false, $defaultName, PointInput$lambda$lambda$lambda_1($onChange));
     var tmp_1 = this$0;
-    var tmp_2 = this$0.e2u_1 + '.x';
-    tmp_1.g2u_1 = field($this$div, 'X', '\u043C', this$0.d2u_1, tmp_2, VOID, VOID, PointInput$lambda$lambda$lambda_2($onChange));
+    var tmp_2 = this$0.h2u_1 + '.x';
+    tmp_1.j2u_1 = field($this$div, 'X', '\u043C', this$0.g2u_1, tmp_2, VOID, VOID, PointInput$lambda$lambda$lambda_2($onChange));
     var tmp_3 = this$0;
-    var tmp_4 = this$0.e2u_1 + '.y';
-    tmp_3.h2u_1 = field($this$div, 'Y', '\u043C', this$0.d2u_1, tmp_4, VOID, VOID, PointInput$lambda$lambda$lambda_3($onChange));
+    var tmp_4 = this$0.h2u_1 + '.y';
+    tmp_3.k2u_1 = field($this$div, 'Y', '\u043C', this$0.g2u_1, tmp_4, VOID, VOID, PointInput$lambda$lambda$lambda_3($onChange));
     return Unit_instance;
   };
 }
@@ -47154,12 +47346,12 @@ function PointInput$lambda($title, this$0, $onChange, $defaultName) {
   };
 }
 function PointInput(parent, title, draft, key, defaultName, onChange) {
-  this.d2u_1 = draft;
-  this.e2u_1 = key;
+  this.g2u_1 = draft;
+  this.h2u_1 = key;
   div(parent, 'stack', PointInput$lambda(title, this, onChange, defaultName));
 }
 protoOf(PointInput).y1c = function () {
-  var tmp = this.f2u_1;
+  var tmp = this.i2u_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -47167,7 +47359,7 @@ protoOf(PointInput).y1c = function () {
   }
 };
 protoOf(PointInput).b1f = function () {
-  var tmp = this.g2u_1;
+  var tmp = this.j2u_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -47175,14 +47367,14 @@ protoOf(PointInput).b1f = function () {
   }
 };
 protoOf(PointInput).c1f = function () {
-  var tmp = this.h2u_1;
+  var tmp = this.k2u_1;
   if (!(tmp == null))
     return tmp;
   else {
     throwUninitializedPropertyAccessException('y');
   }
 };
-protoOf(PointInput).i2u = function () {
+protoOf(PointInput).l2u = function () {
   var xv = this.b1f().f22();
   var yv = this.c1f().f22();
   return !(xv == null) && !(yv == null) ? new PlanePoint(xv, yv) : null;
@@ -47303,7 +47495,7 @@ function readClipboard(onText) {
 }
 function LastFix() {
 }
-protoOf(LastFix).u2u = function (name, p, orientationDeg) {
+protoOf(LastFix).x2u = function (name, p, orientationDeg) {
   var o = {};
   o.name = name;
   o.x = p.p1o_1;
@@ -47311,7 +47503,7 @@ protoOf(LastFix).u2u = function (name, p, orientationDeg) {
   o.o = orientationDeg;
   Store_instance.u23('lastfix', JSON.stringify(o));
 };
-protoOf(LastFix).l2k = function () {
+protoOf(LastFix).o2k = function () {
   var tmp0_safe_receiver = Store_instance.r9('lastfix');
   var tmp;
   if (tmp0_safe_receiver == null) {
@@ -47457,17 +47649,17 @@ function SketchKind(name, ordinal) {
   Enum.call(this, name, ordinal);
 }
 function SketchMark(name, p, kind) {
-  this.k2u_1 = name;
-  this.l2u_1 = p;
-  this.m2u_1 = kind;
+  this.n2u_1 = name;
+  this.o2u_1 = p;
+  this.p2u_1 = kind;
 }
 protoOf(SketchMark).toString = function () {
-  return 'SketchMark(name=' + this.k2u_1 + ', p=' + this.l2u_1.toString() + ', kind=' + this.m2u_1.toString() + ')';
+  return 'SketchMark(name=' + this.n2u_1 + ', p=' + this.o2u_1.toString() + ', kind=' + this.p2u_1.toString() + ')';
 };
 protoOf(SketchMark).hashCode = function () {
-  var result = getStringHashCode(this.k2u_1);
-  result = imul(result, 31) + this.l2u_1.hashCode() | 0;
-  result = imul(result, 31) + this.m2u_1.hashCode() | 0;
+  var result = getStringHashCode(this.n2u_1);
+  result = imul(result, 31) + this.o2u_1.hashCode() | 0;
+  result = imul(result, 31) + this.p2u_1.hashCode() | 0;
   return result;
 };
 protoOf(SketchMark).equals = function (other) {
@@ -47476,11 +47668,11 @@ protoOf(SketchMark).equals = function (other) {
   if (!(other instanceof SketchMark))
     return false;
   var tmp0_other_with_cast = other instanceof SketchMark ? other : THROW_CCE();
-  if (!(this.k2u_1 === tmp0_other_with_cast.k2u_1))
+  if (!(this.n2u_1 === tmp0_other_with_cast.n2u_1))
     return false;
-  if (!this.l2u_1.equals(tmp0_other_with_cast.l2u_1))
+  if (!this.o2u_1.equals(tmp0_other_with_cast.o2u_1))
     return false;
-  if (!this.m2u_1.equals(tmp0_other_with_cast.m2u_1))
+  if (!this.p2u_1.equals(tmp0_other_with_cast.p2u_1))
     return false;
   return true;
 };
@@ -47490,38 +47682,38 @@ function SketchLine(a, b, accent, dashed, label, sketchOnly, labelOnSketch) {
   label = label === VOID ? null : label;
   sketchOnly = sketchOnly === VOID ? false : sketchOnly;
   labelOnSketch = labelOnSketch === VOID ? true : labelOnSketch;
-  this.w2u_1 = a;
-  this.x2u_1 = b;
-  this.y2u_1 = accent;
-  this.z2u_1 = dashed;
-  this.a2v_1 = label;
-  this.b2v_1 = sketchOnly;
-  this.c2v_1 = labelOnSketch;
+  this.z2u_1 = a;
+  this.a2v_1 = b;
+  this.b2v_1 = accent;
+  this.c2v_1 = dashed;
+  this.d2v_1 = label;
+  this.e2v_1 = sketchOnly;
+  this.f2v_1 = labelOnSketch;
 }
-protoOf(SketchLine).d2v = function (a, b, accent, dashed, label, sketchOnly, labelOnSketch) {
+protoOf(SketchLine).g2v = function (a, b, accent, dashed, label, sketchOnly, labelOnSketch) {
   return new SketchLine(a, b, accent, dashed, label, sketchOnly, labelOnSketch);
 };
-protoOf(SketchLine).e2v = function (a, b, accent, dashed, label, sketchOnly, labelOnSketch, $super) {
-  a = a === VOID ? this.w2u_1 : a;
-  b = b === VOID ? this.x2u_1 : b;
-  accent = accent === VOID ? this.y2u_1 : accent;
-  dashed = dashed === VOID ? this.z2u_1 : dashed;
-  label = label === VOID ? this.a2v_1 : label;
-  sketchOnly = sketchOnly === VOID ? this.b2v_1 : sketchOnly;
-  labelOnSketch = labelOnSketch === VOID ? this.c2v_1 : labelOnSketch;
-  return $super === VOID ? this.d2v(a, b, accent, dashed, label, sketchOnly, labelOnSketch) : $super.d2v.call(this, a, b, accent, dashed, label, sketchOnly, labelOnSketch);
+protoOf(SketchLine).h2v = function (a, b, accent, dashed, label, sketchOnly, labelOnSketch, $super) {
+  a = a === VOID ? this.z2u_1 : a;
+  b = b === VOID ? this.a2v_1 : b;
+  accent = accent === VOID ? this.b2v_1 : accent;
+  dashed = dashed === VOID ? this.c2v_1 : dashed;
+  label = label === VOID ? this.d2v_1 : label;
+  sketchOnly = sketchOnly === VOID ? this.e2v_1 : sketchOnly;
+  labelOnSketch = labelOnSketch === VOID ? this.f2v_1 : labelOnSketch;
+  return $super === VOID ? this.g2v(a, b, accent, dashed, label, sketchOnly, labelOnSketch) : $super.g2v.call(this, a, b, accent, dashed, label, sketchOnly, labelOnSketch);
 };
 protoOf(SketchLine).toString = function () {
-  return 'SketchLine(a=' + this.w2u_1.toString() + ', b=' + this.x2u_1.toString() + ', accent=' + this.y2u_1 + ', dashed=' + this.z2u_1 + ', label=' + this.a2v_1 + ', sketchOnly=' + this.b2v_1 + ', labelOnSketch=' + this.c2v_1 + ')';
+  return 'SketchLine(a=' + this.z2u_1.toString() + ', b=' + this.a2v_1.toString() + ', accent=' + this.b2v_1 + ', dashed=' + this.c2v_1 + ', label=' + this.d2v_1 + ', sketchOnly=' + this.e2v_1 + ', labelOnSketch=' + this.f2v_1 + ')';
 };
 protoOf(SketchLine).hashCode = function () {
-  var result = this.w2u_1.hashCode();
-  result = imul(result, 31) + this.x2u_1.hashCode() | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.y2u_1) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.z2u_1) | 0;
-  result = imul(result, 31) + (this.a2v_1 == null ? 0 : getStringHashCode(this.a2v_1)) | 0;
+  var result = this.z2u_1.hashCode();
+  result = imul(result, 31) + this.a2v_1.hashCode() | 0;
   result = imul(result, 31) + getBooleanHashCode(this.b2v_1) | 0;
   result = imul(result, 31) + getBooleanHashCode(this.c2v_1) | 0;
+  result = imul(result, 31) + (this.d2v_1 == null ? 0 : getStringHashCode(this.d2v_1)) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.e2v_1) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.f2v_1) | 0;
   return result;
 };
 protoOf(SketchLine).equals = function (other) {
@@ -47530,38 +47722,38 @@ protoOf(SketchLine).equals = function (other) {
   if (!(other instanceof SketchLine))
     return false;
   var tmp0_other_with_cast = other instanceof SketchLine ? other : THROW_CCE();
-  if (!this.w2u_1.equals(tmp0_other_with_cast.w2u_1))
+  if (!this.z2u_1.equals(tmp0_other_with_cast.z2u_1))
     return false;
-  if (!this.x2u_1.equals(tmp0_other_with_cast.x2u_1))
-    return false;
-  if (!(this.y2u_1 === tmp0_other_with_cast.y2u_1))
-    return false;
-  if (!(this.z2u_1 === tmp0_other_with_cast.z2u_1))
-    return false;
-  if (!(this.a2v_1 == tmp0_other_with_cast.a2v_1))
+  if (!this.a2v_1.equals(tmp0_other_with_cast.a2v_1))
     return false;
   if (!(this.b2v_1 === tmp0_other_with_cast.b2v_1))
     return false;
   if (!(this.c2v_1 === tmp0_other_with_cast.c2v_1))
+    return false;
+  if (!(this.d2v_1 == tmp0_other_with_cast.d2v_1))
+    return false;
+  if (!(this.e2v_1 === tmp0_other_with_cast.e2v_1))
+    return false;
+  if (!(this.f2v_1 === tmp0_other_with_cast.f2v_1))
     return false;
   return true;
 };
 function SketchCircle(c, r, measured, label) {
   measured = measured === VOID ? false : measured;
   label = label === VOID ? null : label;
-  this.f2v_1 = c;
-  this.g2v_1 = r;
-  this.h2v_1 = measured;
-  this.i2v_1 = label;
+  this.i2v_1 = c;
+  this.j2v_1 = r;
+  this.k2v_1 = measured;
+  this.l2v_1 = label;
 }
 protoOf(SketchCircle).toString = function () {
-  return 'SketchCircle(c=' + this.f2v_1.toString() + ', r=' + this.g2v_1 + ', measured=' + this.h2v_1 + ', label=' + this.i2v_1 + ')';
+  return 'SketchCircle(c=' + this.i2v_1.toString() + ', r=' + this.j2v_1 + ', measured=' + this.k2v_1 + ', label=' + this.l2v_1 + ')';
 };
 protoOf(SketchCircle).hashCode = function () {
-  var result = this.f2v_1.hashCode();
-  result = imul(result, 31) + getNumberHashCode(this.g2v_1) | 0;
-  result = imul(result, 31) + getBooleanHashCode(this.h2v_1) | 0;
-  result = imul(result, 31) + (this.i2v_1 == null ? 0 : getStringHashCode(this.i2v_1)) | 0;
+  var result = this.i2v_1.hashCode();
+  result = imul(result, 31) + getNumberHashCode(this.j2v_1) | 0;
+  result = imul(result, 31) + getBooleanHashCode(this.k2v_1) | 0;
+  result = imul(result, 31) + (this.l2v_1 == null ? 0 : getStringHashCode(this.l2v_1)) | 0;
   return result;
 };
 protoOf(SketchCircle).equals = function (other) {
@@ -47570,19 +47762,19 @@ protoOf(SketchCircle).equals = function (other) {
   if (!(other instanceof SketchCircle))
     return false;
   var tmp0_other_with_cast = other instanceof SketchCircle ? other : THROW_CCE();
-  if (!this.f2v_1.equals(tmp0_other_with_cast.f2v_1))
+  if (!this.i2v_1.equals(tmp0_other_with_cast.i2v_1))
     return false;
-  if (!equals(this.g2v_1, tmp0_other_with_cast.g2v_1))
+  if (!equals(this.j2v_1, tmp0_other_with_cast.j2v_1))
     return false;
-  if (!(this.h2v_1 === tmp0_other_with_cast.h2v_1))
+  if (!(this.k2v_1 === tmp0_other_with_cast.k2v_1))
     return false;
-  if (!(this.i2v_1 == tmp0_other_with_cast.i2v_1))
+  if (!(this.l2v_1 == tmp0_other_with_cast.l2v_1))
     return false;
   return true;
 };
 function Companion_5() {
 }
-protoOf(Companion_5).j2u = function (vertex, p1, p2, label) {
+protoOf(Companion_5).m2u = function (vertex, p1, p2, label) {
   var a = new SketchAngle(vertex, p1, p2, label);
   return a.kp() <= 180.0 ? a : new SketchAngle(vertex, p2, p1, label);
 };
@@ -47591,34 +47783,34 @@ function Companion_getInstance_9() {
   return Companion_instance_11;
 }
 function SketchAngle(vertex, from, to, label) {
-  this.j2v_1 = vertex;
-  this.k2v_1 = from;
-  this.l2v_1 = to;
-  this.m2v_1 = label;
+  this.m2v_1 = vertex;
+  this.n2v_1 = from;
+  this.o2v_1 = to;
+  this.p2v_1 = label;
 }
 protoOf(SketchAngle).aq = function () {
-  var tmp0_safe_receiver = this.k2v_1;
+  var tmp0_safe_receiver = this.n2v_1;
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = PlaneGeo_instance.t1o(this.j2v_1, tmp0_safe_receiver);
+    tmp = PlaneGeo_instance.t1o(this.m2v_1, tmp0_safe_receiver);
   }
   var tmp1_elvis_lhs = tmp;
   return tmp1_elvis_lhs == null ? 0.0 : tmp1_elvis_lhs;
 };
 protoOf(SketchAngle).kp = function () {
-  return TraverseAngles_instance.ak(PlaneGeo_instance.t1o(this.j2v_1, this.l2v_1) - this.aq());
+  return TraverseAngles_instance.ak(PlaneGeo_instance.t1o(this.m2v_1, this.o2v_1) - this.aq());
 };
 protoOf(SketchAngle).toString = function () {
-  return 'SketchAngle(vertex=' + this.j2v_1.toString() + ', from=' + toString_0(this.k2v_1) + ', to=' + this.l2v_1.toString() + ', label=' + this.m2v_1 + ')';
+  return 'SketchAngle(vertex=' + this.m2v_1.toString() + ', from=' + toString_0(this.n2v_1) + ', to=' + this.o2v_1.toString() + ', label=' + this.p2v_1 + ')';
 };
 protoOf(SketchAngle).hashCode = function () {
-  var result = this.j2v_1.hashCode();
-  result = imul(result, 31) + (this.k2v_1 == null ? 0 : this.k2v_1.hashCode()) | 0;
-  result = imul(result, 31) + this.l2v_1.hashCode() | 0;
-  result = imul(result, 31) + getStringHashCode(this.m2v_1) | 0;
+  var result = this.m2v_1.hashCode();
+  result = imul(result, 31) + (this.n2v_1 == null ? 0 : this.n2v_1.hashCode()) | 0;
+  result = imul(result, 31) + this.o2v_1.hashCode() | 0;
+  result = imul(result, 31) + getStringHashCode(this.p2v_1) | 0;
   return result;
 };
 protoOf(SketchAngle).equals = function (other) {
@@ -47627,13 +47819,13 @@ protoOf(SketchAngle).equals = function (other) {
   if (!(other instanceof SketchAngle))
     return false;
   var tmp0_other_with_cast = other instanceof SketchAngle ? other : THROW_CCE();
-  if (!this.j2v_1.equals(tmp0_other_with_cast.j2v_1))
+  if (!this.m2v_1.equals(tmp0_other_with_cast.m2v_1))
     return false;
-  if (!equals(this.k2v_1, tmp0_other_with_cast.k2v_1))
+  if (!equals(this.n2v_1, tmp0_other_with_cast.n2v_1))
     return false;
-  if (!this.l2v_1.equals(tmp0_other_with_cast.l2v_1))
+  if (!this.o2v_1.equals(tmp0_other_with_cast.o2v_1))
     return false;
-  if (!(this.m2v_1 === tmp0_other_with_cast.m2v_1))
+  if (!(this.p2v_1 === tmp0_other_with_cast.p2v_1))
     return false;
   return true;
 };
@@ -47641,32 +47833,32 @@ function SurveyScheme(marks, lines, circles, angles) {
   lines = lines === VOID ? emptyList() : lines;
   circles = circles === VOID ? emptyList() : circles;
   angles = angles === VOID ? emptyList() : angles;
-  this.b2l_1 = marks;
-  this.c2l_1 = lines;
-  this.d2l_1 = circles;
-  this.e2l_1 = angles;
+  this.e2l_1 = marks;
+  this.f2l_1 = lines;
+  this.g2l_1 = circles;
+  this.h2l_1 = angles;
 }
-protoOf(SurveyScheme).f2l = function () {
+protoOf(SurveyScheme).i2l = function () {
   // Inline function 'kotlin.collections.filter' call
-  var tmp0 = this.b2l_1;
+  var tmp0 = this.e2l_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    if (!element.m2u_1.equals(SketchKind_ALTERNATIVE_getInstance())) {
+    if (!element.p2u_1.equals(SketchKind_ALTERNATIVE_getInstance())) {
       destination.f(element);
     }
   }
   var tmp = destination;
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_0 = this.c2l_1;
+  var tmp0_0 = this.f2l_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_0 = ArrayList_init_$Create$();
   var _iterator__ex2g4s_0 = tmp0_0.j();
   while (_iterator__ex2g4s_0.k()) {
     var element_0 = _iterator__ex2g4s_0.l();
-    if (!element_0.b2v_1) {
+    if (!element_0.e2v_1) {
       destination_0.f(element_0);
     }
   }
@@ -47676,19 +47868,19 @@ protoOf(SurveyScheme).f2l = function () {
   var _iterator__ex2g4s_1 = destination_0.j();
   while (_iterator__ex2g4s_1.k()) {
     var item = _iterator__ex2g4s_1.l();
-    var tmp$ret$6 = item.e2v(VOID, VOID, VOID, VOID, VOID, VOID, false);
+    var tmp$ret$6 = item.h2v(VOID, VOID, VOID, VOID, VOID, VOID, false);
     destination_1.f(tmp$ret$6);
   }
   return new SurveyScheme(tmp, destination_1);
 };
 protoOf(SurveyScheme).toString = function () {
-  return 'SurveyScheme(marks=' + toString(this.b2l_1) + ', lines=' + toString(this.c2l_1) + ', circles=' + toString(this.d2l_1) + ', angles=' + toString(this.e2l_1) + ')';
+  return 'SurveyScheme(marks=' + toString(this.e2l_1) + ', lines=' + toString(this.f2l_1) + ', circles=' + toString(this.g2l_1) + ', angles=' + toString(this.h2l_1) + ')';
 };
 protoOf(SurveyScheme).hashCode = function () {
-  var result = hashCode(this.b2l_1);
-  result = imul(result, 31) + hashCode(this.c2l_1) | 0;
-  result = imul(result, 31) + hashCode(this.d2l_1) | 0;
-  result = imul(result, 31) + hashCode(this.e2l_1) | 0;
+  var result = hashCode(this.e2l_1);
+  result = imul(result, 31) + hashCode(this.f2l_1) | 0;
+  result = imul(result, 31) + hashCode(this.g2l_1) | 0;
+  result = imul(result, 31) + hashCode(this.h2l_1) | 0;
   return result;
 };
 protoOf(SurveyScheme).equals = function (other) {
@@ -47697,26 +47889,26 @@ protoOf(SurveyScheme).equals = function (other) {
   if (!(other instanceof SurveyScheme))
     return false;
   var tmp0_other_with_cast = other instanceof SurveyScheme ? other : THROW_CCE();
-  if (!equals(this.b2l_1, tmp0_other_with_cast.b2l_1))
-    return false;
-  if (!equals(this.c2l_1, tmp0_other_with_cast.c2l_1))
-    return false;
-  if (!equals(this.d2l_1, tmp0_other_with_cast.d2l_1))
-    return false;
   if (!equals(this.e2l_1, tmp0_other_with_cast.e2l_1))
+    return false;
+  if (!equals(this.f2l_1, tmp0_other_with_cast.f2l_1))
+    return false;
+  if (!equals(this.g2l_1, tmp0_other_with_cast.g2l_1))
+    return false;
+  if (!equals(this.h2l_1, tmp0_other_with_cast.h2l_1))
     return false;
   return true;
 };
 function NamedPoint(name, p) {
-  this.n2u_1 = name;
-  this.o2u_1 = p;
+  this.q2u_1 = name;
+  this.r2u_1 = p;
 }
 protoOf(NamedPoint).toString = function () {
-  return 'NamedPoint(name=' + this.n2u_1 + ', p=' + this.o2u_1.toString() + ')';
+  return 'NamedPoint(name=' + this.q2u_1 + ', p=' + this.r2u_1.toString() + ')';
 };
 protoOf(NamedPoint).hashCode = function () {
-  var result = getStringHashCode(this.n2u_1);
-  result = imul(result, 31) + this.o2u_1.hashCode() | 0;
+  var result = getStringHashCode(this.q2u_1);
+  result = imul(result, 31) + this.r2u_1.hashCode() | 0;
   return result;
 };
 protoOf(NamedPoint).equals = function (other) {
@@ -47725,9 +47917,9 @@ protoOf(NamedPoint).equals = function (other) {
   if (!(other instanceof NamedPoint))
     return false;
   var tmp0_other_with_cast = other instanceof NamedPoint ? other : THROW_CCE();
-  if (!(this.n2u_1 === tmp0_other_with_cast.n2u_1))
+  if (!(this.q2u_1 === tmp0_other_with_cast.q2u_1))
     return false;
-  if (!this.o2u_1.equals(tmp0_other_with_cast.o2u_1))
+  if (!this.r2u_1.equals(tmp0_other_with_cast.r2u_1))
     return false;
   return true;
 };
@@ -47735,12 +47927,12 @@ function toCad(_this__u8e3s4) {
   return new Vec(_this__u8e3s4.q1o_1, _this__u8e3s4.p1o_1);
 }
 function Label(text, cls, cx, cy, w, h) {
-  this.n2v_1 = text;
-  this.o2v_1 = cls;
-  this.p2v_1 = cx;
-  this.q2v_1 = cy;
-  this.r2v_1 = w;
-  this.s2v_1 = h;
+  this.q2v_1 = text;
+  this.r2v_1 = cls;
+  this.s2v_1 = cx;
+  this.t2v_1 = cy;
+  this.u2v_1 = w;
+  this.v2v_1 = h;
 }
 function n_0($this, v) {
   return fmt(v, 1);
@@ -47775,11 +47967,11 @@ function render$labelAt$free($ax, $dx, reach, h, $ay, $dy, labels, w, k) {
       var element = _iterator__ex2g4s.l();
       var tmp_0;
       // Inline function 'kotlin.math.abs' call
-      var x = element.p2v_1 - cx;
-      if (Math.abs(x) < (element.r2v_1 + w) / 2) {
+      var x = element.s2v_1 - cx;
+      if (Math.abs(x) < (element.u2v_1 + w) / 2) {
         // Inline function 'kotlin.math.abs' call
-        var x_0 = element.q2v_1 - cy;
-        tmp_0 = Math.abs(x_0) < (element.s2v_1 + h) / 2;
+        var x_0 = element.t2v_1 - cy;
+        tmp_0 = Math.abs(x_0) < (element.v2v_1 + h) / 2;
       } else {
         tmp_0 = false;
       }
@@ -47821,60 +48013,60 @@ function render$labelAt(labels, text, cls, ax, ay, dx, dy, gap) {
   }
   var tmp0_elvis_lhs = tmp$ret$3;
   var k = tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs;
-  probe.p2v_1 = ax + dx * (reach + k * h * 0.8);
-  probe.q2v_1 = ay + dy * (reach + k * h * 0.8);
+  probe.s2v_1 = ax + dx * (reach + k * h * 0.8);
+  probe.t2v_1 = ay + dy * (reach + k * h * 0.8);
   // Inline function 'kotlin.collections.plusAssign' call
   labels.f(probe);
 }
 function SchemeSvg() {
-  this.g2l_1 = 12.0;
+  this.j2l_1 = 12.0;
 }
-protoOf(SchemeSvg).t2v = function (sc, width, height) {
-  if (sc.b2l_1.n())
+protoOf(SchemeSvg).w2v = function (sc, width, height) {
+  if (sc.e2l_1.n())
     return '';
   // Inline function 'kotlin.collections.minOf' call
-  var iterator = sc.b2l_1.j();
+  var iterator = sc.e2l_1.j();
   if (!iterator.k())
     throw NoSuchElementException_init_$Create$_0();
-  var minValue = iterator.l().l2u_1.q1o_1;
+  var minValue = iterator.l().o2u_1.q1o_1;
   while (iterator.k()) {
-    var v = iterator.l().l2u_1.q1o_1;
+    var v = iterator.l().o2u_1.q1o_1;
     // Inline function 'kotlin.comparisons.minOf' call
     var a = minValue;
     minValue = Math.min(a, v);
   }
   var minE = {_v: minValue};
   // Inline function 'kotlin.collections.maxOf' call
-  var iterator_0 = sc.b2l_1.j();
+  var iterator_0 = sc.e2l_1.j();
   if (!iterator_0.k())
     throw NoSuchElementException_init_$Create$_0();
-  var maxValue = iterator_0.l().l2u_1.q1o_1;
+  var maxValue = iterator_0.l().o2u_1.q1o_1;
   while (iterator_0.k()) {
-    var v_0 = iterator_0.l().l2u_1.q1o_1;
+    var v_0 = iterator_0.l().o2u_1.q1o_1;
     // Inline function 'kotlin.comparisons.maxOf' call
     var a_0 = maxValue;
     maxValue = Math.max(a_0, v_0);
   }
   var maxE = maxValue;
   // Inline function 'kotlin.collections.minOf' call
-  var iterator_1 = sc.b2l_1.j();
+  var iterator_1 = sc.e2l_1.j();
   if (!iterator_1.k())
     throw NoSuchElementException_init_$Create$_0();
-  var minValue_0 = iterator_1.l().l2u_1.p1o_1;
+  var minValue_0 = iterator_1.l().o2u_1.p1o_1;
   while (iterator_1.k()) {
-    var v_1 = iterator_1.l().l2u_1.p1o_1;
+    var v_1 = iterator_1.l().o2u_1.p1o_1;
     // Inline function 'kotlin.comparisons.minOf' call
     var a_1 = minValue_0;
     minValue_0 = Math.min(a_1, v_1);
   }
   var minN = minValue_0;
   // Inline function 'kotlin.collections.maxOf' call
-  var iterator_2 = sc.b2l_1.j();
+  var iterator_2 = sc.e2l_1.j();
   if (!iterator_2.k())
     throw NoSuchElementException_init_$Create$_0();
-  var maxValue_0 = iterator_2.l().l2u_1.p1o_1;
+  var maxValue_0 = iterator_2.l().o2u_1.p1o_1;
   while (iterator_2.k()) {
-    var v_2 = iterator_2.l().l2u_1.p1o_1;
+    var v_2 = iterator_2.l().o2u_1.p1o_1;
     // Inline function 'kotlin.comparisons.maxOf' call
     var a_2 = maxValue_0;
     maxValue_0 = Math.max(a_2, v_2);
@@ -47886,13 +48078,13 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
   var tmp$ret$16 = Math.max(tmp0, b);
   var extent = coerceAtLeast_0(tmp$ret$16, 1.0);
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_0 = sc.d2l_1;
+  var tmp0_0 = sc.g2l_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination = ArrayList_init_$Create$();
   var _iterator__ex2g4s = tmp0_0.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    if (element.h2v_1 || element.g2v_1 < extent * 3) {
+    if (element.k2v_1 || element.j2v_1 < extent * 3) {
       destination.f(element);
     }
   }
@@ -47903,19 +48095,19 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
     var element_0 = _iterator__ex2g4s_0.l();
     var tmp0_1 = minE._v;
     // Inline function 'kotlin.math.min' call
-    var b_0 = element_0.f2v_1.q1o_1 - element_0.g2v_1;
+    var b_0 = element_0.i2v_1.q1o_1 - element_0.j2v_1;
     minE._v = Math.min(tmp0_1, b_0);
     var tmp0_2 = maxE;
     // Inline function 'kotlin.math.max' call
-    var b_1 = element_0.f2v_1.q1o_1 + element_0.g2v_1;
+    var b_1 = element_0.i2v_1.q1o_1 + element_0.j2v_1;
     maxE = Math.max(tmp0_2, b_1);
     var tmp0_3 = minN;
     // Inline function 'kotlin.math.min' call
-    var b_2 = element_0.f2v_1.p1o_1 - element_0.g2v_1;
+    var b_2 = element_0.i2v_1.p1o_1 - element_0.j2v_1;
     minN = Math.min(tmp0_3, b_2);
     var tmp0_4 = maxN._v;
     // Inline function 'kotlin.math.max' call
-    var b_3 = element_0.f2v_1.p1o_1 + element_0.g2v_1;
+    var b_3 = element_0.i2v_1.p1o_1 + element_0.j2v_1;
     maxN._v = Math.max(tmp0_4, b_3);
   }
   var pad = 36.0;
@@ -47932,24 +48124,24 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
   var sb = StringBuilder_init_$Create$();
   sb.t7('<svg viewBox="0 0 ' + width + ' ' + height + '" class="sketch" xmlns="http://www.w3.org/2000/svg" font-size="' + 12.0 + '">');
   // Inline function 'kotlin.collections.map' call
-  var this_0 = sc.b2l_1;
+  var this_0 = sc.e2l_1;
   // Inline function 'kotlin.collections.mapTo' call
   var destination_0 = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
   var _iterator__ex2g4s_1 = this_0.j();
   while (_iterator__ex2g4s_1.k()) {
     var item = _iterator__ex2g4s_1.l();
-    var tmp$ret$28 = render$sx(offX, minE, scale, item.l2u_1);
+    var tmp$ret$28 = render$sx(offX, minE, scale, item.o2u_1);
     destination_0.f(tmp$ret$28);
   }
   var centerX = average(destination_0);
   // Inline function 'kotlin.collections.map' call
-  var this_1 = sc.b2l_1;
+  var this_1 = sc.e2l_1;
   // Inline function 'kotlin.collections.mapTo' call
   var destination_1 = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_1, 10));
   var _iterator__ex2g4s_2 = this_1.j();
   while (_iterator__ex2g4s_2.k()) {
     var item_0 = _iterator__ex2g4s_2.l();
-    var tmp$ret$31 = render$sy(offY, maxN, scale, item_0.l2u_1);
+    var tmp$ret$31 = render$sy(offY, maxN, scale, item_0.o2u_1);
     destination_1.f(tmp$ret$31);
   }
   var centerY = average(destination_1);
@@ -47957,12 +48149,12 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
   var _iterator__ex2g4s_3 = circles.j();
   while (_iterator__ex2g4s_3.k()) {
     var element_1 = _iterator__ex2g4s_3.l();
-    var x = render$sx(offX, minE, scale, element_1.f2v_1);
-    var y = render$sy(offY, maxN, scale, element_1.f2v_1);
-    var r = element_1.g2v_1 * scale;
-    if (element_1.h2v_1) {
+    var x = render$sx(offX, minE, scale, element_1.i2v_1);
+    var y = render$sy(offY, maxN, scale, element_1.i2v_1);
+    var r = element_1.j2v_1 * scale;
+    if (element_1.k2v_1) {
       sb.t7('<circle cx="' + n_0(SchemeSvg_instance, x) + '" cy="' + n_0(SchemeSvg_instance, y) + '" r="' + n_0(SchemeSvg_instance, r) + '" fill="none" stroke="var(--primary)" stroke-width="1.2" opacity=".45"/>');
-      var tmp0_safe_receiver = element_1.i2v_1;
+      var tmp0_safe_receiver = element_1.l2v_1;
       if (tmp0_safe_receiver == null)
         null;
       else {
@@ -47981,41 +48173,41 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
     }
   }
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s_4 = sc.c2l_1.j();
+  var _iterator__ex2g4s_4 = sc.f2l_1.j();
   while (_iterator__ex2g4s_4.k()) {
     var element_2 = _iterator__ex2g4s_4.l();
-    var ax = render$sx(offX, minE, scale, element_2.w2u_1);
-    var ay = render$sy(offY, maxN, scale, element_2.w2u_1);
-    var bx = render$sx(offX, minE, scale, element_2.x2u_1);
-    var by = render$sy(offY, maxN, scale, element_2.x2u_1);
-    var stroke = element_2.y2u_1 ? 'var(--primary)' : 'var(--on-surface-variant)';
-    sb.t7('<line x1="' + n_0(SchemeSvg_instance, ax) + '" y1="' + n_0(SchemeSvg_instance, ay) + '" x2="' + n_0(SchemeSvg_instance, bx) + '" y2="' + n_0(SchemeSvg_instance, by) + '" stroke="' + stroke + '" stroke-width="' + (element_2.y2u_1 ? 1.8 : 1.3) + '"' + (element_2.y2u_1 ? '' : ' opacity=".75"') + (element_2.z2u_1 ? ' stroke-dasharray="8 5"' : '') + '/>');
-    if (!(element_2.a2v_1 == null) && element_2.c2v_1) {
+    var ax = render$sx(offX, minE, scale, element_2.z2u_1);
+    var ay = render$sy(offY, maxN, scale, element_2.z2u_1);
+    var bx = render$sx(offX, minE, scale, element_2.a2v_1);
+    var by = render$sy(offY, maxN, scale, element_2.a2v_1);
+    var stroke = element_2.b2v_1 ? 'var(--primary)' : 'var(--on-surface-variant)';
+    sb.t7('<line x1="' + n_0(SchemeSvg_instance, ax) + '" y1="' + n_0(SchemeSvg_instance, ay) + '" x2="' + n_0(SchemeSvg_instance, bx) + '" y2="' + n_0(SchemeSvg_instance, by) + '" stroke="' + stroke + '" stroke-width="' + (element_2.b2v_1 ? 1.8 : 1.3) + '"' + (element_2.b2v_1 ? '' : ' opacity=".75"') + (element_2.c2v_1 ? ' stroke-dasharray="8 5"' : '') + '/>');
+    if (!(element_2.d2v_1 == null) && element_2.f2v_1) {
       var tmp0_6 = bx - ax;
       // Inline function 'kotlin.math.hypot' call
       var y_0 = by - ay;
       var len_0 = hypot(tmp0_6, y_0);
       if (len_0 > 1.0) {
-        render$labelAt(labels, element_2.a2v_1, 'v', (ax + bx) / 2, (ay + by) / 2, -(by - ay) / len_0, (bx - ax) / len_0, 3.0);
+        render$labelAt(labels, element_2.d2v_1, 'v', (ax + bx) / 2, (ay + by) / 2, -(by - ay) / len_0, (bx - ax) / len_0, 3.0);
       }
     }
   }
   var perVertex = HashMap_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s_5 = sc.e2l_1.j();
+  var _iterator__ex2g4s_5 = sc.h2l_1.j();
   while (_iterator__ex2g4s_5.k()) {
     var element_3 = _iterator__ex2g4s_5.l();
     $l$block: {
-      var cx = render$sx(offX, minE, scale, element_3.j2v_1);
-      var cy = render$sy(offY, maxN, scale, element_3.j2v_1);
-      var tmp0_elvis_lhs = perVertex.i2(element_3.j2v_1);
+      var cx = render$sx(offX, minE, scale, element_3.m2v_1);
+      var cy = render$sy(offY, maxN, scale, element_3.m2v_1);
+      var tmp0_elvis_lhs = perVertex.i2(element_3.m2v_1);
       var index = tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs;
-      var tmp2 = element_3.j2v_1;
+      var tmp2 = element_3.m2v_1;
       // Inline function 'kotlin.collections.set' call
       var value = index + 1 | 0;
       perVertex.l3(tmp2, value);
       // Inline function 'kotlin.collections.map' call
-      var this_2 = listOfNotNull_0([element_3.k2v_1, element_3.l2v_1]);
+      var this_2 = listOfNotNull_0([element_3.n2v_1, element_3.o2v_1]);
       // Inline function 'kotlin.collections.mapTo' call
       var destination_2 = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_2, 10));
       var _iterator__ex2g4s_6 = this_2.j();
@@ -48035,7 +48227,7 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
       if (r_0 < 6.0) {
         break $l$block;
       }
-      if (element_3.k2v_1 == null) {
+      if (element_3.n2v_1 == null) {
         sb.t7('<line x1="' + n_0(SchemeSvg_instance, cx) + '" y1="' + n_0(SchemeSvg_instance, cy) + '" x2="' + n_0(SchemeSvg_instance, cx) + '" y2="' + n_0(SchemeSvg_instance, cy - r_0 - 10) + '" stroke="var(--on-surface-variant)" stroke-width="1" stroke-dasharray="5 4"/>');
       }
       var a0 = KMath_instance.mj(element_3.aq());
@@ -48064,25 +48256,25 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
       var tmp_8 = Math.sin(bis);
       // Inline function 'kotlin.math.cos' call
       var tmp$ret$54 = Math.cos(bis);
-      render$labelAt(labels, element_3.m2v_1, 'a', cx, cy, tmp_8, -tmp$ret$54, r_0 + 3.0);
+      render$labelAt(labels, element_3.p2v_1, 'a', cx, cy, tmp_8, -tmp$ret$54, r_0 + 3.0);
     }
   }
   // Inline function 'kotlin.collections.forEach' call
   var _iterator__ex2g4s_7 = labels.j();
   while (_iterator__ex2g4s_7.k()) {
     var element_4 = _iterator__ex2g4s_7.l();
-    var x_0 = coerceIn(element_4.p2v_1, element_4.r2v_1 / 2 + 2, width - element_4.r2v_1 / 2 - 2);
-    var y_2 = coerceIn(element_4.q2v_1, element_4.s2v_1 / 2 + 2, height - element_4.s2v_1 / 2 - 2);
-    sb.t7('<rect x="' + n_0(SchemeSvg_instance, x_0 - element_4.r2v_1 / 2) + '" y="' + n_0(SchemeSvg_instance, y_2 - element_4.s2v_1 / 2) + '" width="' + n_0(SchemeSvg_instance, element_4.r2v_1) + '" height="' + n_0(SchemeSvg_instance, element_4.s2v_1) + '" fill="var(--surface-2)" opacity=".85" stroke="none"/>');
-    sb.t7('<text x="' + n_0(SchemeSvg_instance, x_0) + '" y="' + n_0(SchemeSvg_instance, y_2 + 12.0 * 0.35) + '" text-anchor="middle" fill="' + (element_4.o2v_1 === 'a' ? 'var(--primary)' : 'var(--on-bg)') + '"' + (element_4.o2v_1 === 'a' ? ' font-weight="600"' : '') + '>' + esc_0(SchemeSvg_instance, element_4.n2v_1) + '<\/text>');
+    var x_0 = coerceIn(element_4.s2v_1, element_4.u2v_1 / 2 + 2, width - element_4.u2v_1 / 2 - 2);
+    var y_2 = coerceIn(element_4.t2v_1, element_4.v2v_1 / 2 + 2, height - element_4.v2v_1 / 2 - 2);
+    sb.t7('<rect x="' + n_0(SchemeSvg_instance, x_0 - element_4.u2v_1 / 2) + '" y="' + n_0(SchemeSvg_instance, y_2 - element_4.v2v_1 / 2) + '" width="' + n_0(SchemeSvg_instance, element_4.u2v_1) + '" height="' + n_0(SchemeSvg_instance, element_4.v2v_1) + '" fill="var(--surface-2)" opacity=".85" stroke="none"/>');
+    sb.t7('<text x="' + n_0(SchemeSvg_instance, x_0) + '" y="' + n_0(SchemeSvg_instance, y_2 + 12.0 * 0.35) + '" text-anchor="middle" fill="' + (element_4.r2v_1 === 'a' ? 'var(--primary)' : 'var(--on-bg)') + '"' + (element_4.r2v_1 === 'a' ? ' font-weight="600"' : '') + '>' + esc_0(SchemeSvg_instance, element_4.q2v_1) + '<\/text>');
   }
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s_8 = sc.b2l_1.j();
+  var _iterator__ex2g4s_8 = sc.e2l_1.j();
   while (_iterator__ex2g4s_8.k()) {
     var element_5 = _iterator__ex2g4s_8.l();
-    var x_1 = render$sx(offX, minE, scale, element_5.l2u_1);
-    var y_3 = render$sy(offY, maxN, scale, element_5.l2u_1);
-    switch (element_5.m2u_1.m2_1) {
+    var x_1 = render$sx(offX, minE, scale, element_5.o2u_1);
+    var y_3 = render$sy(offY, maxN, scale, element_5.o2u_1);
+    switch (element_5.p2u_1.m2_1) {
       case 0:
         sb.t7('<path d="M' + n_0(SchemeSvg_instance, x_1) + ',' + n_0(SchemeSvg_instance, y_3 - 7) + ' L' + n_0(SchemeSvg_instance, x_1 + 6.5) + ',' + n_0(SchemeSvg_instance, y_3 + 5) + ' L' + n_0(SchemeSvg_instance, x_1 - 6.5) + ',' + n_0(SchemeSvg_instance, y_3 + 5) + 'Z" fill="none" stroke="var(--on-bg)" stroke-width="1.6"/><circle cx="' + n_0(SchemeSvg_instance, x_1) + '" cy="' + n_0(SchemeSvg_instance, y_3) + '" r="1.6" fill="var(--on-bg)"/>');
         break;
@@ -48105,14 +48297,14 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
         noWhenBranchMatchedException();
         break;
     }
-    var w = element_5.k2u_1.length * 12.0 * 0.58 + 4;
+    var w = element_5.n2u_1.length * 12.0 * 0.58 + 4;
     var h = 12.0 * 1.3;
     var tx = x_1 + 9 + w > width ? x_1 - 9 - w : x_1 + 9;
     // Inline function 'kotlin.math.max' call
     var b_6 = y_3 - h - 2;
     var ty = Math.max(2.0, b_6);
     sb.t7('<rect x="' + n_0(SchemeSvg_instance, tx - 2) + '" y="' + n_0(SchemeSvg_instance, ty) + '" width="' + n_0(SchemeSvg_instance, w + 2) + '" height="' + n_0(SchemeSvg_instance, h) + '" fill="var(--surface-2)" opacity=".85" stroke="none"/>');
-    sb.t7('<text x="' + n_0(SchemeSvg_instance, tx) + '" y="' + n_0(SchemeSvg_instance, ty + 12.0) + '" fill="var(--on-bg)" font-weight="600"' + (element_5.m2u_1.equals(SketchKind_ALTERNATIVE_getInstance()) ? ' opacity=".6"' : '') + '>' + esc_0(SchemeSvg_instance, element_5.k2u_1) + '<\/text>');
+    sb.t7('<text x="' + n_0(SchemeSvg_instance, tx) + '" y="' + n_0(SchemeSvg_instance, ty + 12.0) + '" fill="var(--on-bg)" font-weight="600"' + (element_5.p2u_1.equals(SketchKind_ALTERNATIVE_getInstance()) ? ' opacity=".6"' : '') + '>' + esc_0(SchemeSvg_instance, element_5.n2u_1) + '<\/text>');
   }
   var ox = 20.0;
   var oy = height - 20.0;
@@ -48124,26 +48316,26 @@ protoOf(SchemeSvg).t2v = function (sc, width, height) {
   sb.t7('<\/svg>');
   return sb.toString();
 };
-protoOf(SchemeSvg).h2l = function (sc, width, height, $super) {
+protoOf(SchemeSvg).k2l = function (sc, width, height, $super) {
   width = width === VOID ? 640 : width;
   height = height === VOID ? 380 : height;
-  return $super === VOID ? this.t2v(sc, width, height) : $super.t2v.call(this, sc, width, height);
+  return $super === VOID ? this.w2v(sc, width, height) : $super.w2v.call(this, sc, width, height);
 };
 var SchemeSvg_instance;
 function SchemeSvg_getInstance() {
   return SchemeSvg_instance;
 }
 function sam$kotlin_Comparator$0_8(function_0) {
-  this.u2v_1 = function_0;
+  this.x2v_1 = function_0;
 }
 protoOf(sam$kotlin_Comparator$0_8).ia = function (a, b) {
-  return this.u2v_1(a, b);
+  return this.x2v_1(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_8).compare = function (a, b) {
   return this.ia(a, b);
 };
 protoOf(sam$kotlin_Comparator$0_8).c3 = function () {
-  return this.u2v_1;
+  return this.x2v_1;
 };
 protoOf(sam$kotlin_Comparator$0_8).equals = function (other) {
   var tmp;
@@ -48224,7 +48416,7 @@ function SurveyCad$addDialog$lambda$lambda$lambda_1($rec, $build, $layer) {
       toast('\u0427\u0435\u0440\u0442\u0451\u0436 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D');
       tmp = Unit_instance;
     } else {
-      var tmp_0 = CadStore_instance.x2g($rec, $build(drawing.xv($layer)));
+      var tmp_0 = CadStore_instance.z2g($rec, $build(drawing.xv($layer)));
       tmp = tmp_0.then(SurveyCad$addDialog$lambda$lambda$lambda$lambda($rec, $layer));
     }
     return tmp;
@@ -48261,7 +48453,7 @@ function SurveyCad$addDialog$lambda$lambda_1($selected, $name, $newScale, $d, $b
       var tmp_2 = tmp_1.then(SurveyCad$addDialog$lambda$lambda$lambda($name));
       tmp_2.catch(SurveyCad$addDialog$lambda$lambda$lambda_0);
     } else {
-      var tmp2_elvis_lhs = CadStore_instance.k2h(id);
+      var tmp2_elvis_lhs = CadStore_instance.n2h(id);
       var tmp_3;
       if (tmp2_elvis_lhs == null) {
         // Inline function 'kotlin.run' call
@@ -48272,7 +48464,7 @@ function SurveyCad$addDialog$lambda$lambda_1($selected, $name, $newScale, $d, $b
       }
       var rec = tmp_3;
       $d.r26();
-      var tmp_4 = CadStore_instance.j2h(id);
+      var tmp_4 = CadStore_instance.m2h(id);
       var tmp_5 = tmp_4.then(SurveyCad$addDialog$lambda$lambda$lambda_1(rec, $build, $layer));
       tmp_5.catch(SurveyCad$addDialog$lambda$lambda$lambda_2);
     }
@@ -48337,10 +48529,10 @@ function SurveyCad$addDialog$lambda_0($newName, $options, $layer, $records, $new
 }
 function SurveyCad() {
 }
-protoOf(SurveyCad).v2v = function (layer, point, symbol) {
-  return new CadPoint(VOID, layer, toCad(point.o2u_1), point.n2u_1, VOID, symbol);
+protoOf(SurveyCad).y2v = function (layer, point, symbol) {
+  return new CadPoint(VOID, layer, toCad(point.r2u_1), point.q2u_1, VOID, symbol);
 };
-protoOf(SurveyCad).j2l = function (drawing, layer, points, symbol) {
+protoOf(SurveyCad).m2l = function (drawing, layer, points, symbol) {
   // Inline function 'kotlin.collections.filterIsInstance' call
   var tmp0 = drawing.yk_1;
   // Inline function 'kotlin.collections.filterIsInstanceTo' call
@@ -48368,7 +48560,7 @@ protoOf(SurveyCad).j2l = function (drawing, layer, points, symbol) {
   var _iterator__ex2g4s_1 = points.j();
   while (_iterator__ex2g4s_1.k()) {
     var e = _iterator__ex2g4s_1.l();
-    var key = e.o2u_1;
+    var key = e.r2u_1;
     if (set.f(key)) {
       list.f(e);
     }
@@ -48395,7 +48587,7 @@ protoOf(SurveyCad).j2l = function (drawing, layer, points, symbol) {
       var _iterator__ex2g4s_3 = existing.j();
       while (_iterator__ex2g4s_3.k()) {
         var element_1 = _iterator__ex2g4s_3.l();
-        if (element_1.go(toCad(element_0.o2u_1), 1.0E-6)) {
+        if (element_1.go(toCad(element_0.r2u_1), 1.0E-6)) {
           tmp$ret$7 = false;
           break $l$block_0;
         }
@@ -48412,31 +48604,31 @@ protoOf(SurveyCad).j2l = function (drawing, layer, points, symbol) {
   var _iterator__ex2g4s_4 = destination_1.j();
   while (_iterator__ex2g4s_4.k()) {
     var item_0 = _iterator__ex2g4s_4.l();
-    var tmp$ret$12 = SurveyCad_instance.v2v(layer, item_0, symbol);
+    var tmp$ret$12 = SurveyCad_instance.y2v(layer, item_0, symbol);
     destination_2.f(tmp$ret$12);
   }
   return destination_2;
 };
-protoOf(SurveyCad).i2l = function (scheme, layer, s, helpersLayer) {
+protoOf(SurveyCad).l2l = function (scheme, layer, s, helpersLayer) {
   // Inline function 'kotlin.collections.mutableListOf' call
   var result = ArrayList_init_$Create$();
   if (!(helpersLayer == null)) {
     // Inline function 'kotlin.collections.forEach' call
-    var _iterator__ex2g4s = scheme.d2l_1.j();
+    var _iterator__ex2g4s = scheme.g2l_1.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_0 = new CadCircle(VOID, helpersLayer, toCad(element.f2v_1), element.g2v_1, VOID, element.h2v_1 ? CadLineType_BY_LAYER_getInstance() : CadLineType_DASHED_getInstance());
+      var element_0 = new CadCircle(VOID, helpersLayer, toCad(element.i2v_1), element.j2v_1, VOID, element.k2v_1 ? CadLineType_BY_LAYER_getInstance() : CadLineType_DASHED_getInstance());
       result.f(element_0);
     }
     // Inline function 'kotlin.collections.filter' call
-    var tmp0 = scheme.c2l_1;
+    var tmp0 = scheme.f2l_1;
     // Inline function 'kotlin.collections.filterTo' call
     var destination = ArrayList_init_$Create$();
     var _iterator__ex2g4s_0 = tmp0.j();
     while (_iterator__ex2g4s_0.k()) {
       var element_1 = _iterator__ex2g4s_0.l();
-      if (element_1.b2v_1 && element_1.w2u_1.r1o(element_1.x2u_1) > 1.0E-9) {
+      if (element_1.e2v_1 && element_1.z2u_1.r1o(element_1.a2v_1) > 1.0E-9) {
         destination.f(element_1);
       }
     }
@@ -48445,17 +48637,17 @@ protoOf(SurveyCad).i2l = function (scheme, layer, s, helpersLayer) {
     while (_iterator__ex2g4s_1.k()) {
       var element_2 = _iterator__ex2g4s_1.l();
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_3 = new CadLine(VOID, helpersLayer, toCad(element_2.w2u_1), toCad(element_2.x2u_1));
+      var element_3 = new CadLine(VOID, helpersLayer, toCad(element_2.z2u_1), toCad(element_2.a2v_1));
       result.f(element_3);
     }
     // Inline function 'kotlin.collections.filter' call
-    var tmp0_0 = scheme.b2l_1;
+    var tmp0_0 = scheme.e2l_1;
     // Inline function 'kotlin.collections.filterTo' call
     var destination_0 = ArrayList_init_$Create$();
     var _iterator__ex2g4s_2 = tmp0_0.j();
     while (_iterator__ex2g4s_2.k()) {
       var element_4 = _iterator__ex2g4s_2.l();
-      if (element_4.m2u_1.equals(SketchKind_ALTERNATIVE_getInstance())) {
+      if (element_4.p2u_1.equals(SketchKind_ALTERNATIVE_getInstance())) {
         destination_0.f(element_4);
       }
     }
@@ -48464,18 +48656,18 @@ protoOf(SurveyCad).i2l = function (scheme, layer, s, helpersLayer) {
     while (_iterator__ex2g4s_3.k()) {
       var element_5 = _iterator__ex2g4s_3.l();
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_6 = new CadPoint(VOID, helpersLayer, toCad(element_5.l2u_1), element_5.k2u_1, VOID, PointSymbol_CROSS_getInstance());
+      var element_6 = new CadPoint(VOID, helpersLayer, toCad(element_5.o2u_1), element_5.n2u_1, VOID, PointSymbol_CROSS_getInstance());
       result.f(element_6);
     }
   }
   // Inline function 'kotlin.collections.filter' call
-  var tmp0_1 = scheme.c2l_1;
+  var tmp0_1 = scheme.f2l_1;
   // Inline function 'kotlin.collections.filterTo' call
   var destination_1 = ArrayList_init_$Create$();
   var _iterator__ex2g4s_4 = tmp0_1.j();
   while (_iterator__ex2g4s_4.k()) {
     var element_7 = _iterator__ex2g4s_4.l();
-    if (!element_7.b2v_1 && element_7.w2u_1.r1o(element_7.x2u_1) > 1.0E-9) {
+    if (!element_7.e2v_1 && element_7.z2u_1.r1o(element_7.a2v_1) > 1.0E-9) {
       destination_1.f(element_7);
     }
   }
@@ -48484,30 +48676,30 @@ protoOf(SurveyCad).i2l = function (scheme, layer, s, helpersLayer) {
   while (_iterator__ex2g4s_5.k()) {
     var element_8 = _iterator__ex2g4s_5.l();
     // Inline function 'kotlin.collections.plusAssign' call
-    var element_9 = !(element_8.a2v_1 == null) ? new CadDimension(VOID, layer, toCad(element_8.w2u_1), toCad(element_8.x2u_1), 0.0) : new CadLine(VOID, layer, toCad(element_8.w2u_1), toCad(element_8.x2u_1), VOID, element_8.z2u_1 ? CadLineType_DASHED_getInstance() : CadLineType_BY_LAYER_getInstance());
+    var element_9 = !(element_8.d2v_1 == null) ? new CadDimension(VOID, layer, toCad(element_8.z2u_1), toCad(element_8.a2v_1), 0.0) : new CadLine(VOID, layer, toCad(element_8.z2u_1), toCad(element_8.a2v_1), VOID, element_8.c2v_1 ? CadLineType_DASHED_getInstance() : CadLineType_BY_LAYER_getInstance());
     result.f(element_9);
   }
   var perVertex = HashMap_init_$Create$();
   // Inline function 'kotlin.collections.forEach' call
-  var _iterator__ex2g4s_6 = scheme.e2l_1.j();
+  var _iterator__ex2g4s_6 = scheme.h2l_1.j();
   while (_iterator__ex2g4s_6.k()) {
     var element_10 = _iterator__ex2g4s_6.l();
     $l$block: {
-      var tmp0_elvis_lhs = perVertex.i2(element_10.j2v_1);
+      var tmp0_elvis_lhs = perVertex.i2(element_10.m2v_1);
       var index = tmp0_elvis_lhs == null ? 0 : tmp0_elvis_lhs;
-      var tmp2 = element_10.j2v_1;
+      var tmp2 = element_10.m2v_1;
       // Inline function 'kotlin.collections.set' call
       var value = index + 1 | 0;
       perVertex.l3(tmp2, value);
-      var c = toCad(element_10.j2v_1);
+      var c = toCad(element_10.m2v_1);
       // Inline function 'kotlin.collections.map' call
-      var this_0 = listOfNotNull_0([element_10.k2v_1, element_10.l2v_1]);
+      var this_0 = listOfNotNull_0([element_10.n2v_1, element_10.o2v_1]);
       // Inline function 'kotlin.collections.mapTo' call
       var destination_2 = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
       var _iterator__ex2g4s_7 = this_0.j();
       while (_iterator__ex2g4s_7.k()) {
         var item = _iterator__ex2g4s_7.l();
-        var tmp$ret$23 = item.r1o(element_10.j2v_1);
+        var tmp$ret$23 = item.r1o(element_10.m2v_1);
         destination_2.f(tmp$ret$23);
       }
       var sides = destination_2;
@@ -48518,7 +48710,7 @@ protoOf(SurveyCad).i2l = function (scheme, layer, s, helpersLayer) {
       // Inline function 'kotlin.comparisons.minOf' call
       var b = min(sides) * 0.4;
       var r = Math.min(tmp0_2, b);
-      var tmp1_safe_receiver = element_10.k2v_1;
+      var tmp1_safe_receiver = element_10.n2v_1;
       var tmp2_elvis_lhs = tmp1_safe_receiver == null ? null : toCad(tmp1_safe_receiver);
       var tmp;
       if (tmp2_elvis_lhs == null) {
@@ -48533,13 +48725,13 @@ protoOf(SurveyCad).i2l = function (scheme, layer, s, helpersLayer) {
       }
       var from = tmp;
       // Inline function 'kotlin.collections.plusAssign' call
-      var element_12 = new CadAngleDimension(VOID, layer, c, toCad(element_10.l2v_1), from, r);
+      var element_12 = new CadAngleDimension(VOID, layer, c, toCad(element_10.o2v_1), from, r);
       result.f(element_12);
     }
   }
   return result;
 };
-protoOf(SurveyCad).a2l = function (title, newName, source, layer, newScale, options, build) {
+protoOf(SurveyCad).d2l = function (title, newName, source, layer, newScale, options, build) {
   // Inline function 'kotlin.collections.sortedByDescending' call
   var this_0 = CadStore_instance.q23();
   // Inline function 'kotlin.comparisons.compareByDescending' call
@@ -48548,15 +48740,15 @@ protoOf(SurveyCad).a2l = function (title, newName, source, layer, newScale, opti
   var records = sortedWith(this_0, tmp$ret$0);
   dialog(title, VOID, SurveyCad$addDialog$lambda_0(newName, options, layer, records, newScale, build, source));
 };
-protoOf(SurveyCad).v2u = function (title, newName, source, layer, newScale, options, build, $super) {
+protoOf(SurveyCad).y2u = function (title, newName, source, layer, newScale, options, build, $super) {
   newScale = newScale === VOID ? null : newScale;
   options = options === VOID ? null : options;
   var tmp;
   if ($super === VOID) {
-    this.a2l(title, newName, source, layer, newScale, options, build);
+    this.d2l(title, newName, source, layer, newScale, options, build);
     tmp = Unit_instance;
   } else {
-    tmp = $super.a2l.call(this, title, newName, source, layer, newScale, options, build);
+    tmp = $super.d2l.call(this, title, newName, source, layer, newScale, options, build);
   }
   return tmp;
 };
@@ -48596,7 +48788,7 @@ function traverseScreen(args) {
     tmp = null;
   } else {
     // Inline function 'kotlin.let' call
-    tmp = JournalStore_getInstance().f2m(id);
+    tmp = JournalStore_getInstance().i2m(id);
   }
   var project = tmp;
   if (project == null) {
@@ -48606,10 +48798,10 @@ function traverseScreen(args) {
   }
   var tmp2_elvis_lhs = getOrNull(args, 1);
   var tmp3_elvis_lhs = tmp2_elvis_lhs == null ? Store_instance.r9('tr.tab') : tmp2_elvis_lhs;
-  (new TraverseView(project, tmp3_elvis_lhs == null ? 'input' : tmp3_elvis_lhs)).v2m();
+  (new TraverseView(project, tmp3_elvis_lhs == null ? 'input' : tmp3_elvis_lhs)).y2m();
 }
 function _get_body__d4fd9l_0($this) {
-  var tmp = $this.z2v_1;
+  var tmp = $this.c2w_1;
   if (!(tmp == null))
     return tmp;
   else {
@@ -48617,11 +48809,11 @@ function _get_body__d4fd9l_0($this) {
   }
 }
 function save_4($this) {
-  return JournalStore_getInstance().s2l($this.w2v_1);
+  return JournalStore_getInstance().v2l($this.z2v_1);
 }
 function render_1($this) {
   clear(_get_body__d4fd9l_0($this));
-  switch ($this.x2v_1) {
+  switch ($this.a2w_1) {
     case 'stations':
       stationsTab_0($this);
       break;
@@ -48639,28 +48831,28 @@ function render_1($this) {
 function inputTab_0($this) {
   var tmp;
   // Inline function 'kotlin.text.isEmpty' call
-  var this_0 = $this.y2v_1.r9('st');
+  var this_0 = $this.b2w_1.r9('st');
   if (charSequenceLength(this_0) === 0) {
     // Inline function 'kotlin.text.isEmpty' call
-    var this_1 = $this.y2v_1.r9('back');
+    var this_1 = $this.b2w_1.r9('back');
     tmp = charSequenceLength(this_1) === 0;
   } else {
     tmp = false;
   }
   if (tmp) {
-    var tmp0_safe_receiver = lastOrNull($this.w2v_1.v24_1);
+    var tmp0_safe_receiver = lastOrNull($this.z2v_1.v24_1);
     if (tmp0_safe_receiver == null)
       null;
     else {
       // Inline function 'kotlin.let' call
-      $this.y2v_1.u21('back', tmp0_safe_receiver.p1e_1);
-      $this.y2v_1.u21('st', tmp0_safe_receiver.r1e_1);
+      $this.b2w_1.u21('back', tmp0_safe_receiver.p1e_1);
+      $this.b2w_1.u21('st', tmp0_safe_receiver.r1e_1);
     }
   }
   var cols = div(_get_body__d4fd9l_0($this), 'cols');
   var tmp_0 = div(cols, 'card stack');
   var tmp_1 = div(cols, 'stack');
-  stationEditor$default($this, tmp_0, tmp_1, $this.y2v_1, null, VOID, TraverseView$inputTab$lambda($this));
+  stationEditor$default($this, tmp_0, tmp_1, $this.b2w_1, null, VOID, TraverseView$inputTab$lambda($this));
 }
 function clearReadings($this, d) {
   // Inline function 'kotlin.collections.forEach' call
@@ -48685,7 +48877,7 @@ function clearReadings($this, d) {
   d.u21('n', '');
 }
 function stationEditor($this, form, live, d, original, showSaveButton, onSave) {
-  var s = $this.w2v_1.u24_1;
+  var s = $this.z2v_1.u24_1;
   var tmp0_elvis_lhs = toIntOrNull(d.r9('n'));
   var roundsCount = {_v: tmp0_elvis_lhs == null ? s.x1h_1 : tmp0_elvis_lhs};
   // Inline function 'kotlin.collections.mutableMapOf' call
@@ -48699,8 +48891,8 @@ function stationEditor$default($this, form, live, d, original, showSaveButton, o
   return stationEditor($this, form, live, d, original, showSaveButton, onSave);
 }
 function editStationDialog_0($this, original) {
-  (new Draft('tr.' + $this.w2v_1.r24_1.toString() + '.edit')).q3();
-  var ed = new Draft('tr.' + $this.w2v_1.r24_1.toString() + '.edit');
+  (new Draft('tr.' + $this.z2v_1.r24_1.toString() + '.edit')).q3();
+  var ed = new Draft('tr.' + $this.z2v_1.r24_1.toString() + '.edit');
   ed.u21('back', original.q1e_1);
   ed.u21('st', original.p1e_1);
   ed.u21('fore', original.r1e_1);
@@ -48778,7 +48970,7 @@ function editStationDialog_0($this, original) {
   }
   var tmp3_elvis_lhs_0 = tmp_8;
   ed.u21('fd', tmp3_elvis_lhs_0 == null ? '' : tmp3_elvis_lhs_0);
-  var tmp0 = $this.w2v_1.v24_1;
+  var tmp0 = $this.z2v_1.v24_1;
   var tmp$ret$15;
   $l$block: {
     // Inline function 'kotlin.collections.indexOfFirst' call
@@ -48799,11 +48991,11 @@ function editStationDialog_0($this, original) {
   dialog(tmp_9, true, TraverseView$editStationDialog$lambda($this, ed, original));
 }
 function stationsTab_0($this) {
-  if ($this.w2v_1.v24_1.n()) {
+  if ($this.z2v_1.v24_1.n()) {
     emptyState(_get_body__d4fd9l_0($this), 'polyline', '\u041D\u0435\u0442 \u0441\u0442\u0430\u043D\u0446\u0438\u0439');
     return Unit_instance;
   }
-  var checks = TraverseStationChecks_instance.r20($this.w2v_1.v24_1, $this.w2v_1.u24_1);
+  var checks = TraverseStationChecks_instance.r20($this.z2v_1.v24_1, $this.z2v_1.u24_1);
   var onlyWarn = {_v: Store_instance.r9('tr.filter') === 'warn'};
   var list = el('div');
   var tmp0 = checks.k2();
@@ -48841,8 +49033,8 @@ function stationsTab_0($this) {
   stationsTab$draw_0(list, $this, checks, onlyWarn);
 }
 function adjustTab($this) {
-  var s = $this.w2v_1.u24_1;
-  var result = TraverseAdjustment_instance.e1c($this.w2v_1.v24_1, $this.w2v_1.w24_1, s);
+  var s = $this.z2v_1.u24_1;
+  var result = TraverseAdjustment_instance.e1c($this.z2v_1.v24_1, $this.z2v_1.w24_1, s);
   var cols = div(_get_body__d4fd9l_0($this), 'cols');
   var left = div(cols, 'stack');
   var right = div(cols, 'stack');
@@ -48864,7 +49056,7 @@ function controlDialog($this, initial, fresh) {
       tmp_0 = null;
     } else {
       // Inline function 'kotlin.let' call
-      var tmp0 = $this.w2v_1.w24_1;
+      var tmp0 = $this.z2v_1.w24_1;
       var tmp$ret$1;
       $l$block: {
         // Inline function 'kotlin.collections.firstOrNull' call
@@ -48891,17 +49083,17 @@ function controlDialog$default($this, initial, fresh, $super) {
   return controlDialog($this, initial, fresh);
 }
 function schemeTab_0($this) {
-  if ($this.w2v_1.v24_1.n()) {
+  if ($this.z2v_1.v24_1.n()) {
     emptyState(_get_body__d4fd9l_0($this), 'polyline', '\u0414\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u0441\u0442\u0430\u043D\u0446\u0438\u0438 \u2014 \u0441\u0445\u0435\u043C\u0430 \u0441\u0442\u0440\u043E\u0438\u0442\u0441\u044F \u043F\u043E \u0443\u0440\u0430\u0432\u043D\u0435\u043D\u043D\u044B\u043C \u0438\u043B\u0438 \u043F\u0440\u043E\u043B\u043E\u0436\u0435\u043D\u043D\u044B\u043C \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u0430\u043C.');
     return Unit_instance;
   }
-  var r = TraverseCadBuilder_instance.f1e($this.w2v_1.s24_1, $this.w2v_1.v24_1, $this.w2v_1.w24_1, $this.w2v_1.u24_1);
+  var r = TraverseCadBuilder_instance.f1e($this.z2v_1.s24_1, $this.z2v_1.v24_1, $this.z2v_1.w24_1, $this.z2v_1.u24_1);
   var svg = SvgWriter_instance.f14(r.j1b_1);
   var tmp = _get_body__d4fd9l_0($this);
   div(tmp, 'card', TraverseView$schemeTab$lambda(r, $this, svg));
 }
 function settingsDialog_0($this) {
-  var s = {_v: $this.w2v_1.u24_1};
+  var s = {_v: $this.z2v_1.u24_1};
   dialog('\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0445\u043E\u0434\u0430', VOID, TraverseView$settingsDialog$lambda(s, $this));
 }
 function exportDialog_2($this) {
@@ -48936,7 +49128,7 @@ function stationEditor$previous($original, this$0) {
   var tmp;
   if (!($original == null)) {
     // Inline function 'kotlin.collections.takeWhile' call
-    var this_0 = this$0.w2v_1.v24_1;
+    var this_0 = this$0.z2v_1.v24_1;
     var list = ArrayList_init_$Create$();
     var _iterator__ex2g4s = this_0.j();
     $l$loop: while (_iterator__ex2g4s.k()) {
@@ -48947,15 +49139,15 @@ function stationEditor$previous($original, this$0) {
     }
     tmp = list;
   } else {
-    tmp = this$0.w2v_1.v24_1;
+    tmp = this$0.z2v_1.v24_1;
   }
   return tmp;
 }
 function stationEditor$build($original, this$0, f, roundsCount) {
   var tmp1_elvis_lhs = $original == null ? null : $original.m1e_1;
-  var tmp = tmp1_elvis_lhs == null ? JournalStore_getInstance().g2k() : tmp1_elvis_lhs;
+  var tmp = tmp1_elvis_lhs == null ? JournalStore_getInstance().j2k() : tmp1_elvis_lhs;
   var tmp3_elvis_lhs = $original == null ? null : $original.o1e_1;
-  var tmp_0 = tmp3_elvis_lhs == null ? this$0.w2v_1.v24_1.o() : tmp3_elvis_lhs;
+  var tmp_0 = tmp3_elvis_lhs == null ? this$0.z2v_1.v24_1.o() : tmp3_elvis_lhs;
   // Inline function 'kotlin.text.trim' call
   var this_0 = ensureNotNull(f.i2('st')).z();
   var tmp_1 = toString(trim(isCharSequence(this_0) ? this_0 : THROW_CCE()));
@@ -49127,7 +49319,7 @@ function stationEditor$updateLive(s, roundsCount, f, $form, $live, $original, th
     tmp_10 = null;
   } else {
     // Inline function 'kotlin.let' call
-    var tmp0 = this$0.w2v_1.v24_1;
+    var tmp0 = this$0.z2v_1.v24_1;
     var tmp$ret$14;
     $l$block_0: {
       // Inline function 'kotlin.collections.indexOfFirst' call
@@ -49146,7 +49338,7 @@ function stationEditor$updateLive(s, roundsCount, f, $form, $live, $original, th
     tmp_10 = tmp$ret$14 + 1 | 0;
   }
   var tmp9_elvis_lhs = tmp_10;
-  var number = tmp9_elvis_lhs == null ? this$0.w2v_1.v24_1.o() + 1 | 0 : tmp9_elvis_lhs;
+  var number = tmp9_elvis_lhs == null ? this$0.z2v_1.v24_1.o() + 1 | 0 : tmp9_elvis_lhs;
   var tmp_11 = !($original == null) ? '\u041A\u043E\u043D\u0442\u0440\u043E\u043B\u044C \u0441\u0442\u0430\u043D\u0446\u0438\u0438' : '\u0421\u0442\u0430\u043D\u0446\u0438\u044F \u2116' + number;
   resultCard($live, tmp_11, VOID, TraverseView$stationEditor$updateLive$lambda(res, st, check, s, $original, this$0));
   if ($original == null) {
@@ -49181,7 +49373,7 @@ function stationEditor$saveStation(this$0, $onSave, $original, f, roundsCount) {
     toast('\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442\u044B \u0445\u043E\u0442\u044F \u0431\u044B \u043E\u0434\u043D\u043E\u0433\u043E \u043F\u043E\u043B\u0443\u043F\u0440\u0438\u0451\u043C\u0430');
     return Unit_instance;
   }
-  var check = TraverseStationChecks_instance.q20(st, stationEditor$previous($original, this$0), this$0.w2v_1.u24_1);
+  var check = TraverseStationChecks_instance.q20(st, stationEditor$previous($original, this$0), this$0.z2v_1.u24_1);
   if (check.m1d_1.n())
     $onSave(st);
   else {
@@ -49231,7 +49423,7 @@ function stationsTab$draw_0(list, this$0, checks, onlyWarn) {
   clear(list);
   // Inline function 'kotlin.collections.forEachIndexed' call
   var index = 0;
-  var _iterator__ex2g4s = this$0.w2v_1.v24_1.j();
+  var _iterator__ex2g4s = this$0.z2v_1.v24_1.j();
   while (_iterator__ex2g4s.k()) {
     var item = _iterator__ex2g4s.l();
     var _unary__edvuaz = index;
@@ -49254,7 +49446,7 @@ function stationsTab$draw_0(list, this$0, checks, onlyWarn) {
 }
 function TraverseView$show$lambda$lambda(this$0) {
   return function (it) {
-    CadBuild_instance.m26(this$0.w2v_1);
+    CadBuild_instance.m26(this$0.z2v_1);
     return Unit_instance;
   };
 }
@@ -49280,7 +49472,7 @@ function TraverseView$show$lambda(this$0) {
 }
 function TraverseView$show$lambda_0(this$0) {
   return function (t) {
-    this$0.x2v_1 = t;
+    this$0.a2w_1 = t;
     Store_instance.u23('tr.tab', t);
     render_1(this$0);
     return Unit_instance;
@@ -49289,13 +49481,13 @@ function TraverseView$show$lambda_0(this$0) {
 function TraverseView$inputTab$lambda(this$0) {
   return function (st) {
     // Inline function 'kotlin.collections.plusAssign' call
-    this$0.w2v_1.v24_1.f(st);
-    toast('\u0421\u0442\u0430\u043D\u0446\u0438\u044F \u2116' + this$0.w2v_1.v24_1.o() + ' \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0430');
+    this$0.z2v_1.v24_1.f(st);
+    toast('\u0421\u0442\u0430\u043D\u0446\u0438\u044F \u2116' + this$0.z2v_1.v24_1.o() + ' \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0430');
     save_4(this$0);
-    clearReadings(this$0, this$0.y2v_1);
-    this$0.y2v_1.u21('back', st.p1e_1);
-    this$0.y2v_1.u21('st', st.r1e_1);
-    this$0.y2v_1.u21('fore', '');
+    clearReadings(this$0, this$0.b2w_1);
+    this$0.b2w_1.u21('back', st.p1e_1);
+    this$0.b2w_1.u21('st', st.r1e_1);
+    this$0.b2w_1.u21('fore', '');
     App_getInstance().i22();
     return Unit_instance;
   };
@@ -49310,7 +49502,7 @@ function TraverseView$stationEditor$saveStation$ref(this$0, $onSave, $original, 
 }
 function TraverseView$editStationDialog$lambda$lambda(this$0, $original, $ed, $d) {
   return function (st) {
-    var tmp0 = this$0.w2v_1.v24_1;
+    var tmp0 = this$0.z2v_1.v24_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.indexOfFirst' call
@@ -49329,7 +49521,7 @@ function TraverseView$editStationDialog$lambda$lambda(this$0, $original, $ed, $d
     var i = tmp$ret$1;
     var tmp;
     if (i >= 0) {
-      this$0.w2v_1.v24_1.h3(i, st);
+      this$0.z2v_1.v24_1.h3(i, st);
       tmp = Unit_instance;
     }
     save_4(this$0);
@@ -49367,7 +49559,7 @@ function TraverseView$editStationDialog$lambda$lambda_0($submit) {
 }
 function TraverseView$editStationDialog$lambda$lambda$lambda$lambda(this$0, $idx, $original) {
   return function () {
-    this$0.w2v_1.v24_1.h4(coerceIn_0($idx, 0, this$0.w2v_1.v24_1.o()), $original);
+    this$0.z2v_1.v24_1.h4(coerceIn_0($idx, 0, this$0.z2v_1.v24_1.o()), $original);
     save_4(this$0);
     App_getInstance().i22();
     return Unit_instance;
@@ -49375,7 +49567,7 @@ function TraverseView$editStationDialog$lambda$lambda$lambda$lambda(this$0, $idx
 }
 function TraverseView$editStationDialog$lambda$lambda$lambda(this$0, $original, $ed, $d) {
   return function () {
-    var tmp0 = this$0.w2v_1.v24_1;
+    var tmp0 = this$0.z2v_1.v24_1;
     var tmp$ret$1;
     $l$block: {
       // Inline function 'kotlin.collections.indexOfFirst' call
@@ -49394,7 +49586,7 @@ function TraverseView$editStationDialog$lambda$lambda$lambda(this$0, $original, 
     var idx = tmp$ret$1;
     var tmp;
     if (idx >= 0) {
-      this$0.w2v_1.v24_1.v3(idx);
+      this$0.z2v_1.v24_1.v3(idx);
       tmp = Unit_instance;
     }
     save_4(this$0);
@@ -49473,7 +49665,7 @@ function TraverseView$adjustTab$lambda$lambda_1(it) {
 }
 function TraverseView$adjustTab$lambda$lambda_2(this$0, $i) {
   return function (it) {
-    controlDialog$default(this$0, this$0.w2v_1.w24_1.m($i));
+    controlDialog$default(this$0, this$0.z2v_1.w24_1.m($i));
     return Unit_instance;
   };
 }
@@ -49502,12 +49694,12 @@ function TraverseView$adjustTab$lambda$lambda_4($names, this$0) {
 function TraverseView$adjustTab$lambda(this$0) {
   return function ($this$div) {
     h2($this$div, VOID, TraverseView$adjustTab$lambda$lambda(this$0));
-    if (this$0.w2v_1.w24_1.n()) {
+    if (this$0.z2v_1.w24_1.n()) {
       div($this$div, 'muted', TraverseView$adjustTab$lambda$lambda_0);
     } else {
       var tmp = listOf(['\u041F\u0443\u043D\u043A\u0442', 'X, \u043C', 'Y, \u043C']);
       // Inline function 'kotlin.collections.map' call
-      var this_0 = this$0.w2v_1.w24_1;
+      var this_0 = this$0.z2v_1.w24_1;
       // Inline function 'kotlin.collections.mapTo' call
       var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
       var _iterator__ex2g4s = this_0.j();
@@ -49538,7 +49730,7 @@ function TraverseView$adjustTab$lambda(this$0) {
       }
     }
     // Inline function 'kotlin.collections.flatMap' call
-    var tmp0 = this$0.w2v_1.v24_1;
+    var tmp0 = this$0.z2v_1.v24_1;
     // Inline function 'kotlin.collections.flatMapTo' call
     var destination_0 = ArrayList_init_$Create$();
     var _iterator__ex2g4s_0 = tmp0.j();
@@ -49574,7 +49766,7 @@ function TraverseView$adjustTab$lambda(this$0) {
     var _iterator__ex2g4s_3 = list_0.j();
     while (_iterator__ex2g4s_3.k()) {
       var element_0 = _iterator__ex2g4s_3.l();
-      var tmp0_0 = this$0.w2v_1.w24_1;
+      var tmp0_0 = this$0.z2v_1.w24_1;
       var tmp$ret$14;
       $l$block_0: {
         // Inline function 'kotlin.collections.none' call
@@ -49748,7 +49940,7 @@ function TraverseView$adjustTab$lambda$lambda$lambda_2($this$span) {
 }
 function TraverseView$adjustTab$lambda$lambda$lambda_3(this$0, $lsq) {
   return function (it) {
-    var tmp = this$0.w2v_1.s24_1 + ' \u2014 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B.csv';
+    var tmp = this$0.z2v_1.s24_1 + ' \u2014 \u043A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u044B.csv';
     // Inline function 'kotlin.text.buildString' call
     // Inline function 'kotlin.apply' call
     var this_0 = StringBuilder_init_$Create$();
@@ -49932,7 +50124,7 @@ function TraverseView$adjustTab$lambda_2($result, this$0) {
 }
 function TraverseView$controlDialog$lambda$lambda$lambda(this$0, $existing, $d) {
   return function (it) {
-    this$0.w2v_1.w24_1.m3($existing);
+    this$0.z2v_1.w24_1.m3($existing);
     save_4(this$0);
     $d.r26();
     App_getInstance().i22();
@@ -49972,14 +50164,14 @@ function TraverseView$controlDialog$lambda$lambda$lambda_1($name, $x, $y, $exist
     }
     var tmp0_safe_receiver = $existing;
     var tmp1_elvis_lhs = tmp0_safe_receiver == null ? null : tmp0_safe_receiver.w1e_1;
-    var c = new PlainControlPoint(tmp1_elvis_lhs == null ? JournalStore_getInstance().g2k() : tmp1_elvis_lhs, VOID, n, xv, yv);
+    var c = new PlainControlPoint(tmp1_elvis_lhs == null ? JournalStore_getInstance().j2k() : tmp1_elvis_lhs, VOID, n, xv, yv);
     var tmp_2;
     if (!($existing == null)) {
-      this$0.w2v_1.w24_1.h3(this$0.w2v_1.w24_1.s($existing), c);
+      this$0.z2v_1.w24_1.h3(this$0.z2v_1.w24_1.s($existing), c);
       tmp_2 = Unit_instance;
     } else {
       // Inline function 'kotlin.collections.plusAssign' call
-      this$0.w2v_1.w24_1.f(c);
+      this$0.z2v_1.w24_1.f(c);
       tmp_2 = Unit_instance;
     }
     save_4(this$0);
@@ -50036,7 +50228,7 @@ function TraverseView$schemeTab$lambda$lambda$lambda($this$span) {
 }
 function TraverseView$schemeTab$lambda$lambda$lambda_0(this$0, $svg) {
   return function (it) {
-    download(this$0.w2v_1.s24_1 + ' \u2014 \u0441\u0445\u0435\u043C\u0430.svg', $svg, 'image/svg+xml');
+    download(this$0.z2v_1.s24_1 + ' \u2014 \u0441\u0445\u0435\u043C\u0430.svg', $svg, 'image/svg+xml');
     return Unit_instance;
   };
 }
@@ -50123,7 +50315,7 @@ function TraverseView$settingsDialog$lambda$lambda($d) {
 }
 function TraverseView$settingsDialog$lambda$lambda_0(this$0, $s, $d) {
   return function (it) {
-    this$0.w2v_1.u24_1 = $s._v;
+    this$0.z2v_1.u24_1 = $s._v;
     save_4(this$0);
     $d.r26();
     App_getInstance().i22();
@@ -50334,14 +50526,14 @@ function TraverseView$settingsDialog$lambda($s, this$0) {
 }
 function TraverseView$exportDialog$lambda$lambda$lambda(this$0, $d) {
   return function (it) {
-    DataFiles_instance.v2k(this$0.w2v_1);
+    DataFiles_instance.y2k(this$0.z2v_1);
     $d.r26();
     return Unit_instance;
   };
 }
 function TraverseView$exportDialog$lambda$lambda$lambda_0(this$0, $d) {
   return function (it) {
-    download(this$0.w2v_1.s24_1 + '.txt', traverseTxt(this$0.w2v_1), 'text/plain;charset=utf-8');
+    download(this$0.z2v_1.s24_1 + '.txt', traverseTxt(this$0.z2v_1), 'text/plain;charset=utf-8');
     $d.r26();
     return Unit_instance;
   };
@@ -50504,16 +50696,16 @@ function TraverseView$stationEditor$updateLive$lambda$lambda_3($this$h2) {
 }
 function TraverseView$stationEditor$updateLive$lambda$lambda_4($n, this$0) {
   return function ($this$div) {
-    text($this$div, $n === 0 ? '\u0421\u0442\u0430\u043D\u0446\u0438\u0439 \u043F\u043E\u043A\u0430 \u043D\u0435\u0442' : '\u0421\u0442\u0430\u043D\u0446\u0438\u0439: ' + $n + ' \xB7 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044F\u044F: ' + last(this$0.w2v_1.v24_1).q1e_1 + ' \u2190 ' + last(this$0.w2v_1.v24_1).p1e_1 + ' \u2192 ' + last(this$0.w2v_1.v24_1).r1e_1);
+    text($this$div, $n === 0 ? '\u0421\u0442\u0430\u043D\u0446\u0438\u0439 \u043F\u043E\u043A\u0430 \u043D\u0435\u0442' : '\u0421\u0442\u0430\u043D\u0446\u0438\u0439: ' + $n + ' \xB7 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044F\u044F: ' + last(this$0.z2v_1.v24_1).q1e_1 + ' \u2190 ' + last(this$0.z2v_1.v24_1).p1e_1 + ' \u2192 ' + last(this$0.z2v_1.v24_1).r1e_1);
     return Unit_instance;
   };
 }
 function TraverseView$stationEditor$updateLive$lambda_0(this$0, $s) {
   return function ($this$div) {
     h2($this$div, VOID, TraverseView$stationEditor$updateLive$lambda$lambda_3);
-    var n = this$0.w2v_1.v24_1.o();
+    var n = this$0.z2v_1.v24_1.o();
     div($this$div, 'muted', TraverseView$stationEditor$updateLive$lambda$lambda_4(n, this$0));
-    var tmp0_safe_receiver = TraverseAdjustment_instance.e1c(this$0.w2v_1.v24_1, this$0.w2v_1.w24_1, $s).g1c_1;
+    var tmp0_safe_receiver = TraverseAdjustment_instance.e1c(this$0.z2v_1.v24_1, this$0.z2v_1.w24_1, $s).g1c_1;
     if (tmp0_safe_receiver == null)
       null;
     else {
@@ -50885,8 +51077,8 @@ function TraverseView$stationsTab$draw$lambda$lambda$lambda_2(this$0, $st) {
 }
 function TraverseView$stationsTab$draw$lambda$lambda$lambda_3(this$0, $i, $st) {
   return function (it) {
-    this$0.w2v_1.v24_1.v3($i);
-    this$0.w2v_1.v24_1.h4($i - 1 | 0, $st);
+    this$0.z2v_1.v24_1.v3($i);
+    this$0.z2v_1.v24_1.h4($i - 1 | 0, $st);
     save_4(this$0);
     App_getInstance().i22();
     return Unit_instance;
@@ -50894,7 +51086,7 @@ function TraverseView$stationsTab$draw$lambda$lambda$lambda_3(this$0, $i, $st) {
 }
 function TraverseView$stationsTab$draw$lambda$lambda$lambda$lambda_1(this$0, $i, $st) {
   return function () {
-    this$0.w2v_1.v24_1.h4(coerceAtMost($i, this$0.w2v_1.v24_1.o()), $st);
+    this$0.z2v_1.v24_1.h4(coerceAtMost($i, this$0.z2v_1.v24_1.o()), $st);
     save_4(this$0);
     App_getInstance().i22();
     return Unit_instance;
@@ -50902,7 +51094,7 @@ function TraverseView$stationsTab$draw$lambda$lambda$lambda$lambda_1(this$0, $i,
 }
 function TraverseView$stationsTab$draw$lambda$lambda$lambda_4(this$0, $i, $st) {
   return function (it) {
-    this$0.w2v_1.v24_1.v3($i);
+    this$0.z2v_1.v24_1.v3($i);
     save_4(this$0);
     App_getInstance().i22();
     var tmp = '\u0421\u0442\u0430\u043D\u0446\u0438\u044F ' + $st.p1e_1 + ' \u0443\u0434\u0430\u043B\u0435\u043D\u0430';
@@ -50962,12 +51154,12 @@ function TraverseView$stationsTab$draw$lambda($c, this$0, $st, $i) {
   };
 }
 function TraverseView(p, tab) {
-  this.w2v_1 = p;
-  this.x2v_1 = tab;
-  this.y2v_1 = new Draft('tr.' + this.w2v_1.r24_1.toString());
+  this.z2v_1 = p;
+  this.a2w_1 = tab;
+  this.b2w_1 = new Draft('tr.' + this.z2v_1.r24_1.toString());
 }
-protoOf(TraverseView).v2m = function () {
-  var tmp0 = TraverseStationChecks_instance.r20(this.w2v_1.v24_1, this.w2v_1.u24_1).k2();
+protoOf(TraverseView).y2m = function () {
+  var tmp0 = TraverseStationChecks_instance.r20(this.z2v_1.v24_1, this.z2v_1.u24_1).k2();
   var tmp$ret$0;
   $l$block: {
     // Inline function 'kotlin.collections.count' call
@@ -50994,13 +51186,13 @@ protoOf(TraverseView).v2m = function () {
   }
   var warn = tmp$ret$0;
   var tmp_0 = Page_instance;
-  var tmp_1 = this.w2v_1.s24_1;
-  var tmp_2 = Companion_getInstance().q1h(this.w2v_1.u24_1).t1h_1 + ' \xB7 \u043F\u0440\u0438\u0451\u043C\u043E\u0432 ' + this.w2v_1.u24_1.x1h_1;
+  var tmp_1 = this.z2v_1.s24_1;
+  var tmp_2 = Companion_getInstance().q1h(this.z2v_1.u24_1).t1h_1 + ' \xB7 \u043F\u0440\u0438\u0451\u043C\u043E\u0432 ' + this.z2v_1.u24_1.x1h_1;
   var main = tmp_0.z21(tmp_1, tmp_2, 'journal/traverse', VOID, VOID, VOID, TraverseView$show$lambda(this));
-  var tmp_3 = listOf([to('input', '\u0412\u0432\u043E\u0434'), to('stations', '\u0421\u0442\u0430\u043D\u0446\u0438\u0438 \xB7 ' + this.w2v_1.v24_1.o() + (warn > 0 ? ' \xB7 \u26A0' + warn : '')), to('adjust', '\u0423\u0440\u0430\u0432\u043D\u0438\u0432\u0430\u043D\u0438\u0435'), to('scheme', '\u0421\u0445\u0435\u043C\u0430')]);
-  var tmp_4 = this.x2v_1;
+  var tmp_3 = listOf([to('input', '\u0412\u0432\u043E\u0434'), to('stations', '\u0421\u0442\u0430\u043D\u0446\u0438\u0438 \xB7 ' + this.z2v_1.v24_1.o() + (warn > 0 ? ' \xB7 \u26A0' + warn : '')), to('adjust', '\u0423\u0440\u0430\u0432\u043D\u0438\u0432\u0430\u043D\u0438\u0435'), to('scheme', '\u0421\u0445\u0435\u043C\u0430')]);
+  var tmp_4 = this.a2w_1;
   tabs(main, tmp_3, tmp_4, TraverseView$show$lambda_0(this));
-  this.z2v_1 = div(main);
+  this.c2w_1 = div(main);
   render_1(this);
 };
 function traverseTxt(p) {
@@ -51255,7 +51447,7 @@ function Field_0(root, input) {
   this.w21_1 = root;
   this.x21_1 = input;
 }
-protoOf(Field_0).d2i = function (v) {
+protoOf(Field_0).g2i = function (v) {
   this.x21_1.value = v;
 };
 protoOf(Field_0).z = function () {
@@ -51267,7 +51459,7 @@ protoOf(Field_0).f22 = function () {
 protoOf(Field_0).y21 = function (on) {
   return toggleClass(this.w21_1, 'error', on);
 };
-protoOf(Field_0).h2h = function () {
+protoOf(Field_0).k2h = function () {
   return this.x21_1.focus();
 };
 function field(_this__u8e3s4, label, unit, draft, key, numeric, initial, onInput) {
@@ -52073,39 +52265,39 @@ function get_crosshair() {
 }
 var crosshair;
 function WebVerification(id, title, subtitle, device, icon, render) {
-  this.a2w_1 = id;
-  this.b2w_1 = title;
-  this.c2w_1 = subtitle;
-  this.d2w_1 = device;
-  this.e2w_1 = icon;
-  this.f2w_1 = render;
+  this.d2w_1 = id;
+  this.e2w_1 = title;
+  this.f2w_1 = subtitle;
+  this.g2w_1 = device;
+  this.h2w_1 = icon;
+  this.i2w_1 = render;
 }
 function registerVerifications() {
   _init_properties_Verification_kt__jh7faz();
-  Verifications_getInstance().k2l_1.q3();
+  Verifications_getInstance().n2l_1.q3();
   // Inline function 'kotlin.collections.forEach' call
   var _iterator__ex2g4s = get_verifications().j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var tmp0 = Verifications_getInstance().k2l_1;
+    var tmp0 = Verifications_getInstance().n2l_1;
     // Inline function 'kotlin.collections.plusAssign' call
-    var element_0 = new Item_1(element.a2w_1, element.b2w_1, element.c2w_1);
+    var element_0 = new Item_1(element.d2w_1, element.e2w_1, element.f2w_1);
     tmp0.f(element_0);
   }
 }
 function Record(time, passed, summary, details) {
-  this.g2w_1 = time;
-  this.h2w_1 = passed;
-  this.i2w_1 = summary;
-  this.j2w_1 = details;
+  this.j2w_1 = time;
+  this.k2w_1 = passed;
+  this.l2w_1 = summary;
+  this.m2w_1 = details;
 }
 function VerificationHistory$save$lambda($r) {
   return function (it) {
-    it.time = $r.g2w_1;
-    it.passed = $r.h2w_1;
-    it.summary = $r.i2w_1;
+    it.time = $r.j2w_1;
+    it.passed = $r.k2w_1;
+    it.summary = $r.l2w_1;
     // Inline function 'kotlin.collections.map' call
-    var this_0 = $r.j2w_1;
+    var this_0 = $r.m2w_1;
     // Inline function 'kotlin.collections.mapTo' call
     var destination = ArrayList_init_$Create$_0(collectionSizeOrDefault(this_0, 10));
     var _iterator__ex2g4s = this_0.j();
@@ -52125,10 +52317,10 @@ function VerificationHistory$save$lambda($r) {
   };
 }
 function VerificationHistory(typeId) {
-  this.k2w_1 = typeId;
+  this.n2w_1 = typeId;
 }
 protoOf(VerificationHistory).q23 = function () {
-  var tmp0_safe_receiver = Store_instance.r9('verif.' + this.k2w_1);
+  var tmp0_safe_receiver = Store_instance.r9('verif.' + this.n2w_1);
   var tmp;
   if (tmp0_safe_receiver == null) {
     tmp = null;
@@ -52206,11 +52398,11 @@ protoOf(VerificationHistory).q23 = function () {
   }
   return destination;
 };
-protoOf(VerificationHistory).l2w = function (passed, summary, details) {
+protoOf(VerificationHistory).o2w = function (passed, summary, details) {
   var list = toMutableList(this.q23());
   list.h4(0, new Record(Date.now(), passed, summary, details));
   var tmp = Store_instance;
-  var tmp_0 = 'verif.' + this.k2w_1;
+  var tmp_0 = 'verif.' + this.n2w_1;
   var tmp_1 = JSON;
   // Inline function 'kotlin.collections.map' call
   var this_0 = take(list, 50);
@@ -52227,7 +52419,7 @@ protoOf(VerificationHistory).l2w = function (passed, summary, details) {
   tmp.u23(tmp_0, tmp_1.stringify(tmp$ret$3));
 };
 protoOf(VerificationHistory).q3 = function () {
-  return Store_instance.u23('verif.' + this.k2w_1, null);
+  return Store_instance.u23('verif.' + this.n2w_1, null);
 };
 function verificationScreen(args) {
   _init_properties_Verification_kt__jh7faz();
@@ -52244,7 +52436,7 @@ function verificationScreen(args) {
       var _iterator__ex2g4s = tmp0.j();
       while (_iterator__ex2g4s.k()) {
         var element = _iterator__ex2g4s.l();
-        if (element.a2w_1 === tmp0_safe_receiver) {
+        if (element.d2w_1 === tmp0_safe_receiver) {
           tmp$ret$1 = element;
           break $l$block;
         }
@@ -52263,7 +52455,7 @@ function verificationScreen(args) {
     var _iterator__ex2g4s_0 = tmp0_0.j();
     while (_iterator__ex2g4s_0.k()) {
       var element_0 = _iterator__ex2g4s_0.l();
-      var key = element_0.d2w_1;
+      var key = element_0.g2w_1;
       // Inline function 'kotlin.collections.getOrPut' call
       var value = destination.i2(key);
       var tmp_0;
@@ -52292,9 +52484,9 @@ function verificationScreen(args) {
     div(main, 'note', verificationScreen$lambda_1);
     return Unit_instance;
   }
-  var main_0 = Page_instance.z21(v.b2w_1, v.d2w_1 + ' \xB7 ' + v.c2w_1, 'verification', true);
-  var history = new VerificationHistory(v.a2w_1);
-  v.f2w_1(main_0, history);
+  var main_0 = Page_instance.z21(v.e2w_1, v.g2w_1 + ' \xB7 ' + v.f2w_1, 'verification', true);
+  var history = new VerificationHistory(v.d2w_1);
+  v.i2w_1(main_0, history);
   historyCard(main_0, history);
 }
 function historyCard(main, history) {
@@ -52336,7 +52528,7 @@ function mainCondition(main, history) {
   var tmp0_elvis_lhs = tmp$ret$1;
   var preset = {_v: tmp0_elvis_lhs == null ? LevelClassPreset_H3_getInstance() : tmp0_elvis_lhs};
   div(main, 'note', mainCondition$lambda);
-  steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', listOf(['\u0417\u0430\u0431\u0435\u0439\u0442\u0435 \u043A\u043E\u043B\u044B\u0448\u043A\u0438 A \u0438 B \u043D\u0430 \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0438 40\u201360 \u043C', '\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 \u043D\u0430 \u043D\u0438\u0445 \u0440\u0435\u0439\u043A\u0438', '\u0421\u0442\u0430\u043D\u0446\u0438\u044F 1: \u043D\u0438\u0432\u0435\u043B\u0438\u0440 \u0441\u0442\u0440\u043E\u0433\u043E \u043F\u043E\u0441\u0435\u0440\u0435\u0434\u0438\u043D\u0435, \u0441\u043D\u0438\u043C\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442\u044B \u043F\u043E \u043E\u0431\u0435\u0438\u043C \u0440\u0435\u0439\u043A\u0430\u043C', '\u0421\u0442\u0430\u043D\u0446\u0438\u044F 2: \u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0438\u0442\u0435 \u043D\u0438\u0432\u0435\u043B\u0438\u0440 \u043D\u0430 6\u20138 \u043C \u043E\u0442 \u0440\u0435\u0439\u043A\u0438 A \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442\u044B']), VerificationSchemes_instance.j2m(Stage_OVERVIEW_getInstance()));
+  steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', listOf(['\u0417\u0430\u0431\u0435\u0439\u0442\u0435 \u043A\u043E\u043B\u044B\u0448\u043A\u0438 A \u0438 B \u043D\u0430 \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u0438 40\u201360 \u043C', '\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 \u043D\u0430 \u043D\u0438\u0445 \u0440\u0435\u0439\u043A\u0438', '\u0421\u0442\u0430\u043D\u0446\u0438\u044F 1: \u043D\u0438\u0432\u0435\u043B\u0438\u0440 \u0441\u0442\u0440\u043E\u0433\u043E \u043F\u043E\u0441\u0435\u0440\u0435\u0434\u0438\u043D\u0435, \u0441\u043D\u0438\u043C\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442\u044B \u043F\u043E \u043E\u0431\u0435\u0438\u043C \u0440\u0435\u0439\u043A\u0430\u043C', '\u0421\u0442\u0430\u043D\u0446\u0438\u044F 2: \u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0438\u0442\u0435 \u043D\u0438\u0432\u0435\u043B\u0438\u0440 \u043D\u0430 6\u20138 \u043C \u043E\u0442 \u0440\u0435\u0439\u043A\u0438 A \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442\u044B']), VerificationSchemes_instance.m2m(Stage_OVERVIEW_getInstance()));
   var out = {_v: null};
   // Inline function 'kotlin.collections.mutableMapOf' call
   var f = LinkedHashMap_init_$Create$();
@@ -52360,21 +52552,21 @@ function mainCondition(main, history) {
   mainCondition$recompute(out, threads, f, preset, history);
 }
 function Checklist(intro, steps, question, passAnswer, failAnswer, passHeadline, failHeadline, passConclusion, adjustment, scheme) {
-  this.m2w_1 = intro;
-  this.n2w_1 = steps;
-  this.o2w_1 = question;
-  this.p2w_1 = passAnswer;
-  this.q2w_1 = failAnswer;
-  this.r2w_1 = passHeadline;
-  this.s2w_1 = failHeadline;
-  this.t2w_1 = passConclusion;
-  this.u2w_1 = adjustment;
-  this.v2w_1 = scheme;
+  this.p2w_1 = intro;
+  this.q2w_1 = steps;
+  this.r2w_1 = question;
+  this.s2w_1 = passAnswer;
+  this.t2w_1 = failAnswer;
+  this.u2w_1 = passHeadline;
+  this.v2w_1 = failHeadline;
+  this.w2w_1 = passConclusion;
+  this.x2w_1 = adjustment;
+  this.y2w_1 = scheme;
 }
 function checklist(main, history, spec) {
   _init_properties_Verification_kt__jh7faz();
   div(main, 'note', checklist$lambda(spec));
-  steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', spec.n2w_1, spec.v2w_1());
+  steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', spec.q2w_1, spec.y2w_1());
   var out = el('div');
   div(main, 'card stack', checklist$lambda_0(spec, out, history));
   out.style.marginTop = '12px';
@@ -52383,8 +52575,8 @@ function checklist(main, history, spec) {
 function show(out, history, spec, passed) {
   _init_properties_Verification_kt__jh7faz();
   clear(out);
-  history.l2w(passed, passed ? spec.r2w_1 : spec.s2w_1, listOf_0(to('\u041E\u0442\u0432\u0435\u0442', passed ? spec.p2w_1 : spec.q2w_1)));
-  var tmp = passed ? spec.r2w_1 : spec.s2w_1;
+  history.o2w(passed, passed ? spec.u2w_1 : spec.v2w_1, listOf_0(to('\u041E\u0442\u0432\u0435\u0442', passed ? spec.s2w_1 : spec.t2w_1)));
+  var tmp = passed ? spec.u2w_1 : spec.v2w_1;
   resultCard(out, tmp, VOID, show$lambda(passed, spec));
 }
 function rodHeel(main, history) {
@@ -52445,7 +52637,7 @@ function rodHeel(main, history) {
   var tmp = listOf(['\u0423\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u0435 \u043D\u0438\u0432\u0435\u043B\u0438\u0440 \u0432 20\u201340 \u043C \u043E\u0442 \u0440\u0435\u0439\u043A\u0438 \u0438 \u043F\u0440\u0438\u0432\u0435\u0434\u0438\u0442\u0435 \u0432 \u0440\u0430\u0431\u043E\u0447\u0435\u0435 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435', '\u0412\u043E\u0437\u044C\u043C\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442 \u043F\u043E \u0447\u0451\u0440\u043D\u043E\u0439 \u0441\u0442\u043E\u0440\u043E\u043D\u0435 \u0440\u0435\u0439\u043A\u0438', '\u041F\u043E\u0432\u0435\u0440\u043D\u0438\u0442\u0435 \u0440\u0435\u0439\u043A\u0443 \u043A\u0440\u0430\u0441\u043D\u043E\u0439 \u0441\u0442\u043E\u0440\u043E\u043D\u043E\u0439 \u0438 \u0432\u043E\u0437\u044C\u043C\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442, \u043D\u0435 \u0442\u0440\u043E\u0433\u0430\u044F \u043F\u0440\u0438\u0431\u043E\u0440', '\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u0435 \u0432\u044B\u0441\u043E\u0442\u0443 \u043F\u0440\u0438\u0431\u043E\u0440\u0430 \u043D\u0430 5\u201310 \u0441\u043C \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u043F\u0440\u0438\u0451\u043C', '\u0422\u043E \u0436\u0435 \u0441\u0434\u0435\u043B\u0430\u0439\u0442\u0435 \u0441\u043E \u0432\u0442\u043E\u0440\u043E\u0439 \u0440\u0435\u0439\u043A\u043E\u0439 \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\u0430']);
   var tmp_0 = VerificationSchemes_instance;
   var tmp4_elvis_lhs = nomA._v.e1t_1;
-  var heelScheme = steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', tmp, tmp_0.n2m(fmt(tmp4_elvis_lhs == null ? 4687.0 : tmp4_elvis_lhs, 0)));
+  var heelScheme = steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', tmp, tmp_0.q2m(fmt(tmp4_elvis_lhs == null ? 4687.0 : tmp4_elvis_lhs, 0)));
   var form = div(main, 'card stack');
   var out = el('div');
   // Inline function 'kotlin.collections.mutableMapOf' call
@@ -52494,7 +52686,7 @@ function twoFace(main, history, vertical) {
   var count = {_v: tmp2_elvis_lhs == null ? 2 : tmp2_elvis_lhs};
   var symbol = vertical ? '\u041C\u041E' : 'C';
   div(main, 'note', twoFace$lambda(vertical));
-  steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', vertical ? listOf(['\u041F\u0440\u0438\u0432\u0435\u0434\u0438\u0442\u0435 \u043F\u0440\u0438\u0431\u043E\u0440 \u0432 \u0440\u0430\u0431\u043E\u0447\u0435\u0435 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435', '\u041D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u0447\u0451\u0442\u043A\u043E \u0432\u0438\u0434\u0438\u043C\u0443\u044E \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438 \u041A\u041B, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442 \u043F\u043E \u0432\u0435\u0440\u0442\u0438\u043A\u0430\u043B\u044C\u043D\u043E\u043C\u0443 \u043A\u0440\u0443\u0433\u0443', '\u041F\u0435\u0440\u0435\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0440\u0443\u0431\u0443 \u0447\u0435\u0440\u0435\u0437 \u0437\u0435\u043D\u0438\u0442 \u0438 \u043D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u0442\u0443 \u0436\u0435 \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438 \u041A\u041F, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442', '\u0423 \u043F\u0440\u0438\u0431\u043E\u0440\u043E\u0432 \u0441 \u0443\u0440\u043E\u0432\u043D\u0435\u043C \u043F\u0440\u0438 \u0430\u043B\u0438\u0434\u0430\u0434\u0435 \u0432\u0435\u0440\u0442\u0438\u043A\u0430\u043B\u044C\u043D\u043E\u0433\u043E \u043A\u0440\u0443\u0433\u0430 \u043F\u0435\u0440\u0435\u0434 \u043A\u0430\u0436\u0434\u044B\u043C \u043E\u0442\u0441\u0447\u0451\u0442\u043E\u043C \u043F\u0440\u0438\u0432\u043E\u0434\u0438\u0442\u0435 \u043F\u0443\u0437\u044B\u0440\u0451\u043A \u0432 \u043D\u0443\u043B\u044C-\u043F\u0443\u043D\u043A\u0442', '\u0414\u043B\u044F \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0433\u043E \u043F\u0440\u0438\u0451\u043C\u0430 \u0432\u043E\u0437\u044C\u043C\u0438\u0442\u0435 \u0434\u0440\u0443\u0433\u0443\u044E \u0442\u043E\u0447\u043A\u0443 \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u043D\u0430\u0432\u0435\u0434\u0435\u043D\u0438\u044F']) : listOf(['\u041F\u0440\u0438\u0432\u0435\u0434\u0438\u0442\u0435 \u043F\u0440\u0438\u0431\u043E\u0440 \u0432 \u0440\u0430\u0431\u043E\u0447\u0435\u0435 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435', '\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0445\u043E\u0440\u043E\u0448\u043E \u0432\u0438\u0434\u0438\u043C\u0443\u044E \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438\u043C\u0435\u0440\u043D\u043E \u043D\u0430 \u0443\u0440\u043E\u0432\u043D\u0435 \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430 \u0432 50\u2013100 \u043C', '\u041D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u043D\u0435\u0451 \u043F\u0440\u0438 \u041A\u041B, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442 \u043F\u043E \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430\u043B\u044C\u043D\u043E\u043C\u0443 \u043A\u0440\u0443\u0433\u0443', '\u041F\u0435\u0440\u0435\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0440\u0443\u0431\u0443 \u0447\u0435\u0440\u0435\u0437 \u0437\u0435\u043D\u0438\u0442, \u043D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u0442\u0443 \u0436\u0435 \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438 \u041A\u041F, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442', '\u0414\u043B\u044F \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0433\u043E \u043F\u0440\u0438\u0451\u043C\u0430 \u0441\u043C\u0435\u0441\u0442\u0438\u0442\u0435 \u043B\u0438\u043C\u0431 \u043F\u0440\u0438\u043C\u0435\u0440\u043D\u043E \u043D\u0430 90\xB0 \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u043D\u0430\u0432\u0435\u0434\u0435\u043D\u0438\u044F']), vertical ? VerificationSchemes_instance.p2m() : VerificationSchemes_instance.o2m());
+  steps(main, '\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u0438\u044F', vertical ? listOf(['\u041F\u0440\u0438\u0432\u0435\u0434\u0438\u0442\u0435 \u043F\u0440\u0438\u0431\u043E\u0440 \u0432 \u0440\u0430\u0431\u043E\u0447\u0435\u0435 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435', '\u041D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u0447\u0451\u0442\u043A\u043E \u0432\u0438\u0434\u0438\u043C\u0443\u044E \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438 \u041A\u041B, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442 \u043F\u043E \u0432\u0435\u0440\u0442\u0438\u043A\u0430\u043B\u044C\u043D\u043E\u043C\u0443 \u043A\u0440\u0443\u0433\u0443', '\u041F\u0435\u0440\u0435\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0440\u0443\u0431\u0443 \u0447\u0435\u0440\u0435\u0437 \u0437\u0435\u043D\u0438\u0442 \u0438 \u043D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u0442\u0443 \u0436\u0435 \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438 \u041A\u041F, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442', '\u0423 \u043F\u0440\u0438\u0431\u043E\u0440\u043E\u0432 \u0441 \u0443\u0440\u043E\u0432\u043D\u0435\u043C \u043F\u0440\u0438 \u0430\u043B\u0438\u0434\u0430\u0434\u0435 \u0432\u0435\u0440\u0442\u0438\u043A\u0430\u043B\u044C\u043D\u043E\u0433\u043E \u043A\u0440\u0443\u0433\u0430 \u043F\u0435\u0440\u0435\u0434 \u043A\u0430\u0436\u0434\u044B\u043C \u043E\u0442\u0441\u0447\u0451\u0442\u043E\u043C \u043F\u0440\u0438\u0432\u043E\u0434\u0438\u0442\u0435 \u043F\u0443\u0437\u044B\u0440\u0451\u043A \u0432 \u043D\u0443\u043B\u044C-\u043F\u0443\u043D\u043A\u0442', '\u0414\u043B\u044F \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0433\u043E \u043F\u0440\u0438\u0451\u043C\u0430 \u0432\u043E\u0437\u044C\u043C\u0438\u0442\u0435 \u0434\u0440\u0443\u0433\u0443\u044E \u0442\u043E\u0447\u043A\u0443 \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u043D\u0430\u0432\u0435\u0434\u0435\u043D\u0438\u044F']) : listOf(['\u041F\u0440\u0438\u0432\u0435\u0434\u0438\u0442\u0435 \u043F\u0440\u0438\u0431\u043E\u0440 \u0432 \u0440\u0430\u0431\u043E\u0447\u0435\u0435 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435', '\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0445\u043E\u0440\u043E\u0448\u043E \u0432\u0438\u0434\u0438\u043C\u0443\u044E \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438\u043C\u0435\u0440\u043D\u043E \u043D\u0430 \u0443\u0440\u043E\u0432\u043D\u0435 \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430 \u0432 50\u2013100 \u043C', '\u041D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u043D\u0435\u0451 \u043F\u0440\u0438 \u041A\u041B, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442 \u043F\u043E \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430\u043B\u044C\u043D\u043E\u043C\u0443 \u043A\u0440\u0443\u0433\u0443', '\u041F\u0435\u0440\u0435\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0440\u0443\u0431\u0443 \u0447\u0435\u0440\u0435\u0437 \u0437\u0435\u043D\u0438\u0442, \u043D\u0430\u0432\u0435\u0434\u0438\u0442\u0435\u0441\u044C \u043D\u0430 \u0442\u0443 \u0436\u0435 \u0442\u043E\u0447\u043A\u0443 \u043F\u0440\u0438 \u041A\u041F, \u0437\u0430\u043F\u0438\u0448\u0438\u0442\u0435 \u043E\u0442\u0441\u0447\u0451\u0442', '\u0414\u043B\u044F \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0435\u0433\u043E \u043F\u0440\u0438\u0451\u043C\u0430 \u0441\u043C\u0435\u0441\u0442\u0438\u0442\u0435 \u043B\u0438\u043C\u0431 \u043F\u0440\u0438\u043C\u0435\u0440\u043D\u043E \u043D\u0430 90\xB0 \u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435 \u043D\u0430\u0432\u0435\u0434\u0435\u043D\u0438\u044F']), vertical ? VerificationSchemes_instance.s2m() : VerificationSchemes_instance.r2m());
   var form = div(main, 'card stack');
   var out = el('div');
   // Inline function 'kotlin.collections.mutableMapOf' call
@@ -52563,7 +52755,7 @@ function mainCondition$recompute(out, threads, f, preset, $history) {
   var b1 = mainCondition$rod(threads, f, 'b1');
   var a2 = mainCondition$rod(threads, f, 'a2');
   var b2 = mainCondition$rod(threads, f, 'b2');
-  if (a1.w2w_1 == null || b1.w2w_1 == null || a2.w2w_1 == null || b2.w2w_1 == null || a2.x2w_1 == null || b2.x2w_1 == null) {
+  if (a1.z2w_1 == null || b1.z2w_1 == null || a2.z2w_1 == null || b2.z2w_1 == null || a2.a2x_1 == null || b2.a2x_1 == null) {
     var tmp_0;
     if (out._v == null) {
       throwUninitializedPropertyAccessException('out');
@@ -52574,13 +52766,13 @@ function mainCondition$recompute(out, threads, f, preset, $history) {
     div(tmp_1, 'note', mainCondition$recompute$lambda);
     return Unit_instance;
   }
-  var r = LevelVerification_instance.m1q(a1.w2w_1, b1.w2w_1, a2.w2w_1, b2.w2w_1, a2.x2w_1, b2.x2w_1);
+  var r = LevelVerification_instance.m1q(a1.z2w_1, b1.z2w_1, a2.z2w_1, b2.z2w_1, a2.a2x_1, b2.a2x_1);
   var tol = mainCondition$tolerance(preset, f);
   // Inline function 'kotlin.math.abs' call
   var x = r.h1q_1;
   var ok = Math.abs(x) <= tol;
   // Inline function 'kotlin.math.abs' call
-  var x_0 = a2.x2w_1 - b2.x2w_1;
+  var x_0 = a2.a2x_1 - b2.a2x_1;
   var spreadOk = Math.abs(x_0) >= 5.0;
   var tmp_2;
   if (out._v == null) {
@@ -52708,7 +52900,7 @@ function rodHeel$recompute(out, heelScheme, nomA, pair, nomB, f, count, cls, $hi
   if (heelScheme == null)
     null;
   else {
-    svgMarkup(heelScheme, VerificationSchemes_instance.n2m(fmt(rodHeel$nominal(f, nomA._v, 'nomA'), 0)));
+    svgMarkup(heelScheme, VerificationSchemes_instance.q2m(fmt(rodHeel$nominal(f, nomA._v, 'nomA'), 0)));
   }
   var a = RodHeel_instance.q1t(rodHeel$recompute$readings(count, f, 'a'), rodHeel$nominal(f, nomA._v, 'nomA'));
   var b = pair._v ? RodHeel_instance.q1t(rodHeel$recompute$readings(count, f, 'b'), rodHeel$nominal(f, nomB._v, 'nomB')) : null;
@@ -53050,14 +53242,14 @@ function verifications$lambda_2(e, h) {
 }
 function VerificationSchemes$roundLevel$ref(p0) {
   var l = function () {
-    return p0.l2m();
+    return p0.o2m();
   };
   l.callableName = 'roundLevel';
   return l;
 }
 function VerificationSchemes$crosshair$ref(p0) {
   var l = function () {
-    return p0.m2m();
+    return p0.p2m();
   };
   l.callableName = 'crosshair';
   return l;
@@ -53074,17 +53266,17 @@ function verificationScreen$lambda_0($list) {
     var _iterator__ex2g4s = $list.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
-      var last = firstOrNull((new VerificationHistory(element.a2w_1)).q23());
-      var tmp = '#/verification/' + element.a2w_1;
+      var last = firstOrNull((new VerificationHistory(element.d2w_1)).q23());
+      var tmp = '#/verification/' + element.d2w_1;
       var tmp_0;
       if (last == null) {
         tmp_0 = null;
       } else {
         // Inline function 'kotlin.let' call
-        tmp_0 = ' \xB7 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044F\u044F: ' + take_0(dateText(last.g2w_1), 10) + ' \u2014 ' + (last.h2w_1 ? '\u0432 \u043D\u043E\u0440\u043C\u0435' : '\u043D\u0435 \u0432 \u0434\u043E\u043F\u0443\u0441\u043A\u0435');
+        tmp_0 = ' \xB7 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u044F\u044F: ' + take_0(dateText(last.j2w_1), 10) + ' \u2014 ' + (last.k2w_1 ? '\u0432 \u043D\u043E\u0440\u043C\u0435' : '\u043D\u0435 \u0432 \u0434\u043E\u043F\u0443\u0441\u043A\u0435');
       }
       var tmp1_elvis_lhs = tmp_0;
-      listRow($this$div, tmp, 'acc-blue', element.e2w_1, element.b2w_1, element.c2w_1 + (tmp1_elvis_lhs == null ? '' : tmp1_elvis_lhs));
+      listRow($this$div, tmp, 'acc-blue', element.h2w_1, element.e2w_1, element.f2w_1 + (tmp1_elvis_lhs == null ? '' : tmp1_elvis_lhs));
     }
     return Unit_instance;
   };
@@ -53127,17 +53319,17 @@ function historyCard$lambda$lambda$lambda$lambda_0(it) {
 function historyCard$lambda$lambda$lambda_1($r) {
   return function ($this$div) {
     attr($this$div, 'style', 'margin-left:26px');
-    text($this$div, joinToString($r.j2w_1, ' \xB7 ', VOID, VOID, VOID, VOID, historyCard$lambda$lambda$lambda$lambda_0));
+    text($this$div, joinToString($r.m2w_1, ' \xB7 ', VOID, VOID, VOID, VOID, historyCard$lambda$lambda$lambda$lambda_0));
     return Unit_instance;
   };
 }
 function historyCard$lambda$lambda_0($r) {
   return function ($this$div) {
     attr($this$div, 'style', 'padding:8px 0;border-top:1px solid var(--outline-soft)');
-    status($this$div, $r.h2w_1, dateText($r.g2w_1) + ' \u2014 ' + $r.i2w_1);
+    status($this$div, $r.k2w_1, dateText($r.j2w_1) + ' \u2014 ' + $r.l2w_1);
     var tmp;
     // Inline function 'kotlin.collections.isNotEmpty' call
-    if (!$r.j2w_1.n()) {
+    if (!$r.m2w_1.n()) {
       div($this$div, 'muted small', historyCard$lambda$lambda$lambda_1($r));
       tmp = Unit_instance;
     }
@@ -53222,7 +53414,7 @@ function saveButton$lambda$lambda($passed, $history, $summary, $details) {
       toast('\u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u0438\u0437\u043C\u0435\u0440\u0435\u043D\u0438\u044F');
       return Unit_instance;
     }
-    $history.l2w(p, $summary(), $details());
+    $history.o2w(p, $summary(), $details());
     toast('\u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442 \u0441\u043E\u0445\u0440\u0430\u043D\u0451\u043D');
     App_getInstance().i22();
     return Unit_instance;
@@ -53242,17 +53434,17 @@ function mainCondition$lambda($this$div) {
   return Unit_instance;
 }
 function mainCondition$Rod(middle, distance, threadDev) {
-  this.w2w_1 = middle;
-  this.x2w_1 = distance;
-  this.y2w_1 = threadDev;
+  this.z2w_1 = middle;
+  this.a2x_1 = distance;
+  this.b2x_1 = threadDev;
 }
 protoOf(mainCondition$Rod).toString = function () {
-  return 'Rod(middle=' + this.w2w_1 + ', distance=' + this.x2w_1 + ', threadDev=' + this.y2w_1 + ')';
+  return 'Rod(middle=' + this.z2w_1 + ', distance=' + this.a2x_1 + ', threadDev=' + this.b2x_1 + ')';
 };
 protoOf(mainCondition$Rod).hashCode = function () {
-  var result = this.w2w_1 == null ? 0 : getNumberHashCode(this.w2w_1);
-  result = imul(result, 31) + (this.x2w_1 == null ? 0 : getNumberHashCode(this.x2w_1)) | 0;
-  result = imul(result, 31) + (this.y2w_1 == null ? 0 : getNumberHashCode(this.y2w_1)) | 0;
+  var result = this.z2w_1 == null ? 0 : getNumberHashCode(this.z2w_1);
+  result = imul(result, 31) + (this.a2x_1 == null ? 0 : getNumberHashCode(this.a2x_1)) | 0;
+  result = imul(result, 31) + (this.b2x_1 == null ? 0 : getNumberHashCode(this.b2x_1)) | 0;
   return result;
 };
 protoOf(mainCondition$Rod).equals = function (other) {
@@ -53261,24 +53453,24 @@ protoOf(mainCondition$Rod).equals = function (other) {
   if (!(other instanceof mainCondition$Rod))
     return false;
   var tmp0_other_with_cast = other instanceof mainCondition$Rod ? other : THROW_CCE();
-  if (!equals(this.w2w_1, tmp0_other_with_cast.w2w_1))
+  if (!equals(this.z2w_1, tmp0_other_with_cast.z2w_1))
     return false;
-  if (!equals(this.x2w_1, tmp0_other_with_cast.x2w_1))
+  if (!equals(this.a2x_1, tmp0_other_with_cast.a2x_1))
     return false;
-  if (!equals(this.y2w_1, tmp0_other_with_cast.y2w_1))
+  if (!equals(this.b2x_1, tmp0_other_with_cast.b2x_1))
     return false;
   return true;
 };
 function checklist$lambda($spec) {
   return function ($this$div) {
     attr($this$div, 'style', 'margin-bottom:12px');
-    text($this$div, $spec.m2w_1);
+    text($this$div, $spec.p2w_1);
     return Unit_instance;
   };
 }
 function checklist$lambda$lambda($spec) {
   return function ($this$h2) {
-    text($this$h2, $spec.o2w_1);
+    text($this$h2, $spec.r2w_1);
     return Unit_instance;
   };
 }
@@ -53296,8 +53488,8 @@ function checklist$lambda$lambda$lambda_0($out, $history, $spec) {
 }
 function checklist$lambda$lambda_0($spec, $out, $history) {
   return function ($this$div) {
-    button($this$div, 'btn tonal', $spec.p2w_1, 'check_circle', checklist$lambda$lambda$lambda($out, $history, $spec));
-    button($this$div, 'btn tonal', $spec.q2w_1, 'error', checklist$lambda$lambda$lambda_0($out, $history, $spec));
+    button($this$div, 'btn tonal', $spec.s2w_1, 'check_circle', checklist$lambda$lambda$lambda($out, $history, $spec));
+    button($this$div, 'btn tonal', $spec.t2w_1, 'error', checklist$lambda$lambda$lambda_0($out, $history, $spec));
     return Unit_instance;
   };
 }
@@ -53318,7 +53510,7 @@ function show$lambda$lambda($spec) {
   return function ($this$add) {
     attr($this$add, 'style', 'margin:8px 0 0;padding-left:22px');
     // Inline function 'kotlin.collections.forEach' call
-    var _iterator__ex2g4s = $spec.u2w_1.j();
+    var _iterator__ex2g4s = $spec.x2w_1.j();
     while (_iterator__ex2g4s.k()) {
       var element = _iterator__ex2g4s.l();
       add($this$add, 'li', VOID, show$lambda$lambda$lambda(element));
@@ -53334,7 +53526,7 @@ function show$lambda$lambda_0($this$div) {
 }
 function show$lambda($passed, $spec) {
   return function ($this$resultCard) {
-    status($this$resultCard, $passed, $passed ? $spec.t2w_1 : '\u0423\u0441\u043B\u043E\u0432\u0438\u0435 \u043D\u0435 \u0432\u044B\u043F\u043E\u043B\u043D\u044F\u0435\u0442\u0441\u044F \u2014 \u043D\u0443\u0436\u043D\u0430 \u044E\u0441\u0442\u0438\u0440\u043E\u0432\u043A\u0430.');
+    status($this$resultCard, $passed, $passed ? $spec.w2w_1 : '\u0423\u0441\u043B\u043E\u0432\u0438\u0435 \u043D\u0435 \u0432\u044B\u043F\u043E\u043B\u043D\u044F\u0435\u0442\u0441\u044F \u2014 \u043D\u0443\u0436\u043D\u0430 \u044E\u0441\u0442\u0438\u0440\u043E\u0432\u043A\u0430.');
     var tmp;
     if (!$passed) {
       add($this$resultCard, 'ol', VOID, show$lambda$lambda($spec));
@@ -53371,7 +53563,7 @@ function mainCondition$recompute$lambda$lambda($r) {
 function mainCondition$recompute$lambda$lambda_0($r, $tol) {
   return function ($this$div) {
     attr($this$div, 'style', 'margin:10px 0');
-    svgMarkup($this$div, VerificationSchemes_instance.k2m($r.h1q_1, $tol));
+    svgMarkup($this$div, VerificationSchemes_instance.n2m($r.h1q_1, $tol));
     return Unit_instance;
   };
 }
@@ -53423,7 +53615,7 @@ function mainCondition$recompute$lambda_0($ok, $tol, $spreadOk, $a1, $b1, $a2, $
       var element = _iterator__ex2g4s.l();
       var n = element.xb();
       var rd = element.yb();
-      var tmp0_safe_receiver = rd.y2w_1;
+      var tmp0_safe_receiver = rd.b2x_1;
       if (tmp0_safe_receiver == null)
         null;
       else {
@@ -53436,7 +53628,7 @@ function mainCondition$recompute$lambda_0($ok, $tol, $spreadOk, $a1, $b1, $a2, $
       p($this$resultCard, 'muted small', mainCondition$recompute$lambda$lambda_1);
     } else {
       h3($this$resultCard, VOID, mainCondition$recompute$lambda$lambda_2);
-      var tmp_0 = to('\u0424\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u043E\u0442\u0441\u0447\u0451\u0442 \u043F\u043E \u0434\u0430\u043B\u044C\u043D\u0435\u0439 \u0440\u0435\u0439\u043A\u0435', fmt($b2.w2w_1, 1) + ' \u043C\u043C');
+      var tmp_0 = to('\u0424\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u043E\u0442\u0441\u0447\u0451\u0442 \u043F\u043E \u0434\u0430\u043B\u044C\u043D\u0435\u0439 \u0440\u0435\u0439\u043A\u0435', fmt($b2.z2w_1, 1) + ' \u043C\u043C');
       var tmp_1 = to('\u041F\u0440\u0430\u0432\u0438\u043B\u044C\u043D\u044B\u0439 \u043E\u0442\u0441\u0447\u0451\u0442', fmt($r.j1q_1, 1) + ' \u043C\u043C');
       var tmp_2 = $r.k1q_1 >= 0 ? '\u041E\u0442\u0441\u0447\u0451\u0442 \u0437\u0430\u0432\u044B\u0448\u0435\u043D \u043D\u0430' : '\u041E\u0442\u0441\u0447\u0451\u0442 \u0437\u0430\u043D\u0438\u0436\u0435\u043D \u043D\u0430';
       // Inline function 'kotlin.math.abs' call
@@ -53493,7 +53685,7 @@ function mainCondition$build$lambda_4($title) {
 }
 function mainCondition$build$lambda_5($stage) {
   return function ($this$div) {
-    svgMarkup($this$div, VerificationSchemes_instance.j2m($stage));
+    svgMarkup($this$div, VerificationSchemes_instance.m2m($stage));
     return Unit_instance;
   };
 }
@@ -54134,43 +54326,43 @@ function Stage(name, ordinal) {
   Enum.call(this, name, ordinal);
 }
 function Svg(h) {
-  this.z2w_1 = h;
-  this.a2x_1 = StringBuilder_init_$Create$();
+  this.c2x_1 = h;
+  this.d2x_1 = StringBuilder_init_$Create$();
 }
-protoOf(Svg).b2x = function (x1, y1, x2, y2, cls, width, dash) {
-  this.a2x_1.t7('<line x1="' + n_1(this, x1) + '" y1="' + n_1(this, y1) + '" x2="' + n_1(this, x2) + '" y2="' + n_1(this, y2) + '" class="' + cls + '" stroke-width="' + width + '"');
+protoOf(Svg).e2x = function (x1, y1, x2, y2, cls, width, dash) {
+  this.d2x_1.t7('<line x1="' + n_1(this, x1) + '" y1="' + n_1(this, y1) + '" x2="' + n_1(this, x2) + '" y2="' + n_1(this, y2) + '" class="' + cls + '" stroke-width="' + width + '"');
   if (dash) {
-    this.a2x_1.t7(' stroke-dasharray="10 7"');
+    this.d2x_1.t7(' stroke-dasharray="10 7"');
   }
-  this.a2x_1.t7('/>');
+  this.d2x_1.t7('/>');
 };
-protoOf(Svg).c2x = function (x1, y1, x2, y2, cls, width, dash, $super) {
+protoOf(Svg).f2x = function (x1, y1, x2, y2, cls, width, dash, $super) {
   width = width === VOID ? 2.0 : width;
   dash = dash === VOID ? false : dash;
   var tmp;
   if ($super === VOID) {
-    this.b2x(x1, y1, x2, y2, cls, width, dash);
+    this.e2x(x1, y1, x2, y2, cls, width, dash);
     tmp = Unit_instance;
   } else {
-    tmp = $super.b2x.call(this, x1, y1, x2, y2, cls, width, dash);
+    tmp = $super.e2x.call(this, x1, y1, x2, y2, cls, width, dash);
   }
   return tmp;
 };
-protoOf(Svg).d2x = function (x, y, w, h, cls, extra) {
-  return this.a2x_1.t7('<rect x="' + n_1(this, x) + '" y="' + n_1(this, y) + '" width="' + n_1(this, w) + '" height="' + n_1(this, h) + '" class="' + cls + '" ' + extra + '/>');
+protoOf(Svg).g2x = function (x, y, w, h, cls, extra) {
+  return this.d2x_1.t7('<rect x="' + n_1(this, x) + '" y="' + n_1(this, y) + '" width="' + n_1(this, w) + '" height="' + n_1(this, h) + '" class="' + cls + '" ' + extra + '/>');
 };
-protoOf(Svg).e2x = function (x, y, w, h, cls, extra, $super) {
+protoOf(Svg).h2x = function (x, y, w, h, cls, extra, $super) {
   extra = extra === VOID ? '' : extra;
-  return $super === VOID ? this.d2x(x, y, w, h, cls, extra) : $super.d2x.call(this, x, y, w, h, cls, extra);
+  return $super === VOID ? this.g2x(x, y, w, h, cls, extra) : $super.g2x.call(this, x, y, w, h, cls, extra);
 };
-protoOf(Svg).f2x = function (cx, cy, r, cls, extra) {
-  return this.a2x_1.t7('<circle cx="' + n_1(this, cx) + '" cy="' + n_1(this, cy) + '" r="' + n_1(this, r) + '" class="' + cls + '" ' + extra + '/>');
+protoOf(Svg).i2x = function (cx, cy, r, cls, extra) {
+  return this.d2x_1.t7('<circle cx="' + n_1(this, cx) + '" cy="' + n_1(this, cy) + '" r="' + n_1(this, r) + '" class="' + cls + '" ' + extra + '/>');
 };
-protoOf(Svg).g2x = function (cx, cy, r, cls, extra, $super) {
+protoOf(Svg).j2x = function (cx, cy, r, cls, extra, $super) {
   extra = extra === VOID ? '' : extra;
-  return $super === VOID ? this.f2x(cx, cy, r, cls, extra) : $super.f2x.call(this, cx, cy, r, cls, extra);
+  return $super === VOID ? this.i2x(cx, cy, r, cls, extra) : $super.i2x.call(this, cx, cy, r, cls, extra);
 };
-protoOf(Svg).h2x = function (cx, cy, r, a1, a2, cls) {
+protoOf(Svg).k2x = function (cx, cy, r, a1, a2, cls) {
   // Inline function 'kotlin.math.cos' call
   var x = a1 * 3.141592653589793 / 180;
   var tmp = cx + r * Math.cos(x);
@@ -54186,42 +54378,42 @@ protoOf(Svg).h2x = function (cx, cy, r, a1, a2, cls) {
   var tmp$ret$3 = Math.sin(x_2);
   var p2 = to(tmp_0, cy + r * tmp$ret$3);
   var sweep = a2 > a1 ? 1 : 0;
-  this.a2x_1.t7('<path d="M' + n_1(this, p1.vb_1) + ' ' + n_1(this, p1.wb_1) + ' A' + n_1(this, r) + ' ' + n_1(this, r) + ' 0 0 ' + sweep + ' ' + n_1(this, p2.vb_1) + ' ' + n_1(this, p2.wb_1) + '" class="' + cls + '" fill="none" stroke-width="2"/>');
+  this.d2x_1.t7('<path d="M' + n_1(this, p1.vb_1) + ' ' + n_1(this, p1.wb_1) + ' A' + n_1(this, r) + ' ' + n_1(this, r) + ' 0 0 ' + sweep + ' ' + n_1(this, p2.vb_1) + ' ' + n_1(this, p2.wb_1) + '" class="' + cls + '" fill="none" stroke-width="2"/>');
 };
-protoOf(Svg).i2x = function (s, x, y, cls, size, bold) {
+protoOf(Svg).l2x = function (s, x, y, cls, size, bold) {
   var esc = replace_0(replace_0(s, '&', '&amp;'), '<', '&lt;');
-  this.a2x_1.t7('<text x="' + n_1(this, x) + '" y="' + n_1(this, y) + '" class="' + cls + '" font-size="' + n_1(this, size) + '" text-anchor="middle" dominant-baseline="central"');
+  this.d2x_1.t7('<text x="' + n_1(this, x) + '" y="' + n_1(this, y) + '" class="' + cls + '" font-size="' + n_1(this, size) + '" text-anchor="middle" dominant-baseline="central"');
   if (bold) {
-    this.a2x_1.t7(' font-weight="600"');
+    this.d2x_1.t7(' font-weight="600"');
   }
-  this.a2x_1.t7('>' + esc + '<\/text>');
+  this.d2x_1.t7('>' + esc + '<\/text>');
 };
-protoOf(Svg).j2x = function (s, x, y, cls, size, bold, $super) {
+protoOf(Svg).m2x = function (s, x, y, cls, size, bold, $super) {
   size = size === VOID ? 14.0 : size;
   bold = bold === VOID ? false : bold;
   var tmp;
   if ($super === VOID) {
-    this.i2x(s, x, y, cls, size, bold);
+    this.l2x(s, x, y, cls, size, bold);
     tmp = Unit_instance;
   } else {
-    tmp = $super.i2x.call(this, s, x, y, cls, size, bold);
+    tmp = $super.l2x.call(this, s, x, y, cls, size, bold);
   }
   return tmp;
 };
-protoOf(Svg).k2x = function () {
-  return '<svg class="vs" viewBox="0 0 ' + n_1(this, 460.0) + ' ' + n_1(this, this.z2w_1) + '" xmlns="http://www.w3.org/2000/svg" role="img">' + this.a2x_1.toString() + '<\/svg>';
+protoOf(Svg).n2x = function () {
+  return '<svg class="vs" viewBox="0 0 ' + n_1(this, 460.0) + ' ' + n_1(this, this.c2x_1) + '" xmlns="http://www.w3.org/2000/svg" role="img">' + this.d2x_1.toString() + '<\/svg>';
 };
-protoOf(Svg).l2x = function (x1, x2, y) {
-  this.c2x(x1, y, x2, y, 'vs-ink', 2.0);
+protoOf(Svg).o2x = function (x1, x2, y) {
+  this.f2x(x1, y, x2, y, 'vs-ink', 2.0);
   var hx = x1 + 6;
   while (hx < x2) {
-    this.c2x(hx, y, hx - 7, y + 7, 'vs-ink soft', 1.5);
+    this.f2x(hx, y, hx - 7, y + 7, 'vs-ink soft', 1.5);
     hx = hx + 18;
   }
 };
-protoOf(Svg).m2x = function (cx, top, bottom, w, patternCls) {
+protoOf(Svg).p2x = function (cx, top, bottom, w, patternCls) {
   var left = cx - w / 2;
-  this.d2x(left, top, w, bottom - top, 'vs-fill vs-strong', 'stroke-width="2"');
+  this.g2x(left, top, w, bottom - top, 'vs-fill vs-strong', 'stroke-width="2"');
   var seg = (bottom - top) / 10;
   var progression = step(until_0(0, 10), 2);
   var inductionVariable = progression.h1_1;
@@ -54231,41 +54423,41 @@ protoOf(Svg).m2x = function (cx, top, bottom, w, patternCls) {
     do {
       var i = inductionVariable;
       inductionVariable = inductionVariable + step_0 | 0;
-      this.e2x(left + 2, top + i * seg + 2, w / 2 - 2, seg - 4, patternCls);
+      this.h2x(left + 2, top + i * seg + 2, w / 2 - 2, seg - 4, patternCls);
     }
      while (!(i === last));
 };
-protoOf(Svg).n2x = function (cx, top, bottom, w, patternCls, $super) {
+protoOf(Svg).q2x = function (cx, top, bottom, w, patternCls, $super) {
   patternCls = patternCls === VOID ? 'vs-strong-fill' : patternCls;
   var tmp;
   if ($super === VOID) {
-    this.m2x(cx, top, bottom, w, patternCls);
+    this.p2x(cx, top, bottom, w, patternCls);
     tmp = Unit_instance;
   } else {
-    tmp = $super.m2x.call(this, cx, top, bottom, w, patternCls);
+    tmp = $super.p2x.call(this, cx, top, bottom, w, patternCls);
   }
   return tmp;
 };
-protoOf(Svg).o2x = function (x, axisY, groundY) {
+protoOf(Svg).r2x = function (x, axisY, groundY) {
   var bw = 34.0;
   var bh = 12.0;
-  this.c2x(x, axisY + bh / 2, x - 18, groundY, 'vs-strong', 3.0);
-  this.c2x(x, axisY + bh / 2, x + 18, groundY, 'vs-strong', 3.0);
-  this.c2x(x, axisY + bh / 2, x + 4, groundY, 'vs-strong soft', 3.0);
-  this.d2x(x - bw / 2, axisY - bh / 2, bw, bh, 'vs-accent-fill vs-strong', 'stroke-width="2"');
-  this.e2x(x - bw / 2 - 5, axisY - 4, 5.0, 8.0, 'vs-strong-fill');
-  this.g2x(x, axisY - bh / 2 - 6, 4.0, 'vs-accent-fill');
+  this.f2x(x, axisY + bh / 2, x - 18, groundY, 'vs-strong', 3.0);
+  this.f2x(x, axisY + bh / 2, x + 18, groundY, 'vs-strong', 3.0);
+  this.f2x(x, axisY + bh / 2, x + 4, groundY, 'vs-strong soft', 3.0);
+  this.g2x(x - bw / 2, axisY - bh / 2, bw, bh, 'vs-accent-fill vs-strong', 'stroke-width="2"');
+  this.h2x(x - bw / 2 - 5, axisY - 4, 5.0, 8.0, 'vs-strong-fill');
+  this.j2x(x, axisY - bh / 2 - 6, 4.0, 'vs-accent-fill');
 };
-protoOf(Svg).p2x = function (x1, x2, y, label) {
-  this.c2x(x1, y, x2, y, 'vs-ink', 1.5);
-  this.c2x(x1, y - 5, x1, y + 5, 'vs-ink', 1.5);
-  this.c2x(x2, y - 5, x2, y + 5, 'vs-ink', 1.5);
-  this.j2x(label, (x1 + x2) / 2, y - 12, 'vs-ink-text', 13.0);
+protoOf(Svg).s2x = function (x1, x2, y, label) {
+  this.f2x(x1, y, x2, y, 'vs-ink', 1.5);
+  this.f2x(x1, y - 5, x1, y + 5, 'vs-ink', 1.5);
+  this.f2x(x2, y - 5, x2, y + 5, 'vs-ink', 1.5);
+  this.m2x(label, (x1 + x2) / 2, y - 12, 'vs-ink-text', 13.0);
 };
-protoOf(Svg).q2x = function (cx, cy, r, bubble) {
-  this.f2x(cx, cy, r, 'vs-fill vs-strong', 'stroke-width="3"');
-  this.f2x(cx, cy, r * 0.42, 'vs-strong soft', 'fill="none" stroke-width="2"');
-  this.g2x(cx + bubble, cy, r * 0.38, 'vs-accent-fill soft');
+protoOf(Svg).t2x = function (cx, cy, r, bubble) {
+  this.i2x(cx, cy, r, 'vs-fill vs-strong', 'stroke-width="3"');
+  this.i2x(cx, cy, r * 0.42, 'vs-strong soft', 'fill="none" stroke-width="2"');
+  this.j2x(cx + bubble, cy, r * 0.38, 'vs-accent-fill soft');
 };
 function Stage_OVERVIEW_getInstance() {
   Stage_initEntries();
@@ -54280,9 +54472,9 @@ function Stage_NEAR_ROD_getInstance() {
   return Stage_NEAR_ROD_instance;
 }
 function VerificationSchemes() {
-  this.i2m_1 = 460.0;
+  this.l2m_1 = 460.0;
 }
-protoOf(VerificationSchemes).j2m = function (stage) {
+protoOf(VerificationSchemes).m2m = function (stage) {
   // Inline function 'kotlin.run' call
   var $this$run = new Svg(230.0);
   var w = 460.0;
@@ -54295,40 +54487,40 @@ protoOf(VerificationSchemes).j2m = function (stage) {
   var rw = 16.0;
   var midX = (ax + bx) / 2;
   var nearX = ax + (bx - ax) * 0.14;
-  $this$run.l2x(0.0, w, groundY);
-  $this$run.n2x(ax, rodTop, groundY, rw);
-  $this$run.n2x(bx, rodTop, groundY, rw);
-  $this$run.i2x('A', ax, groundY + 16, 'vs-strong-text', 15.0, true);
-  $this$run.i2x('B', bx, groundY + 16, 'vs-strong-text', 15.0, true);
-  $this$run.b2x(ax, axisY, bx, axisY, 'vs-accent soft', 2.0, true);
+  $this$run.o2x(0.0, w, groundY);
+  $this$run.q2x(ax, rodTop, groundY, rw);
+  $this$run.q2x(bx, rodTop, groundY, rw);
+  $this$run.l2x('A', ax, groundY + 16, 'vs-strong-text', 15.0, true);
+  $this$run.l2x('B', bx, groundY + 16, 'vs-strong-text', 15.0, true);
+  $this$run.e2x(ax, axisY, bx, axisY, 'vs-accent soft', 2.0, true);
   if (!stage.equals(Stage_NEAR_ROD_getInstance())) {
-    $this$run.o2x(midX, axisY, groundY);
-    $this$run.i2x('C', midX, axisY - h * 0.15, 'vs-strong-text', 15.0, true);
+    $this$run.r2x(midX, axisY, groundY);
+    $this$run.l2x('C', midX, axisY - h * 0.15, 'vs-strong-text', 15.0, true);
   }
   if (!stage.equals(Stage_MIDDLE_getInstance())) {
-    $this$run.o2x(nearX, axisY, groundY);
-    $this$run.i2x('D', nearX, axisY - h * 0.15, 'vs-strong-text', 15.0, true);
+    $this$run.r2x(nearX, axisY, groundY);
+    $this$run.l2x('D', nearX, axisY - h * 0.15, 'vs-strong-text', 15.0, true);
   }
   var dimY = groundY + h * 0.24;
   switch (stage.m2_1) {
     case 0:
-      $this$run.p2x(ax, bx, dimY, '40\u201360 \u043C');
+      $this$run.s2x(ax, bx, dimY, '40\u201360 \u043C');
       break;
     case 1:
-      $this$run.p2x(ax, midX, dimY, '\u0440\u0430\u0432\u043D\u044B\u0435 \u043F\u043B\u0435\u0447\u0438');
-      $this$run.p2x(midX, bx, dimY, '\u2248 20\u201330 \u043C');
+      $this$run.s2x(ax, midX, dimY, '\u0440\u0430\u0432\u043D\u044B\u0435 \u043F\u043B\u0435\u0447\u0438');
+      $this$run.s2x(midX, bx, dimY, '\u2248 20\u201330 \u043C');
       break;
     case 2:
-      $this$run.p2x(ax, nearX, dimY, '6\u20138 \u043C');
-      $this$run.p2x(nearX, bx, dimY, '\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0435');
+      $this$run.s2x(ax, nearX, dimY, '6\u20138 \u043C');
+      $this$run.s2x(nearX, bx, dimY, '\u043E\u0441\u0442\u0430\u043B\u044C\u043D\u043E\u0435');
       break;
     default:
       noWhenBranchMatchedException();
       break;
   }
-  return $this$run.k2x();
+  return $this$run.n2x();
 };
-protoOf(VerificationSchemes).k2m = function (angleSec, toleranceSec) {
+protoOf(VerificationSchemes).n2m = function (angleSec, toleranceSec) {
   // Inline function 'kotlin.run' call
   var $this$run = new Svg(190.0);
   var w = 460.0;
@@ -54337,10 +54529,10 @@ protoOf(VerificationSchemes).k2m = function (angleSec, toleranceSec) {
   var axisY = h * 0.42;
   var ix = w * 0.13;
   var rx = w * 0.88;
-  $this$run.c2x(0.0, groundY, w, groundY, 'vs-ink', 2.0);
-  $this$run.n2x(rx, h * 0.08, groundY, 16.0);
-  $this$run.o2x(ix, axisY, groundY);
-  $this$run.b2x(ix, axisY, rx, axisY, 'vs-ink', 2.0, true);
+  $this$run.f2x(0.0, groundY, w, groundY, 'vs-ink', 2.0);
+  $this$run.q2x(rx, h * 0.08, groundY, 16.0);
+  $this$run.r2x(ix, axisY, groundY);
+  $this$run.e2x(ix, axisY, rx, axisY, 'vs-ink', 2.0, true);
   var tmp;
   if (toleranceSec > 0) {
     // Inline function 'kotlin.math.abs' call
@@ -54357,24 +54549,24 @@ protoOf(VerificationSchemes).k2m = function (angleSec, toleranceSec) {
   // Inline function 'kotlin.math.sign' call
   var visual = tmp_1 * -sign(angleSec);
   var tiltY = axisY + visual;
-  $this$run.c2x(ix, axisY, rx, tiltY, 'vs-accent', 3.0);
+  $this$run.f2x(ix, axisY, rx, tiltY, 'vs-accent', 3.0);
   var lx = ix + (rx - ix) * 0.55;
   var ty = axisY + (tiltY - axisY) * (lx - ix) / (rx - ix);
   var up = visual <= 0 ? -1.0 : 1.0;
-  $this$run.j2x('\u0432\u0438\u0437\u0438\u0440\u043D\u0430\u044F \u043E\u0441\u044C', lx, ty + up * 16, 'vs-accent-text', 13.0);
-  $this$run.j2x('\u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442', lx, axisY - up * 16, 'vs-ink-text', 13.0);
+  $this$run.m2x('\u0432\u0438\u0437\u0438\u0440\u043D\u0430\u044F \u043E\u0441\u044C', lx, ty + up * 16, 'vs-accent-text', 13.0);
+  $this$run.m2x('\u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442', lx, axisY - up * 16, 'vs-ink-text', 13.0);
   // Inline function 'kotlin.math.abs' call
   if (Math.abs(visual) > 1) {
     var mx = rx - 14;
-    $this$run.c2x(mx, axisY, mx, tiltY, 'vs-accent', 3.0);
-    $this$run.c2x(mx - 5, axisY, mx + 5, axisY, 'vs-accent', 2.0);
-    $this$run.c2x(mx - 5, tiltY, mx + 5, tiltY, 'vs-accent', 2.0);
-    $this$run.i2x('\u0394', mx - 22, (axisY + tiltY) / 2, 'vs-accent-text', 15.0, true);
+    $this$run.f2x(mx, axisY, mx, tiltY, 'vs-accent', 3.0);
+    $this$run.f2x(mx - 5, axisY, mx + 5, axisY, 'vs-accent', 2.0);
+    $this$run.f2x(mx - 5, tiltY, mx + 5, tiltY, 'vs-accent', 2.0);
+    $this$run.l2x('\u0394', mx - 22, (axisY + tiltY) / 2, 'vs-accent-text', 15.0, true);
   }
-  $this$run.j2x('\u043D\u0430\u043A\u043B\u043E\u043D \u043F\u043E\u043A\u0430\u0437\u0430\u043D \u0441 \u0443\u0432\u0435\u043B\u0438\u0447\u0435\u043D\u0438\u0435\u043C', w / 2, h - 10, 'vs-ink-text', 12.0);
-  return $this$run.k2x();
+  $this$run.m2x('\u043D\u0430\u043A\u043B\u043E\u043D \u043F\u043E\u043A\u0430\u0437\u0430\u043D \u0441 \u0443\u0432\u0435\u043B\u0438\u0447\u0435\u043D\u0438\u0435\u043C', w / 2, h - 10, 'vs-ink-text', 12.0);
+  return $this$run.n2x();
 };
-protoOf(VerificationSchemes).l2m = function () {
+protoOf(VerificationSchemes).o2m = function () {
   // Inline function 'kotlin.run' call
   var $this$run = new Svg(190.0);
   var w = 460.0;
@@ -54386,20 +54578,20 @@ protoOf(VerificationSchemes).l2m = function () {
   var cy = h * 0.42;
   var lx = w * 0.26;
   var rx = w * 0.74;
-  $this$run.q2x(lx, cy, r, 0.0);
-  $this$run.q2x(rx, cy, r, r * 0.45);
-  $this$run.j2x('\u0434\u043E \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430', lx, cy + r + 18, 'vs-ink-text', 13.0);
-  $this$run.j2x('\u043F\u043E\u0441\u043B\u0435 \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430', rx, cy + r + 18, 'vs-ink-text', 13.0);
-  $this$run.j2x('\u0441\u043F\u0440\u0430\u0432\u0430 \u043F\u0443\u0437\u044B\u0440\u0451\u043A \u0443\u0448\u0451\u043B \u0438\u0437 \u043D\u0443\u043B\u044C-\u043F\u0443\u043D\u043A\u0442\u0430', w / 2, h - 12, 'vs-ink-text', 13.0);
+  $this$run.t2x(lx, cy, r, 0.0);
+  $this$run.t2x(rx, cy, r, r * 0.45);
+  $this$run.m2x('\u0434\u043E \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430', lx, cy + r + 18, 'vs-ink-text', 13.0);
+  $this$run.m2x('\u043F\u043E\u0441\u043B\u0435 \u043F\u043E\u0432\u043E\u0440\u043E\u0442\u0430', rx, cy + r + 18, 'vs-ink-text', 13.0);
+  $this$run.m2x('\u0441\u043F\u0440\u0430\u0432\u0430 \u043F\u0443\u0437\u044B\u0440\u0451\u043A \u0443\u0448\u0451\u043B \u0438\u0437 \u043D\u0443\u043B\u044C-\u043F\u0443\u043D\u043A\u0442\u0430', w / 2, h - 12, 'vs-ink-text', 13.0);
   var from = lx + r + 12;
   var to = rx - r - 12;
-  $this$run.c2x(from, cy, to, cy, 'vs-accent', 3.0);
-  $this$run.c2x(to, cy, to - 10, cy - 7, 'vs-accent', 3.0);
-  $this$run.c2x(to, cy, to - 10, cy + 7, 'vs-accent', 3.0);
-  $this$run.i2x('180\xB0', (from + to) / 2, cy - 16, 'vs-accent-text', 14.0, true);
-  return $this$run.k2x();
+  $this$run.f2x(from, cy, to, cy, 'vs-accent', 3.0);
+  $this$run.f2x(to, cy, to - 10, cy - 7, 'vs-accent', 3.0);
+  $this$run.f2x(to, cy, to - 10, cy + 7, 'vs-accent', 3.0);
+  $this$run.l2x('180\xB0', (from + to) / 2, cy - 16, 'vs-accent-text', 14.0, true);
+  return $this$run.n2x();
 };
-protoOf(VerificationSchemes).m2m = function () {
+protoOf(VerificationSchemes).p2m = function () {
   // Inline function 'kotlin.run' call
   var $this$run = new Svg(190.0);
   var w = 460.0;
@@ -54410,16 +54602,16 @@ protoOf(VerificationSchemes).m2m = function () {
   // Inline function 'kotlin.math.min' call
   var b = w * 0.26;
   var r = Math.min(tmp0, b);
-  $this$run.f2x(cx, cy, r, 'vs-strong', 'fill="none" stroke-width="3"');
-  $this$run.c2x(cx - r, cy, cx + r, cy, 'vs-strong soft', 2.0);
-  $this$run.c2x(cx, cy - r, cx, cy + r, 'vs-strong soft', 2.0);
-  $this$run.g2x(cx - r * 0.6, cy, 5.0, 'vs-accent-fill');
-  $this$run.g2x(cx + r * 0.6, cy - r * 0.22, 5.0, 'vs-accent-fill soft');
-  $this$run.b2x(cx - r * 0.6, cy, cx + r * 0.6, cy - r * 0.22, 'vs-accent soft', 2.0, true);
-  $this$run.j2x('\u0442\u043E\u0447\u043A\u0430 \u0441\u043E\u0448\u043B\u0430 \u0441 \u043D\u0438\u0442\u0438', cx, cy + r + 20, 'vs-ink-text', 13.0);
-  return $this$run.k2x();
+  $this$run.i2x(cx, cy, r, 'vs-strong', 'fill="none" stroke-width="3"');
+  $this$run.f2x(cx - r, cy, cx + r, cy, 'vs-strong soft', 2.0);
+  $this$run.f2x(cx, cy - r, cx, cy + r, 'vs-strong soft', 2.0);
+  $this$run.j2x(cx - r * 0.6, cy, 5.0, 'vs-accent-fill');
+  $this$run.j2x(cx + r * 0.6, cy - r * 0.22, 5.0, 'vs-accent-fill soft');
+  $this$run.e2x(cx - r * 0.6, cy, cx + r * 0.6, cy - r * 0.22, 'vs-accent soft', 2.0, true);
+  $this$run.m2x('\u0442\u043E\u0447\u043A\u0430 \u0441\u043E\u0448\u043B\u0430 \u0441 \u043D\u0438\u0442\u0438', cx, cy + r + 20, 'vs-ink-text', 13.0);
+  return $this$run.n2x();
 };
-protoOf(VerificationSchemes).n2m = function (nominalLabel) {
+protoOf(VerificationSchemes).q2m = function (nominalLabel) {
   // Inline function 'kotlin.run' call
   var $this$run = new Svg(230.0);
   var w = 460.0;
@@ -54430,22 +54622,22 @@ protoOf(VerificationSchemes).n2m = function (nominalLabel) {
   var bx = w * 0.34;
   var rx = w * 0.66;
   var sightY = h * 0.4;
-  $this$run.l2x(w * 0.1, w * 0.9, groundY);
-  $this$run.n2x(bx, rodTop, groundY, rw);
-  $this$run.m2x(rx, rodTop, groundY, rw, 'vs-red-fill');
-  $this$run.j2x('\u0447\u0451\u0440\u043D\u0430\u044F \u0441\u0442\u043E\u0440\u043E\u043D\u0430', bx, rodTop - h * 0.07, 'vs-strong-text', 13.0);
-  $this$run.j2x('\u043A\u0440\u0430\u0441\u043D\u0430\u044F \u0441\u0442\u043E\u0440\u043E\u043D\u0430', rx, rodTop - h * 0.07, 'vs-red-text', 13.0);
-  $this$run.b2x(w * 0.06, sightY, w * 0.94, sightY, 'vs-accent', 2.0, true);
-  $this$run.j2x('\u043E\u0434\u0438\u043D \u0432\u0438\u0437\u0438\u0440\u043D\u044B\u0439 \u043B\u0443\u0447', w / 2, sightY - h * 0.07, 'vs-accent-text', 12.0);
-  $this$run.i2x('a\u0447', bx - rw - 6, sightY + h * 0.07, 'vs-strong-text', 14.0, true);
-  $this$run.i2x('a\u043A', rx - rw - 6, sightY + h * 0.07, 'vs-red-text', 14.0, true);
-  $this$run.i2x('0', bx, groundY + h * 0.08, 'vs-strong-text', 14.0, true);
-  $this$run.i2x(nominalLabel, rx, groundY + h * 0.08, 'vs-red-text', 14.0, true);
-  $this$run.j2x('\u043E\u0442\u0441\u0447\u0451\u0442 \u0443 \u043F\u044F\u0442\u043A\u0438', w / 2, groundY + h * 0.08, 'vs-ink-text', 12.0);
-  $this$run.j2x('a\u043A \u2212 a\u0447 = \u0440\u0430\u0437\u043D\u043E\u0441\u0442\u044C \u043F\u044F\u0442\u043E\u043A', w / 2, h - h * 0.05, 'vs-ink-text', 13.0);
-  return $this$run.k2x();
+  $this$run.o2x(w * 0.1, w * 0.9, groundY);
+  $this$run.q2x(bx, rodTop, groundY, rw);
+  $this$run.p2x(rx, rodTop, groundY, rw, 'vs-red-fill');
+  $this$run.m2x('\u0447\u0451\u0440\u043D\u0430\u044F \u0441\u0442\u043E\u0440\u043E\u043D\u0430', bx, rodTop - h * 0.07, 'vs-strong-text', 13.0);
+  $this$run.m2x('\u043A\u0440\u0430\u0441\u043D\u0430\u044F \u0441\u0442\u043E\u0440\u043E\u043D\u0430', rx, rodTop - h * 0.07, 'vs-red-text', 13.0);
+  $this$run.e2x(w * 0.06, sightY, w * 0.94, sightY, 'vs-accent', 2.0, true);
+  $this$run.m2x('\u043E\u0434\u0438\u043D \u0432\u0438\u0437\u0438\u0440\u043D\u044B\u0439 \u043B\u0443\u0447', w / 2, sightY - h * 0.07, 'vs-accent-text', 12.0);
+  $this$run.l2x('a\u0447', bx - rw - 6, sightY + h * 0.07, 'vs-strong-text', 14.0, true);
+  $this$run.l2x('a\u043A', rx - rw - 6, sightY + h * 0.07, 'vs-red-text', 14.0, true);
+  $this$run.l2x('0', bx, groundY + h * 0.08, 'vs-strong-text', 14.0, true);
+  $this$run.l2x(nominalLabel, rx, groundY + h * 0.08, 'vs-red-text', 14.0, true);
+  $this$run.m2x('\u043E\u0442\u0441\u0447\u0451\u0442 \u0443 \u043F\u044F\u0442\u043A\u0438', w / 2, groundY + h * 0.08, 'vs-ink-text', 12.0);
+  $this$run.m2x('a\u043A \u2212 a\u0447 = \u0440\u0430\u0437\u043D\u043E\u0441\u0442\u044C \u043F\u044F\u0442\u043E\u043A', w / 2, h - h * 0.05, 'vs-ink-text', 13.0);
+  return $this$run.n2x();
 };
-protoOf(VerificationSchemes).o2m = function () {
+protoOf(VerificationSchemes).r2m = function () {
   // Inline function 'kotlin.run' call
   var $this$run = new Svg(220.0);
   var w = 460.0;
@@ -54454,37 +54646,37 @@ protoOf(VerificationSchemes).o2m = function () {
   var oy = h * 0.54;
   var ex = w * 0.86;
   var ey = oy - h * 0.28;
-  $this$run.c2x(ox, h * 0.12, ox, h * 0.84, 'vs-strong', 3.0);
-  $this$run.j2x('\u043E\u0441\u044C \u0432\u0440\u0430\u0449\u0435\u043D\u0438\u044F \u0442\u0440\u0443\u0431\u044B', w * 0.4, h * 0.14, 'vs-ink-text', 12.0);
+  $this$run.f2x(ox, h * 0.12, ox, h * 0.84, 'vs-strong', 3.0);
+  $this$run.m2x('\u043E\u0441\u044C \u0432\u0440\u0430\u0449\u0435\u043D\u0438\u044F \u0442\u0440\u0443\u0431\u044B', w * 0.4, h * 0.14, 'vs-ink-text', 12.0);
   // Inline function 'kotlin.math.min' call
   var sq = Math.min(w, h) * 0.05;
-  $this$run.c2x(ox, oy + sq, ox + sq, oy + sq, 'vs-ink', 2.0);
-  $this$run.c2x(ox + sq, oy + sq, ox + sq, oy, 'vs-ink', 2.0);
-  $this$run.b2x(ox, oy, ex, oy, 'vs-ink', 2.0, true);
-  $this$run.j2x('\u27C2 \u043E\u0441\u0438 \u0442\u0440\u0443\u0431\u044B', w * 0.68, oy + h * 0.08, 'vs-ink-text', 13.0);
-  $this$run.c2x(ox, oy, ex, ey, 'vs-accent', 3.0);
+  $this$run.f2x(ox, oy + sq, ox + sq, oy + sq, 'vs-ink', 2.0);
+  $this$run.f2x(ox + sq, oy + sq, ox + sq, oy, 'vs-ink', 2.0);
+  $this$run.e2x(ox, oy, ex, oy, 'vs-ink', 2.0, true);
+  $this$run.m2x('\u27C2 \u043E\u0441\u0438 \u0442\u0440\u0443\u0431\u044B', w * 0.68, oy + h * 0.08, 'vs-ink-text', 13.0);
+  $this$run.f2x(ox, oy, ex, ey, 'vs-accent', 3.0);
   var mx = ox + (ex - ox) * 0.6;
   var my = oy + (ey - oy) * 0.6;
-  $this$run.j2x('\u0432\u0438\u0437\u0438\u0440\u043D\u0430\u044F \u043E\u0441\u044C', mx, my - h * 0.07, 'vs-accent-text', 13.0);
-  $this$run.g2x(ex, ey, 6.0, 'vs-accent-fill');
-  $this$run.i2x('\u041C', ex + w * 0.04, ey, 'vs-strong-text', 15.0, true);
+  $this$run.m2x('\u0432\u0438\u0437\u0438\u0440\u043D\u0430\u044F \u043E\u0441\u044C', mx, my - h * 0.07, 'vs-accent-text', 13.0);
+  $this$run.j2x(ex, ey, 6.0, 'vs-accent-fill');
+  $this$run.l2x('\u041C', ex + w * 0.04, ey, 'vs-strong-text', 15.0, true);
   var tmp0 = oy - ey;
   // Inline function 'kotlin.math.atan2' call
   var x = ex - ox;
   var tilt = Math.atan2(tmp0, x) * 180 / 3.141592653589793;
   var ar = (ex - ox) * 0.34;
-  $this$run.h2x(ox, oy, ar, -tilt, 0.0, 'vs-accent');
+  $this$run.k2x(ox, oy, ar, -tilt, 0.0, 'vs-accent');
   var cr = ar + h * 0.06;
   var ca = -tilt / 2 * 3.141592653589793 / 180;
   // Inline function 'kotlin.math.cos' call
   var tmp = ox + cr * Math.cos(ca);
   // Inline function 'kotlin.math.sin' call
   var tmp$ret$3 = Math.sin(ca);
-  $this$run.i2x('C', tmp, oy + cr * tmp$ret$3, 'vs-accent-text', 15.0, true);
-  $this$run.j2x('\u043E\u0442\u0441\u0447\u0451\u0442\u044B \u041A\u041B \u0438 \u041A\u041F \u043E\u0442\u043B\u0438\u0447\u0430\u044E\u0442\u0441\u044F \u043D\u0430 180\xB0 + 2C', w / 2, h - h * 0.04, 'vs-ink-text', 12.0);
-  return $this$run.k2x();
+  $this$run.l2x('C', tmp, oy + cr * tmp$ret$3, 'vs-accent-text', 15.0, true);
+  $this$run.m2x('\u043E\u0442\u0441\u0447\u0451\u0442\u044B \u041A\u041B \u0438 \u041A\u041F \u043E\u0442\u043B\u0438\u0447\u0430\u044E\u0442\u0441\u044F \u043D\u0430 180\xB0 + 2C', w / 2, h - h * 0.04, 'vs-ink-text', 12.0);
+  return $this$run.n2x();
 };
-protoOf(VerificationSchemes).p2m = function () {
+protoOf(VerificationSchemes).s2m = function () {
   // Inline function 'kotlin.run' call
   var $this$run = new Svg(250.0);
   var w = 460.0;
@@ -54497,27 +54689,27 @@ protoOf(VerificationSchemes).p2m = function () {
   var r = Math.min(tmp0, b);
   var nu = 20.0;
   var mo = 7.0;
-  $this$run.f2x(ox, oy, r, 'vs-strong', 'fill="none" stroke-width="3"');
-  $this$run.g2x(ox, oy, 4.0, 'vs-strong-fill');
-  $this$run.b2x(ox - r * 1.3, oy, w * 0.96, oy, 'vs-ink', 2.0, true);
-  $this$run.j2x('\u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442', w * 0.82, oy + h * 0.07, 'vs-ink-text', 13.0);
+  $this$run.i2x(ox, oy, r, 'vs-strong', 'fill="none" stroke-width="3"');
+  $this$run.j2x(ox, oy, 4.0, 'vs-strong-fill');
+  $this$run.e2x(ox - r * 1.3, oy, w * 0.96, oy, 'vs-ink', 2.0, true);
+  $this$run.m2x('\u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442', w * 0.82, oy + h * 0.07, 'vs-ink-text', 13.0);
   var dx = w * 0.94;
   var tmp = dx - ox;
   // Inline function 'kotlin.math.tan' call
   var x = nu * 3.141592653589793 / 180;
   var dy = oy - tmp * Math.tan(x);
-  $this$run.c2x(ox, oy, dx, dy, 'vs-accent', 3.0);
+  $this$run.f2x(ox, oy, dx, dy, 'vs-accent', 3.0);
   var tw = r * 1.3;
   // Inline function 'kotlin.math.max' call
   var b_0 = h * 0.035;
   var th = Math.max(10.0, b_0);
-  $this$run.a2x_1.t7('<g transform="rotate(' + -nu + ' ' + ox + ' ' + oy + ')">');
-  $this$run.d2x(ox - tw / 2, oy - th / 2, tw, th, 'vs-accent-fill vs-strong', 'stroke-width="2"');
-  $this$run.a2x_1.t7('<\/g>');
-  $this$run.g2x(dx, dy, 6.0, 'vs-accent-fill');
-  $this$run.i2x('\u041C', dx - w * 0.04, dy - h * 0.05, 'vs-strong-text', 15.0, true);
+  $this$run.d2x_1.t7('<g transform="rotate(' + -nu + ' ' + ox + ' ' + oy + ')">');
+  $this$run.g2x(ox - tw / 2, oy - th / 2, tw, th, 'vs-accent-fill vs-strong', 'stroke-width="2"');
+  $this$run.d2x_1.t7('<\/g>');
+  $this$run.j2x(dx, dy, 6.0, 'vs-accent-fill');
+  $this$run.l2x('\u041C', dx - w * 0.04, dy - h * 0.05, 'vs-strong-text', 15.0, true);
   var nr = r * 1.75;
-  $this$run.h2x(ox, oy, nr, -nu, 0.0, 'vs-accent');
+  $this$run.k2x(ox, oy, nr, -nu, 0.0, 'vs-accent');
   var na = -nu / 2 * 3.141592653589793 / 180;
   var tmp_0 = nr + h * 0.05;
   // Inline function 'kotlin.math.cos' call
@@ -54525,7 +54717,7 @@ protoOf(VerificationSchemes).p2m = function () {
   var tmp_2 = nr + h * 0.05;
   // Inline function 'kotlin.math.sin' call
   var tmp$ret$4 = Math.sin(na);
-  $this$run.i2x('\u03BD', tmp_1, oy + tmp_2 * tmp$ret$4, 'vs-accent-text', 15.0, true);
+  $this$run.l2x('\u03BD', tmp_1, oy + tmp_2 * tmp$ret$4, 'vs-accent-text', 15.0, true);
   var ma = mo * 3.141592653589793 / 180;
   var tmp_3 = r * 1.02;
   // Inline function 'kotlin.math.cos' call
@@ -54539,18 +54731,18 @@ protoOf(VerificationSchemes).p2m = function () {
   var tmp_9 = r * 1.5;
   // Inline function 'kotlin.math.sin' call
   var tmp$ret$8 = Math.sin(ma);
-  $this$run.c2x(tmp_4, tmp_6, tmp_8, oy + tmp_9 * tmp$ret$8, 'vs-red', 3.0);
-  $this$run.h2x(ox, oy, r * 1.2, 0.0, mo, 'vs-red');
-  $this$run.i2x('\u041C\u041E', ox + r * 1.35, oy + h * 0.09, 'vs-red-text', 13.0, true);
-  $this$run.j2x('\u043D\u0443\u043B\u044C \u043A\u0440\u0443\u0433\u0430 \u0443\u0448\u0451\u043B \u043E\u0442 \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430 \u2014 \u043F\u043E\u043A\u0430\u0437\u0430\u043D\u043E \u0441 \u0443\u0432\u0435\u043B\u0438\u0447\u0435\u043D\u0438\u0435\u043C', w / 2, h - h * 0.05, 'vs-ink-text', 12.0);
-  return $this$run.k2x();
+  $this$run.f2x(tmp_4, tmp_6, tmp_8, oy + tmp_9 * tmp$ret$8, 'vs-red', 3.0);
+  $this$run.k2x(ox, oy, r * 1.2, 0.0, mo, 'vs-red');
+  $this$run.l2x('\u041C\u041E', ox + r * 1.35, oy + h * 0.09, 'vs-red-text', 13.0, true);
+  $this$run.m2x('\u043D\u0443\u043B\u044C \u043A\u0440\u0443\u0433\u0430 \u0443\u0448\u0451\u043B \u043E\u0442 \u0433\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430 \u2014 \u043F\u043E\u043A\u0430\u0437\u0430\u043D\u043E \u0441 \u0443\u0432\u0435\u043B\u0438\u0447\u0435\u043D\u0438\u0435\u043C', w / 2, h - h * 0.05, 'vs-ink-text', 12.0);
+  return $this$run.n2x();
 };
 var VerificationSchemes_instance;
 function VerificationSchemes_getInstance() {
   return VerificationSchemes_instance;
 }
 function _get_crcTable__1edftb($this) {
-  var tmp0 = $this.u2t_1;
+  var tmp0 = $this.x2t_1;
   var tmp = KProperty1;
   // Inline function 'kotlin.getValue' call
   getPropertyCallableRef('crcTable', 1, tmp, Zip$_get_crcTable_$ref_o5pk3(), null);
@@ -54569,11 +54761,11 @@ function deflate($this, data) {
   return tmp0.then(onFulfilled);
 }
 function Entry(name, crc, size, data, method) {
-  this.r2x_1 = name;
-  this.s2x_1 = crc;
-  this.t2x_1 = size;
-  this.u2x_1 = data;
-  this.v2x_1 = method;
+  this.u2x_1 = name;
+  this.v2x_1 = crc;
+  this.w2x_1 = size;
+  this.x2x_1 = data;
+  this.y2x_1 = method;
 }
 function assemble_0($this, entries) {
   var parts = [];
@@ -54587,20 +54779,20 @@ function assemble_0($this, entries) {
   var _iterator__ex2g4s = entries.j();
   while (_iterator__ex2g4s.k()) {
     var element = _iterator__ex2g4s.l();
-    var tmp = element.r2x_1.length;
+    var tmp = element.u2x_1.length;
     var nameLen = numberToInt(isNumber(tmp) ? tmp : THROW_CCE());
-    var tmp_0 = element.u2x_1.length;
+    var tmp_0 = element.x2x_1.length;
     var dataLen = numberToInt(isNumber(tmp_0) ? tmp_0 : THROW_CCE());
     var tmp_1 = Zip_getInstance();
     var tmp_2 = 30 + nameLen | 0;
     var local = header(tmp_1, tmp_2, Zip$assemble$lambda(element, dosTime, dosDate, dataLen, nameLen));
-    local.set(element.r2x_1, 30);
+    local.set(element.u2x_1, 30);
     parts.push(local);
-    parts.push(element.u2x_1);
+    parts.push(element.x2x_1);
     var tmp_3 = Zip_getInstance();
     var tmp_4 = 46 + nameLen | 0;
     var c = header(tmp_3, tmp_4, Zip$assemble$lambda_0(element, dosTime, dosDate, dataLen, nameLen, offset));
-    c.set(element.r2x_1, 46);
+    c.set(element.u2x_1, 46);
     central.push(c);
     offset._v = offset._v + ((30 + nameLen | 0) + dataLen | 0) | 0;
     centralSize._v = centralSize._v + (46 + nameLen | 0) | 0;
@@ -54655,7 +54847,7 @@ function Zip$build$lambda($bytes, $encoder, $name) {
       tmp_0 = false;
     }
     var useDeflate = tmp_0;
-    return new Entry($encoder.encode($name), Zip_getInstance().w2x($bytes), size, useDeflate ? packed : $bytes, useDeflate ? 8 : 0);
+    return new Entry($encoder.encode($name), Zip_getInstance().z2x($bytes), size, useDeflate ? packed : $bytes, useDeflate ? 8 : 0);
   };
 }
 function Zip$build$lambda_0(entries) {
@@ -54666,12 +54858,12 @@ function Zip$assemble$lambda($e, $dosTime, $dosDate, $dataLen, $nameLen) {
     v.setUint32(0, 67324752, true);
     v.setUint16(4, 20, true);
     v.setUint16(6, 2048, true);
-    v.setUint16(8, $e.v2x_1, true);
+    v.setUint16(8, $e.y2x_1, true);
     v.setUint16(10, $dosTime, true);
     v.setUint16(12, $dosDate, true);
-    v.setUint32(14, $e.s2x_1, true);
+    v.setUint32(14, $e.v2x_1, true);
     v.setUint32(18, $dataLen, true);
-    v.setUint32(22, $e.t2x_1, true);
+    v.setUint32(22, $e.w2x_1, true);
     v.setUint16(26, $nameLen, true);
     v.setUint16(28, 0, true);
     return Unit_instance;
@@ -54683,12 +54875,12 @@ function Zip$assemble$lambda_0($e, $dosTime, $dosDate, $dataLen, $nameLen, $offs
     v.setUint16(4, 20, true);
     v.setUint16(6, 20, true);
     v.setUint16(8, 2048, true);
-    v.setUint16(10, $e.v2x_1, true);
+    v.setUint16(10, $e.y2x_1, true);
     v.setUint16(12, $dosTime, true);
     v.setUint16(14, $dosDate, true);
-    v.setUint32(16, $e.s2x_1, true);
+    v.setUint32(16, $e.v2x_1, true);
     v.setUint32(20, $dataLen, true);
-    v.setUint32(24, $e.t2x_1, true);
+    v.setUint32(24, $e.w2x_1, true);
     v.setUint16(28, $nameLen, true);
     v.setUint32(42, $offset._v, true);
     return Unit_instance;
@@ -54707,9 +54899,9 @@ function Zip$assemble$lambda_1($entries, $centralSize, $offset) {
 function Zip() {
   Zip_instance = this;
   var tmp = this;
-  tmp.u2t_1 = lazy(Zip$crcTable$delegate$lambda);
+  tmp.x2t_1 = lazy(Zip$crcTable$delegate$lambda);
 }
-protoOf(Zip).w2x = function (bytes) {
+protoOf(Zip).z2x = function (bytes) {
   var c = -1;
   var tmp = bytes.length;
   var len = numberToInt(isNumber(tmp) ? tmp : THROW_CCE());
@@ -54726,7 +54918,7 @@ protoOf(Zip).w2x = function (bytes) {
      while (inductionVariable < len);
   return ~c;
 };
-protoOf(Zip).v2t = function (files) {
+protoOf(Zip).y2t = function (files) {
   var encoder = new TextEncoder();
   // Inline function 'kotlin.collections.map' call
   // Inline function 'kotlin.collections.mapTo' call
