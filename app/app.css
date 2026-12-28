@@ -84,6 +84,7 @@ body { min-height: 100vh; }
 .pagehead .title-row { display: flex; align-items: center; gap: 4px; }
 .pagehead .title-row .icon-btn { width: 30px; height: 30px; flex: none; }
 .pagehead .sub { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.pagehead .sub a { white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
 .pagehead .actions { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 
 main.page { width: 100%; max-width: 1240px; margin: 0 auto; padding: 18px 36px 48px; flex: 1; }
@@ -245,6 +246,36 @@ main.page.narrow, .pagehead.narrow { max-width: 1040px; }
 }
 .tabs button:hover { color: var(--on-bg); }
 .tabs button.on { color: var(--primary); border-bottom-color: var(--primary); }
+
+/* Калькулятор масштабов */
+.scale-preview { margin-top: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.scale-preview > div {
+  color: var(--primary); background: var(--surface); border: 1px solid var(--outline-soft);
+  border-radius: var(--radius-l); box-shadow: var(--shadow); overflow: hidden;
+}
+.scale-preview svg { display: block; width: 100%; }
+.scale-day { --scale-sun: color-mix(in srgb, var(--warn) 52%, var(--orange)); }
+.scale-night, :root[data-theme="dark"] .scale-day { display: none; }
+:root[data-theme="dark"] .scale-night { display: inline; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .scale-day { display: none; }
+  :root:not([data-theme="light"]) .scale-night { display: inline; }
+}
+.scale-length, .scale-ratio { font-family: var(--mono); }
+.scale-length, .scale-letter { paint-order: stroke; stroke: var(--surface); stroke-width: 4; stroke-linejoin: round; }
+.scale-terrain .scale-letter { stroke: var(--scale-grass); }
+.scale-terrain .scale-segment { stroke-dasharray: 6 4; stroke-width: 2; }
+.scale-preview .is-zero :is(.scale-letter, .scale-b, .scale-arrow) { display: none; }
+.scale-preview .is-empty .scale-segment { stroke-dasharray: 6 5; }
+.scale-preview .is-empty .scale-measure { opacity: .55; }
+.scale-form .result { overflow-wrap: anywhere; }
+@media (min-width: 1080px), (min-width: 780px) and (max-width: 960px) {
+  .cols.form.scale-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .scale-form .seg button { padding-inline: 8px; }
+}
+@media (max-width: 700px) {
+  .scale-preview { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 14px; }
+}
 
 /* ---------- результаты ---------- */
 .result {
@@ -444,7 +475,6 @@ main.page.full { max-width: none; padding: 0; }
 footer.app-foot { max-width: 1240px; width: 100%; margin: 0 auto; color: var(--muted); font-size: 12.5px; padding: 16px 36px 24px; border-top: 1px solid var(--outline-soft); display: flex; gap: 16px; flex-wrap: wrap; }
 footer.app-foot a { color: var(--muted); }
 footer.app-foot a:hover { color: var(--primary); }
-footer.app-foot .grow { min-width: 200px; }
 .hide { display: none !important; }
 
 /* ---------- узкий экран: меню выезжает ---------- */

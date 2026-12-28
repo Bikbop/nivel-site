@@ -63,6 +63,14 @@
   --orange: #FDEEE3; --on-orange: #C2410C;
   --pink: #FCE7F1; --on-pink: #BE185D;
   --cyan: #E0F4F8; --on-cyan: #0E7490;
+  --scale-sky: color-mix(in srgb, var(--on-cyan) 18%, var(--surface));
+  --scale-horizon: var(--surface);
+  --scale-ridge: color-mix(in srgb, var(--on-cyan) 25%, var(--surface));
+  --scale-hill: color-mix(in srgb, var(--primary) 39%, var(--surface));
+  --scale-grass: color-mix(in srgb, var(--ok) 23%, var(--surface));
+  --scale-forest: color-mix(in srgb, var(--ok) 62%, var(--primary-soft));
+  --scale-pine: var(--primary-hover);
+  --scale-path: var(--orange);
   --indigo: #E8E9FD; --on-indigo: #4338CA;
 
   --radius-s: 6px;
@@ -107,6 +115,10 @@
     --orange: #33231A; --on-orange: #FDBA8C;
     --pink: #351A27; --on-pink: #F9A8D4;
     --cyan: #13292F; --on-cyan: #7DD3E6;
+    --scale-sky: #0C1737; --scale-horizon: #496493;
+    --scale-ridge: #364F78; --scale-hill: #233D59;
+    --scale-grass: #1D3C43; --scale-forest: #112D3D;
+    --scale-pine: #091C2D; --scale-path: #526882;
     --indigo: #1F2140; --on-indigo: #A5B4FC;
     --shadow: 0 1px 2px rgb(0 0 0 / .4);
     --shadow-lg: 0 16px 40px rgb(0 0 0 / .5);
@@ -143,6 +155,10 @@
   --orange: #33231A; --on-orange: #FDBA8C;
   --pink: #351A27; --on-pink: #F9A8D4;
   --cyan: #13292F; --on-cyan: #7DD3E6;
+  --scale-sky: #0C1737; --scale-horizon: #496493;
+  --scale-ridge: #364F78; --scale-hill: #233D59;
+  --scale-grass: #1D3C43; --scale-forest: #112D3D;
+  --scale-pine: #091C2D; --scale-path: #526882;
   --indigo: #1F2140; --on-indigo: #A5B4FC;
   --shadow: 0 1px 2px rgb(0 0 0 / .4);
   --shadow-lg: 0 16px 40px rgb(0 0 0 / .5);
